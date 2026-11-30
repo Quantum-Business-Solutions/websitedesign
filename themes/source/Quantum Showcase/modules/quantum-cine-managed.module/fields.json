@@ -1,0 +1,210 @@
+[
+  {
+    "id": "cm_eyebrow",
+    "name": "cm_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_line1",
+    "name": "cm_line1",
+    "label": "Headline",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_line2",
+    "name": "cm_line2",
+    "label": "Headline, last part (in light blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_lead",
+    "name": "cm_lead",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_p_label",
+    "name": "cm_p_label",
+    "label": "Button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_p_link",
+    "name": "cm_p_link",
+    "label": "Button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_s_label",
+    "name": "cm_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_s_link",
+    "name": "cm_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_image",
+    "name": "cm_image",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "cm_caption",
+    "name": "cm_caption",
+    "label": "Photograph caption",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_big",
+    "name": "cm_big",
+    "label": "Big figure",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_big_label",
+    "name": "cm_big_label",
+    "label": "Line above the big figure",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_big_note",
+    "name": "cm_big_note",
+    "label": "Sentence beside the big figure",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_loop_title",
+    "name": "cm_loop_title",
+    "label": "Loop title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_loop_text",
+    "name": "cm_loop_text",
+    "label": "Loop sentence",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_loop",
+    "name": "cm_loop",
+    "label": "Loop steps",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "cm_step",
+        "name": "cm_step",
+        "label": "Step",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "cm_items_title",
+    "name": "cm_items_title",
+    "label": "What you get: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cm_items",
+    "name": "cm_items",
+    "label": "What you get",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "cm_i_title",
+        "name": "cm_i_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cm_i_text",
+        "name": "cm_i_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

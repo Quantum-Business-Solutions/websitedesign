@@ -1,0 +1,25 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-dark ci-reel" id="work"><div class="ci-reel-pin">
+  <div class="ci-in ci-reel-head">
+    <div class="ci-reel-head-main">
+      {% if module.cr_eyebrow %}<p class="ci-eyebrow">{{ module.cr_eyebrow }}</p>{% endif %}
+      <h2 class="ci-h2" data-ci-words>{{ module.cr_heading }}</h2>
+      {% if module.cr_intro %}<p class="ci-lead ci-reel-intro" data-ci style="--ci-d:150ms">{{ module.cr_intro }}</p>{% endif %}
+    </div>
+    {% if module.cr_items|length > 1 %}<div class="ci-reel-head-side" aria-hidden="true"><span class="ci-reel-prog"><i></i></span><span class="ci-reel-count"><b>01</b> / {{ "%02d"|format(module.cr_items|length) }}</span></div>{% endif %}
+  </div>
+  <div class="ci-reel-view" tabindex="-1"><ol class="ci-reel-track">
+    {% for it in module.cr_items %}<li class="ci-reel-item">
+      <a class="ci-reel-card" href="{{ it.cr_link }}">
+        <div class="ci-frame">{% if it.cr_image.src %}<img src="{{ it.cr_image.src }}" alt="{{ it.cr_image.alt }}" width="1600" height="630" loading="lazy">{% endif %}</div>
+        {% if it.cr_chip %}<span class="ci-reel-chip">{{ it.cr_chip }}</span>{% endif %}
+        <div class="ci-reel-meta">
+          <span class="ci-reel-n" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span>
+          <div><h3 class="ci-reel-title">{{ it.cr_title }}</h3>{% if it.cr_line %}<p class="ci-reel-line">{{ it.cr_line }}</p>{% endif %}</div>
+          {% if module.cr_cta %}<span class="ci-reel-go">{{ module.cr_cta }}</span>{% endif %}
+        </div>
+      </a>
+    </li>{% endfor %}
+  </ol></div>
+</div></section>

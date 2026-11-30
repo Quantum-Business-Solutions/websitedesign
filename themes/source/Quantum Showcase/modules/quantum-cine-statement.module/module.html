@@ -1,0 +1,12 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-st"><div class="ci-in ci-st-grid">
+  {% if module.cs_eyebrow %}<p class="ci-eyebrow" data-ci="fade">{{ module.cs_eyebrow }}</p>{% endif %}
+  <h2 class="ci-st-h" data-ci-words>{{ module.cs_text }}{% if module.cs_accent %} <span class="ci-accent">{{ module.cs_accent }}</span>{% endif %}</h2>
+  {% if module.cs_aside %}<div class="ci-st-aside" data-ci style="--ci-d:200ms"><p class="ci-lead">{{ module.cs_aside }}</p></div>{% endif %}
+  {% if module.cs_names %}<div class="ci-st-rule" data-ci="rule"></div>
+  <div class="ci-st-partners" data-ci>
+    {% if module.cs_caption %}<p class="ci-cap">{{ module.cs_caption }}</p>{% endif %}
+    <ul class="ci-st-names">{% for n in module.cs_names %}<li>{{ n.cs_n }}</li>{% endfor %}</ul>
+  </div>{% endif %}
+</div></section>

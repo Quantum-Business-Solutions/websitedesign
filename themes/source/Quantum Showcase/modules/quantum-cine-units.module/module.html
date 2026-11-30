@@ -1,0 +1,31 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-un"><div class="ci-in">
+  <header class="ci-un-head">
+    <div class="ci-un-head-main">
+      {% if module.cu_eyebrow %}<p class="ci-eyebrow">{{ module.cu_eyebrow }}</p>{% endif %}
+      <h2 class="ci-h2" data-ci-words>{{ module.cu_heading }}</h2>
+    </div>
+    {% if module.cu_intro %}<p class="ci-lead" data-ci style="--ci-d:150ms">{{ module.cu_intro }}</p>{% endif %}
+  </header>
+  <div class="ci-un-grid">
+    <div class="ci-un-stage" aria-hidden="true"><div class="ci-frame">
+      {% for u in module.cu_units %}<div class="ci-un-shot{% if loop.first %} is-on{% endif %}">{% if u.cu_image.src %}<img src="{{ u.cu_image.src }}" alt="" loading="lazy">{% endif %}</div>{% endfor %}
+      <span class="ci-un-tick"><b>01</b> / {{ "%02d"|format(module.cu_units|length) }}</span>
+    </div></div>
+    <div class="ci-un-list">
+      {% for u in module.cu_units %}<article class="ci-un-item">
+        {% if u.cu_image.src %}<div class="ci-frame"><img src="{{ u.cu_image.src }}" alt="{{ u.cu_image.alt }}" loading="lazy"></div>{% endif %}
+        <p class="ci-un-num">{{ "%02d"|format(loop.index) }}{% if u.cu_unit %} &nbsp;/&nbsp; {{ u.cu_unit }}{% endif %}</p>
+        <h3 class="ci-un-word" data-ci-words>{{ u.cu_word }}</h3>
+        {% if u.cu_text %}<p class="ci-un-text" data-ci>{{ u.cu_text }}</p>{% endif %}
+        {% if u.cu_get1 or u.cu_get2 %}<ul class="ci-un-get" data-ci style="--ci-d:100ms">{% if u.cu_get1 %}<li>{{ u.cu_get1 }}</li>{% endif %}{% if u.cu_get2 %}<li>{{ u.cu_get2 }}</li>{% endif %}</ul>{% endif %}
+        {% if u.cu_link_label %}<a class="ci-link" href="{{ u.cu_link }}">{{ u.cu_link_label }}</a>{% endif %}
+      </article>{% endfor %}
+    </div>
+  </div>
+  {% if module.cu_more %}<div class="ci-un-more">
+    {% if module.cu_more_title %}<h3 class="ci-un-more-title">{{ module.cu_more_title }}</h3>{% endif %}
+    <ul class="ci-un-more-list">{% for m in module.cu_more %}<li data-ci style="--ci-d:{{ loop.index0 * 60 }}ms"><a href="{{ m.cu_m_link }}"><b>{{ m.cu_m_title }}</b><span>{{ m.cu_m_text }}</span><i aria-hidden="true">&rarr;</i></a></li>{% endfor %}</ul>
+  </div>{% endif %}
+</div></section>

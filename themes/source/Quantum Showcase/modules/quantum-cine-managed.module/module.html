@@ -1,0 +1,35 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-dark ci-ms" id="managed-services"><div class="ci-in">
+  {% if module.cm_eyebrow %}<p class="ci-eyebrow">{{ module.cm_eyebrow }}</p>{% endif %}
+  <h2 class="ci-ms-h" data-ci-words>{{ module.cm_line1 }}{% if module.cm_line2 %} <span class="is-accent">{{ module.cm_line2 }}</span>{% endif %}</h2>
+  <div class="ci-ms-top">
+    <div class="ci-ms-copy" data-ci>
+      {% if module.cm_lead %}<p class="ci-lead">{{ module.cm_lead }}</p>{% endif %}
+      <div class="ci-cta">
+        {% if module.cm_p_label %}<a class="ci-btn" href="{{ module.cm_p_link }}">{{ module.cm_p_label }}</a>{% endif %}
+        {% if module.cm_s_label %}<a class="ci-link" href="{{ module.cm_s_link }}">{{ module.cm_s_label }}</a>{% endif %}
+      </div>
+    </div>
+    {% if module.cm_image.src %}<figure class="ci-ms-fig">
+      <div class="ci-frame" data-ci="wipe" data-ci-drift><img src="{{ module.cm_image.src }}" alt="{{ module.cm_image.alt }}" width="1600" height="1200" loading="lazy"></div>
+      {% if module.cm_caption %}<figcaption class="ci-cap">{{ module.cm_caption }}</figcaption>{% endif %}
+    </figure>{% endif %}
+  </div>
+  {% if module.cm_big %}<div class="ci-ms-clock">
+    {% if module.cm_big_label %}<p class="ci-eyebrow">{{ module.cm_big_label }}</p>{% endif %}
+    {% if module.cm_big_note %}<p class="ci-ms-clock-note">{{ module.cm_big_note }}</p>{% endif %}
+    <p class="ci-ms-big" data-ci-count>{{ module.cm_big }}</p>
+  </div>{% endif %}
+  {% if module.cm_loop %}<div class="ci-ms-loop">
+    <div class="ci-ms-loop-head">
+      {% if module.cm_loop_title %}<h3 class="ci-ms-h3">{{ module.cm_loop_title }}</h3>{% endif %}
+      {% if module.cm_loop_text %}<p>{{ module.cm_loop_text }}</p>{% endif %}
+    </div>
+    <ol class="ci-ms-steps" data-ci="fade">{% for s in module.cm_loop %}<li style="--ci-i:{{ loop.index0 }}">{{ s.cm_step }}</li>{% endfor %}</ol>
+  </div>{% endif %}
+  {% if module.cm_items %}<div class="ci-ms-get">
+    {% if module.cm_items_title %}<h3 class="ci-ms-h3">{{ module.cm_items_title }}</h3>{% endif %}
+    <ul class="ci-ms-get-list">{% for it in module.cm_items %}<li data-ci style="--ci-d:{{ loop.index0 * 90 }}ms"><b>{{ it.cm_i_title }}</b><span>{{ it.cm_i_text }}</span></li>{% endfor %}</ul>
+  </div>{% endif %}
+</div></section>

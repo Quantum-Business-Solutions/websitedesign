@@ -1,0 +1,26 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-ct" id="contact"><div class="ci-in">
+  <div class="ci-ct-grid">
+    <div class="ci-ct-copy">
+      {% if module.cc_eyebrow %}<p class="ci-eyebrow">{{ module.cc_eyebrow }}</p>{% endif %}
+      <h2 class="ci-ct-h" data-ci-words>{{ module.cc_heading }}</h2>
+      {% if module.cc_text %}<p class="ci-lead" data-ci>{{ module.cc_text }}</p>{% endif %}
+      {% if module.cc_phone %}<p class="ci-ct-phone">{% if module.cc_phone_label %}<span>{{ module.cc_phone_label }}</span>{% endif %}<a href="{{ module.cc_phone_link }}">{{ module.cc_phone }}</a></p>{% endif %}
+    </div>
+    <div class="ci-ct-card">
+      {% form
+        form_to_use="{{ module.cc_form.form_id }}"
+        response_response_type="{{ module.cc_form.response_type }}"
+        response_message="{{ module.cc_form.message }}"
+        response_redirect_id="{{ module.cc_form.redirect_id }}"
+        response_redirect_url="{{ module.cc_form.redirect_url }}"
+      %}
+      {% if module.cc_note %}<p class="ci-ct-note">{{ module.cc_note }}</p>{% endif %}
+    </div>
+  </div>
+  {% if module.cc_offices %}<div class="ci-ct-offices">
+    {% if module.cc_offices_title %}<h3 class="ci-ct-offices-title">{{ module.cc_offices_title }}</h3>{% endif %}
+    <ul class="ci-ct-offices-list">{% for o in module.cc_offices %}<li>{% if o.cc_o_link %}<a href="{{ o.cc_o_link }}">{% endif %}<b>{{ o.cc_o_title }}</b><em>{{ o.cc_o_tag }}</em><span>{{ o.cc_o_addr }}</span>{% if o.cc_o_link %}</a>{% endif %}</li>{% endfor %}</ul>
+  </div>{% endif %}
+</div></section>

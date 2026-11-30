@@ -1,0 +1,172 @@
+[
+  {
+    "id": "cp_eyebrow",
+    "name": "cp_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_heading",
+    "name": "cp_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_year",
+    "name": "cp_year",
+    "label": "Big year",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_award",
+    "name": "cp_award",
+    "label": "Award",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_by",
+    "name": "cp_by",
+    "label": "Who gave it",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_photo",
+    "name": "cp_photo",
+    "label": "Team photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "cp_caption",
+    "name": "cp_caption",
+    "label": "Photograph caption",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_stats",
+    "name": "cp_stats",
+    "label": "Big numbers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 3
+    },
+    "children": [
+      {
+        "id": "cp_num",
+        "name": "cp_num",
+        "label": "Number",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cp_stat",
+        "name": "cp_stat",
+        "label": "What it is",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cp_note",
+        "name": "cp_note",
+        "label": "Sentence under it",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "cp_marks_title",
+    "name": "cp_marks_title",
+    "label": "Title beside the award marks",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_marks",
+    "name": "cp_marks",
+    "label": "Awards",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "cp_m_image",
+        "name": "cp_m_image",
+        "label": "Award mark",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "cp_m_title",
+        "name": "cp_m_title",
+        "label": "Award",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cp_m_by",
+        "name": "cp_m_by",
+        "label": "Given by, and for what",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

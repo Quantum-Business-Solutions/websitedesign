@@ -1,0 +1,174 @@
+[
+  {
+    "id": "cu_eyebrow",
+    "name": "cu_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_heading",
+    "name": "cu_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_intro",
+    "name": "cu_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_units",
+    "name": "cu_units",
+    "label": "Business units",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "cu_word",
+        "name": "cu_word",
+        "label": "Big word",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_unit",
+        "name": "cu_unit",
+        "label": "Business unit",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_text",
+        "name": "cu_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_get1",
+        "name": "cu_get1",
+        "label": "What you receive, line 1",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_get2",
+        "name": "cu_get2",
+        "label": "What you receive, line 2",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_link",
+        "name": "cu_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_link_label",
+        "name": "cu_link_label",
+        "label": "Link label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_image",
+        "name": "cu_image",
+        "label": "Photograph",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      }
+    ]
+  },
+  {
+    "id": "cu_more_title",
+    "name": "cu_more_title",
+    "label": "Title above the other services",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_more",
+    "name": "cu_more",
+    "label": "Other services",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "cu_m_title",
+        "name": "cu_m_title",
+        "label": "Service",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_m_text",
+        "name": "cu_m_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_m_link",
+        "name": "cu_m_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

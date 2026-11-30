@@ -1,0 +1,35 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-pf" id="awards">
+  <div class="ci-in">
+    <header class="ci-pf-head"><div class="ci-pf-head-main">
+      {% if module.cp_eyebrow %}<p class="ci-eyebrow">{{ module.cp_eyebrow }}</p>{% endif %}
+      <h2 class="ci-h2" data-ci-words>{{ module.cp_heading }}</h2>
+    </div></header>
+    <div class="ci-pf-title">
+      {% if module.cp_year %}<p class="ci-pf-year" data-ci-count>{{ module.cp_year }}</p>{% endif %}
+      <div class="ci-pf-what" data-ci style="--ci-d:250ms">
+        {% if module.cp_award %}<h3 class="ci-pf-award">{{ module.cp_award }}</h3>{% endif %}
+        {% if module.cp_by %}<p class="ci-pf-by">{{ module.cp_by }}</p>{% endif %}
+      </div>
+    </div>
+  </div>
+  {% if module.cp_photo.src %}<figure class="ci-pf-photo">
+    <div class="ci-frame" data-ci="wipe" data-ci-drift><img src="{{ module.cp_photo.src }}" alt="{{ module.cp_photo.alt }}" width="1920" height="781" loading="lazy"></div>
+    {% if module.cp_caption %}<figcaption class="ci-cap ci-in">{{ module.cp_caption }}</figcaption>{% endif %}
+  </figure>{% endif %}
+  <div class="ci-in">
+    {% if module.cp_stats %}<ul class="ci-pf-stats">{% for st in module.cp_stats %}<li>
+      <span class="ci-eyebrow">{{ st.cp_stat }}</span>
+      <span class="ci-pf-num" data-ci-count>{{ st.cp_num }}</span>
+      {% if st.cp_note %}<span class="ci-pf-note">{{ st.cp_note }}</span>{% endif %}
+    </li>{% endfor %}</ul>{% endif %}
+    {% if module.cp_marks %}<div class="ci-pf-marks">
+      {% if module.cp_marks_title %}<h3 class="ci-pf-marks-title">{{ module.cp_marks_title }}</h3>{% endif %}
+      <ul class="ci-pf-marks-list">{% for a in module.cp_marks %}<li data-ci="fade" style="--ci-d:{{ (loop.index0 % 4) * 80 }}ms">
+        <div class="ci-pf-mark">{% if a.cp_m_image.src %}<img src="{{ a.cp_m_image.src }}" alt="" loading="lazy">{% endif %}</div>
+        <b>{{ a.cp_m_title }}</b>{% if a.cp_m_by %}<span>{{ a.cp_m_by }}</span>{% endif %}
+      </li>{% endfor %}</ul>
+    </div>{% endif %}
+  </div>
+</section>

@@ -1,0 +1,87 @@
+[
+  {
+    "id": "cv_eyebrow",
+    "name": "cv_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cv_heading",
+    "name": "cv_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cv_image",
+    "name": "cv_image",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "cv_caption",
+    "name": "cv_caption",
+    "label": "Photograph caption",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cv_items",
+    "name": "cv_items",
+    "label": "Quotes (the first is shown largest)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 7
+    },
+    "children": [
+      {
+        "id": "cv_quote",
+        "name": "cv_quote",
+        "label": "Quote",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cv_who",
+        "name": "cv_who",
+        "label": "Organization",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cv_role",
+        "name": "cv_role",
+        "label": "Kind of customer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

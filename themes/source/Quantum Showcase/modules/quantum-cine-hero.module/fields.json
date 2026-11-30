@@ -1,0 +1,157 @@
+[
+  {
+    "id": "ch_eyebrow",
+    "name": "ch_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_line1",
+    "name": "ch_line1",
+    "label": "Headline, line 1",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_line2",
+    "name": "ch_line2",
+    "label": "Headline, line 2",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_line3",
+    "name": "ch_line3",
+    "label": "Headline, line 3 (in light blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_subhead",
+    "name": "ch_subhead",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_p_label",
+    "name": "ch_p_label",
+    "label": "Button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_p_link",
+    "name": "ch_p_link",
+    "label": "Button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_s_label",
+    "name": "ch_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_s_link",
+    "name": "ch_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_note",
+    "name": "ch_note",
+    "label": "Short line at the bottom right",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_slides",
+    "name": "ch_slides",
+    "label": "Photographs (they dissolve from one to the next)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "ch_image",
+        "name": "ch_image",
+        "label": "Photograph",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "ch_caption",
+        "name": "ch_caption",
+        "label": "Caption",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "ch_focus",
+        "name": "ch_focus",
+        "label": "Part of the photograph to keep in view",
+        "type": "choice",
+        "display": "select",
+        "choices": [
+          [
+            "left",
+            "Left"
+          ],
+          [
+            "center",
+            "Centre"
+          ],
+          [
+            "right",
+            "Right"
+          ]
+        ],
+        "multiple": false,
+        "default": "center",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

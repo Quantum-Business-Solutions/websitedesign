@@ -31,13 +31,17 @@
     relayout();
   }
 
-  /* the site header is sticky: pinned pieces sit under it */
+  /* the hero fills the screen under the site header; pinned pieces sit under it only if it really stays on screen */
   function measureHeader() {
     var h = doc.querySelector('.q-header') || doc.querySelector('header');
-    var px = 0;
-    if (h) { var pos = window.getComputedStyle(h).position; if (pos === 'sticky' || pos === 'fixed') px = Math.round(h.getBoundingClientRect().height); }
-    root.style.setProperty('--ci-header', px + 'px');
-    return px;
+    var flow = 0, stick = 0;
+    if (h) {
+      var pos = window.getComputedStyle(h).position, hh = Math.round(h.getBoundingClientRect().height);
+      if (pos === 'fixed') stick = hh;
+      else { flow = hh; if (pos === 'sticky' && h.parentElement && h.parentElement.offsetHeight > hh + 1) stick = hh; }
+    }
+    root.style.setProperty('--ci-header', flow + 'px');
+    root.style.setProperty('--ci-stick', stick + 'px');
   }
 
   /* headline words, each in a mask, so a heading can rise line by line */

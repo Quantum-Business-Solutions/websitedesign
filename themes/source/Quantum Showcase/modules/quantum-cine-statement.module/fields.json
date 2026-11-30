@@ -1,0 +1,71 @@
+[
+  {
+    "id": "cs_eyebrow",
+    "name": "cs_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cs_text",
+    "name": "cs_text",
+    "label": "Statement",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cs_accent",
+    "name": "cs_accent",
+    "label": "Statement, last words (in IMS blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cs_aside",
+    "name": "cs_aside",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cs_caption",
+    "name": "cs_caption",
+    "label": "Line beside the manufacturer names",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cs_names",
+    "name": "cs_names",
+    "label": "Manufacturer names",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 16
+    },
+    "children": [
+      {
+        "id": "cs_n",
+        "name": "cs_n",
+        "label": "Name",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

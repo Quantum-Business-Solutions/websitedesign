@@ -23,13 +23,15 @@ TEMPLATE = "templates/ims/home-cinematic.html"
 def T(n, label, default=""): return {"id": n, "name": n, "label": label, "type": "text", "default": default, "required": False, "locked": False}
 def IMG(n, label): return {"id": n, "name": n, "label": label, "type": "image", "default": {"src": "", "alt": "", "loading": "lazy"}, "required": False, "locked": False, "responsive": True, "resizable": True, "show_loading": False}
 def G(n, label, mx, *children): return {"id": n, "name": n, "label": label, "type": "group", "required": False, "locked": False, "default": [], "occurrence": {"min": 0, "max": mx}, "children": list(children)}
+def CH(n, label, choices, default): return {"id": n, "name": n, "label": label, "type": "choice", "display": "select", "choices": choices, "multiple": False, "default": default, "required": False, "locked": False}
 def FORM(n, label): return {"id": n, "name": n, "label": label, "type": "form", "required": False, "locked": False, "default": {"response_type": "inline", "message": "Thank you. A person at IMS will call you back."}}
 
 SPEC = {
  "hero": ("Cinematic: hero", [T("ch_eyebrow", "Eyebrow"), T("ch_line1", "Headline, line 1"), T("ch_line2", "Headline, line 2"), T("ch_line3", "Headline, line 3 (in light blue)"),
           T("ch_subhead", "Paragraph"), T("ch_p_label", "Button label"), T("ch_p_link", "Button link"), T("ch_s_label", "Second link label"), T("ch_s_link", "Second link"),
           T("ch_note", "Short line at the bottom right"),
-          G("ch_slides", "Photographs (they dissolve from one to the next)", 8, IMG("ch_image", "Photograph"), T("ch_caption", "Caption"))]),
+          G("ch_slides", "Photographs (they dissolve from one to the next)", 8, IMG("ch_image", "Photograph"), T("ch_caption", "Caption"),
+            CH("ch_focus", "Part of the photograph to keep in view", [["left", "Left"], ["center", "Centre"], ["right", "Right"]], "center"))]),
  "statement": ("Cinematic: statement", [T("cs_eyebrow", "Eyebrow"), T("cs_text", "Statement"), T("cs_accent", "Statement, last words (in IMS blue)"), T("cs_aside", "Paragraph"),
           T("cs_caption", "Line beside the manufacturer names"), G("cs_names", "Manufacturer names", 16, T("cs_n", "Name"))]),
  "reel": ("Cinematic: project reel", [T("cr_eyebrow", "Eyebrow"), T("cr_heading", "Heading"), T("cr_intro", "Intro"), T("cr_cta", "Link label on each project"),
@@ -81,11 +83,12 @@ def route(h):
     h = re.sub(r"(^|/)index\.html$", r"\1", h).replace(".html", "")
     return "/" + h.lstrip("/") + anchor if h else "/" + anchor
 def hl(v): return json.dumps(v, ensure_ascii=False).replace("{%", "{ %").replace("{{", "{ {")
-def M(key, **params):
+def M(key, **params): return (key, params)
+def tag(key, params):
     return f'{{% dnd_module path="../../modules/quantum-cine-{key}", width=12,\n      ' + ",\n      ".join(f"{k}={hl(v)}" for k, v in params.items()) + " %}{% end_dnd_module %}"
 
-def build_template(content, assets, form):
-    """Every word comes from the content file: the home page sections, and the Managed Services page for that section."""
+def build_modules(content, assets, form):
+    """[(module key, field values)] in page order. Every word comes from the content file: the home page sections, and the Managed Services page for that section."""
     home = content["pages"][0]; S = {s.get("id"): s for s in home["sections"]}
     ms_page = next(p for p in content["pages"] if p["file"] == "services/managed-services.html")
     ms_hero, ms_cards, ms_ba = ms_page["sections"][0], ms_page["sections"][1], ms_page["sections"][2]
@@ -98,9 +101,10 @@ def build_template(content, assets, form):
     hparts = [x.strip() for x in re.split(r"(?<=\.)\s+", plain(hero["heading"])) if x.strip()]
     alts = ["A corporate general session staged by IMS, with IMS on the LED walls", "The U.S. Squash national center inside the 33rd Street Armory, Philadelphia",
             "A direct-view LED video wall along a corridor, integrated by IMS", "A national association congress hall under IMS LED screens", "A university commencement stage in an arena, staged by IMS"]
+    focus = ["left", "right", "right", "center", "center"]          # the headline sits bottom left: keep each photograph's subject clear of it
     mods.append(M("hero", ch_eyebrow=hero["eyebrow"], ch_line1=hparts[0], ch_line2=hparts[1], ch_line3=hparts[2], ch_subhead=hero["subhead"].split(". ", 1)[1],
         ch_p_label=hero["primary"]["label"], ch_p_link="#contact", ch_s_label=hero["secondary"]["label"], ch_s_link="#work", ch_note=light["ribbon"][0],
-        ch_slides=[{"ch_image": img(s, a), "ch_caption": c} for s, c, a in zip(hero["slides"], hero["captions"], alts)]))
+        ch_slides=[{"ch_image": img(s, a), "ch_caption": c, "ch_focus": f} for s, c, a, f in zip(hero["slides"], hero["captions"], alts, focus)]))
 
     # 2. the statement IMS is known by, and the manufacturers
     st = plain(light["heading"]); em = re.search(r"<em>(.*?)</em>", light["heading"]).group(1)
@@ -156,9 +160,13 @@ def build_template(content, assets, form):
         cc_note=ct["note"], cc_form={"form_id": form, "response_type": "inline", "message": "Thank you. A person at IMS will call you back."},
         cc_offices_title=mp["heading"], cc_offices=[{"cc_o_title": i["name"], "cc_o_tag": "Headquarters" if i.get("hq") else "", "cc_o_addr": i.get("sub", ""), "cc_o_link": route(i["href"])} for i in mp["items"]]))
 
+    return mods
+
+def build_template(content, assets, form):
+    mods = build_modules(content, assets, form)
     out = ["<!--\n  templateType: page\n  label: IMS home (cinematic)\n  isAvailableForNewContent: false\n-->", '{% extends "../layouts/base.html" %}', "{% block body %}", '<main id="main">',
            '  {% dnd_area "dnd_area" label="Main content" %}']
-    for m in mods: out.append(f"    {{% dnd_section %}}\n      {m}\n    {{% end_dnd_section %}}")
+    for key, params in mods: out.append(f"    {{% dnd_section %}}\n      {tag(key, params)}\n    {{% end_dnd_section %}}")
     out += ["  {% end_dnd_area %}", "</main>", "{% endblock %}"]
     return "\n".join(out) + "\n"
 
@@ -188,8 +196,8 @@ def main():
             print("module pushed", key)
     if "template" in a.only and tpl:
         rs.put_file(f"{a.theme}/{TEMPLATE}", a.token, tpl, env="published"); print("template pushed", len(tpl))
-    if a.page_id and ("template" in a.only or "modules" in a.only):
+    if a.page_id:                                                   # republish, so the live page picks up new files
         r = subprocess.run(["curl", "-sS", "-o", "/dev/null", "-w", "%{http_code}", "-X", "POST", "-H", "Authorization: Bearer " + a.token,
                             f"https://api.hubapi.com/cms/v3/pages/site-pages/{a.page_id}/draft/push-live"], capture_output=True, text=True)
         print("push-live:", r.stdout)
-main()
+if __name__ == "__main__": main()

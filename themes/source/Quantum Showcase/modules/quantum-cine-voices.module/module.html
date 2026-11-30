@@ -1,0 +1,20 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-dark ci-vo">
+  {% if module.cv_image.src %}<figure class="ci-vo-photo">
+    <div class="ci-frame" data-ci-drift><img src="{{ module.cv_image.src }}" alt="{{ module.cv_image.alt }}" width="1600" height="657" loading="lazy"></div>
+    {% if module.cv_caption %}<figcaption class="ci-vo-cap">{{ module.cv_caption }}</figcaption>{% endif %}
+  </figure>{% endif %}
+  <div class="ci-in ci-vo-body">
+    {% if module.cv_eyebrow %}<p class="ci-eyebrow">{{ module.cv_eyebrow }}</p>{% endif %}
+    <h2 class="ci-h2" data-ci-words>{{ module.cv_heading }}</h2>
+    {% for q in module.cv_items %}{% if loop.first %}<div class="ci-vo-lead"><blockquote data-ci>
+      <p class="ci-vo-q">&ldquo;{{ q.cv_quote }}&rdquo;</p>
+      <div class="ci-vo-who"><b>{{ q.cv_who }}</b>{% if q.cv_role %}<span>{{ q.cv_role }}</span>{% endif %}</div>
+    </blockquote></div>{% endif %}{% endfor %}
+    {% if module.cv_items|length > 1 %}<ul class="ci-vo-rest">{% for q in module.cv_items %}{% if not loop.first %}<li data-ci><blockquote>
+      <p>&ldquo;{{ q.cv_quote }}&rdquo;</p>
+      <div class="ci-vo-who"><b>{{ q.cv_who }}</b>{% if q.cv_role %}<span>{{ q.cv_role }}</span>{% endif %}</div>
+    </blockquote></li>{% endif %}{% endfor %}</ul>{% endif %}
+  </div>
+</section>

@@ -1,0 +1,137 @@
+[
+  {
+    "id": "cc_eyebrow",
+    "name": "cc_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_heading",
+    "name": "cc_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_text",
+    "name": "cc_text",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_phone",
+    "name": "cc_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_phone_link",
+    "name": "cc_phone_link",
+    "label": "Phone link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_phone_label",
+    "name": "cc_phone_label",
+    "label": "Line above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_note",
+    "name": "cc_note",
+    "label": "Line under the form",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_form",
+    "name": "cc_form",
+    "label": "Form",
+    "type": "form",
+    "required": false,
+    "locked": false,
+    "default": {
+      "response_type": "inline",
+      "message": "Thank you. A person at IMS will call you back."
+    }
+  },
+  {
+    "id": "cc_offices_title",
+    "name": "cc_offices_title",
+    "label": "Offices: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cc_offices",
+    "name": "cc_offices",
+    "label": "Offices",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "cc_o_title",
+        "name": "cc_o_title",
+        "label": "Office",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cc_o_tag",
+        "name": "cc_o_tag",
+        "label": "Tag (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cc_o_addr",
+        "name": "cc_o_addr",
+        "label": "Address",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cc_o_link",
+        "name": "cc_o_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+{{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
+<section class="ci ci-dark ci-hero">
+  <div class="ci-hero-stage">
+    {% for s in module.ch_slides %}{% if s.ch_image.src %}<div class="ci-hero-slide{% if loop.first %} is-on{% endif %}{% if s.ch_focus and s.ch_focus != 'center' %} is-{{ s.ch_focus }}{% endif %}" data-cap="{{ s.ch_caption|escape }}"><img src="{{ s.ch_image.src }}" alt="{{ s.ch_image.alt }}" width="1920" height="780" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}></div>{% endif %}{% endfor %}
+  </div>
+  <div class="ci-hero-grade"></div>
+  <div class="ci-hero-body"><div class="ci-in">
+    {% if module.ch_eyebrow %}<p class="ci-eyebrow">{{ module.ch_eyebrow }}</p>{% endif %}
+    <h1 class="ci-hero-h">{% if module.ch_line1 %}<span class="ci-line"><span>{{ module.ch_line1 }}</span></span> {% endif %}{% if module.ch_line2 %}<span class="ci-line"><span>{{ module.ch_line2 }}</span></span> {% endif %}{% if module.ch_line3 %}<span class="ci-line is-accent"><span>{{ module.ch_line3 }}</span></span>{% endif %}</h1>
+    <div class="ci-hero-foot">
+      {% if module.ch_subhead %}<p class="ci-hero-sub">{{ module.ch_subhead }}</p>{% endif %}
+      <div class="ci-cta">
+        {% if module.ch_p_label %}<a class="ci-btn" href="{{ module.ch_p_link }}">{{ module.ch_p_label }}</a>{% endif %}
+        {% if module.ch_s_label %}<a class="ci-link" href="{{ module.ch_s_link }}">{{ module.ch_s_label }}</a>{% endif %}
+      </div>
+    </div>
+  </div></div>
+  <div class="ci-hero-bar"><div class="ci-in"><div class="ci-hero-bar-in">
+    {% if module.ch_slides|length > 1 %}<span class="ci-hero-count" aria-hidden="true"><b>01</b> / {{ "%02d"|format(module.ch_slides|length) }}</span>
+    <span class="ci-hero-prog" aria-hidden="true"><i></i></span>{% endif %}
+    <span class="ci-hero-cap">{% if module.ch_slides %}{{ module.ch_slides[0].ch_caption }}{% endif %}</span>
+    {% if module.ch_note %}<span class="ci-hero-scroll">{{ module.ch_note }}</span>{% endif %}
+  </div></div></div>
+</section>
