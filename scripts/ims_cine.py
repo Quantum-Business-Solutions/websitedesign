@@ -102,7 +102,7 @@ def build_modules(content, assets, form):
     alts = ["A corporate general session staged by IMS, with IMS on the LED walls", "The U.S. Squash national center inside the 33rd Street Armory, Philadelphia",
             "A direct-view LED video wall along a corridor, integrated by IMS", "A national association congress hall under IMS LED screens", "A university commencement stage in an arena, staged by IMS"]
     focus = ["left", "right", "right", "center", "center"]          # the headline sits bottom left: keep each photograph's subject clear of it
-    mods.append(M("hero", ch_eyebrow=hero["eyebrow"], ch_line1=hparts[0], ch_line2=hparts[1], ch_line3=hparts[2], ch_subhead=hero["subhead"].split(". ", 1)[1],
+    mods.append(M("hero", ch_video="https://51853976.fs1.hubspotusercontent-na1.net/hubfs/51853976/ims-site/video/ims-hero-1080.mp4", ch_video_small="https://51853976.fs1.hubspotusercontent-na1.net/hubfs/51853976/ims-site/video/ims-hero-720.mp4", ch_poster="https://51853976.fs1.hubspotusercontent-na1.net/hubfs/51853976/ims-site/video/ims-hero-motion-poster.jpeg", ch_eyebrow=hero["eyebrow"], ch_line1=hparts[0], ch_line2=hparts[1], ch_line3=hparts[2], ch_subhead=hero["subhead"].split(". ", 1)[1],
         ch_p_label=hero["primary"]["label"], ch_p_link="#contact", ch_s_label=hero["secondary"]["label"], ch_s_link="#work", ch_note=light["ribbon"][0],
         ch_slides=[{"ch_image": img(s, a), "ch_caption": c, "ch_focus": f} for s, c, a, f in zip(hero["slides"], hero["captions"], alts, focus)]))
 

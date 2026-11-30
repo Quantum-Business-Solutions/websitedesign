@@ -1,7 +1,8 @@
 {{ require_css(get_asset_url('../../css/quantum-cine.css')) }}
 {{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
-<section class="ci ci-dark ci-hero">
+<section class="ci ci-dark ci-hero{% if module.ch_video %} has-video-hero{% endif %}">
   <div class="ci-hero-stage">
+    {% if module.ch_video %}<video class="ci-hero-video" autoplay muted loop playsinline preload="auto"{% if module.ch_poster %} poster="{{ module.ch_poster }}"{% endif %} aria-hidden="true">{% if module.ch_video_small %}<source src="{{ module.ch_video_small }}" type="video/mp4" media="(max-width: 720px)">{% endif %}<source src="{{ module.ch_video }}" type="video/mp4"></video><script>(function(){var v=document.currentScript.previousElementSibling;if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}})();</script>{% endif %}
     {% for s in module.ch_slides %}{% if s.ch_image.src %}<div class="ci-hero-slide{% if loop.first %} is-on{% endif %}{% if s.ch_focus and s.ch_focus != 'center' %} is-{{ s.ch_focus }}{% endif %}" data-cap="{{ s.ch_caption|escape }}"><img src="{{ s.ch_image.src }}" alt="{{ s.ch_image.alt }}" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}></div>{% endif %}{% endfor %}
   </div>
   <div class="ci-hero-grade"></div>

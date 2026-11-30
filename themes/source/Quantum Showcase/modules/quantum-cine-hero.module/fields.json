@@ -90,6 +90,33 @@
     "locked": false
   },
   {
+    "id": "ch_video",
+    "name": "ch_video",
+    "label": "Hero video: address of the MP4 (leave empty for the photo slideshow)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_video_small",
+    "name": "ch_video_small",
+    "label": "Hero video for phones: address of a smaller MP4",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ch_poster",
+    "name": "ch_poster",
+    "label": "Hero video poster image address",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
     "id": "ch_slides",
     "name": "ch_slides",
     "label": "Photographs (they dissolve from one to the next)",

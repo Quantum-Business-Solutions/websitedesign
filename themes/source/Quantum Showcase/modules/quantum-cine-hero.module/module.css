@@ -1,0 +1,4 @@
+
+.ci-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#0a1018}
+.has-video-hero .ci-hero-slide{display:none}
+.has-video-hero .ci-hero-count,.has-video-hero .ci-hero-prog,.has-video-hero .ci-hero-cap{display:none}
