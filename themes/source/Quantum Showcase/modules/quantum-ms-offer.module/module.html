@@ -1,0 +1,6 @@
+<section class="q-section imsx-offer-sec"><div class="q-container">
+  {% if module.eyebrow %}<div class="imsx-offer-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+  <h2 class="imsx-offer-h">{{ module.heading }}</h2>
+  {% if module.intro %}<p class="imsx-offer-intro">{{ module.intro }}</p>{% endif %}
+  <div class="imsx-offer">{% for it in module.items %}<article><span>0{{ loop.index }}</span><h3>{{ it.of_title }}</h3><p>{{ it.of_text }}</p></article>{% endfor %}</div>
+</div></section>

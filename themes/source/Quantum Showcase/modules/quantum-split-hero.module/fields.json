@@ -1,0 +1,114 @@
+[
+  {
+    "id": "eyebrow",
+    "name": "eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "heading",
+    "name": "heading",
+    "label": "Heading",
+    "type": "richtext",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "subhead",
+    "name": "subhead",
+    "label": "Subhead",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "p_label",
+    "name": "p_label",
+    "label": "Primary button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "p_link",
+    "name": "p_link",
+    "label": "Primary button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "s_label",
+    "name": "s_label",
+    "label": "Secondary button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "s_link",
+    "name": "s_link",
+    "label": "Secondary button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "photo",
+    "name": "photo",
+    "label": "Photo",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "facts",
+    "name": "facts",
+    "label": "Proof points (up to 3)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 3
+    },
+    "children": [
+      {
+        "id": "sf_title",
+        "name": "sf_title",
+        "label": "Headline",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sf_text",
+        "name": "sf_text",
+        "label": "Detail",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

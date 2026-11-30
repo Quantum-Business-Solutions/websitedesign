@@ -1,6 +1,6 @@
 <section class="q-section"><div class="q-container">
   {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}<h2 class="q-h2">{{ module.heading }}</h2>
   <div class="imsx-vs">
-    <div class="imsx-vs-col"><div class="imsx-chip" style="background:#dfe3e8;color:#333">{{ module.l_eyebrow }}</div><h3>{{ module.l_title }}</h3><p>{{ module.l_body }}</p><ul>{% for i in module.l_items %}<li>{{ i.l_point }}</li>{% endfor %}</ul></div>
-    <div class="imsx-vs-col imsx-vs-win"><div class="imsx-chip">{{ module.r_eyebrow }}</div><h3>{{ module.r_title }}</h3><p>{{ module.r_body }}</p><ul>{% for i in module.r_items %}<li>{{ i.r_point }}</li>{% endfor %}</ul></div>
+    <div class="imsx-vs-col">{% if module.l_eyebrow %}<div class="imsx-chip" style="background:#dfe3e8;color:#333">{{ module.l_eyebrow }}</div>{% endif %}<h3>{{ module.l_title }}</h3><p>{{ module.l_body }}</p><ul>{% for i in module.l_items %}<li>{{ i.l_point }}</li>{% endfor %}</ul></div>
+    <div class="imsx-vs-col imsx-vs-win">{% if module.r_eyebrow %}<div class="imsx-chip">{{ module.r_eyebrow }}</div>{% endif %}<h3>{{ module.r_title }}</h3><p>{{ module.r_body }}</p><ul>{% for i in module.r_items %}<li>{{ i.r_point }}</li>{% endfor %}</ul></div>
   </div></div></section>

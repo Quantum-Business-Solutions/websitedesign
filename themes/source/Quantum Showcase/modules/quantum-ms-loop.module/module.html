@@ -1,0 +1,8 @@
+<section class="q-section imsx-loop-sec"><div class="q-container">
+  <div class="imsx-loop-head">
+    {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+    <h2 class="q-h2">{{ module.heading }}</h2>
+    {% if module.intro %}<p class="q-lead">{{ module.intro }}</p>{% endif %}
+  </div>
+  <ol class="imsx-loop">{% for s in module.steps %}<li><span class="imsx-loop-n">0{{ loop.index }}</span><h3>{{ s.lp_title }}</h3><p>{{ s.lp_text }}</p></li>{% endfor %}</ol>
+</div></section>

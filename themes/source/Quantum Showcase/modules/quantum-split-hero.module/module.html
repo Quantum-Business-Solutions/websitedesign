@@ -1,0 +1,15 @@
+<section class="imsx-split">
+  <div class="imsx-split-text">
+    <div class="imsx-split-in">
+      {% if module.eyebrow %}<div class="imsx-split-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+      <h1 class="imsx-split-h">{{ module.heading }}</h1>
+      {% if module.subhead %}<p class="imsx-split-sub">{{ module.subhead }}</p>{% endif %}
+      <div class="imsx-split-cta">
+        {% if module.p_label %}<a class="q-btn" href="{{ module.p_link }}">{{ module.p_label }}</a>{% endif %}
+        {% if module.s_label %}<a class="imsx-split-ghost" href="{{ module.s_link }}">{{ module.s_label }}</a>{% endif %}
+      </div>
+      {% if module.facts %}<dl class="imsx-split-facts">{% for f in module.facts %}<div><dt>{{ f.sf_title }}</dt><dd>{{ f.sf_text }}</dd></div>{% endfor %}</dl>{% endif %}
+    </div>
+  </div>
+  <div class="imsx-split-photo"><img src="{{ module.photo.src }}" alt="{{ module.photo.alt }}" loading="eager"></div>
+</section>
