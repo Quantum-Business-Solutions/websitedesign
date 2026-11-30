@@ -1,0 +1,11 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-vs"><div class="mx-in">
+  <div class="mx-head">
+    <div class="mx-head-main">{% if module.vs_eyebrow %}<p class="mx-eyebrow">{{ module.vs_eyebrow }}</p>{% endif %}<h2 class="mx-h2">{{ module.vs_head }}{% if module.vs_head_accent %} <span>{{ module.vs_head_accent }}</span>{% endif %}</h2></div>
+    {% if module.vs_intro %}<p class="mx-head-side">{{ module.vs_intro }}</p>{% endif %}
+  </div>
+  <div class="mx-vs-table">
+    <div class="mx-vs-row is-head"><div class="mx-vs-topic"></div><div class="mx-vs-a"><h3>{{ module.vs_a_title }}</h3>{% if module.vs_a_text %}<p>{{ module.vs_a_text }}</p>{% endif %}</div><div class="mx-vs-b"><h3>{{ module.vs_b_title }}</h3>{% if module.vs_b_text %}<p>{{ module.vs_b_text }}</p>{% endif %}</div></div>
+    {% for r in module.vs_rows %}<div class="mx-vs-row"><div class="mx-vs-topic">{{ r.vs_topic }}</div><div class="mx-vs-a"><span class="mx-vs-who">{{ module.vs_a_title }}</span><span class="mx-sr">{{ module.vs_a_title }}: </span>{{ r.vs_before }}</div><div class="mx-vs-b"><span class="mx-vs-who">{{ module.vs_b_title }}</span><span class="mx-sr">{{ module.vs_b_title }}: </span>{{ r.vs_after }}</div></div>{% endfor %}
+  </div>
+</div></section>

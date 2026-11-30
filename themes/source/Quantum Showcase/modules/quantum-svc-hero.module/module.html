@@ -1,5 +1,5 @@
 {{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
-<section class="svc svc-hero">
+<section class="svc svc-hero{% if module.sh_side == 'right' %} is-right{% endif %}">
   <div class="svc-hero-stage">
     <figure class="svc-hero-photo">{% if module.sh_photo.src %}<img src="{{ resize_image_url(module.sh_photo.src, 1920) }}" alt="{{ module.sh_photo.alt }}" loading="eager" fetchpriority="high" style="object-position:{{ module.sh_focus|default('50% 50%') }}">{% endif %}</figure>
     <div class="svc-in svc-hero-in">

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "vs_eyebrow",
+    "name": "vs_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_head",
+    "name": "vs_head",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_head_accent",
+    "name": "vs_head_accent",
+    "label": "Heading, accent part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_intro",
+    "name": "vs_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_a_title",
+    "name": "vs_a_title",
+    "label": "Left column title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_a_text",
+    "name": "vs_a_text",
+    "label": "Left column line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_b_title",
+    "name": "vs_b_title",
+    "label": "Right column title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_b_text",
+    "name": "vs_b_text",
+    "label": "Right column line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vs_rows",
+    "name": "vs_rows",
+    "label": "Rows",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "vs_topic",
+        "name": "vs_topic",
+        "label": "Topic",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "vs_before",
+        "name": "vs_before",
+        "label": "Left: reactive",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "vs_after",
+        "name": "vs_after",
+        "label": "Right: managed",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

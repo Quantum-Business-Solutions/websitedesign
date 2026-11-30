@@ -1,0 +1,116 @@
+[
+  {
+    "id": "lp_eyebrow",
+    "name": "lp_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_head",
+    "name": "lp_head",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_head_accent",
+    "name": "lp_head_accent",
+    "label": "Heading, accent part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_intro",
+    "name": "lp_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_core",
+    "name": "lp_core",
+    "label": "Line in the middle of the loop",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_core_note",
+    "name": "lp_core_note",
+    "label": "Small line under it",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_foot",
+    "name": "lp_foot",
+    "label": "Closing sentence",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_link_label",
+    "name": "lp_link_label",
+    "label": "Link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_link",
+    "name": "lp_link",
+    "label": "Link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lp_steps",
+    "name": "lp_steps",
+    "label": "Steps (six, in order)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "lp_step",
+        "name": "lp_step",
+        "label": "Step",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lp_step_text",
+        "name": "lp_step_text",
+        "label": "What happens",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

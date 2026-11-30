@@ -1,0 +1,11 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-pf" id="proof"><div class="mx-in">
+  <div class="mx-head">
+    <div class="mx-head-main">{% if module.pf_eyebrow %}<p class="mx-eyebrow">{{ module.pf_eyebrow }}</p>{% endif %}<h2 class="mx-h2">{{ module.pf_head }}{% if module.pf_head_accent %} <span>{{ module.pf_head_accent }}</span>{% endif %}</h2></div>
+    {% if module.pf_intro %}<p class="mx-head-side">{{ module.pf_intro }}</p>{% endif %}
+  </div>
+  {% if module.pf_marks %}<ul class="mx-pf-marks">{% for m in module.pf_marks %}<li>{% if m.pf_mark_image.src %}<img src="{{ m.pf_mark_image.src }}" alt="{{ m.pf_mark_image.alt }}" loading="lazy" width="84" height="84">{% endif %}<div><b>{{ m.pf_mark }}</b>{% if m.pf_mark_text %}<span>{{ m.pf_mark_text }}</span>{% endif %}</div></li>{% endfor %}</ul>{% endif %}
+  {% if module.pf_quotes %}<div class="mx-pf-quotes">{% for q in module.pf_quotes %}<figure class="mx-pf-q"><blockquote><p>&ldquo;{{ q.pf_quote }}&rdquo;</p></blockquote><figcaption><b>{{ q.pf_who }}</b>{% if q.pf_role %}<span>{{ q.pf_role }}</span>{% endif %}</figcaption></figure>{% endfor %}</div>{% endif %}
+  {% if module.pf_work %}<div class="mx-pf-work-head">{% if module.pf_work_title %}<h3>{{ module.pf_work_title }}</h3>{% endif %}{% if module.pf_link_label %}<a class="mx-link" href="{{ module.pf_link }}">{{ module.pf_link_label }}</a>{% endif %}</div>
+  <ul class="mx-pf-work">{% for w in module.pf_work %}<li><a href="{{ w.pf_w_link }}">{% if w.pf_w_image.src %}<span class="mx-pf-img"><img src="{{ w.pf_w_image.src }}" alt="{{ w.pf_w_image.alt }}" loading="lazy"></span>{% endif %}{% if w.pf_w_chip %}<span class="mx-pf-chip">{{ w.pf_w_chip }}</span>{% endif %}<strong>{{ w.pf_w_title }}</strong>{% if w.pf_w_line %}<em>{{ w.pf_w_line }}</em>{% endif %}</a></li>{% endfor %}</ul>{% endif %}
+</div></section>

@@ -1,0 +1,9 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-dark mx-tm"><div class="mx-in">
+  <div class="mx-head">
+    <div class="mx-head-main">{% if module.tm_eyebrow %}<p class="mx-eyebrow">{{ module.tm_eyebrow }}</p>{% endif %}<h2 class="mx-h2">{{ module.tm_head }}{% if module.tm_head_accent %} <span>{{ module.tm_head_accent }}</span>{% endif %}</h2></div>
+    {% if module.tm_intro %}<p class="mx-head-side">{{ module.tm_intro }}</p>{% endif %}
+  </div>
+  {% if module.tm_image.src %}<figure class="mx-tm-fig"><img src="{{ module.tm_image.src }}" alt="{{ module.tm_image.alt }}" loading="lazy">{% if module.tm_caption %}<figcaption class="mx-cap">{{ module.tm_caption }}</figcaption>{% endif %}</figure>{% endif %}
+  {% if module.tm_steps %}<ol class="mx-tm-line">{% for s in module.tm_steps %}<li{% if s.tm_on %} class="is-on"{% endif %}><span>{{ s.tm_unit }}</span><b>{{ s.tm_stage }}</b>{% if s.tm_stage_text %}<em>{{ s.tm_stage_text }}</em>{% endif %}</li>{% endfor %}</ol>{% endif %}
+</div></section>

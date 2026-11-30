@@ -21,7 +21,7 @@
       {% if module.lf_layout == 'accordion' %}
         {% if groups|length > 1 %}
           {% for g in groups %}<div class="loc-faq-group" data-loc-group><h3 class="loc-faq-topic" id="faq-topic-{{ loop.index }}"><span aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>{{ g }}</h3>
-            {% for it in module.lf_items %}{% if it.lf_group == g %}<details class="loc-qa"><summary><span>{{ it.lf_q }}</span><i aria-hidden="true"></i></summary><div class="loc-qa-a"><p>{{ it.lf_a }}</p></div></details>{% endif %}{% endfor %}
+            {% for it in module.lf_items %}{% if it.lf_group == g %}<details class="loc-qa"{% if module.lf_items[0].lf_q == it.lf_q %} open{% endif %}><summary><span>{{ it.lf_q }}</span><i aria-hidden="true"></i></summary><div class="loc-qa-a"><p>{{ it.lf_a }}</p></div></details>{% endif %}{% endfor %}
           </div>{% endfor %}
         {% else %}
           <div class="loc-faq-group" data-loc-group>{% for it in module.lf_items %}<details class="loc-qa"{% if loop.first %} open{% endif %}><summary><span>{{ it.lf_q }}</span><i aria-hidden="true"></i></summary><div class="loc-qa-a"><p>{{ it.lf_a }}</p></div></details>{% endfor %}</div>

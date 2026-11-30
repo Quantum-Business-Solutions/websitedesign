@@ -6,8 +6,6 @@
     <h2 class="ind-h2">{{ module.ic_heading }}</h2>
     {% if module.ic_text %}<p class="ind-lead">{{ module.ic_text }}</p>{% endif %}
     {% if module.ic_phone %}<p class="ind-ct-phone">{% if module.ic_phone_label %}<span>{{ module.ic_phone_label }}</span>{% endif %}<a href="{{ module.ic_phone_link }}">{{ module.ic_phone }}</a></p>{% endif %}
-    {% if module.ic_faqs %}<div class="ind-ct-faq">{% if module.ic_faq_title %}<h3 class="ind-key">{{ module.ic_faq_title }}</h3>{% endif %}
-      <dl>{% for f in module.ic_faqs %}<div><dt>{{ f.ic_q }}</dt><dd>{{ f.ic_a }}</dd></div>{% endfor %}</dl></div>{% endif %}
   </div>
   <div class="ind-ct-card">
     {% form
@@ -19,4 +17,6 @@
     %}
     {% if module.ic_note %}<p class="ind-ct-note">{{ module.ic_note }}</p>{% endif %}
   </div>
+  {% if module.ic_faqs %}<div class="ind-ct-faq">{% if module.ic_faq_title %}<h3 class="ind-key">{{ module.ic_faq_title }}</h3>{% endif %}
+      <dl>{% for f in module.ic_faqs %}<div><dt>{{ f.ic_q }}</dt><dd>{{ f.ic_a }}</dd></div>{% endfor %}</dl></div>{% endif %}
 </div></section>

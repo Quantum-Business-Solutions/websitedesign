@@ -1,0 +1,10 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-en" id="engage"><div class="mx-in mx-en-grid">
+  <div class="mx-en-side">
+    {% if module.en_eyebrow %}<p class="mx-eyebrow">{{ module.en_eyebrow }}</p>{% endif %}
+    <h2 class="mx-h2">{{ module.en_head }}{% if module.en_head_accent %} <span>{{ module.en_head_accent }}</span>{% endif %}</h2>
+    {% if module.en_intro %}<p class="mx-en-intro">{{ module.en_intro }}</p>{% endif %}
+    {% if module.en_image.src %}<figure class="mx-en-fig"><img src="{{ module.en_image.src }}" alt="{{ module.en_image.alt }}" loading="lazy">{% if module.en_caption %}<figcaption class="mx-cap">{{ module.en_caption }}</figcaption>{% endif %}</figure>{% endif %}
+  </div>
+  <ol class="mx-en-list">{% for it in module.en_items %}<li class="mx-en-item"><span class="mx-en-n" aria-hidden="true">0{{ loop.index }}</span><div><h3>{{ it.en_title }}</h3>{% if it.en_text %}<p>{{ it.en_text }}</p>{% endif %}{% if it.en_tags %}<ul class="mx-en-tags">{% for t in it.en_tags|split(',') %}{% if t|trim %}<li>{{ t|trim }}</li>{% endif %}{% endfor %}</ul>{% endif %}{% if it.en_link_label %}<a class="mx-link" href="{{ it.en_link }}">{{ it.en_link_label }}</a>{% endif %}</div></li>{% endfor %}</ol>
+</div></section>

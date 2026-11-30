@@ -1,0 +1,69 @@
+[
+  {
+    "id": "tr_aria",
+    "name": "tr_aria",
+    "label": "Screen-reader name for the strip",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "tr_items",
+    "name": "tr_items",
+    "label": "Facts",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "tr_kicker",
+        "name": "tr_kicker",
+        "label": "Small label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "tr_value",
+        "name": "tr_value",
+        "label": "Headline",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "tr_note",
+        "name": "tr_note",
+        "label": "Line under it",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "tr_badge",
+        "name": "tr_badge",
+        "label": "Badge (optional)",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      }
+    ]
+  }
+]

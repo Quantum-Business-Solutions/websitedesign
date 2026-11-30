@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-dark mx-lp" id="closed-loop"><div class="mx-in">
+  <div class="mx-head">
+    <div class="mx-head-main">{% if module.lp_eyebrow %}<p class="mx-eyebrow">{{ module.lp_eyebrow }}</p>{% endif %}<h2 class="mx-h2">{{ module.lp_head }}{% if module.lp_head_accent %} <span>{{ module.lp_head_accent }}</span>{% endif %}</h2></div>
+    {% if module.lp_intro %}<p class="mx-head-side">{{ module.lp_intro }}</p>{% endif %}
+  </div>
+  <div class="mx-lp-loop">
+    <span class="mx-lp-track" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><span class="mx-lp-pulse"></span></span>
+    <ol class="mx-lp-steps">{% for s in module.lp_steps %}<li class="mx-lp-step"><span class="mx-lp-dot" aria-hidden="true">0{{ loop.index }}</span><div class="mx-lp-copy"><h3>{{ s.lp_step }}</h3>{% if s.lp_step_text %}<p>{{ s.lp_step_text }}</p>{% endif %}</div></li>{% endfor %}</ol>
+    {% if module.lp_core %}<div class="mx-lp-core"><div><b>{{ module.lp_core }}</b>{% if module.lp_core_note %}<span>{{ module.lp_core_note }}</span>{% endif %}</div></div>{% endif %}
+  </div>
+  {% if module.lp_foot or module.lp_link_label %}<div class="mx-lp-foot">{% if module.lp_foot %}<p>{{ module.lp_foot }}</p>{% endif %}{% if module.lp_link_label %}<a class="mx-link" href="{{ module.lp_link }}">{{ module.lp_link_label }}</a>{% endif %}</div>{% endif %}
+</div></section>

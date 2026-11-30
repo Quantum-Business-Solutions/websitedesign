@@ -65,7 +65,7 @@ FORM_FIELD = {"form_id": FORM, "response_type": "inline", "message": "Thank you.
 # ---- the five offices, read once from the locations page and each office page
 MAP = secs("locations.html")["map"]
 TAG = {i[4]: i[0] for i in secs("locations.html")["resources"]["items"]}       # href -> Headquarters / Event Staging / Southeast ...
-SIDE = {"Garnet Valley": "above", "Linwood": "below", "Orlando": "left", "Plano": "right", "Westlake Village": "right"}
+SIDE = {"Garnet Valley": "above", "Linwood": "right", "Orlando": "left", "Plano": "right", "Westlake Village": "right"}
 OFFICES = []
 for o in MAP["items"]:
     row = secs(o["href"])["locations"]["items"][0]          # [label, street, "City, ST 12345", phone, tel]
@@ -75,7 +75,7 @@ for o in MAP["items"]:
 
 def office_map(current=None, heading="", eyebrow="Offices", intro="", theme="ground"):
     items = [{"lm_name": o["name"], "lm_tag": o["tag"], "lm_street": o["street"], "lm_city": o["city"], "lm_region": o["region"], "lm_zip": o["zip"],
-              "lm_link": o["link"], "lm_lon": o["lon"], "lm_lat": o["lat"], "lm_side": SIDE.get(o["name"], "right"), "lm_current": o["name"] == current}
+              "lm_link": o["link"], "lm_lon": o["lon"], "lm_lat": o["lat"], "lm_side": "below" if o["name"] == current == "Linwood" else SIDE.get(o["name"], "right"), "lm_current": o["name"] == current}
              for o in OFFICES]
     return M("map", lm_theme=theme, lm_eyebrow=eyebrow, lm_heading=heading, lm_intro=intro,
              lm_phone_label="One number reaches IMS", lm_phone=PHONE, lm_phone_link=TEL,
@@ -104,7 +104,7 @@ UNIT = {"Systems Integration": ("/services/systems-integration", "svc-systems-in
         "Managed Services": ("/services/managed-services", "svc-managed-services.jpg", "Two wall displays in a meeting room showing the IMS Technology Services logo"),
         "Event Staging": ("/services/event-staging", "svc-event-staging.jpg", "A general session stage with a wide LED wall showing the IMS logo")}
 # the photograph each office page leads with, and where the crop should hold when the column is tall
-PHOTO = {"Garnet Valley": ("team-integrator-of-year.jpg", "The IMS team gathered behind an Integrator of the Year sign", "50% 50%"),
+PHOTO = {"Garnet Valley": ("team-integrator-of-year.jpg", "The IMS team gathered behind an Integrator of the Year sign", "36% 50%"),
          "Linwood": ("event-general-session.jpg", "A general session stage with a wide LED wall showing the IMS Technology Services logo", "62% 50%"),
          "Orlando": ("event-awards-gala.jpg", "A ballroom stage lit in purple, with the IMS Technology Services logo on the centre screen", "50% 50%"),
          "Plano": ("room-conference.jpg", "A conference room with a wall display and a long table", "40% 50%"),

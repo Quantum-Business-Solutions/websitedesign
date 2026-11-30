@@ -1,0 +1,4 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-tr"{% if module.tr_aria %} aria-label="{{ module.tr_aria }}"{% endif %}><div class="mx-in">
+  <ul class="mx-tr-row">{% for it in module.tr_items %}<li{% if it.tr_badge.src %} class="has-badge"{% endif %}>{% if it.tr_kicker %}<span class="mx-tr-k">{{ it.tr_kicker }}</span>{% endif %}<b>{{ it.tr_value }}</b>{% if it.tr_note %}<em>{{ it.tr_note }}</em>{% endif %}{% if it.tr_badge.src %}<img class="mx-tr-badge" src="{{ it.tr_badge.src }}" alt="{{ it.tr_badge.alt }}" loading="lazy" width="52" height="44">{% endif %}</li>{% endfor %}</ul>
+</div></section>

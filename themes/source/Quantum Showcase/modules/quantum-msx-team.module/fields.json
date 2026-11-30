@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tm_eyebrow",
+    "name": "tm_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "tm_head",
+    "name": "tm_head",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "tm_head_accent",
+    "name": "tm_head_accent",
+    "label": "Heading, accent part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "tm_intro",
+    "name": "tm_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "tm_image",
+    "name": "tm_image",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "tm_caption",
+    "name": "tm_caption",
+    "label": "Photo caption",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "tm_steps",
+    "name": "tm_steps",
+    "label": "Stages",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "tm_unit",
+        "name": "tm_unit",
+        "label": "Business unit",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "tm_stage",
+        "name": "tm_stage",
+        "label": "Stage",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "tm_stage_text",
+        "name": "tm_stage_text",
+        "label": "Line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "tm_on",
+        "name": "tm_on",
+        "label": "Highlight this stage? (yes or leave empty)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -89,7 +89,7 @@ SHOTS = {
         hero=("work-longwood.jpg", "50% 60%", "paper", "left"), badge="ci-2025.png", heading="Longwood Gardens, Kennett Square",
         gallery=[("work-longwood.jpg", "", "The West Conservatory: 32,000 square feet of glass.", "12", "21/9", True, False, 50, 50, 100),
                  ("work-longwood.jpg", "Detail", "Paging and audio are tied to the fountains, with speakers in an operable ceiling.", "5", "4/5", False, False, 37, 50, 100),
-                 ("work-longwood.jpg", "Detail", "Built for demanding environmental conditions, without spoiling a single sightline.", "7", "4/3", False, True, 84, 50, 100)]),
+                 ("work-longwood.jpg", "Detail", "Built for demanding environmental conditions, without spoiling a single sightline.", "7", "4/3", False, True, 80, 62, 165)]),
     "us-squash": dict(
         hero=("hero-us-squash.jpg", "50% 35%", "navy", "left"), badge="ci-2021.png", heading="The 33rd Street Armory, Philadelphia",
         gallery=[("work-us-squash.jpg", "", "Inside the 1916 armory: 65,000 square feet and 20 courts, every one captured and streamed.", "12", "21/9", True, False, 50, 50, 100),
@@ -99,16 +99,16 @@ SHOTS = {
         hero=("work-five-below.jpg", "50% 30%", "blue", "left"), badge="ci-2024.png", heading="The Lits Brothers Building, Philadelphia",
         gallery=[("work-five-below.jpg", "", "Medallion Hall, a conference theater in the historic Lits Brothers Building.", "12", "21/9", True, False, 50, 50, 100),
                  ("work-five-below.jpg", "Detail", "Nine pendant speakers and four ceiling microphone arrays cover the tiered seats.", "7", "4/3", False, False, 20, 60, 100),
-                 ("work-five-below.jpg", "Detail", "Three 4K laser projectors, against 125-year-old exposed brick.", "5", "4/5", False, True, 90, 40, 100)]),
+                 ("work-five-below.jpg", "Detail", "The three screens, against 125-year-old exposed brick.", "5", "4/5", False, True, 90, 40, 100)]),
     "west-chester-learning-stair": dict(
         hero=("work-wcu-video-wall.jpg", "60% 45%", "paper", "left"), badge="ci-2023.png", heading="Science and Engineering Commons Center",
         gallery=[("work-wcu-video-wall.jpg", "Detail", "264 direct-view LED panels, 23 by 24 feet, flanked by wall-mounted column line arrays.", "5", "3/4", False, False, 63, 45, 100),
                  ("hero-video-wall.jpg", "", "Direct-view LED, set flush into the wall.", "7", "4/3", False, True, 70, 50, 100),
-                 ("work-wcu-video-wall.jpg", "", "The Learning Stair wall, two stories of LED for teaching, admissions tours, events, live streaming and recording.", "12", "21/9", True, False, 50, 50, 100)]),
+                 ("work-wcu-video-wall.jpg", "", "The Learning Stair, beside the dining hall in the Science and Engineering Commons Center.", "12", "21/9", True, False, 50, 50, 100)]),
     "whitney-athletic-center": dict(
         hero=("work-whitney.jpg", "50% 40%", "navy", "right"), badge="ci-2022.png", heading="University of Delaware, Newark",
         gallery=[("work-whitney.jpg", "", "The West Stadium stands at the Whitney Athletic Center, with the new press box above.", "12", "21/9", True, False, 50, 50, 100),
-                 ("work-whitney.jpg", "Detail", "The press box, cabled to broadcast standards.", "6", "3/2", False, False, 42, 22, 175),
+                 ("work-whitney.jpg", "Detail", "The press box, cabled to broadcast standards.", "6", "3/2", False, False, 32, 20, 190),
                  ("work-whitney.jpg", "Detail", "Every camera position is cabled to the press box and the broadcast truck.", "6", "3/2", False, True, 88, 85, 150)]),
 }
 
@@ -154,14 +154,12 @@ def drawing(slug, s):
                  rm_items=[{"rm_count": c, "rm_glyph": g, "rm_title": t, "rm_note": n} for c, g, t, n in items])
     if slug == "west-chester-learning-stair":
         return M("wall", wl_eyebrow="Drawn to scale", wl_heading="264 panels, 23 by 24 feet",
-                 wl_text="Two stories of direct-view LED, at the heart of a new 175,000 square foot science and engineering building that opened in August 2021.",
+                 wl_text="Two stories of direct-view LED, at the heart of a new 175,000 square foot science and engineering building that opened in August 2021. The wall is used for:",
                  wl_tb_a="Elevation, the Learning Stair wall", wl_tb_b="To scale",
                  wl_width_ft=23, wl_height_ft=24, wl_cols=12, wl_rows=22, wl_w_label="23 ft", wl_h_label="24 ft", wl_count_label="264 direct-view LED panels",
                  wl_figure=True, wl_figure_label="6 ft",
                  wl_desc="An elevation of the Learning Stair video wall drawn to scale: 264 LED panels, 23 feet wide and 24 feet high, beside a six foot figure.",
-                 wl_notes=[{"wl_note": "NovaStar controllers and an Analog Way processor"}, {"wl_note": "Four wall-mounted column line arrays, and ceiling speakers on Biamp processing"},
-                           {"wl_note": "PTZ cameras and streaming encoders, so lectures and events reach beyond the stair"},
-                           {"wl_note": "Wireless presentation, ADA assisted listening and three Crestron touch panels"}])
+                 wl_notes=[{"wl_note": x} for x in ("Teaching", "Admissions tours", "Events", "Live streaming", "Recording")])
     if slug == "whitney-athletic-center":
         spaces = ["Lobby", "Offices", "Medical and treatment rooms", "Concourses", "Lounges", "Conference rooms", "Club and bar", "President's suite", "Press and media suites", "Radio rooms"]
         return M("strip", sp_eyebrow="Space by space", sp_heading="90,000 square feet, fitted by one team",

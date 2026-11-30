@@ -1,0 +1,223 @@
+[
+  {
+    "id": "pf_eyebrow",
+    "name": "pf_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_head",
+    "name": "pf_head",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_head_accent",
+    "name": "pf_head_accent",
+    "label": "Heading, accent part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_intro",
+    "name": "pf_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_work_title",
+    "name": "pf_work_title",
+    "label": "Projects heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_link_label",
+    "name": "pf_link_label",
+    "label": "Projects link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_link",
+    "name": "pf_link",
+    "label": "Projects link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_marks",
+    "name": "pf_marks",
+    "label": "Recognition",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 3
+    },
+    "children": [
+      {
+        "id": "pf_mark_image",
+        "name": "pf_mark_image",
+        "label": "Badge",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "pf_mark",
+        "name": "pf_mark",
+        "label": "Award",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_mark_text",
+        "name": "pf_mark_text",
+        "label": "Who gave it, and when",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "pf_quotes",
+    "name": "pf_quotes",
+    "label": "Customer quotes (stacked)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "pf_quote",
+        "name": "pf_quote",
+        "label": "Quote",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_who",
+        "name": "pf_who",
+        "label": "Organization",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_role",
+        "name": "pf_role",
+        "label": "What IMS did for them",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "pf_work",
+    "name": "pf_work",
+    "label": "Award projects",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 3
+    },
+    "children": [
+      {
+        "id": "pf_w_title",
+        "name": "pf_w_title",
+        "label": "Project",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_w_chip",
+        "name": "pf_w_chip",
+        "label": "Award",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_w_line",
+        "name": "pf_w_line",
+        "label": "One line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_w_link",
+        "name": "pf_w_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_w_image",
+        "name": "pf_w_image",
+        "label": "Photograph",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      }
+    ]
+  }
+]

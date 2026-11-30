@@ -106,6 +106,26 @@
     "locked": false
   },
   {
+    "id": "sh_side",
+    "name": "sh_side",
+    "label": "Headline plate sits on the",
+    "type": "choice",
+    "default": "left",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "left",
+        "Left"
+      ],
+      [
+        "right",
+        "Right"
+      ]
+    ],
+    "display": "select"
+  },
+  {
     "id": "sh_facts",
     "name": "sh_facts",
     "label": "Facts under the hero",

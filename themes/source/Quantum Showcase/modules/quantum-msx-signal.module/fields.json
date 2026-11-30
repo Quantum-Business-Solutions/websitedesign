@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sg_eyebrow",
+    "name": "sg_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_head",
+    "name": "sg_head",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_head_accent",
+    "name": "sg_head_accent",
+    "label": "Heading, accent part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_intro",
+    "name": "sg_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_tag1",
+    "name": "sg_tag1",
+    "label": "Stage 1 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_src_title",
+    "name": "sg_src_title",
+    "label": "Stage 1 title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_src_text",
+    "name": "sg_src_text",
+    "label": "Stage 1 text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_tag2",
+    "name": "sg_tag2",
+    "label": "Stage 2 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_title",
+    "name": "sg_core_title",
+    "label": "Stage 2 title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_text",
+    "name": "sg_core_text",
+    "label": "Stage 2 text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_tag3",
+    "name": "sg_tag3",
+    "label": "Stage 3 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_tag4",
+    "name": "sg_tag4",
+    "label": "Stage 4 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_note",
+    "name": "sg_note",
+    "label": "Honesty note under the schematic",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_link_label",
+    "name": "sg_link_label",
+    "label": "Link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_link",
+    "name": "sg_link",
+    "label": "Link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_parts",
+    "name": "sg_parts",
+    "label": "Stage 2: what the platform pairs",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "sg_part",
+        "name": "sg_part",
+        "label": "Part",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "sg_outs",
+    "name": "sg_outs",
+    "label": "Stage 3: what you receive",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "sg_out",
+        "name": "sg_out",
+        "label": "Output",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sg_out_text",
+        "name": "sg_out_text",
+        "label": "Line (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "sg_acts",
+    "name": "sg_acts",
+    "label": "Stage 4: what leadership does with it",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "sg_act",
+        "name": "sg_act",
+        "label": "Decision",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sg_act_text",
+        "name": "sg_act_text",
+        "label": "Line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

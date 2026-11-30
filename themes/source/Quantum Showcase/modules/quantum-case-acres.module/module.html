@@ -2,7 +2,7 @@
 <section class="cp cp-dw cp-ac"><div class="cp-in cp-dw-grid">
   <div class="cp-dw-copy">{% if module.ac_eyebrow %}<p class="cp-eyebrow">{{ module.ac_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.ac_heading }}</h2>{% if module.ac_text %}<p class="cp-lead">{{ module.ac_text }}</p>{% endif %}</div>
   <figure class="cp-dw-fig">
-    <div class="cp-ac-plot" role="img" aria-label="{{ module.ac_desc }}">{% for i in range(module.ac_count) %}<span class="cp-ac-sq"><i>{{ '%02d'|format(loop.index) }}</i>{% if loop.index == module.ac_mark_at %}<b style="width:{{ module.ac_mark_side }}%;height:{{ module.ac_mark_side }}%"></b>{% endif %}</span>{% endfor %}</div>
+    <div class="cp-ac-plot" role="img" aria-label="{{ module.ac_desc }}">{% for i in range(module.ac_count) %}<span class="cp-ac-sq{% if loop.index == module.ac_mark_at %} is-mark{% endif %}"><i>{{ '%02d'|format(loop.index) }}</i>{% if loop.index == module.ac_mark_at %}<b style="width:{{ module.ac_mark_side }}%;height:{{ module.ac_mark_side }}%"></b>{% endif %}</span>{% endfor %}</div>
     <ul class="cp-ac-key">{% if module.ac_key_a %}<li>{{ module.ac_key_a }}</li>{% endif %}{% if module.ac_key_b %}<li class="is-fill">{{ module.ac_key_b }}</li>{% endif %}</ul>
     <div class="cp-ac-more">
       {% if module.ac_rooms_k %}<div class="cp-ac-block"><p class="cp-dw-k">{{ module.ac_rooms_k }}</p><span class="cp-ac-big">{{ module.ac_rooms_big }}</span><div class="cp-ac-marks" aria-hidden="true">{% for i in range(module.ac_rooms) %}<i></i>{% endfor %}</div>{% if module.ac_rooms_text %}<p>{{ module.ac_rooms_text }}</p>{% endif %}</div>{% endif %}

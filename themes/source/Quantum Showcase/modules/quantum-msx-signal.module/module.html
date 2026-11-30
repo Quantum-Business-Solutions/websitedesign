@@ -1,0 +1,14 @@
+{{ require_css(get_asset_url('../../css/quantum-msx.css')) }}
+<section class="mx mx-sg" id="reporting"><div class="mx-in">
+  <div class="mx-head">
+    <div class="mx-head-main">{% if module.sg_eyebrow %}<p class="mx-eyebrow">{{ module.sg_eyebrow }}</p>{% endif %}<h2 class="mx-h2">{{ module.sg_head }}{% if module.sg_head_accent %} <span>{{ module.sg_head_accent }}</span>{% endif %}</h2></div>
+    {% if module.sg_intro %}<p class="mx-head-side">{{ module.sg_intro }}</p>{% endif %}
+  </div>
+  <div class="mx-sg-flow">
+    <div class="mx-sg-stage"><p class="mx-sg-tag"><b>01</b>{{ module.sg_tag1 }}</p><div class="mx-sg-box"><div class="mx-sg-rooms" aria-hidden="true">{% for n in range(0,12) %}<i style="--r:{{ n }}"></i>{% endfor %}</div><h3>{{ module.sg_src_title }}</h3>{% if module.sg_src_text %}<p>{{ module.sg_src_text }}</p>{% endif %}</div></div>
+    <div class="mx-sg-stage"><p class="mx-sg-tag"><b>02</b>{{ module.sg_tag2 }}</p><div class="mx-sg-box is-core"><h3>{{ module.sg_core_title }}</h3>{% if module.sg_core_text %}<p>{{ module.sg_core_text }}</p>{% endif %}{% if module.sg_parts %}<ul class="mx-sg-parts">{% for p in module.sg_parts %}<li>{{ p.sg_part }}</li>{% endfor %}</ul>{% endif %}</div></div>
+    <div class="mx-sg-stage"><p class="mx-sg-tag"><b>03</b>{{ module.sg_tag3 }}</p><ul class="mx-sg-list">{% for o in module.sg_outs %}<li><b>{{ o.sg_out }}</b>{% if o.sg_out_text %}<span>{{ o.sg_out_text }}</span>{% endif %}</li>{% endfor %}</ul></div>
+    <div class="mx-sg-stage"><p class="mx-sg-tag"><b>04</b>{{ module.sg_tag4 }}</p><ul class="mx-sg-list">{% for a in module.sg_acts %}<li><b>{{ a.sg_act }}</b>{% if a.sg_act_text %}<span>{{ a.sg_act_text }}</span>{% endif %}</li>{% endfor %}</ul></div>
+  </div>
+  {% if module.sg_note or module.sg_link_label %}<div class="mx-sg-foot">{% if module.sg_note %}<p>{{ module.sg_note }}</p>{% endif %}{% if module.sg_link_label %}<a class="mx-link" href="{{ module.sg_link }}">{{ module.sg_link_label }}</a>{% endif %}</div>{% endif %}
+</div></section>
