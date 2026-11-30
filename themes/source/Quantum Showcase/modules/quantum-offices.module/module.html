@@ -1,0 +1,5 @@
+<section class="q-section"><div class="q-container">
+  <h2 class="q-h2">{{ module.heading }}</h2>{% if module.intro %}<p class="q-lead" style="max-width:70ch">{{ module.intro }}</p>{% endif %}
+  <div class="imsx-offices">{% for o in module.items %}<a class="imsx-office" href="{{ o.of_link }}"><b>{{ loop.index }}</b><strong>{{ o.of_name }}{% if loop.first %} <em>(headquarters)</em>{% endif %}</strong><span>{{ o.of_addr }}</span></a>{% endfor %}</div>
+  {% if module.phone %}<p class="imsx-office-phone">One number reaches IMS: <a href="{{ module.phone_link }}">{{ module.phone }}</a></p>{% endif %}
+</div></section>

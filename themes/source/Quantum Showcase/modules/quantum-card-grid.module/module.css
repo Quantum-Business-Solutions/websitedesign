@@ -1,0 +1,7 @@
+.imsx-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:36px}
+.imsx-card{display:flex;flex-direction:column;gap:10px;background:var(--card);border:1px solid var(--border);border-top:3px solid var(--q-gold);padding:28px;color:var(--fg);transition:transform .2s,box-shadow .2s}
+a.imsx-card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,43,81,.14);color:var(--fg)}
+.imsx-card-num{font-family:var(--q-serif);font-size:15px;letter-spacing:.12em;color:var(--q-gold)}
+.imsx-card strong{font-family:var(--q-serif);font-size:21px;line-height:1.2;text-transform:uppercase}
+.imsx-card-text{color:var(--fg-muted);line-height:1.6;font-size:15px}
+.imsx-card-go{margin-top:auto;padding-top:8px;font-weight:600;color:var(--q-gold);font-size:14px}

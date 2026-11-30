@@ -1,0 +1,9 @@
+<section class="q-section"><div class="q-container imsx-detail{% if module.flip %} is-flip{% endif %}">
+  <div class="imsx-detail-text">
+    {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+    <h2 class="q-h2">{{ module.heading }}</h2>
+    {% if module.detail_text %}<p class="q-lead">{{ module.detail_text }}</p>{% endif %}
+    <ul>{% for b in module.bullets %}<li>{{ b.bp_text }}</li>{% endfor %}</ul>
+  </div>
+  <div class="imsx-detail-img"><img src="{{ module.image.src }}" alt="{{ module.image.alt }}" loading="lazy"></div>
+</div></section>

@@ -255,6 +255,21 @@ this phase costs 8 hours or 40.
 
 # Phase 5 · Build the website — days 50–75
 
+### 27a Content to pages: `scripts/hs_pages.py` (IMS, 2026-11-30, 33 pages in one run)
+```bash
+python3 scripts/hs_pages.py --portal <ID> --token "$CLIENT_HUBSPOT_TOKEN" --theme "<Client> - <Theme>" \
+   --content brands/<slug>.content.json --assets <asset_urls.json> --form <form guid> --pages <files...> --publish
+```
+One template per page under `templates/ims/`, each a `dnd_area "dnd_area"` of theme modules with the content filled in,
+so every section stays drag-and-drop and editable. Created noindex. Gotchas found the hard way:
+- A **new** page stays DRAFT after `draft/push-live` (204, no change); publish it with `POST /cms/v3/pages/site-pages/schedule`.
+- HubSpot **pre-renders**: a republished page serves the old HTML for about a minute. Check with a cache-busting query.
+- `reskin.py plan --apply` left seven module `module.css` files **empty** and dropped module labels in the clone
+  ("custom widget definition not found" in the page source). After a clone, re-push `modules/` from source.
+- Module field names must be unique across the module, and `label`, `body` and `url` collide with reserved or sibling names.
+- A form group holds at most 3 fields; the form API also wants `createdAt` and a `validation` block on email fields.
+- Upload the client's photos to Files first (`/files/v3/files`) and pass the path-to-URL map as `--assets`.
+
 ### 27 🤖→🏢 Build the pages
 **Assign the blog templates first**: Settings → Website → Blog → the client's blog → Templates →
 the clone's `blog-listing.html` and `blog-post.html`. The blog is set in blog settings, not in the

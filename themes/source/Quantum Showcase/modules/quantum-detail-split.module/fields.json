@@ -1,0 +1,78 @@
+[
+  {
+    "id": "eyebrow",
+    "name": "eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "heading",
+    "name": "heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "detail_text",
+    "name": "detail_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "image",
+    "name": "image",
+    "label": "Photo",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "bullets",
+    "name": "bullets",
+    "label": "Points",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "bp_text",
+        "name": "bp_text",
+        "label": "Point",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "flip",
+    "name": "flip",
+    "label": "Photo on the left",
+    "type": "boolean",
+    "default": false,
+    "required": false,
+    "locked": false
+  }
+]

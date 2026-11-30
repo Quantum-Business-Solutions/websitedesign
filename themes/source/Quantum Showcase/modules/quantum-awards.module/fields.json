@@ -1,0 +1,78 @@
+[
+  {
+    "id": "eyebrow",
+    "name": "eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "heading",
+    "name": "heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "intro",
+    "name": "intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "items",
+    "name": "items",
+    "label": "Awards",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "a_image",
+        "name": "a_image",
+        "label": "Badge",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "a_title",
+        "name": "a_title",
+        "label": "Award",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "a_by",
+        "name": "a_by",
+        "label": "Given by and when",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+.imsx-wheel-head{max-width:70ch;margin-bottom:40px}
+.imsx-wheel{display:grid;grid-template-columns:minmax(300px,460px) 1fr;gap:56px;align-items:center}
+.imsx-wheel-art{position:relative;width:100%;max-width:460px;aspect-ratio:1}
+.imsx-wheel-art svg{width:100%;height:100%;display:block}
+.imsx-seg path{fill:#004B8D;transition:fill .18s,transform .18s;transform-origin:200px 200px;cursor:pointer}
+.imsx-seg:nth-child(even) path{fill:#0A5CA8}
+.imsx-seg text{fill:#fff;font-family:var(--q-serif);font-size:22px;letter-spacing:.04em;pointer-events:none;transition:fill .18s}
+.imsx-seg:hover path,.imsx-seg:focus path,.imsx-seg.is-on path{fill:#AACEFF;transform:scale(1.035)}
+.imsx-seg:hover text,.imsx-seg:focus text,.imsx-seg.is-on text{fill:#002B51}
+.imsx-wheel-core{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#fff;border:1px solid var(--border);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.imsx-wheel-core strong{font-family:var(--q-serif);font-size:clamp(26px,3.4vw,40px);text-transform:uppercase;color:#004B8D;line-height:1}
+.imsx-wheel-core span{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--fg-muted);margin-top:8px}
+.imsx-wheel-panel{background:#002B51;color:#fff;padding:32px 36px;min-height:210px}
+.imsx-wheel-num{font-family:var(--q-serif);font-size:15px;letter-spacing:.14em;color:#AACEFF}
+.imsx-wheel-name{margin:8px 0 12px;font-size:28px;color:#fff}
+.imsx-wheel-text{margin:0 0 20px;color:rgba(255,255,255,.88);line-height:1.6}
+.imsx-wheel-go{background:#AACEFF;color:#002B51}.imsx-wheel-go:hover{background:#fff;color:#002B51}
+.imsx-wheel-list{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 24px}
+.imsx-wheel-list a{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--border);color:var(--fg);font-size:15px}
+.imsx-wheel-list a b{font-family:var(--q-serif);color:#004B8D;font-weight:500}
+.imsx-wheel-list a:hover,.imsx-wheel-list a.is-on{color:#004B8D}
+@media(max-width:900px){.imsx-wheel{grid-template-columns:1fr}.imsx-wheel-art{margin:0 auto}.imsx-wheel-list{grid-template-columns:1fr}}

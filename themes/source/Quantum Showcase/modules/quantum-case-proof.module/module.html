@@ -1,0 +1,6 @@
+<section class="q-section" style="background:var(--bg-alt)"><div class="q-container">
+  {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+  <h2 class="q-h2">{{ module.heading }}</h2>
+  {% if module.quote %}<blockquote class="imsx-quote"><p>{{ module.quote }}</p><cite>{{ module.attribution }}</cite></blockquote>{% endif %}
+  <div class="imsx-metrics">{% for m in module.metrics %}<div><span>{{ m.cm_label }}</span><b>{{ m.cm_value }}</b><em>{{ m.cm_text }}</em></div>{% endfor %}</div>
+</div></section>

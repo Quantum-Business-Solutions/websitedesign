@@ -1,0 +1,12 @@
+<section class="q-section"><div class="q-container">
+  {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+  {% if module.heading %}<h2 class="q-h2">{{ module.heading }}</h2>{% endif %}
+  {% if module.intro %}<p class="q-lead" style="max-width:70ch">{{ module.intro }}</p>{% endif %}
+  <div class="imsx-cards">{% for it in module.items %}
+    {% if it.cg_link %}<a class="imsx-card" href="{{ it.cg_link }}">{% else %}<div class="imsx-card">{% endif %}
+      {% if it.cg_num %}<span class="imsx-card-num">{{ it.cg_num }}</span>{% endif %}
+      <strong>{{ it.cg_title }}</strong>{% if it.cg_text %}<span class="imsx-card-text">{{ it.cg_text }}</span>{% endif %}
+      {% if it.cg_link %}<span class="imsx-card-go">{{ it.cg_cta or 'Learn more' }} &rarr;</span>{% endif %}
+    {% if it.cg_link %}</a>{% else %}</div>{% endif %}
+  {% endfor %}</div>
+</div></section>

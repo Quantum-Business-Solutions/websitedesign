@@ -1,0 +1,6 @@
+.imsx-offices{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:32px}
+.imsx-office{position:relative;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--border);padding:22px 22px 22px 66px;color:var(--fg)}
+.imsx-office:hover{border-color:var(--q-gold);color:var(--fg)}
+.imsx-office b{position:absolute;left:20px;top:22px;width:30px;height:30px;border-radius:50%;background:var(--q-gold);color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px}
+.imsx-office strong{font-family:var(--q-serif);font-size:18px}.imsx-office em{font-style:normal;font-weight:400;font-size:13px;color:var(--fg-muted)}.imsx-office span{font-size:14px;color:var(--fg-muted);line-height:1.5}
+.imsx-office-phone{margin-top:28px;font-size:18px}

@@ -1,0 +1,31 @@
+<section class="q-section imsx-wheel-sec"><div class="q-container">
+  <div class="imsx-wheel-head">
+    {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+    <h2 class="q-h2">{{ module.heading }}</h2>
+    {% if module.intro %}<p class="q-lead">{{ module.intro }}</p>{% endif %}
+  </div>
+  <div class="imsx-wheel">
+    <div class="imsx-wheel-art">
+      <svg viewBox="0 0 400 400" role="group" aria-label="{{ module.heading }}">
+        {% set it0 = module.items[0] %}{% if it0 %}<a class="imsx-seg" href="{{ it0.sw_link }}" data-i="0" aria-label="{{ it0.sw_name }}"><path d="M203.7,8.0 A192,192 0 0 1 333.1,61.7 L277.7,119.3 A112,112 0 0 0 202.2,88.0 Z"/><text x="258.2" y="59.6" text-anchor="middle" dominant-baseline="central">01</text></a>{% endif %}
+        {% set it1 = module.items[1] %}{% if it1 %}<a class="imsx-seg" href="{{ it1.sw_link }}" data-i="1" aria-label="{{ it1.sw_name }}"><path d="M338.3,66.9 A192,192 0 0 1 392.0,196.3 L312.0,197.8 A112,112 0 0 0 280.7,122.3 Z"/><text x="340.4" y="141.8" text-anchor="middle" dominant-baseline="central">02</text></a>{% endif %}
+        {% set it2 = module.items[2] %}{% if it2 %}<a class="imsx-seg" href="{{ it2.sw_link }}" data-i="2" aria-label="{{ it2.sw_name }}"><path d="M392.0,203.7 A192,192 0 0 1 338.3,333.1 L280.7,277.7 A112,112 0 0 0 312.0,202.2 Z"/><text x="340.4" y="258.2" text-anchor="middle" dominant-baseline="central">03</text></a>{% endif %}
+        {% set it3 = module.items[3] %}{% if it3 %}<a class="imsx-seg" href="{{ it3.sw_link }}" data-i="3" aria-label="{{ it3.sw_name }}"><path d="M333.1,338.3 A192,192 0 0 1 203.7,392.0 L202.2,312.0 A112,112 0 0 0 277.7,280.7 Z"/><text x="258.2" y="340.4" text-anchor="middle" dominant-baseline="central">04</text></a>{% endif %}
+        {% set it4 = module.items[4] %}{% if it4 %}<a class="imsx-seg" href="{{ it4.sw_link }}" data-i="4" aria-label="{{ it4.sw_name }}"><path d="M196.3,392.0 A192,192 0 0 1 66.9,338.3 L122.3,280.7 A112,112 0 0 0 197.8,312.0 Z"/><text x="141.8" y="340.4" text-anchor="middle" dominant-baseline="central">05</text></a>{% endif %}
+        {% set it5 = module.items[5] %}{% if it5 %}<a class="imsx-seg" href="{{ it5.sw_link }}" data-i="5" aria-label="{{ it5.sw_name }}"><path d="M61.7,333.1 A192,192 0 0 1 8.0,203.7 L88.0,202.2 A112,112 0 0 0 119.3,277.7 Z"/><text x="59.6" y="258.2" text-anchor="middle" dominant-baseline="central">06</text></a>{% endif %}
+        {% set it6 = module.items[6] %}{% if it6 %}<a class="imsx-seg" href="{{ it6.sw_link }}" data-i="6" aria-label="{{ it6.sw_name }}"><path d="M8.0,196.3 A192,192 0 0 1 61.7,66.9 L119.3,122.3 A112,112 0 0 0 88.0,197.8 Z"/><text x="59.6" y="141.8" text-anchor="middle" dominant-baseline="central">07</text></a>{% endif %}
+        {% set it7 = module.items[7] %}{% if it7 %}<a class="imsx-seg" href="{{ it7.sw_link }}" data-i="7" aria-label="{{ it7.sw_name }}"><path d="M66.9,61.7 A192,192 0 0 1 196.3,8.0 L197.8,88.0 A112,112 0 0 0 122.3,119.3 Z"/><text x="141.8" y="59.6" text-anchor="middle" dominant-baseline="central">08</text></a>{% endif %}
+      </svg>
+      <div class="imsx-wheel-core"><strong>{{ module.center_title }}</strong><span>{{ module.center_sub }}</span></div>
+    </div>
+    <div class="imsx-wheel-side">
+      <div class="imsx-wheel-panel" aria-live="polite">
+        <span class="imsx-wheel-num">01</span>
+        <h3 class="imsx-wheel-name">{{ module.items[0].sw_name }}</h3>
+        <p class="imsx-wheel-text">{{ module.items[0].sw_text }}</p>
+        <a class="q-btn imsx-wheel-go" href="{{ module.items[0].sw_link }}">See the service</a>
+      </div>
+      <ol class="imsx-wheel-list">{% for it in module.items %}<li><a href="{{ it.sw_link }}" data-i="{{ loop.index0 }}" data-name="{{ it.sw_name }}" data-text="{{ it.sw_text }}"><b>0{{ loop.index }}</b>{{ it.sw_name }}</a></li>{% endfor %}</ol>
+    </div>
+  </div>
+</div></section>

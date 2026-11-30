@@ -1,0 +1,8 @@
+<section class="q-section" id="work"><div class="q-container">
+  {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+  <h2 class="q-h2">{{ module.heading }}</h2>
+  {% if module.intro %}<p class="q-lead" style="max-width:70ch">{{ module.intro }}</p>{% endif %}
+  <div class="imsx-work">{% for it in module.items %}
+    <a class="imsx-work-card" href="{{ it.w_link }}"><span class="imsx-work-img"><img src="{{ it.w_image.src }}" alt="{{ it.w_image.alt or it.w_title }}" loading="lazy"></span>
+      <span class="imsx-work-body">{% if it.w_chip %}<span class="imsx-chip">{{ it.w_chip }}</span>{% endif %}<strong>{{ it.w_title }}</strong><span>{{ it.w_line }}</span></span></a>
+  {% endfor %}</div></div></section>

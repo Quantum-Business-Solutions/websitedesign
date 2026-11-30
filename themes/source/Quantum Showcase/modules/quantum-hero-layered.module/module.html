@@ -1,0 +1,14 @@
+<section class="imsx-hero">
+  <div class="imsx-hero-bg">{% for s in module.slides %}<div class="imsx-slide" style="background-image:url('{{ s.slide_image.src }}');animation-delay:{{ loop.index0 * 6 }}s;{% if module.slides|length == 1 %}opacity:1;animation:none;{% endif %}" role="img" aria-label="{{ s.slide_caption }}"></div>{% endfor %}</div>
+  <div class="imsx-hero-shade"></div>
+  <div class="q-container imsx-hero-in">
+    {% if module.eyebrow %}<div class="imsx-hero-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+    <h1 class="imsx-hero-h">{{ module.heading }}</h1>
+    {% if module.subhead %}<p class="imsx-hero-sub">{{ module.subhead }}</p>{% endif %}
+    <div class="imsx-hero-cta">
+      {% if module.p_label %}<a class="q-btn" href="{{ module.p_link }}">{{ module.p_label }}</a>{% endif %}
+      {% if module.s_label %}<a class="imsx-hero-ghost" href="{{ module.s_link }}">{{ module.s_label }}</a>{% endif %}
+    </div>
+  </div>
+  {% if module.stats %}<div class="imsx-hero-stats"><div class="q-container imsx-stats-in">{% for st in module.stats %}<div><b>{{ st.stat_num }}</b><span>{{ st.stat_label }}</span></div>{% endfor %}</div></div>{% endif %}
+</section>

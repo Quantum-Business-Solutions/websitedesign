@@ -1,0 +1,7 @@
+<section class="q-section" style="background:var(--bg-alt)"><div class="q-container">
+  {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+  <h2 class="q-h2">{{ module.heading }}</h2>
+  {% if module.intro %}<p class="q-lead" style="max-width:70ch">{{ module.intro }}</p>{% endif %}
+  {% if module.question %}<h3 class="imsx-q">{{ module.question }}</h3>{% endif %}
+  <div class="imsx-plan">{% for o in module.options %}<a class="imsx-plan-card" href="{{ o.o_link }}"><strong>{{ o.o_title }}</strong><span>{{ o.o_sub }}</span><i aria-hidden="true">&rarr;</i></a>{% endfor %}</div>
+</div></section>

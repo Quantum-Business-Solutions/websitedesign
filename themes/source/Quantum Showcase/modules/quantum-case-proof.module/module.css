@@ -1,0 +1,7 @@
+.imsx-quote{margin:32px 0 0;padding:0 0 0 28px;border-left:4px solid var(--q-gold);max-width:62ch}
+.imsx-quote p{font-size:22px;line-height:1.5;margin:0 0 14px}.imsx-quote cite{font-style:normal;font-size:14px;color:var(--fg-muted);letter-spacing:.04em}
+.imsx-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:36px}
+.imsx-metrics div{background:var(--card);border:1px solid var(--border);padding:24px}
+.imsx-metrics span{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--fg-muted)}
+.imsx-metrics b{display:block;font-family:var(--q-serif);font-size:44px;line-height:1.1;color:var(--q-gold);margin:8px 0}
+.imsx-metrics em{font-style:normal;font-size:14px;color:var(--fg-muted);line-height:1.5}

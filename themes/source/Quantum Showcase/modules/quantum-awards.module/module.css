@@ -1,0 +1,4 @@
+.imsx-awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:36px}
+.imsx-awards figure{margin:0;background:var(--card);border:1px solid var(--border);padding:24px;text-align:center}
+.imsx-awards img{height:96px;width:auto;max-width:100%;object-fit:contain;margin-bottom:14px}
+.imsx-awards strong{display:block;font-family:var(--q-serif);font-size:16px;margin-bottom:6px}.imsx-awards span{font-size:14px;color:var(--fg-muted)}

@@ -1,0 +1,5 @@
+<section class="q-section" style="background:var(--bg-alt)"><div class="q-container">
+  {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+  <h2 class="q-h2">{{ module.heading }}</h2>{% if module.intro %}<p class="q-lead">{{ module.intro }}</p>{% endif %}
+  <div class="imsx-awards">{% for a in module.items %}<figure><img src="{{ a.a_image.src }}" alt="{{ a.a_image.alt or a.a_title }}" loading="lazy"><figcaption><strong>{{ a.a_title }}</strong><span>{{ a.a_by }}</span></figcaption></figure>{% endfor %}</div>
+</div></section>
