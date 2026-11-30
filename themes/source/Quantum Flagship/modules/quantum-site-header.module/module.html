@@ -8,7 +8,7 @@
 {% endif %}
 <header class="q-header">
   <div class="q-container q-header-in">
-    <a href="/" class="q-header-logo" aria-label="{{ b.company_name }} home">
+    <a href="{{ b.logo_link or '/' }}" class="q-header-logo" aria-label="{{ b.company_name }} home">
       {% if b.logo_dark.src or b.logo_light.src %}
         <img class="only-dark" src="{{ b.logo_dark.src or b.logo_light.src }}" alt="{{ b.company_name }}" height="40" loading="eager">
         <img class="only-light" src="{{ b.logo_light.src or b.logo_dark.src }}" alt="{{ b.company_name }}" height="40" loading="eager">

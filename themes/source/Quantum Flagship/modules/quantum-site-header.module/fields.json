@@ -9,6 +9,15 @@
     "locked": false
   },
   {
+    "id": "logo_link",
+    "name": "logo_link",
+    "label": "Logo link (the home page address)",
+    "type": "text",
+    "default": "/",
+    "required": false,
+    "locked": false
+  },
+  {
     "id": "logo_dark",
     "name": "logo_dark",
     "label": "Logo for dark ground",
