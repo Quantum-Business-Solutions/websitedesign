@@ -28,6 +28,9 @@
         {% set fm1 = menu(b.menu_1) %}
         {% if b.menu_1_title %}<div class="q-footer-head">{{ b.menu_1_title }}</div>{% endif %}
         <nav class="q-footer-links" aria-label="{{ b.menu_1_title or 'Footer' }}">{% for item in fm1.children %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
+      {% elif b.show_menu_1 and b.menu_1_links %}
+        {% if b.menu_1_title %}<div class="q-footer-head">{{ b.menu_1_title }}</div>{% endif %}
+        <nav class="q-footer-links" aria-label="{{ b.menu_1_title or 'Footer' }}">{% for item in b.menu_1_links %}<a href="{{ item.m1_link }}">{{ item.m1_text }}</a>{% endfor %}</nav>
       {% endif %}
     </div>
     <div>
@@ -35,6 +38,9 @@
         {% set fm2 = menu(b.menu_2) %}
         {% if b.menu_2_title %}<div class="q-footer-head">{{ b.menu_2_title }}</div>{% endif %}
         <nav class="q-footer-links" aria-label="{{ b.menu_2_title or 'Footer' }}">{% for item in fm2.children %}<a href="{{ item.url }}">{{ item.label }}</a>{% endfor %}</nav>
+      {% elif b.show_menu_2 and b.menu_2_links %}
+        {% if b.menu_2_title %}<div class="q-footer-head">{{ b.menu_2_title }}</div>{% endif %}
+        <nav class="q-footer-links" aria-label="{{ b.menu_2_title or 'Footer' }}">{% for item in b.menu_2_links %}<a href="{{ item.m2_link }}">{{ item.m2_text }}</a>{% endfor %}</nav>
       {% endif %}
     </div>
   </div>

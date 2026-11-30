@@ -49,6 +49,72 @@
     "locked": false
   },
   {
+    "id": "nav_links",
+    "name": "nav_links",
+    "label": "Navigation links (used when no menu is chosen above)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "occurrence": {
+      "min": 0,
+      "max": 10
+    },
+    "default": [],
+    "children": [
+      {
+        "id": "nav_text",
+        "name": "nav_text",
+        "label": "Label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nav_link",
+        "name": "nav_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "dropdown",
+        "name": "dropdown",
+        "label": "Dropdown items",
+        "type": "group",
+        "required": false,
+        "locked": false,
+        "default": [],
+        "occurrence": {
+          "min": 0,
+          "max": 12
+        },
+        "children": [
+          {
+            "id": "dd_text",
+            "name": "dd_text",
+            "label": "Label",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          },
+          {
+            "id": "dd_link",
+            "name": "dd_link",
+            "label": "Link",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "cta_label",
     "name": "cta_label",
     "label": "CTA button label",

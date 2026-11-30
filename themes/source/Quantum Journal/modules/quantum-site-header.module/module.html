@@ -31,6 +31,19 @@
           <a href="{{ item.url }}">{{ item.label }}</a>
         {% endif %}
       {% endfor %}
+      {% elif b.nav_links %}
+      {% for item in b.nav_links %}
+        {% if item.dropdown %}
+          <div class="q-nav-item">
+            <a href="{{ item.nav_link or '#' }}" aria-haspopup="true">{{ item.nav_text }}<span class="q-caret" aria-hidden="true"></span></a>
+            <div class="q-subnav">
+              {% for sub in item.dropdown %}<a href="{{ sub.dd_link }}">{{ sub.dd_text }}</a>{% endfor %}
+            </div>
+          </div>
+        {% else %}
+          <a href="{{ item.nav_link }}">{{ item.nav_text }}</a>
+        {% endif %}
+      {% endfor %}
       {% endif %}
       {% if b.cta_url %}<a class="q-booknow" href="{{ b.cta_url }}">{{ b.cta_label or 'Contact' }}</a>{% endif %}
     </nav>
@@ -49,6 +62,19 @@
             </details>
           {% else %}
             <a href="{{ item.url }}">{{ item.label }}</a>
+          {% endif %}
+        {% endfor %}
+        {% elif b.nav_links %}
+        {% for item in b.nav_links %}
+          {% if item.dropdown %}
+            <details class="q-msub">
+              <summary>{{ item.nav_text }}<span class="q-caret" aria-hidden="true"></span></summary>
+              <div class="q-msub-links">
+                {% for sub in item.dropdown %}<a href="{{ sub.dd_link }}">{{ sub.dd_text }}</a>{% endfor %}
+              </div>
+            </details>
+          {% else %}
+            <a href="{{ item.nav_link }}">{{ item.nav_text }}</a>
           {% endif %}
         {% endfor %}
         {% endif %}

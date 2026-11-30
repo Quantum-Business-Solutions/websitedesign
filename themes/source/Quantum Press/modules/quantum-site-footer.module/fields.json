@@ -132,6 +132,39 @@
     "locked": false
   },
   {
+    "id": "menu_1_links",
+    "name": "menu_1_links",
+    "label": "Footer column 1 links (used when no menu is chosen)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 14
+    },
+    "children": [
+      {
+        "id": "m1_text",
+        "name": "m1_text",
+        "label": "Label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "m1_link",
+        "name": "m1_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
     "id": "show_menu_2",
     "name": "show_menu_2",
     "label": "Show link column 2",
@@ -158,6 +191,39 @@
     "default": null,
     "required": false,
     "locked": false
+  },
+  {
+    "id": "menu_2_links",
+    "name": "menu_2_links",
+    "label": "Footer column 2 links (used when no menu is chosen)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 14
+    },
+    "children": [
+      {
+        "id": "m2_text",
+        "name": "m2_text",
+        "label": "Label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "m2_link",
+        "name": "m2_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
   },
   {
     "id": "privacy_url",

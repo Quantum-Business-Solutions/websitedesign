@@ -233,6 +233,11 @@ A saturated brand accent used as a button **fill** will still warn at WCAG 1.4.1
 ### 24 🏢🚦 De-brand the header and footer
 They hardcode QBS's logo, nav, social links and copyright, and step 22 does **not** fix them. The
 better fix, proven on Revolution: make them **field-driven modules**.
+**No menus in a new portal, and no API to make one.** The header module now has an editable
+`nav_links` list (label, link, dropdown items) and the footer two link lists (`menu_1_links`,
+`menu_2_links`), used whenever no HubSpot menu is chosen. Set them as module params in the clone's
+`templates/partials/header.html` and `footer.html` (IMS, 2026-11-30, is the worked example). Keep the
+`quantum_org_schema` module call in the header partial: it is what emits the Organization schema.
 **Done:** `node scripts/verify.mjs` reports **no QBS branding left**. Nothing goes in front of a
 client before this.
 
