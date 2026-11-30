@@ -203,6 +203,17 @@ they own the legal text.
 It needs the **section list** from step 16, *not* approved copy — so it starts at day 30, not 50.
 
 ### 22 🤖🔒🚦 Clone and re-skin, in the client's portal
+**Step 22a, once per client portal: seed the theme.** A client portal starts with none of the nine, and
+`plan` clones from the portal it is pointed at, so it 404s on `css/quantum.css` until you do this.
+```bash
+python3 scripts/reskin.py --portal <CLIENT_PORTAL_ID> seed --theme "Quantum <Theme>" --dry-run   # then without --dry-run
+```
+`seed` copies `themes/source/<Theme>/` into the client's portal in dependency order (assets, modules,
+partials, layout, page templates). It refuses the QBS portal and any theme outside the nine. It is safe
+to repeat. It skips HubSpot's dry validation for module css/js and page templates (the validator
+misjudges them when posted alone; a real PUT is the test) and warns, rather than stops, on
+`blog-post.html` when the portal has no blog yet: create a blog, then seed again.
+Then:
 ```bash
 python3 scripts/reskin.py plan --portal <CLIENT_PORTAL_ID> \
     --theme "Quantum <Theme>" --client "<Company>" \

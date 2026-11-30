@@ -952,7 +952,7 @@ def cmd_upload(a, token):
             content = open(local, encoding="utf-8").read()
             remote = f"{t}/{rel}"
             try:
-                if rel.endswith((".html", ".css", ".json")):
+                if rel.endswith((".html", ".css", ".json")) and not _skip_validate(rel):
                     validate_file(remote, token, content, env=a.env)
                 put_file(remote, token, content, env=a.env)
                 return remote, None
@@ -983,6 +983,102 @@ def cmd_upload(a, token):
         return 1
     if not a.dry_run:
         print("\nDone. Now: reskin.py export --all  (records what is live), then git diff / commit.")
+    return 0
+
+
+def _skip_validate(rel: str) -> bool:
+    """HubSpot's validate endpoint judges a module's css/js alone, without its meta.json,
+    and rejects it with "CSS or Javascript is not allowed on modules with ANY content
+    type" even when meta.json names explicit content types. Seen 2026-11-30 on portal
+    51853976: validate said 400, a real PUT of the same file succeeded. So module css/js
+    skip the dry validation; the PUT is the test.
+
+    Same for page templates (templates/*.html, not layouts or partials): the validator
+    ignores the file's `templateType:` header when it is posted alone and answers
+    "Unmapped templates cannot contain drag and drop areas" for every page that has a
+    dnd area, which is the whole point of the theme. A real PUT of home.html succeeded."""
+    if ".module/" in rel and rel.endswith((".css", ".js")):
+        return True
+    return (rel.startswith("templates/") and rel.endswith(".html")
+            and not rel.startswith(("templates/layouts/", "templates/partials/")))
+
+
+def _seed_order(rel: str) -> int:
+    """Dependency order for a fresh portal: assets and field defs, then modules, then
+    partials, then layouts, then page templates. A template validates against the
+    layout, the layout against its partials and assets, so the reverse order fails."""
+    if rel.startswith("templates/layouts/"):
+        return 3
+    if rel.startswith("templates/partials/"):
+        return 2
+    if rel.startswith("templates/"):
+        return 4
+    if rel.startswith("modules/"):
+        return 1
+    return 0
+
+
+def cmd_seed(a, token):
+    """Install a copy of one of the nine themes, from themes/source/, into a CLIENT portal.
+    Run this once, before `plan`, because `plan` clones from the portal it is pointed at
+    and a client portal starts with none of the nine. Refuses the QBS portal (the nine
+    live there; use `upload` for that) and refuses a theme that is not one of the nine."""
+    info = verify_portal(token, a.portal)
+    pid = str(info.get("portalId"))
+    if pid == EXPECTED_PORTAL:
+        raise SystemExit("REFUSING: seed installs a copy into a CLIENT portal. "
+                         "The nine live in the QBS portal; edit them with `upload`.")
+    if a.theme not in NINE:
+        raise SystemExit(f"REFUSING: '{a.theme}' is not one of the nine themes.")
+    root = os.path.join(SOURCE_DIR, a.theme)
+    rels = []
+    for d, _, fs in os.walk(root):
+        for f in fs:
+            rels.append(os.path.relpath(os.path.join(d, f), root).replace(os.sep, "/"))
+    rels.sort(key=lambda r: (_seed_order(r), r))
+    print(f"\nseed '{a.theme}' into portal {pid}: {len(rels)} file(s), env={a.env}"
+          f"{'  (dry run)' if a.dry_run else ''}")
+    if a.dry_run:
+        for r in rels[:8]:
+            print(f"  would write  {a.theme}/{r}")
+        print("  ...")
+        return 0
+    skipped = []
+    nfail = 0
+    for tier in range(5):
+        batch = [r for r in rels if _seed_order(r) == tier]
+
+        def _one(rel):
+            remote = f"{a.theme}/{rel}"
+            try:
+                content = open(os.path.join(root, rel), encoding="utf-8").read()
+                if rel.endswith((".html", ".css", ".json")) and not _skip_validate(rel):
+                    validate_file(remote, token, content, env=a.env)
+                put_file(remote, token, content, env=a.env)
+                return remote, None
+            except (HubSpotError, UnicodeDecodeError) as e:
+                return remote, str(e)[:300]
+
+        bad = 0
+        with ThreadPoolExecutor(max_workers=6) as ex:
+            for remote, err in ex.map(_one, batch):
+                if err and remote.endswith("templates/blog-post.html"):
+                    # blog_recent_posts('default') fails to compile in a portal with no
+                    # blog. A portal prerequisite, not a theme defect: warn, don't stop.
+                    print(f"  SKIPPED {remote}: the portal has no blog yet. Create one, "
+                          "then re-run seed (it is safe to repeat).")
+                    skipped.append(remote); continue
+                if err:
+                    bad += 1; nfail += 1
+                    print(f"  FAILED {remote}: {err[:200]}")
+        print(f"  tier {tier}: {len(batch) - bad - len(skipped)}/{len(batch)} written")
+        if bad:
+            print("  stopping: a file failed, later tiers depend on it")
+            break
+    if nfail:
+        print(f"\n{nfail} failure(s).")
+        return 1
+    print(f"\nDone. Now: reskin.py --portal {pid} plan --theme \"{a.theme}\" ...")
     return 0
 
 
@@ -1028,6 +1124,11 @@ def main(argv=None):
     up.add_argument("--dry-run", action="store_true")
     up.add_argument("--keep-going", action="store_true")
 
+    sd = sub.add_parser("seed", help="install a copy of one of the nine into a CLIENT portal (run before plan)")
+    sd.add_argument("--theme", required=True)
+    sd.add_argument("--env", default="published", choices=["draft", "published"])
+    sd.add_argument("--dry-run", action="store_true")
+
     pl = sub.add_parser("plan", help="show (and optionally apply) a clone + re-skin")
     pl.add_argument("--theme", required=True, help="source theme, one of the nine")
     pl.add_argument("--client", required=True)
@@ -1067,7 +1168,7 @@ def main(argv=None):
         raise SystemExit("--apply requires --approved-by \"<name>\". "
                          "Writes to a live portal are never unattributed.")
     handlers = {"inspect": cmd_inspect, "plan": cmd_plan, "audit": cmd_audit,
-                "export": cmd_export, "drift": cmd_drift, "upload": cmd_upload}
+                "export": cmd_export, "drift": cmd_drift, "upload": cmd_upload, "seed": cmd_seed}
     return handlers[a.cmd](a, a.token) or 0
 
 

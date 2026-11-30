@@ -45,7 +45,6 @@
     "name": "header_menu",
     "label": "Navigation menu",
     "type": "menu",
-    "default": 184144186499,
     "required": false,
     "locked": false
   },

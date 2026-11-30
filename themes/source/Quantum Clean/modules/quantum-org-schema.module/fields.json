@@ -56,7 +56,9 @@
     "name": "org_sameas",
     "label": "sameAs profile URL (LinkedIn company page first)",
     "type": "text",
-    "default": "",
+    "default": [
+      ""
+    ],
     "required": false,
     "locked": false,
     "occurrence": {
