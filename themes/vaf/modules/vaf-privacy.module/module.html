@@ -1,0 +1,21 @@
+{# VAF privacy settings: one real switch (visit measurement and marketing) plus the always-on essential row. The choice is stored in this browser; module.js and the head script in the base layout apply it. #}
+<section class="q-section vaf-privacy{% if module.alt_bg %} q-bg-alt{% endif %}"{% if module.anchor %} id="{{ module.anchor }}"{% endif %}>
+  <div class="q-container vaf-privacy__wrap">
+    <div class="pv-center">
+      {% if module.eyebrow %}<div class="q-eyebrow">{{ module.eyebrow }}</div>{% endif %}
+      <h2 class="q-h2">{{ module.heading }}</h2>
+      {% if module.intro %}<p class="q-lead">{{ module.intro }}</p>{% endif %}
+    </div>
+    <div class="vaf-privacy__panel" data-vaf-privacy data-on="{{ module.on_label }}" data-off="{{ module.off_label }}" data-saved-on="{{ module.saved_on }}" data-saved-off="{{ module.saved_off }}" data-gpc="{{ module.gpc_text }}">
+      <div class="vaf-privacy__row">
+        <div><h3>{{ module.essential_title }}</h3><p>{{ module.essential_text }}</p></div>
+        <span class="vaf-privacy__fixed">Always on</span>
+      </div>
+      <div class="vaf-privacy__row">
+        <div><h3 id="vaf-privacy-h">{{ module.marketing_title }}</h3><p>{{ module.marketing_text }}</p></div>
+        <button type="button" class="vaf-privacy__switch" role="switch" aria-checked="true" aria-labelledby="vaf-privacy-h" data-vaf-privacy-switch><span class="vaf-privacy__knob"></span><span class="vaf-privacy__state">{{ module.on_label }}</span></button>
+      </div>
+      <p class="vaf-privacy__status" role="status" aria-live="polite" data-vaf-privacy-status></p>
+    </div>
+  </div>
+</section>

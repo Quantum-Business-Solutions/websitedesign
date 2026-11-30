@@ -31889,8 +31889,8 @@
      "heading": "About Do Not Share My Personal Information",
      "body": "To opt out of the sharing of personal information, please follow these instructions: Alternately, complete the CPRA request form.",
      "bullets": [
-      "Open the Privacy Settings panel.",
-      "Under Categories, select the entry for Marketing and and toggle it to the off selection."
+      "Open the Privacy settings page.",
+      "Switch Visit measurement and marketing to Off."
      ]
     },
     {
@@ -32239,6 +32239,135 @@
    "pillar": "",
    "name": "Privacy Policy",
    "one": "We value your privacy very highly. Please read this Privacy Policy carefully before using the https://www.vanausdall.com/ website (the."
+  },
+  {
+   "file": "policies/privacy-settings.html",
+   "title": "Privacy Settings, Indiana | Van Ausdall & Farrar",
+   "description": "Choose whether your visits to the Van Ausdall & Farrar website are sent to HubSpot. Your choice is saved in your browser and we honor Global Privacy Control.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Policies",
+     "about.html"
+    ],
+    [
+     "Privacy settings",
+     "policies/privacy-settings.html"
+    ]
+   ],
+   "migrated_from": "",
+   "ptype": "policy",
+   "pillar": "",
+   "name": "Privacy Settings",
+   "one": "Choose whether HubSpot measures your visits to this site. Your choice is saved in your browser.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Policies",
+     "heading": "Privacy settings",
+     "subhead": "Choose how this site measures visits. Your choice is saved in this browser, and the site works the same either way.",
+     "primary": {
+      "label": "Schedule a consultation",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "Take the assessment",
+      "href": "technology-strength-assessment.html"
+     },
+     "image": "assets/gen-hq-1200.jpg",
+     "image_alt": "Privacy settings",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "privacy",
+     "alt": true,
+     "eyebrow": "Your choices",
+     "heading": "Choose how this site measures visits",
+     "intro": "Your choice is saved in this browser only. If you use another browser or device, set it there too."
+    },
+    {
+     "type": "detail",
+     "alt": false,
+     "eyebrow": "Policies",
+     "heading": "What these settings do",
+     "body": "This site uses a small number of cookies. Essential cookies keep the site secure and working and cannot be turned off. HubSpot, our website and marketing platform, records which pages you visit and links a form you submit to those pages. You can stop that here at any time.",
+     "bullets": [
+      "Essential: security, page layout and forms. Always on.",
+      "Visit measurement and marketing: HubSpot tracking. Switch it off and your visits are no longer sent to HubSpot from this browser.",
+      "If your browser sends a Global Privacy Control signal, we treat it as an opt-out and turn visit measurement off for you.",
+      "Your choice applies to this browser. To reset it, clear this site's data in your browser settings.",
+      "Turning visit measurement off does not change how the site works or what you can ask us for."
+     ]
+    },
+    {
+     "type": "faq",
+     "alt": true,
+     "heading": "Questions about privacy settings",
+     "items": [
+      [
+       "Does turning this off affect the site?",
+       "No. Pages, forms, the assessment and the support request all work the same. We simply do not measure the visit."
+      ],
+      [
+       "What is Global Privacy Control?",
+       "A browser setting that tells websites you do not want your data tracked or shared. When your browser sends it, we turn visit measurement off without you doing anything."
+      ],
+      [
+       "How do I opt out of sharing my personal information?",
+       "Use this page to turn off visit measurement, and read the Do Not Share My Personal Information page for your other choices."
+      ],
+      [
+       "Who do I contact about my privacy choices?",
+       "Van Ausdall & Farrar, Inc., 6430 E 75th Street, Indianapolis, IN 46250, (317) 634-2913. Write or call us for any request about your personal information."
+      ],
+      [
+       "When was this page last updated?",
+       "This page was added in December 2026. When it changes, the updated version is posted here."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": false,
+     "heading": "More privacy choices",
+     "intro": "The policies that apply to this site and to personal information, each on its own page.",
+     "items": [
+      [
+       "Solutions",
+       "Do Not Share My Personal Information",
+       "Your right to opt out of sharing.",
+       "Open the page",
+       "policies/do-not-share.html"
+      ],
+      [
+       "Solutions",
+       "Limit the Use of My Sensitive Personal Information",
+       "Your right to limit how we use sensitive information.",
+       "Open the page",
+       "policies/limit-the-use.html"
+      ],
+      [
+       "Solutions",
+       "Cookie Policy",
+       "What cookies this site uses and why.",
+       "Open the page",
+       "policies/cookie.html"
+      ],
+      [
+       "Solutions",
+       "Privacy Policy",
+       "How we collect and use personal information.",
+       "Open the page",
+       "policies/privacy.html"
+      ]
+     ]
+    }
+   ]
   },
   {
    "file": "policies/terms-of-service.html",

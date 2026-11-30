@@ -42,7 +42,7 @@ def link(label_key, to_key, label, href, new_tab=False):
 CITIES = [("Indianapolis", "indianapolis"), ("Bloomington", "bloomington"), ("Columbus", "columbus"), ("Evansville", "evansville"), ("Fort Wayne", "fort-wayne"),
           ("Muncie", "muncie"), ("South Bend", "south-bend"), ("Fishers", "fishers"), ("Carmel", "carmel"), ("Noblesville", "noblesville"), ("Greenwood", "greenwood")]
 GOOGLE = "https://goo.gl/maps/ekbY63gHTu56ifBd8"            # the Google Business profile link on vanausdall.com today
-CCPA = "https://www.atomic8ball.com/ccpa"                     # where vanausdall.com sends "Do Not Sell My Personal Information" today
+CCPA = "/policies/do-not-share"                                # VAF's own page (the old site sent this link to its former web agency)
 BLOG_DATES = {"blog/print-copy-solutions-where-document-workflows-start.html": "Oct 22, 2026",
               "blog/data-discovery-and-classification.html": "Oct 17, 2026",
               "blog/digital-transformation-what-it-looks-like-mid-market.html": "Oct 15, 2026"}
@@ -92,8 +92,8 @@ def footer():
     if "Disclaimer" not in names:
         legal.append(link("legal_label", "legal_to", "Disclaimer", "/policies/disclaimer"))
         n += 1
-    if "Do Not Sell My Personal Information" not in names:
-        legal.append(link("legal_label", "legal_to", "Do Not Sell My Personal Information", CCPA, True))
+    if "Do Not Sell or Share My Personal Information" not in names:
+        legal.append(link("legal_label", "legal_to", "Do Not Sell or Share My Personal Information", CCPA))
         n += 1
     soc = fld(d, "social")["default"]
     if not any(s["social_label"].startswith("Google") for s in soc):

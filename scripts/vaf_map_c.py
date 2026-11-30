@@ -157,7 +157,13 @@ def testimonials(s):
                   "items": [{"t_quote": q.strip().strip('"'), "t_name": who, "t_org": org, "t_date": SURVEY_DATES.get((who, org), "")} for q, who, org in s.get("items", [])]})
 
 
+def privacy(s):
+    keys = ("eyebrow", "heading", "intro", "essential_title", "essential_text", "marketing_title", "marketing_text", "on_label", "off_label", "saved_on", "saved_off", "gpc_text")
+    return clean({**_common(s), **{k: s[k] for k in keys if k in s}})
+
+
 REGISTRY = {
+    "privacy": ("vaf-privacy", privacy),
     "casegrid": ("vaf-casegrid", casegrid),
     "blogrel": ("vaf-blogrel", blogrel),
     "linkcloud": ("vaf-linkcloud", linkcloud),

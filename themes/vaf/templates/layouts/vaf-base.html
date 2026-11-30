@@ -13,6 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+  {# css-rev 2 #}
   {{ require_css(get_asset_url('../../css/vaf.css')) }}
   {{ require_css(get_asset_url('../../css/vaf-polish.css')) }}
   {{ require_css(get_asset_url('../../css/vaf-visit.css')) }}
@@ -29,6 +30,8 @@
   <style>.vaf-hero .pv-btns,.vaf-hero .pv-hero-wide{display:none}.vaf-hero{padding-bottom:24px}</style>
   {% endif %}
   {% block head_extra %}{% endblock %}
+  {# Privacy choice: honor the visitor's saved setting and the Global Privacy Control signal: set HubSpot's documented do-not-track cookie before its tracking code runs. #}
+  <script>(function(){try{var off=false;try{off=localStorage.getItem('vafPrivacy')==='off'}catch(e){}if(!off&&/(?:^|; )vaf_privacy=off/.test(document.cookie))off=true;if(navigator.globalPrivacyControl)off=true;if(off&&!/(?:^|; )__hs_do_not_track=yes/.test(document.cookie))document.cookie='__hs_do_not_track=yes; max-age=31536000; path=/; SameSite=Lax';}catch(e){}})();</script>
   {{ standard_header_includes }}
 </head>
 <body class="{{ builtin_body_classes }}" data-qdir="showcase">

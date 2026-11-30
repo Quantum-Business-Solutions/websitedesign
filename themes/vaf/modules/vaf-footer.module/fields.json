@@ -831,6 +831,18 @@
         }
       },
       {
+        "legal_label": "Privacy settings",
+        "legal_to": {
+          "url": {
+            "content_id": null,
+            "type": "EXTERNAL",
+            "href": "/policies/privacy-settings"
+          },
+          "open_in_new_tab": false,
+          "no_follow": false
+        }
+      },
+      {
         "legal_label": "Disclaimer",
         "legal_to": {
           "url": {
@@ -843,14 +855,14 @@
         }
       },
       {
-        "legal_label": "Do Not Sell My Personal Information",
+        "legal_label": "Do Not Sell or Share My Personal Information",
         "legal_to": {
           "url": {
             "content_id": null,
             "type": "EXTERNAL",
-            "href": "https://www.atomic8ball.com/ccpa"
+            "href": "/policies/do-not-share"
           },
-          "open_in_new_tab": true,
+          "open_in_new_tab": false,
           "no_follow": false
         }
       }
