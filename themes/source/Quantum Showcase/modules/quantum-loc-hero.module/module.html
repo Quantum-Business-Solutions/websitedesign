@@ -1,0 +1,27 @@
+{{ require_css(get_asset_url('../../css/quantum-loc.css')) }}
+<section class="loc loc-hero is-dark is-{{ module.lh_layout or 'split' }}{% if module.lh_plate_title %} has-plate{% endif %}"><div class="loc-in">
+  <div class="loc-hero-grid">
+    <div class="loc-hero-text">
+      {% if module.lh_eyebrow %}<p class="loc-eyebrow">{{ module.lh_eyebrow }}</p>{% endif %}
+      <h1 class="loc-h1">{% if module.lh_lead %}<span class="loc-h1-lead">{{ module.lh_lead }}</span> {% endif %}{% if module.lh_heading %}<span class="loc-h1-main">{{ module.lh_heading }}</span>{% endif %}{% if module.lh_accent %} <span class="loc-h1-main is-accent">{{ module.lh_accent }}</span>{% endif %}</h1>
+      <div class="loc-hero-side">
+        {% if module.lh_sub %}<p class="loc-hero-sub">{{ module.lh_sub }}</p>{% endif %}
+        {% if module.lh_p_label or module.lh_s_label %}<div class="loc-cta">
+          {% if module.lh_p_label %}<a class="loc-btn" href="{{ module.lh_p_link }}">{{ module.lh_p_label }}</a>{% endif %}
+          {% if module.lh_s_label %}<a class="loc-link" href="{{ module.lh_s_link }}">{{ module.lh_s_label }}</a>{% endif %}
+        </div>{% endif %}
+      </div>
+    </div>
+    {% if module.lh_photo.src %}<figure class="loc-hero-fig">
+      <div class="loc-hero-photo"><img src="{{ module.lh_photo.src }}" alt="{{ module.lh_photo.alt }}" width="1600" height="900" fetchpriority="high" style="object-position:{{ module.lh_focus or '50% 50%' }}"></div>
+      {% if module.lh_plate_title %}<div class="loc-plate">
+        {% if module.lh_plate_kicker %}<p class="loc-plate-k">{{ module.lh_plate_kicker }}</p>{% endif %}
+        <p class="loc-plate-t">{{ module.lh_plate_title }}</p>
+        <address class="loc-plate-a">{{ module.lh_plate_line1 }}{% if module.lh_plate_line2 %}<br>{{ module.lh_plate_line2 }}{% endif %}</address>
+        {% if module.lh_plate_phone %}<a class="loc-plate-p" href="{{ module.lh_plate_phone_link }}">{{ module.lh_plate_phone }}</a>{% endif %}
+        {% if module.lh_plate_go_label %}<a class="loc-more" href="{{ module.lh_plate_go_link }}" target="_blank" rel="noopener">{{ module.lh_plate_go_label }} <i aria-hidden="true">&rarr;</i><span class="loc-sr"> (opens in a new tab)</span></a>{% endif %}
+      </div>{% endif %}
+      {% if module.lh_caption %}<figcaption class="loc-cap">{{ module.lh_caption }}</figcaption>{% endif %}
+    </figure>{% endif %}
+  </div>
+</div></section>

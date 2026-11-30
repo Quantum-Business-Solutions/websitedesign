@@ -1,0 +1,12 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-nm{% if module.nm_theme == 'dark' %} is-dark{% elif module.nm_theme == 'ground' %} is-ground{% endif %}"><div class="cp-in">
+  <div class="cp-head">
+    <div class="cp-head-main">{% if module.nm_eyebrow %}<p class="cp-eyebrow">{{ module.nm_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.nm_heading }}</h2></div>
+    {% if module.nm_brief %}<div class="cp-head-side">{% if module.nm_brief_label %}<span class="cp-nm-brief-k">{{ module.nm_brief_label }}</span>{% endif %}<p class="cp-lead">{{ module.nm_brief }}</p></div>{% endif %}
+  </div>
+  {% if module.nm_items %}<ul class="cp-nm-grid">{% for x in module.nm_items %}<li>
+    {% if x.nm_key %}<span class="cp-nm-k">{{ x.nm_key }}</span>{% endif %}
+    <span class="cp-nm-v">{{ x.nm_value }}{% if x.nm_unit %}<i>{{ x.nm_unit }}</i>{% endif %}</span>
+    {% if x.nm_note %}<span class="cp-nm-n">{{ x.nm_note }}</span>{% endif %}
+  </li>{% endfor %}</ul>{% endif %}
+</div></section>

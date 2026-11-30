@@ -1,0 +1,143 @@
+[
+  {
+    "id": "sp_eyebrow",
+    "name": "sp_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_heading",
+    "name": "sp_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_text",
+    "name": "sp_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_tb_a",
+    "name": "sp_tb_a",
+    "label": "Drawing title block, left",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_tb_b",
+    "name": "sp_tb_b",
+    "label": "Drawing title block, right",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_total",
+    "name": "sp_total",
+    "label": "Total, on the dimension line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_desc",
+    "name": "sp_desc",
+    "label": "Description for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_run_k",
+    "name": "sp_run_k",
+    "label": "Cable run, label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_run_a",
+    "name": "sp_run_a",
+    "label": "Cable run, from",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_run_b",
+    "name": "sp_run_b",
+    "label": "Cable run, through",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_run_and",
+    "name": "sp_run_and",
+    "label": "Cable run, joining word",
+    "type": "text",
+    "default": "and",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_run_c",
+    "name": "sp_run_c",
+    "label": "Cable run, also to",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_cables",
+    "name": "sp_cables",
+    "label": "Cable types, separated by commas",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_items",
+    "name": "sp_items",
+    "label": "Spaces",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 16
+    },
+    "children": [
+      {
+        "id": "sp_name",
+        "name": "sp_name",
+        "label": "Space",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "sh_eyebrow",
+    "name": "sh_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_heading",
+    "name": "sh_heading",
+    "label": "Heading, first part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_accent",
+    "name": "sh_accent",
+    "label": "Heading, second part (in light blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_sub",
+    "name": "sh_sub",
+    "label": "Subhead",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_p_label",
+    "name": "sh_p_label",
+    "label": "Primary button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_p_link",
+    "name": "sh_p_link",
+    "label": "Primary button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_s_label",
+    "name": "sh_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_s_link",
+    "name": "sh_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_photo",
+    "name": "sh_photo",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "sh_focus",
+    "name": "sh_focus",
+    "label": "Photograph focus (CSS object-position)",
+    "type": "text",
+    "default": "50% 50%",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_caption",
+    "name": "sh_caption",
+    "label": "Caption on the photograph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sh_facts",
+    "name": "sh_facts",
+    "label": "Facts under the hero",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "sh_fact_title",
+        "name": "sh_fact_title",
+        "label": "Fact",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sh_fact_text",
+        "name": "sh_fact_text",
+        "label": "Detail",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

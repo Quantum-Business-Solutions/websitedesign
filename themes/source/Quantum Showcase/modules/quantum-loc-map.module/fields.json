@@ -1,0 +1,282 @@
+[
+  {
+    "id": "lm_theme",
+    "name": "lm_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "ground",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lm_eyebrow",
+    "name": "lm_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_heading",
+    "name": "lm_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_intro",
+    "name": "lm_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_phone_label",
+    "name": "lm_phone_label",
+    "label": "Label above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_phone",
+    "name": "lm_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_phone_link",
+    "name": "lm_phone_link",
+    "label": "Phone link (tel:)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_all_label",
+    "name": "lm_all_label",
+    "label": "All locations link text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_all_link",
+    "name": "lm_all_link",
+    "label": "All locations link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_here_label",
+    "name": "lm_here_label",
+    "label": "Label for the marked office",
+    "type": "text",
+    "default": "This office",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_go_label",
+    "name": "lm_go_label",
+    "label": "Office link text",
+    "type": "text",
+    "default": "Office page",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_desc",
+    "name": "lm_desc",
+    "label": "Map description for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_schema",
+    "name": "lm_schema",
+    "label": "Add LocalBusiness structured data for the marked office",
+    "type": "boolean",
+    "default": false,
+    "required": false,
+    "locked": false,
+    "display": "checkbox"
+  },
+  {
+    "id": "lm_site",
+    "name": "lm_site",
+    "label": "Live site address for structured data",
+    "type": "text",
+    "default": "https://www.imsts.com",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lm_items",
+    "name": "lm_items",
+    "label": "Offices",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "lm_name",
+        "name": "lm_name",
+        "label": "Office",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_tag",
+        "name": "lm_tag",
+        "label": "Role or region",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_street",
+        "name": "lm_street",
+        "label": "Street",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_city",
+        "name": "lm_city",
+        "label": "City",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_region",
+        "name": "lm_region",
+        "label": "State",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_zip",
+        "name": "lm_zip",
+        "label": "Zip",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_link",
+        "name": "lm_link",
+        "label": "Office page link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lm_lon",
+        "name": "lm_lon",
+        "label": "Longitude",
+        "type": "number",
+        "default": 0,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 0.0001
+      },
+      {
+        "id": "lm_lat",
+        "name": "lm_lat",
+        "label": "Latitude",
+        "type": "number",
+        "default": 0,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 0.0001
+      },
+      {
+        "id": "lm_side",
+        "name": "lm_side",
+        "label": "Label position",
+        "type": "choice",
+        "default": "right",
+        "required": false,
+        "locked": false,
+        "choices": [
+          [
+            "right",
+            "Right of the mark"
+          ],
+          [
+            "left",
+            "Left of the mark"
+          ],
+          [
+            "above",
+            "Above the mark"
+          ],
+          [
+            "below",
+            "Below the mark"
+          ]
+        ],
+        "display": "select"
+      },
+      {
+        "id": "lm_current",
+        "name": "lm_current",
+        "label": "Mark this office",
+        "type": "boolean",
+        "default": false,
+        "required": false,
+        "locked": false,
+        "display": "checkbox"
+      }
+    ]
+  }
+]

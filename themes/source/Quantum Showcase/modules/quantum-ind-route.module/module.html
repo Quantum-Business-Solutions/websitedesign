@@ -1,0 +1,17 @@
+{{ require_css(get_asset_url('../../css/quantum-ind.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-ind.js'), 'footer') }}
+<section class="ind ind-route{% if module.ir_theme == 'dark' %} is-dark{% elif module.ir_theme == 'ground' %} is-ground{% endif %}"><div class="ind-in">
+  <header class="ind-head"><div class="ind-head-main">{% if module.ir_eyebrow %}<p class="ind-eyebrow">{{ module.ir_eyebrow }}</p>{% endif %}<h2 class="ind-h2">{{ module.ir_heading }}</h2></div>{% if module.ir_intro %}<p class="ind-head-side">{{ module.ir_intro }}</p>{% endif %}</header>
+  <ol class="ind-route-row" data-ind-rv style="--n:{{ module.ir_stops|length }}">{% for s in module.ir_stops %}
+    <li class="ind-stop{% if loop.first %} is-lead{% endif %}{% if loop.last %} is-last{% endif %}" style="--i:{{ loop.index0 }}">
+      <span class="ind-stop-wire" aria-hidden="true"><i></i></span>
+      <a class="ind-stop-card" href="{{ s.ir_link }}">
+        <span class="ind-stop-n">0{{ loop.index }}</span>
+        <h3 class="ind-stop-t">{{ s.ir_title }}</h3>
+        <span class="ind-stop-x">{{ s.ir_text }}</span>
+        <span class="ind-stop-note">{% if s.ir_note %}{% if module.ir_note_label %}<b>{{ module.ir_note_label }}</b>{% endif %}{{ s.ir_note }}{% endif %}</span>
+        <span class="ind-stop-go">{{ module.ir_go|default('See the service') }} <svg class="ind-arrow" viewBox="0 0 22 10" width="22" height="10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a>
+    </li>{% endfor %}
+  </ol>
+</div></section>

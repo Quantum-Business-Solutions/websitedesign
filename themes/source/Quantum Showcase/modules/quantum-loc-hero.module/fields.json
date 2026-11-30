@@ -1,0 +1,209 @@
+[
+  {
+    "id": "lh_layout",
+    "name": "lh_layout",
+    "label": "Layout",
+    "type": "choice",
+    "default": "split",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "split",
+        "Text beside a tall photograph"
+      ],
+      [
+        "wide",
+        "Text above a wide photograph"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lh_eyebrow",
+    "name": "lh_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_lead",
+    "name": "lh_lead",
+    "label": "Heading, small first line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_heading",
+    "name": "lh_heading",
+    "label": "Heading, large (white)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_accent",
+    "name": "lh_accent",
+    "label": "Heading, large (light blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_sub",
+    "name": "lh_sub",
+    "label": "Paragraph under the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_p_label",
+    "name": "lh_p_label",
+    "label": "Main button text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_p_link",
+    "name": "lh_p_link",
+    "label": "Main button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_s_label",
+    "name": "lh_s_label",
+    "label": "Second link text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_s_link",
+    "name": "lh_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_photo",
+    "name": "lh_photo",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "lh_focus",
+    "name": "lh_focus",
+    "label": "Photograph focus point (CSS object-position, e.g. 50% 30%)",
+    "type": "text",
+    "default": "50% 50%",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_caption",
+    "name": "lh_caption",
+    "label": "Caption under the photograph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_kicker",
+    "name": "lh_plate_kicker",
+    "label": "Address plate: small label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_title",
+    "name": "lh_plate_title",
+    "label": "Address plate: office name",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_line1",
+    "name": "lh_plate_line1",
+    "label": "Address plate: street",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_line2",
+    "name": "lh_plate_line2",
+    "label": "Address plate: city, state, zip",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_phone",
+    "name": "lh_plate_phone",
+    "label": "Address plate: phone",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_phone_link",
+    "name": "lh_plate_phone_link",
+    "label": "Address plate: phone link (tel:)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_go_label",
+    "name": "lh_plate_go_label",
+    "label": "Address plate: map link text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lh_plate_go_link",
+    "name": "lh_plate_go_link",
+    "label": "Address plate: map link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  }
+]

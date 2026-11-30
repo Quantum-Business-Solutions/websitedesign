@@ -1,0 +1,18 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-hero is-{{ module.hr_tone|default('navy') }} is-{{ module.hr_side|default('left') }}">
+  <figure class="cp-hero-photo">{% if module.hr_photo.src %}<img src="{{ module.hr_photo.src }}" alt="{{ module.hr_photo.alt }}" loading="eager" fetchpriority="high" style="object-position:{{ module.hr_focus|default('50% 50%') }}">{% endif %}</figure>
+  <div class="cp-hero-row">
+    <div class="cp-hero-slab">
+      {% if module.hr_index or module.hr_place %}<p class="cp-hero-index">{% if module.hr_index %}<b>{{ module.hr_index }}</b>{% endif %}{% if module.hr_place %}<span>{{ module.hr_place }}</span>{% endif %}</p>{% endif %}
+      <h1 class="cp-h1">{{ module.hr_heading }}{% if module.hr_accent %} <span>{{ module.hr_accent }}</span>{% endif %}</h1>
+      {% if module.hr_sub %}<p class="cp-hero-sub">{{ module.hr_sub }}</p>{% endif %}
+      {% if module.hr_p_label or module.hr_s_label %}<div class="cp-cta">{% if module.hr_p_label %}<a class="cp-btn" href="{{ module.hr_p_link }}">{{ module.hr_p_label }}</a>{% endif %}{% if module.hr_s_label %}<a class="cp-link" href="{{ module.hr_s_link }}">{{ module.hr_s_label }}</a>{% endif %}</div>{% endif %}
+    </div>
+    {% if module.hr_award_title %}<aside class="cp-hero-award{% if module.hr_badge_dark %} is-black{% endif %}" aria-label="Award">
+      {% if module.hr_badge.src %}<img src="{{ module.hr_badge.src }}" alt="{{ module.hr_badge.alt }}" loading="eager">{% endif %}
+      {% if module.hr_award_k %}<span class="cp-hero-award-k">{{ module.hr_award_k }}</span>{% endif %}
+      <span class="cp-hero-award-t">{{ module.hr_award_title }}</span>
+      {% if module.hr_award_by %}<span class="cp-hero-award-b">{{ module.hr_award_by }}</span>{% endif %}
+    </aside>{% endif %}
+  </div>
+</section>

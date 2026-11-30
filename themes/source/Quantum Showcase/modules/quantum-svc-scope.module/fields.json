@@ -1,0 +1,104 @@
+[
+  {
+    "id": "sc_eyebrow",
+    "name": "sc_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_heading",
+    "name": "sc_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_text",
+    "name": "sc_text",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_sheet_title",
+    "name": "sc_sheet_title",
+    "label": "Sheet title",
+    "type": "text",
+    "default": "Scope",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_sheet_tag",
+    "name": "sc_sheet_tag",
+    "label": "Sheet tag, right",
+    "type": "text",
+    "default": "Included",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_foot",
+    "name": "sc_foot",
+    "label": "Line at the foot of the sheet",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_theme",
+    "name": "sc_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "dark",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "sc_items",
+    "name": "sc_items",
+    "label": "Lines",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "sc_line",
+        "name": "sc_line",
+        "label": "Line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

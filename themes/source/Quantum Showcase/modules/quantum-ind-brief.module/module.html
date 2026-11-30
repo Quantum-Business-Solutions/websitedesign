@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-ind.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-ind.js'), 'footer') }}
+<section class="ind ind-brief{% if module.ib_theme == 'dark' %} is-dark{% elif module.ib_theme == 'ground' %} is-ground{% endif %}"><div class="ind-in ind-brief-grid">
+  <div class="ind-brief-copy">
+    {% if module.ib_eyebrow %}<p class="ind-eyebrow">{{ module.ib_eyebrow }}</p>{% endif %}
+    <h2 class="ind-h2">{{ module.ib_heading }}</h2>
+    {% if module.ib_text %}<p class="ind-lead">{{ module.ib_text }}</p>{% endif %}
+  </div>
+  <div class="ind-brief-side" data-ind-rv>
+    {% if module.ib_list_label %}<p class="ind-key">{{ module.ib_list_label }}</p>{% endif %}
+    <ol class="ind-brief-list">{% for it in module.ib_items %}<li><span class="ind-brief-n">0{{ loop.index }}</span><span class="ind-brief-t">{{ it.ib_point }}</span></li>{% endfor %}</ol>
+  </div>
+</div></section>

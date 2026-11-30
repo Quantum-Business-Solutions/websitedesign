@@ -1,0 +1,22 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-dw cp-sg"><div class="cp-in">
+  <div class="cp-head"><div class="cp-head-main">{% if module.sg_eyebrow %}<p class="cp-eyebrow">{{ module.sg_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.sg_heading }}</h2></div>{% if module.sg_text %}<div class="cp-head-side"><p class="cp-lead">{{ module.sg_text }}</p></div>{% endif %}</div>
+  <figure class="cp-dw-fig is-full" aria-label="{{ module.sg_desc }}">
+    <div class="cp-sg-grid">
+      <div class="cp-sg-col"><p class="cp-dw-k">{{ module.sg_in_label }}</p>
+        <div class="cp-sg-box"><b>{{ module.sg_courts_title }}</b><span>{{ module.sg_courts_text }}</span><div class="cp-sg-courts" aria-hidden="true">{% for i in range(module.sg_courts) %}<i></i>{% endfor %}</div></div>
+        {% if module.sg_in2_title %}<div class="cp-sg-box" style="flex:none"><b>{{ module.sg_in2_title }}</b><span>{{ module.sg_in2_text }}</span></div>{% endif %}
+      </div>
+      <div class="cp-sg-wire" aria-hidden="true"></div>
+      <div class="cp-sg-col"><p class="cp-dw-k">{{ module.sg_core_label }}</p>
+        <div class="cp-sg-box is-core"><b>{{ module.sg_core_title }}</b>{% if module.sg_core_text %}<span>{{ module.sg_core_text }}</span>{% endif %}
+          <ul class="cp-sg-core">{% for t in [module.sg_core_1, module.sg_core_2, module.sg_core_3, module.sg_core_4] %}{% if t %}<li>{{ t }}</li>{% endif %}{% endfor %}</ul></div>
+      </div>
+      <div class="cp-sg-wire" aria-hidden="true"></div>
+      <div class="cp-sg-col"><p class="cp-dw-k">{{ module.sg_out_label }}</p>
+        <ul class="cp-sg-outs">{% for x in module.sg_outs %}<li><b>{{ x.sg_out_title }}</b>{% if x.sg_out_text %}<span>{{ x.sg_out_text }}</span>{% endif %}{% if x.sg_out_marks %}<div class="cp-sg-zones" aria-hidden="true">{% for i in range(x.sg_out_marks) %}<i></i>{% endfor %}</div>{% endif %}</li>{% endfor %}</ul>
+      </div>
+    </div>
+    {% if module.sg_tb_a or module.sg_tb_b %}<figcaption class="cp-dw-tb"><b>{{ module.sg_tb_a }}</b><span>{{ module.sg_tb_b }}</span></figcaption>{% endif %}
+  </figure>
+</div></section>

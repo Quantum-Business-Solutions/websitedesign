@@ -1,0 +1,24 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-wl{% if module.sw_theme == 'dark' %} is-dark{% elif module.sw_theme == 'ground' %} is-ground{% endif %}"><div class="svc-in">
+  <header class="svc-head"><div class="svc-head-main">{% if module.sw_eyebrow %}<p class="svc-eyebrow">{{ module.sw_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.sw_heading }}</h2></div>{% if module.sw_intro %}<p class="svc-head-side">{{ module.sw_intro }}</p>{% endif %}</header>
+  {% set pw = (module.sw_w * 100) / module.sw_cols %}{% set ph = (module.sw_h * 100) / module.sw_rows %}
+  <div class="svc-wl-grid">
+    <figure class="svc-wl-draw" data-svc-anim>
+      {% if module.sw_desc %}<figcaption class="svc-sr">{{ module.sw_desc }}</figcaption>{% endif %}
+      <div class="svc-wl-small"><svg viewBox="0 0 320 180" aria-hidden="true" focusable="false">{% for r in range(0, 3) %}{% for c in range(0, 3) %}<rect class="svc-wl-s" x="{{ c * 106 + 2 }}" y="{{ r * 59 + 2 }}" width="102" height="55"/>{% endfor %}{% endfor %}</svg>
+        <p class="svc-wl-cap">{{ module.sw_small_label }}{% if module.sw_small_note %}<span>{{ module.sw_small_note }}</span>{% endif %}</p></div>
+      <div class="svc-wl-big"><div class="svc-wl-dim" aria-hidden="true"><b>{{ module.sw_w_label }}</b></div>
+        <svg viewBox="0 0 {{ module.sw_w * 100 }} {{ module.sw_h * 100 }}" aria-hidden="true" focusable="false">{% for r in range(0, module.sw_rows|int) %}<g class="svc-wl-row" style="--r:{{ module.sw_rows - r }}">{% for c in range(0, module.sw_cols|int) %}<rect class="svc-wl-p t{{ (r * 7 + c * 5 + (r * c) % 3) % 4 }}" x="{{ (c * pw + 4)|round(1) }}" y="{{ (r * ph + 4)|round(1) }}" width="{{ (pw - 8)|round(1) }}" height="{{ (ph - 8)|round(1) }}"/>{% endfor %}</g>{% endfor %}</svg>
+        <p class="svc-wl-cap">{{ module.sw_count }} {{ module.sw_count_label }}</p></div>
+      <div class="svc-wl-vdim" aria-hidden="true"><b>{{ module.sw_h_label }}</b></div>
+    </figure>
+    <div class="svc-wl-proof">
+      <b class="svc-wl-count">{{ module.sw_count }}</b><span class="svc-wl-count-l">{{ module.sw_count_label }}</span>
+      {% if module.sw_photo.src %}<figure class="svc-wl-photo"><img src="{{ resize_image_url(module.sw_photo.src, 1100) }}" alt="{{ module.sw_photo.alt }}" loading="lazy"></figure>{% endif %}
+      {% if module.sw_chip %}<span class="svc-chip">{{ module.sw_chip }}</span>{% endif %}
+      <h3>{{ module.sw_title }}</h3>{% if module.sw_line %}<p class="svc-wl-line">{{ module.sw_line }}</p>{% endif %}
+      {% if module.sw_link_label %}<a class="svc-link" href="{{ module.sw_link }}">{{ module.sw_link_label }}</a>{% endif %}
+    </div>
+  </div>
+</div></section>

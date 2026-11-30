@@ -1,0 +1,18 @@
+{{ require_css(get_asset_url('../../css/quantum-loc.css')) }}
+<section class="loc loc-split{% if module.ls_theme == 'dark' %} is-dark{% elif module.ls_theme == 'ground' %} is-ground{% endif %}{% if module.ls_flip %} is-flip{% endif %}"><div class="loc-in">
+  <div class="loc-split-grid">
+    {% if module.ls_photo.src %}<figure class="loc-split-fig">
+      <div class="loc-split-photo"><img src="{{ module.ls_photo.src }}" alt="{{ module.ls_photo.alt }}" loading="lazy" width="1600" height="900" style="object-position:{{ module.ls_focus or '50% 50%' }}"></div>
+      {% if module.ls_caption %}<figcaption class="loc-cap">{{ module.ls_caption }}</figcaption>{% endif %}
+    </figure>{% endif %}
+    <div class="loc-split-text">
+      {% if module.ls_eyebrow %}<p class="loc-eyebrow">{{ module.ls_eyebrow }}</p>{% endif %}
+      {% if module.ls_heading %}<h2 class="loc-h2">{{ module.ls_heading }}</h2>{% endif %}
+      {% if module.ls_text %}<p class="loc-split-lead">{{ module.ls_text }}</p>{% endif %}
+      {% if module.ls_items|length > 0 %}<ul class="loc-list{% if module.ls_numbered %} is-numbered{% endif %}">
+        {% for it in module.ls_items %}<li>{% if module.ls_numbered %}<span class="loc-list-n" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>{% endif %}<div>{% if it.ls_title %}<h3 class="loc-h4">{{ it.ls_title }}</h3>{% endif %}{% if it.ls_item_text %}<p>{{ it.ls_item_text }}</p>{% endif %}</div></li>{% endfor %}
+      </ul>{% endif %}
+      {% if module.ls_cta_label %}<div class="loc-cta"><a class="loc-link" href="{{ module.ls_cta_link }}">{{ module.ls_cta_label }}</a></div>{% endif %}
+    </div>
+  </div>
+</div></section>

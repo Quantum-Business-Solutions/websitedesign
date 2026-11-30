@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ct_eyebrow",
+    "name": "ct_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_heading",
+    "name": "ct_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_text",
+    "name": "ct_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_phone_label",
+    "name": "ct_phone_label",
+    "label": "Phone label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_phone",
+    "name": "ct_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_phone_link",
+    "name": "ct_phone_link",
+    "label": "Phone link (tel:)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_form_title",
+    "name": "ct_form_title",
+    "label": "Form title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_note",
+    "name": "ct_note",
+    "label": "Note under the form",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ct_form",
+    "name": "ct_form",
+    "label": "Form",
+    "type": "form",
+    "required": false,
+    "locked": false,
+    "default": {
+      "response_type": "inline",
+      "message": "Thank you. A person at IMS will call you back."
+    }
+  }
+]

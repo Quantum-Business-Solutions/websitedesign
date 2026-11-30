@@ -1,0 +1,126 @@
+[
+  {
+    "id": "ih_eyebrow",
+    "name": "ih_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_heading",
+    "name": "ih_heading",
+    "label": "Heading, first part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_accent",
+    "name": "ih_accent",
+    "label": "Heading, second part (in light blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_sub",
+    "name": "ih_sub",
+    "label": "Subhead",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_p_label",
+    "name": "ih_p_label",
+    "label": "Primary button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_p_link",
+    "name": "ih_p_link",
+    "label": "Primary button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_s_label",
+    "name": "ih_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_s_link",
+    "name": "ih_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_photo",
+    "name": "ih_photo",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "ih_pos",
+    "name": "ih_pos",
+    "label": "Photograph focus (CSS object-position)",
+    "type": "text",
+    "default": "50% 50%",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_caption",
+    "name": "ih_caption",
+    "label": "Caption on the photograph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_index",
+    "name": "ih_index",
+    "label": "Index number (for example 01)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ih_total",
+    "name": "ih_total",
+    "label": "Index total (for example 06)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  }
+]

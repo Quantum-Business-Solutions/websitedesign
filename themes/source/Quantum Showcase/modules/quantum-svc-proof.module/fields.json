@@ -1,0 +1,156 @@
+[
+  {
+    "id": "sp_eyebrow",
+    "name": "sp_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_heading",
+    "name": "sp_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_intro",
+    "name": "sp_intro",
+    "label": "Introduction, beside the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_lead_cta",
+    "name": "sp_lead_cta",
+    "label": "Link label on the lead project",
+    "type": "text",
+    "default": "See the project",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_quote",
+    "name": "sp_quote",
+    "label": "Customer quote",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_who",
+    "name": "sp_who",
+    "label": "Who said it",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_role",
+    "name": "sp_role",
+    "label": "Their relationship to IMS",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sp_theme",
+    "name": "sp_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "sp_items",
+    "name": "sp_items",
+    "label": "Projects, the first one leads",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 7
+    },
+    "children": [
+      {
+        "id": "sp_title",
+        "name": "sp_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sp_chip",
+        "name": "sp_chip",
+        "label": "Award or tag",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sp_image",
+        "name": "sp_image",
+        "label": "Photograph",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "sp_link",
+        "name": "sp_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sp_line",
+        "name": "sp_line",
+        "label": "One line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

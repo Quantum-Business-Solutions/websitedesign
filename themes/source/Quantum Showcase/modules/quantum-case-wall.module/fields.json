@@ -1,0 +1,170 @@
+[
+  {
+    "id": "wl_eyebrow",
+    "name": "wl_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_heading",
+    "name": "wl_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_text",
+    "name": "wl_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_tb_a",
+    "name": "wl_tb_a",
+    "label": "Drawing title block, left",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_tb_b",
+    "name": "wl_tb_b",
+    "label": "Drawing title block, right",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_width_ft",
+    "name": "wl_width_ft",
+    "label": "Wall width, feet",
+    "type": "number",
+    "default": 23,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "wl_height_ft",
+    "name": "wl_height_ft",
+    "label": "Wall height, feet",
+    "type": "number",
+    "default": 24,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "wl_cols",
+    "name": "wl_cols",
+    "label": "Panels across",
+    "type": "number",
+    "default": 12,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "wl_rows",
+    "name": "wl_rows",
+    "label": "Panels high",
+    "type": "number",
+    "default": 22,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "wl_w_label",
+    "name": "wl_w_label",
+    "label": "Width label",
+    "type": "text",
+    "default": "23 ft",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_h_label",
+    "name": "wl_h_label",
+    "label": "Height label",
+    "type": "text",
+    "default": "24 ft",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_count_label",
+    "name": "wl_count_label",
+    "label": "Label under the wall",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_figure",
+    "name": "wl_figure",
+    "label": "Show a 6 ft figure for scale",
+    "type": "boolean",
+    "default": true,
+    "required": false,
+    "locked": false,
+    "display": "checkbox"
+  },
+  {
+    "id": "wl_figure_label",
+    "name": "wl_figure_label",
+    "label": "Figure label",
+    "type": "text",
+    "default": "6 ft",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_desc",
+    "name": "wl_desc",
+    "label": "Description for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "wl_notes",
+    "name": "wl_notes",
+    "label": "Notes beside the drawing",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "wl_note",
+        "name": "wl_note",
+        "label": "Note",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

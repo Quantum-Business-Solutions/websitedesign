@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ac_eyebrow",
+    "name": "ac_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_heading",
+    "name": "ac_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_text",
+    "name": "ac_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_tb_a",
+    "name": "ac_tb_a",
+    "label": "Drawing title block, left",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_tb_b",
+    "name": "ac_tb_b",
+    "label": "Drawing title block, right",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_count",
+    "name": "ac_count",
+    "label": "Acres (one square each)",
+    "type": "number",
+    "default": 17,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "ac_mark_at",
+    "name": "ac_mark_at",
+    "label": "Square that carries the building",
+    "type": "number",
+    "default": 9,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "ac_mark_side",
+    "name": "ac_mark_side",
+    "label": "Building side, percent of an acre square's side",
+    "type": "number",
+    "default": 86,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "ac_key_a",
+    "name": "ac_key_a",
+    "label": "Key: an empty square",
+    "type": "text",
+    "default": "One acre",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_key_b",
+    "name": "ac_key_b",
+    "label": "Key: the filled area",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_desc",
+    "name": "ac_desc",
+    "label": "Description for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_rooms_k",
+    "name": "ac_rooms_k",
+    "label": "Rooms block, label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_rooms",
+    "name": "ac_rooms",
+    "label": "Rooms block, marks to draw",
+    "type": "number",
+    "default": 30,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "ac_rooms_big",
+    "name": "ac_rooms_big",
+    "label": "Rooms block, figure",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_rooms_text",
+    "name": "ac_rooms_text",
+    "label": "Rooms block, text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_bars_k",
+    "name": "ac_bars_k",
+    "label": "Bars block, label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_bars_big",
+    "name": "ac_bars_big",
+    "label": "Bars block, figure",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_bar_a_label",
+    "name": "ac_bar_a_label",
+    "label": "First bar, label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_bar_a",
+    "name": "ac_bar_a",
+    "label": "First bar, value",
+    "type": "number",
+    "default": 10,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "ac_bar_b_label",
+    "name": "ac_bar_b_label",
+    "label": "Second bar, label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ac_bar_b",
+    "name": "ac_bar_b",
+    "label": "Second bar, value",
+    "type": "number",
+    "default": 4,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "ac_bars_text",
+    "name": "ac_bars_text",
+    "label": "Bars block, text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  }
+]

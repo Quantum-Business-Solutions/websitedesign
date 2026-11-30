@@ -1,0 +1,1 @@
+/* No script. This module is complete without JavaScript. */

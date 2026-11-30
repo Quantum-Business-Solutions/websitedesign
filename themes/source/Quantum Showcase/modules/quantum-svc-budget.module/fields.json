@@ -1,0 +1,227 @@
+[
+  {
+    "id": "sb_eyebrow",
+    "name": "sb_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_heading",
+    "name": "sb_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_intro",
+    "name": "sb_intro",
+    "label": "Introduction, beside the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_y",
+    "name": "sb_y",
+    "label": "Vertical axis label",
+    "type": "text",
+    "default": "Spend",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_desc",
+    "name": "sb_desc",
+    "label": "Description of the figure for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_a_label",
+    "name": "sb_a_label",
+    "label": "Left: label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_a_title",
+    "name": "sb_a_title",
+    "label": "Left: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_a_x1",
+    "name": "sb_a_x1",
+    "label": "Left: first axis mark",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_a_x2",
+    "name": "sb_a_x2",
+    "label": "Left: middle axis mark",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_a_x3",
+    "name": "sb_a_x3",
+    "label": "Left: last axis mark",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_b_label",
+    "name": "sb_b_label",
+    "label": "Right: label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_b_title",
+    "name": "sb_b_title",
+    "label": "Right: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_b_x1",
+    "name": "sb_b_x1",
+    "label": "Right: axis mark",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_b_x2",
+    "name": "sb_b_x2",
+    "label": "Right: marker label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_note",
+    "name": "sb_note",
+    "label": "Note under the figure",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_cta_label",
+    "name": "sb_cta_label",
+    "label": "Button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_cta_link",
+    "name": "sb_cta_link",
+    "label": "Button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sb_theme",
+    "name": "sb_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "sb_a_items",
+    "name": "sb_a_items",
+    "label": "Left: points",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "sb_a_point",
+        "name": "sb_a_point",
+        "label": "Point",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "sb_b_items",
+    "name": "sb_b_items",
+    "label": "Right: points",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "sb_b_point",
+        "name": "sb_b_point",
+        "label": "Point",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "cu_eyebrow",
+    "name": "cu_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_heading",
+    "name": "cu_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_intro",
+    "name": "cu_intro",
+    "label": "Introduction, beside the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_photo",
+    "name": "cu_photo",
+    "label": "Photograph above the timeline",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "cu_caption",
+    "name": "cu_caption",
+    "label": "Caption under the photograph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cu_theme",
+    "name": "cu_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "dark",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "cu_phases",
+    "name": "cu_phases",
+    "label": "Phases",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "cu_k",
+        "name": "cu_k",
+        "label": "Small label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_name",
+        "name": "cu_name",
+        "label": "Phase",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_sub",
+        "name": "cu_sub",
+        "label": "One line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cu_cues",
+        "name": "cu_cues",
+        "label": "Cues",
+        "type": "group",
+        "required": false,
+        "locked": false,
+        "default": [],
+        "occurrence": {
+          "min": 0,
+          "max": 8
+        },
+        "children": [
+          {
+            "id": "cu_cue",
+            "name": "cu_cue",
+            "label": "Cue",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          },
+          {
+            "id": "cu_note",
+            "name": "cu_note",
+            "label": "Note",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          }
+        ]
+      }
+    ]
+  }
+]

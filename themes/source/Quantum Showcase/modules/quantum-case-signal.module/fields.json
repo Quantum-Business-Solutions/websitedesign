@@ -1,0 +1,228 @@
+[
+  {
+    "id": "sg_eyebrow",
+    "name": "sg_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_heading",
+    "name": "sg_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_text",
+    "name": "sg_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_tb_a",
+    "name": "sg_tb_a",
+    "label": "Drawing title block, left",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_tb_b",
+    "name": "sg_tb_b",
+    "label": "Drawing title block, right",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_in_label",
+    "name": "sg_in_label",
+    "label": "Left column label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_courts",
+    "name": "sg_courts",
+    "label": "Courts to draw",
+    "type": "number",
+    "default": 20,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "sg_courts_title",
+    "name": "sg_courts_title",
+    "label": "Courts, title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_courts_text",
+    "name": "sg_courts_text",
+    "label": "Courts, text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_in2_title",
+    "name": "sg_in2_title",
+    "label": "Second input, title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_in2_text",
+    "name": "sg_in2_text",
+    "label": "Second input, text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_label",
+    "name": "sg_core_label",
+    "label": "Middle column label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_title",
+    "name": "sg_core_title",
+    "label": "Middle box, title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_text",
+    "name": "sg_core_text",
+    "label": "Middle box, text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_1",
+    "name": "sg_core_1",
+    "label": "Middle box, line 1",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_2",
+    "name": "sg_core_2",
+    "label": "Middle box, line 2",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_3",
+    "name": "sg_core_3",
+    "label": "Middle box, line 3",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_core_4",
+    "name": "sg_core_4",
+    "label": "Middle box, line 4",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_out_label",
+    "name": "sg_out_label",
+    "label": "Right column label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_desc",
+    "name": "sg_desc",
+    "label": "Description for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sg_outs",
+    "name": "sg_outs",
+    "label": "Destinations",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "sg_out_title",
+        "name": "sg_out_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sg_out_text",
+        "name": "sg_out_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sg_out_marks",
+        "name": "sg_out_marks",
+        "label": "Zone marks to draw under it (0 for none)",
+        "type": "number",
+        "default": 0,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 1
+      }
+    ]
+  }
+]

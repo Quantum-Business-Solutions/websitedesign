@@ -1,0 +1,255 @@
+[
+  {
+    "id": "pf_eyebrow",
+    "name": "pf_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_heading",
+    "name": "pf_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_text",
+    "name": "pf_text",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s1_v",
+    "name": "pf_s1_v",
+    "label": "Figure 1",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s1_l",
+    "name": "pf_s1_l",
+    "label": "Figure 1 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s2_v",
+    "name": "pf_s2_v",
+    "label": "Figure 2",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s2_l",
+    "name": "pf_s2_l",
+    "label": "Figure 2 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s3_v",
+    "name": "pf_s3_v",
+    "label": "Figure 3",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s3_l",
+    "name": "pf_s3_l",
+    "label": "Figure 3 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s4_v",
+    "name": "pf_s4_v",
+    "label": "Figure 4",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_s4_l",
+    "name": "pf_s4_l",
+    "label": "Figure 4 label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_q1",
+    "name": "pf_q1",
+    "label": "Quote 1",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_q1_who",
+    "name": "pf_q1_who",
+    "label": "Quote 1, who",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_q1_role",
+    "name": "pf_q1_role",
+    "label": "Quote 1, role",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_q2",
+    "name": "pf_q2",
+    "label": "Quote 2",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_q2_who",
+    "name": "pf_q2_who",
+    "label": "Quote 2, who",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_q2_role",
+    "name": "pf_q2_role",
+    "label": "Quote 2, role",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_theme",
+    "name": "pf_theme",
+    "label": "Background",
+    "type": "choice",
+    "display": "select",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Light grey-blue"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "paper",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pf_items",
+    "name": "pf_items",
+    "label": "Projects",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 2
+    },
+    "children": [
+      {
+        "id": "pf_photo",
+        "name": "pf_photo",
+        "label": "Photograph",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "pf_chip",
+        "name": "pf_chip",
+        "label": "Award or tag",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_title",
+        "name": "pf_title",
+        "label": "Project",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_line",
+        "name": "pf_line",
+        "label": "One line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_link",
+        "name": "pf_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pf_link_label",
+        "name": "pf_link_label",
+        "label": "Link label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

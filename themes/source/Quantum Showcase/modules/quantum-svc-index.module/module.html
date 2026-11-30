@@ -1,0 +1,17 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-ix{% if module.si_theme == 'dark' %} is-dark{% elif module.si_theme == 'ground' %} is-ground{% endif %}" id="services"><div class="svc-in">
+  <header class="svc-head"><div class="svc-head-main">{% if module.si_eyebrow %}<p class="svc-eyebrow">{{ module.si_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.si_heading }}</h2></div>{% if module.si_intro %}<p class="svc-head-side">{{ module.si_intro }}</p>{% endif %}</header>
+  <div class="svc-ix-grid" data-svc-index>
+    <div class="svc-ix-list">
+      {% if module.si_group_a %}<p class="svc-ix-k">{{ module.si_group_a }}</p>{% endif %}
+      <ol>{% for it in module.si_items %}{% if it.si_major %}<li{% if it.si_major %} class="is-major"{% endif %}><a class="svc-ix-row" href="{{ it.si_link }}" data-svc-i="{{ loop.index0 }}" data-svc-name="{{ it.si_name }}"><span class="svc-num" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span><span class="svc-ix-main"><span class="svc-ix-name">{{ it.si_name }}</span><span class="svc-ix-text">{{ it.si_text }}</span></span>{% if it.si_photo.src %}<img class="svc-ix-thumb" src="{{ resize_image_url(it.si_photo.src, 240) }}" alt="" loading="lazy" width="84" height="84">{% endif %}<span class="svc-ix-go" aria-hidden="true"></span></a></li>{% endif %}{% endfor %}</ol>
+      {% if module.si_group_b %}<p class="svc-ix-k">{{ module.si_group_b }}</p>{% endif %}
+      <ol>{% for it in module.si_items %}{% if not it.si_major %}<li{% if it.si_major %} class="is-major"{% endif %}><a class="svc-ix-row" href="{{ it.si_link }}" data-svc-i="{{ loop.index0 }}" data-svc-name="{{ it.si_name }}"><span class="svc-num" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span><span class="svc-ix-main"><span class="svc-ix-name">{{ it.si_name }}</span><span class="svc-ix-text">{{ it.si_text }}</span></span>{% if it.si_photo.src %}<img class="svc-ix-thumb" src="{{ resize_image_url(it.si_photo.src, 240) }}" alt="" loading="lazy" width="84" height="84">{% endif %}<span class="svc-ix-go" aria-hidden="true"></span></a></li>{% endif %}{% endfor %}</ol>
+    </div>
+    <div class="svc-ix-panel" aria-hidden="true">
+      <div class="svc-ix-frame">{% for it in module.si_items %}{% if it.si_photo.src %}<img{% if loop.first %} class="is-on"{% endif %} data-svc-i="{{ loop.index0 }}" src="{{ resize_image_url(it.si_photo.src, 900) }}" alt="" loading="lazy">{% endif %}{% endfor %}</div>
+      <p class="svc-ix-cap"><span data-svc-cap>{{ module.si_items[0].si_name }}</span><i><span data-svc-capn>01</span> / {{ "%02d"|format(module.si_items|length) }}</i></p>
+    </div>
+  </div>
+</div></section>

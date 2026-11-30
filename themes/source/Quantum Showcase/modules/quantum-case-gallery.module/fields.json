@@ -1,0 +1,235 @@
+[
+  {
+    "id": "gl_eyebrow",
+    "name": "gl_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "gl_heading",
+    "name": "gl_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "gl_intro",
+    "name": "gl_intro",
+    "label": "Text beside the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "gl_theme",
+    "name": "gl_theme",
+    "label": "Background",
+    "type": "choice",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "ground",
+    "required": false,
+    "locked": false,
+    "display": "select"
+  },
+  {
+    "id": "gl_items",
+    "name": "gl_items",
+    "label": "Photographs",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "gl_image",
+        "name": "gl_image",
+        "label": "Photograph",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "gl_tag",
+        "name": "gl_tag",
+        "label": "Caption tag (for example Detail)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "gl_caption",
+        "name": "gl_caption",
+        "label": "Caption",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "gl_cols",
+        "name": "gl_cols",
+        "label": "Width, in twelfths of the grid",
+        "type": "choice",
+        "choices": [
+          [
+            "4",
+            "4"
+          ],
+          [
+            "5",
+            "5"
+          ],
+          [
+            "6",
+            "6"
+          ],
+          [
+            "7",
+            "7"
+          ],
+          [
+            "8",
+            "8"
+          ],
+          [
+            "12",
+            "12"
+          ]
+        ],
+        "default": "12",
+        "required": false,
+        "locked": false,
+        "display": "select"
+      },
+      {
+        "id": "gl_ratio",
+        "name": "gl_ratio",
+        "label": "Frame shape",
+        "type": "choice",
+        "choices": [
+          [
+            "21/9",
+            "21:9 panorama"
+          ],
+          [
+            "2/1",
+            "2:1"
+          ],
+          [
+            "16/9",
+            "16:9"
+          ],
+          [
+            "3/2",
+            "3:2"
+          ],
+          [
+            "4/3",
+            "4:3"
+          ],
+          [
+            "1/1",
+            "Square"
+          ],
+          [
+            "4/5",
+            "4:5 upright"
+          ],
+          [
+            "3/4",
+            "3:4 upright"
+          ]
+        ],
+        "default": "16/9",
+        "required": false,
+        "locked": false,
+        "display": "select"
+      },
+      {
+        "id": "gl_bleed",
+        "name": "gl_bleed",
+        "label": "Run edge to edge of the screen",
+        "type": "boolean",
+        "default": false,
+        "required": false,
+        "locked": false,
+        "display": "checkbox"
+      },
+      {
+        "id": "gl_drop",
+        "name": "gl_drop",
+        "label": "Set lower than its neighbour",
+        "type": "boolean",
+        "default": false,
+        "required": false,
+        "locked": false,
+        "display": "checkbox"
+      },
+      {
+        "id": "gl_x",
+        "name": "gl_x",
+        "label": "Focal point, percent from the left",
+        "type": "number",
+        "default": 50,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 1
+      },
+      {
+        "id": "gl_y",
+        "name": "gl_y",
+        "label": "Focal point, percent from the top",
+        "type": "number",
+        "default": 50,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 1
+      },
+      {
+        "id": "gl_zoom",
+        "name": "gl_zoom",
+        "label": "Zoom, percent (100 shows the whole frame)",
+        "type": "number",
+        "default": 100,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 1
+      }
+    ]
+  }
+]

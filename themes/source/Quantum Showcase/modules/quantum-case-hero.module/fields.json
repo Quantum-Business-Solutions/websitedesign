@@ -1,0 +1,205 @@
+[
+  {
+    "id": "hr_index",
+    "name": "hr_index",
+    "label": "Award line above the heading (highlighted)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_place",
+    "name": "hr_place",
+    "label": "Place, beside the award line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_heading",
+    "name": "hr_heading",
+    "label": "Heading, first part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_accent",
+    "name": "hr_accent",
+    "label": "Heading, second part (accent colour)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_sub",
+    "name": "hr_sub",
+    "label": "Subhead",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_p_label",
+    "name": "hr_p_label",
+    "label": "Primary button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_p_link",
+    "name": "hr_p_link",
+    "label": "Primary button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_s_label",
+    "name": "hr_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_s_link",
+    "name": "hr_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_photo",
+    "name": "hr_photo",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "hr_focus",
+    "name": "hr_focus",
+    "label": "Photograph focal point (CSS object-position)",
+    "type": "text",
+    "default": "50% 50%",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_badge",
+    "name": "hr_badge",
+    "label": "Award badge image",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "hr_badge_dark",
+    "name": "hr_badge_dark",
+    "label": "Badge plate is black (for a badge on a black ground)",
+    "type": "boolean",
+    "default": false,
+    "required": false,
+    "locked": false,
+    "display": "checkbox"
+  },
+  {
+    "id": "hr_award_k",
+    "name": "hr_award_k",
+    "label": "Award plate, small label",
+    "type": "text",
+    "default": "Winner",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_award_title",
+    "name": "hr_award_title",
+    "label": "Award plate, award name",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_award_by",
+    "name": "hr_award_by",
+    "label": "Award plate, given by and year",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hr_tone",
+    "name": "hr_tone",
+    "label": "Title slab colour",
+    "type": "choice",
+    "choices": [
+      [
+        "navy",
+        "Navy"
+      ],
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "blue",
+        "IMS blue"
+      ]
+    ],
+    "default": "navy",
+    "required": false,
+    "locked": false,
+    "display": "select"
+  },
+  {
+    "id": "hr_side",
+    "name": "hr_side",
+    "label": "Title slab side",
+    "type": "choice",
+    "choices": [
+      [
+        "left",
+        "Left"
+      ],
+      [
+        "right",
+        "Right"
+      ]
+    ],
+    "default": "left",
+    "required": false,
+    "locked": false,
+    "display": "select"
+  }
+]

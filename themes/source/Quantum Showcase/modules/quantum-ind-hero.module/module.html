@@ -1,0 +1,15 @@
+{{ require_css(get_asset_url('../../css/quantum-ind.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-ind.js'), 'footer') }}
+<section class="ind ind-hero">
+  <figure class="ind-hero-photo">{% if module.ih_photo.src %}<img src="{{ module.ih_photo.src }}" alt="{{ module.ih_photo.alt }}" loading="eager" fetchpriority="high" style="object-position:{{ module.ih_pos|default('50% 50%') }}">{% endif %}</figure>
+  <div class="ind-in ind-hero-in">
+    {% if module.ih_index %}<p class="ind-hero-tag">{% set ix = module.ih_index|string %}{% set tt = module.ih_total|string %}<b>{% if ix|length == 1 %}0{% endif %}{{ ix }}</b>{% if tt %}<span>/ {% if tt|length == 1 %}0{% endif %}{{ tt }}</span>{% endif %}</p>{% endif %}
+    <div class="ind-hero-panel">
+      {% if module.ih_eyebrow %}<p class="ind-eyebrow">{{ module.ih_eyebrow }}</p>{% endif %}
+      <h1 class="ind-h1">{{ module.ih_heading }}{% if module.ih_accent %} <span>{{ module.ih_accent }}</span>{% endif %}</h1>
+      {% if module.ih_sub %}<p class="ind-hero-sub">{{ module.ih_sub }}</p>{% endif %}
+      {% if module.ih_p_label or module.ih_s_label %}<div class="ind-cta">{% if module.ih_p_label %}<a class="ind-btn" href="{{ module.ih_p_link }}">{{ module.ih_p_label }}</a>{% endif %}{% if module.ih_s_label %}<a class="ind-link" href="{{ module.ih_s_link }}">{{ module.ih_s_label }}</a>{% endif %}</div>{% endif %}
+    </div>
+    {% if module.ih_caption %}<p class="ind-hero-cap">{{ module.ih_caption }}</p>{% endif %}
+  </div>
+</section>

@@ -1,0 +1,10 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-sc{% if module.sc_theme == 'dark' %} is-dark{% elif module.sc_theme == 'ground' %} is-ground{% endif %}"><div class="svc-in svc-sc-grid" data-svc-anim>
+  <div class="svc-sc-copy">{% if module.sc_eyebrow %}<p class="svc-eyebrow">{{ module.sc_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.sc_heading }}</h2>{% if module.sc_text %}<p class="svc-sc-text">{{ module.sc_text }}</p>{% endif %}</div>
+  <div class="svc-sc-sheet">
+    <p class="svc-sc-top"><span>{{ module.sc_sheet_title }}</span><span>{{ module.sc_sheet_tag }}</span></p>
+    <ol>{% for it in module.sc_items %}<li data-rv style="--i:{{ loop.index0 }}"><span class="svc-num" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span><span>{{ it.sc_line }}</span><i class="svc-sc-tick" aria-hidden="true"></i></li>{% endfor %}</ol>
+    {% if module.sc_foot %}<p class="svc-sc-foot">{{ module.sc_foot }}</p>{% endif %}
+  </div>
+</div></section>

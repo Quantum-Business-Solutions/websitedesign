@@ -1,0 +1,143 @@
+[
+  {
+    "id": "ic_eyebrow",
+    "name": "ic_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_heading",
+    "name": "ic_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_text",
+    "name": "ic_text",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_phone_label",
+    "name": "ic_phone_label",
+    "label": "Line above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_phone",
+    "name": "ic_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_phone_link",
+    "name": "ic_phone_link",
+    "label": "Phone link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_note",
+    "name": "ic_note",
+    "label": "Line under the form",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_faq_title",
+    "name": "ic_faq_title",
+    "label": "Title above the questions",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_theme",
+    "name": "ic_theme",
+    "label": "Background",
+    "type": "choice",
+    "display": "select",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Light grey-blue"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "paper",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ic_form",
+    "name": "ic_form",
+    "label": "Form",
+    "type": "form",
+    "required": false,
+    "locked": false,
+    "default": {
+      "response_type": "inline",
+      "message": "Thank you. A person at IMS will call you back."
+    }
+  },
+  {
+    "id": "ic_faqs",
+    "name": "ic_faqs",
+    "label": "Questions",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "ic_q",
+        "name": "ic_q",
+        "label": "Question",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "ic_a",
+        "name": "ic_a",
+        "label": "Answer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

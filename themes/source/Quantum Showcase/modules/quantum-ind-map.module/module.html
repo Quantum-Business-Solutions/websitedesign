@@ -1,0 +1,18 @@
+{{ require_css(get_asset_url('../../css/quantum-ind.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-ind.js'), 'footer') }}
+<section class="ind ind-map{% if module.im_theme == 'dark' %} is-dark{% elif module.im_theme == 'ground' %} is-ground{% endif %}"><div class="ind-in">
+  <header class="ind-head"><div class="ind-head-main">{% if module.im_eyebrow %}<p class="ind-eyebrow">{{ module.im_eyebrow }}</p>{% endif %}<h2 class="ind-h2">{{ module.im_heading }}</h2></div>{% if module.im_intro %}<p class="ind-head-side">{{ module.im_intro }}</p>{% endif %}</header>
+  <div class="ind-map-grid" data-ind-map>
+    <ol class="ind-map-list">{% for it in module.im_items %}
+      <li class="ind-map-row{% if loop.first %} is-on{% endif %}" data-ind-i="{{ loop.index0 }}"><a href="{{ it.im_link }}"{% if it.im_link_label %} aria-label="{{ it.im_link_label }}"{% endif %}>
+        <span class="ind-map-n">0{{ loop.index }}</span>
+        {% if it.im_photo.src %}<span class="ind-map-thumb"><img src="{{ it.im_photo.src }}" alt="" loading="lazy"></span>{% endif %}
+        <span class="ind-map-main"><strong>{{ it.im_name }}</strong>{% if it.im_line %}<span>{{ it.im_line }}</span>{% endif %}</span>
+        <span class="ind-map-go"><svg class="ind-arrow" viewBox="0 0 22 10" width="22" height="10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>
+      </a></li>{% endfor %}
+    </ol>
+    <div class="ind-map-stage">{% for it in module.im_items %}
+      <figure class="ind-map-fig{% if loop.first %} is-on{% endif %}" data-ind-i="{{ loop.index0 }}">{% if it.im_photo.src %}<img src="{{ it.im_photo.src }}" alt="{{ it.im_photo.alt }}" loading="lazy">{% endif %}<figcaption><b>0{{ loop.index }}</b><span>{{ it.im_name }}</span></figcaption></figure>{% endfor %}
+    </div>
+  </div>
+</div></section>

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "nx_eyebrow",
+    "name": "nx_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "Next project",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_title",
+    "name": "nx_title",
+    "label": "Project title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_chip",
+    "name": "nx_chip",
+    "label": "Award line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_line",
+    "name": "nx_line",
+    "label": "One line about it",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_link",
+    "name": "nx_link",
+    "label": "Link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_cta",
+    "name": "nx_cta",
+    "label": "Link label",
+    "type": "text",
+    "default": "See the project",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_photo",
+    "name": "nx_photo",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "nx_focus",
+    "name": "nx_focus",
+    "label": "Photograph focal point (CSS object-position)",
+    "type": "text",
+    "default": "50% 50%",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_all_text",
+    "name": "nx_all_text",
+    "label": "Line beside the all-projects link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_all_label",
+    "name": "nx_all_label",
+    "label": "All-projects link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nx_all_link",
+    "name": "nx_all_link",
+    "label": "All-projects link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  }
+]

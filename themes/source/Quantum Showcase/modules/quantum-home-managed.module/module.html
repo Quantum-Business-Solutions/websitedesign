@@ -19,7 +19,7 @@
   </div>
   {% if module.ms_loop %}<div class="hm-ms-loop">
     <div class="hm-ms-loop-head">{% if module.ms_loop_title %}<h3>{{ module.ms_loop_title }}</h3>{% endif %}{% if module.ms_loop_text %}<p>{{ module.ms_loop_text }}</p>{% endif %}</div>
-    <ol>{% for s in module.ms_loop %}<li><i>0{{ loop.index }}</i><span>{{ s.ms_step }}</span></li>{% endfor %}</ol>
+    <div class="hm-flow" role="list" style="--n:{{ module.ms_loop|length }}">{% for s in module.ms_loop %}<div class="hm-flow-node" role="listitem" style="--i:{{ loop.index0 }}"><span class="hm-flow-dot"><b>0{{ loop.index }}</b></span><strong>{{ s.ms_step }}</strong>{% if s.ms_step_text %}<em>{{ s.ms_step_text }}</em>{% endif %}</div>{% endfor %}<span class="hm-flow-pulse" aria-hidden="true"></span></div>
   </div>{% endif %}
   {% if module.ms_items %}<div class="hm-ms-items">
     {% if module.ms_items_title %}<h3 class="hm-ms-items-t">{{ module.ms_items_title }}</h3>{% endif %}

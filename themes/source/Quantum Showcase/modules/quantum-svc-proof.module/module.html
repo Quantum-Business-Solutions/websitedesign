@@ -1,0 +1,14 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-pf{% if module.sp_theme == 'dark' %} is-dark{% elif module.sp_theme == 'ground' %} is-ground{% endif %}"><div class="svc-in">
+  <header class="svc-head"><div class="svc-head-main">{% if module.sp_eyebrow %}<p class="svc-eyebrow">{{ module.sp_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.sp_heading }}</h2></div>{% if module.sp_intro %}<p class="svc-head-side">{{ module.sp_intro }}</p>{% endif %}</header>
+  {% set lead = module.sp_items[0] %}
+  {% if lead %}<div class="svc-pf-top">
+    <a class="svc-pf-lead" href="{{ lead.sp_link }}" tabindex="-1" aria-hidden="true">{% if lead.sp_image.src %}<img src="{{ resize_image_url(lead.sp_image.src, 1400) }}" alt="" loading="lazy">{% endif %}</a>
+    <div class="svc-pf-side">
+      <div>{% if lead.sp_chip %}<span class="svc-chip">{{ lead.sp_chip }}</span>{% endif %}<h3><a href="{{ lead.sp_link }}">{{ lead.sp_title }}</a></h3>{% if lead.sp_line %}<p class="svc-pf-line">{{ lead.sp_line }}</p>{% endif %}{% if module.sp_lead_cta %}<a class="svc-link" href="{{ lead.sp_link }}" aria-label="{{ module.sp_lead_cta }}: {{ lead.sp_title }}">{{ module.sp_lead_cta }}</a>{% endif %}</div>
+      {% if module.sp_quote %}<figure class="svc-pf-quote"><blockquote><p>&ldquo;{{ module.sp_quote }}&rdquo;</p></blockquote><figcaption><b>{{ module.sp_who }}</b>{{ module.sp_role }}</figcaption></figure>{% endif %}
+    </div>
+  </div>{% endif %}
+  {% if module.sp_items|length > 1 %}<ul class="svc-pf-rest" data-svc-anim style="--n:{{ module.sp_items|length - 1 }}">{% for it in module.sp_items %}{% if not loop.first %}<li data-rv style="--i:{{ loop.index0 - 1 }}"><a href="{{ it.sp_link }}"><span class="svc-pf-im">{% if it.sp_image.src %}<img src="{{ resize_image_url(it.sp_image.src, 700) }}" alt="{{ it.sp_image.alt }}" loading="lazy">{% endif %}</span>{% if it.sp_chip %}<span class="svc-pf-k">{{ it.sp_chip }}</span>{% endif %}<b>{{ it.sp_title }}</b></a></li>{% endif %}{% endfor %}</ul>{% endif %}
+</div></section>

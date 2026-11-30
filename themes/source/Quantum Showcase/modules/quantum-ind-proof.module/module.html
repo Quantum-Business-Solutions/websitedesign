@@ -1,0 +1,21 @@
+{{ require_css(get_asset_url('../../css/quantum-ind.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-ind.js'), 'footer') }}
+<section class="ind ind-proof{% if module.pf_theme == 'dark' %} is-dark{% elif module.pf_theme == 'ground' %} is-ground{% endif %}"><div class="ind-in">
+  {% if module.pf_heading %}<header class="ind-head"><div class="ind-head-main">{% if module.pf_eyebrow %}<p class="ind-eyebrow">{{ module.pf_eyebrow }}</p>{% endif %}<h2 class="ind-h2">{{ module.pf_heading }}</h2></div>{% if module.pf_text %}<p class="ind-head-side">{{ module.pf_text }}</p>{% endif %}</header>{% endif %}
+  {% if module.pf_items %}<div class="ind-proof-items is-n{{ module.pf_items|length }}" data-ind-rv>{% for it in module.pf_items %}
+    <{% if it.pf_link %}a href="{{ it.pf_link }}"{% else %}div{% endif %} class="ind-proof-item">
+      <span class="ind-proof-img">{% if it.pf_photo.src %}<img src="{{ it.pf_photo.src }}" alt="{{ it.pf_photo.alt or it.pf_title }}" loading="lazy">{% endif %}</span>
+      <span class="ind-proof-meta">{% if it.pf_chip %}<span class="ind-chip">{{ it.pf_chip }}</span>{% endif %}<strong>{{ it.pf_title }}</strong>{% if it.pf_line %}<span class="ind-proof-line">{{ it.pf_line }}</span>{% endif %}{% if it.pf_link and it.pf_link_label %}<span class="ind-proof-go">{{ it.pf_link_label }} <svg class="ind-arrow" viewBox="0 0 22 10" width="22" height="10" aria-hidden="true" focusable="false"><path d="M0 5h20M16 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span>{% endif %}</span>
+    </{% if it.pf_link %}a{% else %}div{% endif %}>{% endfor %}
+  </div>{% endif %}
+  {% if module.pf_s1_v %}<dl class="ind-proof-specs">
+    <div><dt>{{ module.pf_s1_l }}</dt><dd>{{ module.pf_s1_v }}</dd></div>
+    {% if module.pf_s2_v %}<div><dt>{{ module.pf_s2_l }}</dt><dd>{{ module.pf_s2_v }}</dd></div>{% endif %}
+    {% if module.pf_s3_v %}<div><dt>{{ module.pf_s3_l }}</dt><dd>{{ module.pf_s3_v }}</dd></div>{% endif %}
+    {% if module.pf_s4_v %}<div><dt>{{ module.pf_s4_l }}</dt><dd>{{ module.pf_s4_v }}</dd></div>{% endif %}
+  </dl>{% endif %}
+  {% if module.pf_q1 %}<div class="ind-quotes{% if module.pf_q2 %} is-two{% endif %}{% if not module.pf_items %} is-solo{% endif %}" data-ind-rv>
+    <figure class="ind-quote"><blockquote><p>{{ module.pf_q1 }}</p></blockquote><figcaption><b>{{ module.pf_q1_who }}</b>{% if module.pf_q1_role %}<span>{{ module.pf_q1_role }}</span>{% endif %}</figcaption></figure>
+    {% if module.pf_q2 %}<figure class="ind-quote"><blockquote><p>{{ module.pf_q2 }}</p></blockquote><figcaption><b>{{ module.pf_q2_who }}</b>{% if module.pf_q2_role %}<span>{{ module.pf_q2_role }}</span>{% endif %}</figcaption></figure>{% endif %}
+  </div>{% endif %}
+</div></section>

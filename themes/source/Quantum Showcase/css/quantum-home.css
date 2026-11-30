@@ -398,3 +398,34 @@
 
 /* IMS MOBILE EYEBROW: balance the two lines instead of leaving one orphan word */
 @media(max-width:560px){.hm-eyebrow{text-wrap:balance;letter-spacing:.12em}}
+
+/* ---- Managed Services flow: numbered nodes on a track, a pulse that travels the six stages, a return line that closes the loop */
+.hm-ms-loop .hm-flow{grid-column:5/span 8;position:relative;display:grid;grid-template-columns:repeat(var(--n,6),minmax(0,1fr));padding-bottom:46px}
+.hm-flow::before{content:"";position:absolute;left:calc(50% / var(--n,6));right:calc(50% / var(--n,6));top:17px;height:2px;background:rgba(170,206,255,.28)}
+.hm-flow::after{content:"";position:absolute;left:calc(50% / var(--n,6));right:calc(50% / var(--n,6));bottom:8px;height:18px;border:2px solid rgba(170,206,255,.28);border-top:0}
+.hm-flow-node{position:relative;text-align:center;padding:0 8px}
+.hm-flow-dot{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;background:var(--hm-navy);border:2px solid var(--hm-sky);color:var(--hm-sky);font:700 12px/1 var(--hm-text);letter-spacing:.06em;animation:hm-node 9s linear infinite;animation-delay:calc(var(--i,0) * 1.5s)}
+.hm .hm-flow-node strong{display:block;margin:16px 0 6px;font-family:var(--hm-display);font-weight:500;font-size:19px;line-height:1.1;text-transform:uppercase;color:#fff}
+.hm-flow-node em{display:block;font-style:normal;font-size:13px;line-height:1.5;color:rgba(255,255,255,.74)}
+.hm-flow-pulse{position:absolute;z-index:2;top:11px;left:calc(50% / var(--n,6));width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--hm-sky);box-shadow:0 0 0 7px rgba(170,206,255,.18);animation:hm-pulse 9s linear infinite}
+@keyframes hm-pulse{0%{left:calc(50% / var(--n,6));opacity:1}83.3%{left:calc(100% - 50% / var(--n,6));opacity:1}92%{left:calc(100% - 50% / var(--n,6));opacity:0}100%{left:calc(50% / var(--n,6));opacity:0}}
+@keyframes hm-node{0%,12%{background:var(--hm-sky);color:var(--hm-navy);box-shadow:0 0 0 7px rgba(170,206,255,.18)}16.6%,100%{background:var(--hm-navy);color:var(--hm-sky);box-shadow:none}}
+@media(max-width:900px){
+  .hm-ms-loop .hm-flow{grid-column:auto;grid-template-columns:1fr;gap:26px;padding-bottom:0;margin-top:32px}
+  .hm-flow::before{left:17px;right:auto;top:18px;bottom:18px;width:2px;height:auto}
+  .hm-flow::after,.hm-flow-pulse{display:none}
+  .hm-flow-node{text-align:left;padding:0 0 0 58px;min-height:38px}
+  .hm-flow-dot{position:absolute;left:0;top:0}
+  .hm .hm-flow-node strong{margin:0 0 4px}
+}
+@media(prefers-reduced-motion:reduce){.hm-flow-dot{animation:none}.hm-flow-pulse{display:none}}
+
+/* ---- partner logos: real manufacturer marks, shown in one consistent single colour so the row reads as a set */
+.hm-pt-row{align-items:center}
+.hm-pt-row li img{display:block;height:28px;width:auto;max-width:132px;object-fit:contain;filter:brightness(0);opacity:.7}
+@media(max-width:900px){.hm-pt-row li{flex:0 0 33.33%;display:flex;justify-content:center}.hm-pt-row li img{height:24px;max-width:104px}}
+
+/* even optical weight across the logo row */
+.hm-pt-row li img[alt="Christie"]{height:44px;max-width:150px}
+.hm-pt-row li img[alt="Cisco"]{height:38px}
+.hm-pt-row li img[alt="Biamp"]{height:30px}

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "lcl_theme",
+    "name": "lcl_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lcl_anchor",
+    "name": "lcl_anchor",
+    "label": "Section id (for links to this section)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lcl_eyebrow",
+    "name": "lcl_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lcl_heading",
+    "name": "lcl_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lcl_intro",
+    "name": "lcl_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lcl_numbered",
+    "name": "lcl_numbered",
+    "label": "Number the columns",
+    "type": "boolean",
+    "default": false,
+    "required": false,
+    "locked": false,
+    "display": "checkbox"
+  },
+  {
+    "id": "lcl_items",
+    "name": "lcl_items",
+    "label": "Columns",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "lcl_title",
+        "name": "lcl_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lcl_text",
+        "name": "lcl_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lcl_image",
+        "name": "lcl_image",
+        "label": "Photograph (optional)",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
+      },
+      {
+        "id": "lcl_more_label",
+        "name": "lcl_more_label",
+        "label": "Link text (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lcl_more_link",
+        "name": "lcl_more_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

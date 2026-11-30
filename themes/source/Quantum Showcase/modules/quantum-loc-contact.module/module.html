@@ -1,0 +1,23 @@
+{{ require_css(get_asset_url('../../css/quantum-loc.css')) }}
+<section class="loc loc-ct{% if module.lc_theme == 'ground' %} is-ground{% else %} is-dark{% endif %}{% if module.lc_level == 'h1' %} is-hero{% endif %}" id="{{ module.lc_anchor or 'start' }}"><div class="loc-in">
+  <div class="loc-ct-grid">
+    <div class="loc-ct-copy">
+      {% if module.lc_eyebrow %}<p class="loc-eyebrow">{{ module.lc_eyebrow }}</p>{% endif %}
+      {% if module.lc_level == 'h1' %}<h1 class="loc-h1 is-ct">{{ module.lc_heading }}{% if module.lc_accent %} <span class="is-accent">{{ module.lc_accent }}</span>{% endif %}</h1>{% else %}<h2 class="loc-h2">{{ module.lc_heading }}{% if module.lc_accent %} {{ module.lc_accent }}{% endif %}</h2>{% endif %}
+      {% if module.lc_text %}<p class="loc-ct-text">{{ module.lc_text }}</p>{% endif %}
+      {% if module.lc_phone %}<p class="loc-ct-phone">{% if module.lc_phone_label %}<span>{{ module.lc_phone_label }}</span>{% endif %}<a href="{{ module.lc_phone_link }}">{{ module.lc_phone }}</a></p>{% endif %}
+      {% if module.lc_points|length > 0 %}<ol class="loc-ct-points">{% for pt in module.lc_points %}<li><span aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>{{ pt.lc_point }}</li>{% endfor %}</ol>{% endif %}
+    </div>
+    <div class="loc-ct-card">
+      {% if module.lc_form_title %}<h{% if module.lc_level == 'h1' %}2{% else %}3{% endif %} class="loc-ct-title">{{ module.lc_form_title }}</h{% if module.lc_level == 'h1' %}2{% else %}3{% endif %}>{% endif %}
+      {% form
+        form_to_use="{{ module.lc_form.form_id }}"
+        response_response_type="{{ module.lc_form.response_type }}"
+        response_message="{{ module.lc_form.message }}"
+        response_redirect_id="{{ module.lc_form.redirect_id }}"
+        response_redirect_url="{{ module.lc_form.redirect_url }}"
+      %}
+      {% if module.lc_note %}<p class="loc-ct-note">{{ module.lc_note }}</p>{% endif %}
+    </div>
+  </div>
+</div></section>

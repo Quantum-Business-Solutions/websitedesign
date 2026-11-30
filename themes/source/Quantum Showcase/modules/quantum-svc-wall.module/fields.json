@@ -1,0 +1,221 @@
+[
+  {
+    "id": "sw_eyebrow",
+    "name": "sw_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_heading",
+    "name": "sw_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_intro",
+    "name": "sw_intro",
+    "label": "Introduction, beside the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_cols",
+    "name": "sw_cols",
+    "label": "Panels across",
+    "type": "number",
+    "default": 12,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "sw_rows",
+    "name": "sw_rows",
+    "label": "Panels high",
+    "type": "number",
+    "default": 22,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "sw_w",
+    "name": "sw_w",
+    "label": "Wall width, feet (sets the drawing's proportion)",
+    "type": "number",
+    "default": 23.94,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "sw_h",
+    "name": "sw_h",
+    "label": "Wall height, feet",
+    "type": "number",
+    "default": 24.69,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "sw_w_label",
+    "name": "sw_w_label",
+    "label": "Width label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_h_label",
+    "name": "sw_h_label",
+    "label": "Height label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_count",
+    "name": "sw_count",
+    "label": "Big number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_count_label",
+    "name": "sw_count_label",
+    "label": "Line under the big number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_small_label",
+    "name": "sw_small_label",
+    "label": "Small wall: label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_small_note",
+    "name": "sw_small_note",
+    "label": "Small wall: note",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_desc",
+    "name": "sw_desc",
+    "label": "Description of the drawing for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_photo",
+    "name": "sw_photo",
+    "label": "Photograph of the wall",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "sw_chip",
+    "name": "sw_chip",
+    "label": "Award",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_title",
+    "name": "sw_title",
+    "label": "Project title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_line",
+    "name": "sw_line",
+    "label": "Project line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_link_label",
+    "name": "sw_link_label",
+    "label": "Link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_link",
+    "name": "sw_link",
+    "label": "Link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sw_theme",
+    "name": "sw_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "dark",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  }
+]

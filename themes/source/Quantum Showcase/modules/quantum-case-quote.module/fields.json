@@ -1,0 +1,62 @@
+[
+  {
+    "id": "qt_eyebrow",
+    "name": "qt_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "The client",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "qt_quote",
+    "name": "qt_quote",
+    "label": "Quote",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "qt_who",
+    "name": "qt_who",
+    "label": "Name",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "qt_role",
+    "name": "qt_role",
+    "label": "Role and organisation",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "qt_theme",
+    "name": "qt_theme",
+    "label": "Background",
+    "type": "choice",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "display": "select"
+  }
+]

@@ -1,0 +1,203 @@
+[
+  {
+    "id": "sc_eyebrow",
+    "name": "sc_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_heading",
+    "name": "sc_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_text",
+    "name": "sc_text",
+    "label": "Text under the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_team_label",
+    "name": "sc_team_label",
+    "label": "Team label",
+    "type": "text",
+    "default": "The team",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_team",
+    "name": "sc_team",
+    "label": "Team text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_tech_label",
+    "name": "sc_tech_label",
+    "label": "Technology label",
+    "type": "text",
+    "default": "Technology in the project",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_tech",
+    "name": "sc_tech",
+    "label": "Technology, separated by commas",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_serv_label",
+    "name": "sc_serv_label",
+    "label": "Related services label",
+    "type": "text",
+    "default": "Related services",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s1_name",
+    "name": "sc_s1_name",
+    "label": "Service 1, name",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s1_text",
+    "name": "sc_s1_text",
+    "label": "Service 1, line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s1_link",
+    "name": "sc_s1_link",
+    "label": "Service 1, link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s2_name",
+    "name": "sc_s2_name",
+    "label": "Service 2, name",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s2_text",
+    "name": "sc_s2_text",
+    "label": "Service 2, line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s2_link",
+    "name": "sc_s2_link",
+    "label": "Service 2, link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s3_name",
+    "name": "sc_s3_name",
+    "label": "Service 3, name",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s3_text",
+    "name": "sc_s3_text",
+    "label": "Service 3, line",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_s3_link",
+    "name": "sc_s3_link",
+    "label": "Service 3, link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sc_theme",
+    "name": "sc_theme",
+    "label": "Background",
+    "type": "choice",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "display": "select"
+  },
+  {
+    "id": "sc_items",
+    "name": "sc_items",
+    "label": "Scope lines",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 10
+    },
+    "children": [
+      {
+        "id": "sc_item",
+        "name": "sc_item",
+        "label": "Scope line",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

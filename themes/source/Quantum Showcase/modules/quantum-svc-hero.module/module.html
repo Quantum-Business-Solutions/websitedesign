@@ -1,0 +1,16 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+<section class="svc svc-hero">
+  <div class="svc-hero-stage">
+    <figure class="svc-hero-photo">{% if module.sh_photo.src %}<img src="{{ resize_image_url(module.sh_photo.src, 1920) }}" alt="{{ module.sh_photo.alt }}" loading="eager" fetchpriority="high" style="object-position:{{ module.sh_focus|default('50% 50%') }}">{% endif %}</figure>
+    <div class="svc-in svc-hero-in">
+      <div class="svc-hero-plate">
+        {% if module.sh_eyebrow %}<p class="svc-eyebrow">{{ module.sh_eyebrow }}</p>{% endif %}
+        <h1 class="svc-h1">{{ module.sh_heading }}{% if module.sh_accent %} <span>{{ module.sh_accent }}</span>{% endif %}</h1>
+        {% if module.sh_sub %}<p class="svc-hero-sub">{{ module.sh_sub }}</p>{% endif %}
+        {% if module.sh_p_label or module.sh_s_label %}<div class="svc-cta">{% if module.sh_p_label %}<a class="svc-btn" href="{{ module.sh_p_link }}">{{ module.sh_p_label }}</a>{% endif %}{% if module.sh_s_label %}<a class="svc-link" href="{{ module.sh_s_link }}">{{ module.sh_s_label }}</a>{% endif %}</div>{% endif %}
+      </div>
+      {% if module.sh_caption %}<p class="svc-hero-cap">{{ module.sh_caption }}</p>{% endif %}
+    </div>
+  </div>
+  {% if module.sh_facts %}<div class="svc-hero-strip"><div class="svc-in"><ul class="svc-facts" style="--n:{{ module.sh_facts|length }}">{% for x in module.sh_facts %}<li><b>{{ x.sh_fact_title }}</b><span>{{ x.sh_fact_text }}</span></li>{% endfor %}</ul></div></div>{% endif %}
+</section>

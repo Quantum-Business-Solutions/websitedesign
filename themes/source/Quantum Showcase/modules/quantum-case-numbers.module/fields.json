@@ -1,0 +1,113 @@
+[
+  {
+    "id": "nm_eyebrow",
+    "name": "nm_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_heading",
+    "name": "nm_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_brief_label",
+    "name": "nm_brief_label",
+    "label": "Brief label",
+    "type": "text",
+    "default": "The brief",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_brief",
+    "name": "nm_brief",
+    "label": "Brief text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_theme",
+    "name": "nm_theme",
+    "label": "Background",
+    "type": "choice",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "display": "select"
+  },
+  {
+    "id": "nm_items",
+    "name": "nm_items",
+    "label": "Numbers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "nm_key",
+        "name": "nm_key",
+        "label": "Label above the number",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_value",
+        "name": "nm_value",
+        "label": "Number",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_unit",
+        "name": "nm_unit",
+        "label": "Unit after the number (small)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_note",
+        "name": "nm_note",
+        "label": "Line under the number",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -29,6 +29,22 @@
         "default": "",
         "required": false,
         "locked": false
+      },
+      {
+        "id": "pt_logo",
+        "name": "pt_logo",
+        "label": "Logo (optional; the name shows if empty)",
+        "type": "image",
+        "default": {
+          "src": "",
+          "alt": "",
+          "loading": "lazy"
+        },
+        "required": false,
+        "locked": false,
+        "responsive": true,
+        "resizable": true,
+        "show_loading": false
       }
     ]
   }

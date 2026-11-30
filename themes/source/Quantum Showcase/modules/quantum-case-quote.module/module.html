@@ -1,0 +1,5 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-qt{% if module.qt_theme == 'dark' %} is-dark{% elif module.qt_theme == 'ground' %} is-ground{% endif %}"><div class="cp-in cp-qt-grid">
+  <div class="cp-qt-side">{% if module.qt_eyebrow %}<p class="cp-eyebrow">{{ module.qt_eyebrow }}</p>{% endif %}<span class="cp-qt-who">{{ module.qt_who }}</span>{% if module.qt_role %}<span class="cp-qt-role">{{ module.qt_role }}</span>{% endif %}</div>
+  <blockquote class="cp-qt-main"><span class="cp-qt-mark" aria-hidden="true">&ldquo;</span><p>{{ module.qt_quote }}</p></blockquote>
+</div></section>

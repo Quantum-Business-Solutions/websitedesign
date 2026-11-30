@@ -1,0 +1,144 @@
+[
+  {
+    "id": "rm_eyebrow",
+    "name": "rm_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "rm_heading",
+    "name": "rm_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "rm_text",
+    "name": "rm_text",
+    "label": "Text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "rm_tb_a",
+    "name": "rm_tb_a",
+    "label": "Drawing title block, left",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "rm_tb_b",
+    "name": "rm_tb_b",
+    "label": "Drawing title block, right",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "rm_desc",
+    "name": "rm_desc",
+    "label": "Description for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "rm_items",
+    "name": "rm_items",
+    "label": "What is in the room",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "rm_count",
+        "name": "rm_count",
+        "label": "How many (one mark is drawn for each)",
+        "type": "number",
+        "default": 1,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 1
+      },
+      {
+        "id": "rm_glyph",
+        "name": "rm_glyph",
+        "label": "Mark",
+        "type": "choice",
+        "choices": [
+          [
+            "screen",
+            "Projection screen"
+          ],
+          [
+            "monitor",
+            "Monitor"
+          ],
+          [
+            "camera",
+            "Camera"
+          ],
+          [
+            "column",
+            "Column loudspeaker"
+          ],
+          [
+            "pendant",
+            "Pendant loudspeaker"
+          ],
+          [
+            "mic",
+            "Ceiling microphone"
+          ],
+          [
+            "tick",
+            "Tick (a route or input)"
+          ],
+          [
+            "port",
+            "Network port"
+          ]
+        ],
+        "default": "monitor",
+        "required": false,
+        "locked": false,
+        "display": "select"
+      },
+      {
+        "id": "rm_title",
+        "name": "rm_title",
+        "label": "What it is",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "rm_note",
+        "name": "rm_note",
+        "label": "Detail",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

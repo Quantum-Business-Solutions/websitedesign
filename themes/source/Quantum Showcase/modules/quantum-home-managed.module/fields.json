@@ -177,6 +177,15 @@
         "default": "",
         "required": false,
         "locked": false
+      },
+      {
+        "id": "ms_step_text",
+        "name": "ms_step_text",
+        "label": "One line under the step",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
       }
     ]
   },

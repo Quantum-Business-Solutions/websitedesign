@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-dw cp-sp"><div class="cp-in">
+  <div class="cp-head"><div class="cp-head-main">{% if module.sp_eyebrow %}<p class="cp-eyebrow">{{ module.sp_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.sp_heading }}</h2></div>{% if module.sp_text %}<div class="cp-head-side"><p class="cp-lead">{{ module.sp_text }}</p></div>{% endif %}</div>
+  <figure class="cp-dw-fig is-full" aria-label="{{ module.sp_desc }}">
+    {% if module.sp_total %}<div class="cp-sp-dim" aria-hidden="true"></div><p class="cp-sp-total"><span>{{ module.sp_total }}</span></p>{% endif %}
+    <ol class="cp-sp-strip">{% for x in module.sp_items %}<li><i>{{ '%02d'|format(loop.index) }}</i><b>{{ x.sp_name }}</b></li>{% endfor %}</ol>
+    {% if module.sp_run_a %}<div class="cp-sp-run"><p class="cp-dw-k">{{ module.sp_run_k }}</p>
+      <div class="cp-sp-path"><span class="cp-sp-node">{{ module.sp_run_a }}</span><span class="cp-sp-line" aria-hidden="true"></span><span class="cp-sp-node">{{ module.sp_run_b }}</span><span class="cp-sp-and">{{ module.sp_run_and }}</span><span class="cp-sp-node">{{ module.sp_run_c }}</span></div>
+      {% if module.sp_cables %}<ul class="cp-sp-cables">{% for t in module.sp_cables|split(',') %}{% if t|trim %}<li>{{ t|trim }}</li>{% endif %}{% endfor %}</ul>{% endif %}
+    </div>{% endif %}
+    {% if module.sp_tb_a or module.sp_tb_b %}<figcaption class="cp-dw-tb"><b>{{ module.sp_tb_a }}</b><span>{{ module.sp_tb_b }}</span></figcaption>{% endif %}
+  </figure>
+</div></section>

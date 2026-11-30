@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ir_eyebrow",
+    "name": "ir_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ir_heading",
+    "name": "ir_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ir_intro",
+    "name": "ir_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ir_note_label",
+    "name": "ir_note_label",
+    "label": "Label on the industry note (for example In corporate)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ir_go",
+    "name": "ir_go",
+    "label": "Link label on each stop",
+    "type": "text",
+    "default": "See the service",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ir_theme",
+    "name": "ir_theme",
+    "label": "Background",
+    "type": "choice",
+    "display": "select",
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Light grey-blue"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "default": "paper",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "ir_stops",
+    "name": "ir_stops",
+    "label": "Stops",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 5
+    },
+    "children": [
+      {
+        "id": "ir_title",
+        "name": "ir_title",
+        "label": "Service",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "ir_text",
+        "name": "ir_text",
+        "label": "Description",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "ir_note",
+        "name": "ir_note",
+        "label": "Industry note (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "ir_link",
+        "name": "ir_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+{{ require_css(get_asset_url('../../css/quantum-ind.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-ind.js'), 'footer') }}
+<section class="ind ind-ct{% if module.ic_theme == 'dark' %} is-dark{% elif module.ic_theme == 'ground' %} is-ground{% endif %}" id="start"><div class="ind-in ind-ct-grid">
+  <div class="ind-ct-copy">
+    {% if module.ic_eyebrow %}<p class="ind-eyebrow">{{ module.ic_eyebrow }}</p>{% endif %}
+    <h2 class="ind-h2">{{ module.ic_heading }}</h2>
+    {% if module.ic_text %}<p class="ind-lead">{{ module.ic_text }}</p>{% endif %}
+    {% if module.ic_phone %}<p class="ind-ct-phone">{% if module.ic_phone_label %}<span>{{ module.ic_phone_label }}</span>{% endif %}<a href="{{ module.ic_phone_link }}">{{ module.ic_phone }}</a></p>{% endif %}
+    {% if module.ic_faqs %}<div class="ind-ct-faq">{% if module.ic_faq_title %}<h3 class="ind-key">{{ module.ic_faq_title }}</h3>{% endif %}
+      <dl>{% for f in module.ic_faqs %}<div><dt>{{ f.ic_q }}</dt><dd>{{ f.ic_a }}</dd></div>{% endfor %}</dl></div>{% endif %}
+  </div>
+  <div class="ind-ct-card">
+    {% form
+      form_to_use="{{ module.ic_form.form_id }}"
+      response_response_type="{{ module.ic_form.response_type }}"
+      response_message="{{ module.ic_form.message }}"
+      response_redirect_id="{{ module.ic_form.redirect_id }}"
+      response_redirect_url="{{ module.ic_form.redirect_url }}"
+    %}
+    {% if module.ic_note %}<p class="ind-ct-note">{{ module.ic_note }}</p>{% endif %}
+  </div>
+</div></section>

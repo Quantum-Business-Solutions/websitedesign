@@ -1,0 +1,19 @@
+{{ require_css(get_asset_url('../../css/quantum-loc.css')) }}
+<section class="loc loc-cols{% if module.lcl_theme == 'dark' %} is-dark{% elif module.lcl_theme == 'ground' %} is-ground{% endif %}"{% if module.lcl_anchor %} id="{{ module.lcl_anchor }}"{% endif %}><div class="loc-in">
+  <header class="loc-head">
+    <div class="loc-head-main">
+      {% if module.lcl_eyebrow %}<p class="loc-eyebrow">{{ module.lcl_eyebrow }}</p>{% endif %}
+      {% if module.lcl_heading %}<h2 class="loc-h2">{{ module.lcl_heading }}</h2>{% endif %}
+    </div>
+    {% if module.lcl_intro %}<p class="loc-head-side">{{ module.lcl_intro }}</p>{% endif %}
+  </header>
+  <ul class="loc-cols-grid{% if module.lcl_numbered %} is-numbered{% endif %}" style="--n:{{ module.lcl_items|length }}">
+    {% for it in module.lcl_items %}<li class="loc-col">
+      {% if it.lcl_image.src %}<div class="loc-col-img"><img src="{{ it.lcl_image.src }}" alt="{{ it.lcl_image.alt }}" loading="lazy" width="800" height="533"></div>{% endif %}
+      {% if module.lcl_numbered %}<span class="loc-col-n" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>{% endif %}
+      <h3 class="loc-h3">{{ it.lcl_title }}</h3>
+      {% if it.lcl_text %}<p>{{ it.lcl_text }}</p>{% endif %}
+      {% if it.lcl_more_label %}<a class="loc-more" href="{{ it.lcl_more_link }}">{{ it.lcl_more_label }} <i aria-hidden="true">&rarr;</i></a>{% endif %}
+    </li>{% endfor %}
+  </ul>
+</div></section>

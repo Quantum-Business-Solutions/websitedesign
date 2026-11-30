@@ -1,0 +1,37 @@
+{{ require_css(get_asset_url('../../css/quantum-loc.css')) }}
+{% if module.lf_layout == 'accordion' %}{{ require_js(get_asset_url('../../js/quantum-loc.js'), 'footer') }}{% endif %}
+{% set groups = [] %}{% for it in module.lf_items %}{% if it.lf_group and it.lf_group not in groups %}{% do groups.append(it.lf_group) %}{% endif %}{% endfor %}
+<section class="loc loc-faq is-{{ module.lf_layout or 'open' }}{% if module.lf_theme == 'dark' %} is-dark{% elif module.lf_theme == 'ground' %} is-ground{% endif %}"{% if module.lf_anchor %} id="{{ module.lf_anchor }}"{% endif %}><div class="loc-in">
+  <div class="loc-faq-grid">
+    <div class="loc-faq-side">
+      {% if module.lf_eyebrow %}<p class="loc-eyebrow">{{ module.lf_eyebrow }}</p>{% endif %}
+      {% if module.lf_heading %}<h2 class="loc-h2">{{ module.lf_heading }}</h2>{% endif %}
+      {% if module.lf_intro %}<p class="loc-faq-intro">{{ module.lf_intro }}</p>{% endif %}
+      {% if module.lf_layout == 'accordion' %}
+      <div class="loc-faq-search" data-loc-search hidden>
+        <label for="loc-faq-q">{{ module.lf_search_label }}</label>
+        <input id="loc-faq-q" type="search" autocomplete="off" spellcheck="false" placeholder="{{ module.lf_search_hint }}">
+        <p class="loc-faq-count" data-loc-count aria-live="polite" data-one="question" data-many="questions"></p>
+      </div>
+      {% if groups|length > 1 %}<nav class="loc-faq-nav" aria-label="Topics"><ul>{% for g in groups %}<li><a href="#faq-topic-{{ loop.index }}">{{ g }}</a></li>{% endfor %}</ul></nav>{% endif %}
+      {% endif %}
+      {% if module.lf_phone %}<p class="loc-faq-phone">{% if module.lf_phone_label %}<span>{{ module.lf_phone_label }}</span>{% endif %}<a href="{{ module.lf_phone_link }}">{{ module.lf_phone }}</a></p>{% endif %}
+    </div>
+    <div class="loc-faq-main" data-loc-faq>
+      {% if module.lf_layout == 'accordion' %}
+        {% if groups|length > 1 %}
+          {% for g in groups %}<div class="loc-faq-group" data-loc-group><h3 class="loc-faq-topic" id="faq-topic-{{ loop.index }}"><span aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>{{ g }}</h3>
+            {% for it in module.lf_items %}{% if it.lf_group == g %}<details class="loc-qa"><summary><span>{{ it.lf_q }}</span><i aria-hidden="true"></i></summary><div class="loc-qa-a"><p>{{ it.lf_a }}</p></div></details>{% endif %}{% endfor %}
+          </div>{% endfor %}
+        {% else %}
+          <div class="loc-faq-group" data-loc-group>{% for it in module.lf_items %}<details class="loc-qa"{% if loop.first %} open{% endif %}><summary><span>{{ it.lf_q }}</span><i aria-hidden="true"></i></summary><div class="loc-qa-a"><p>{{ it.lf_a }}</p></div></details>{% endfor %}</div>
+        {% endif %}
+        <p class="loc-faq-none" data-loc-none hidden>{{ module.lf_none }}{% if module.lf_phone %} <a href="{{ module.lf_phone_link }}">{{ module.lf_phone }}</a>{% endif %}</p>
+      {% else %}
+        <dl class="loc-qa-open">{% for it in module.lf_items %}<div class="loc-qa-row"><dt><span aria-hidden="true">{{ '%02d'|format(loop.index) }}</span>{{ it.lf_q }}</dt><dd>{{ it.lf_a }}</dd></div>{% endfor %}</dl>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% if module.lf_schema and module.lf_items|length > 0 %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for it in module.lf_items %}{"@type":"Question","name":{{ it.lf_q|tojson }},"acceptedAnswer":{"@type":"Answer","text":{{ it.lf_a|tojson }}}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endif %}
+</section>

@@ -1,0 +1,16 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-dw cp-ac"><div class="cp-in cp-dw-grid">
+  <div class="cp-dw-copy">{% if module.ac_eyebrow %}<p class="cp-eyebrow">{{ module.ac_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.ac_heading }}</h2>{% if module.ac_text %}<p class="cp-lead">{{ module.ac_text }}</p>{% endif %}</div>
+  <figure class="cp-dw-fig">
+    <div class="cp-ac-plot" role="img" aria-label="{{ module.ac_desc }}">{% for i in range(module.ac_count) %}<span class="cp-ac-sq"><i>{{ '%02d'|format(loop.index) }}</i>{% if loop.index == module.ac_mark_at %}<b style="width:{{ module.ac_mark_side }}%;height:{{ module.ac_mark_side }}%"></b>{% endif %}</span>{% endfor %}</div>
+    <ul class="cp-ac-key">{% if module.ac_key_a %}<li>{{ module.ac_key_a }}</li>{% endif %}{% if module.ac_key_b %}<li class="is-fill">{{ module.ac_key_b }}</li>{% endif %}</ul>
+    <div class="cp-ac-more">
+      {% if module.ac_rooms_k %}<div class="cp-ac-block"><p class="cp-dw-k">{{ module.ac_rooms_k }}</p><span class="cp-ac-big">{{ module.ac_rooms_big }}</span><div class="cp-ac-marks" aria-hidden="true">{% for i in range(module.ac_rooms) %}<i></i>{% endfor %}</div>{% if module.ac_rooms_text %}<p>{{ module.ac_rooms_text }}</p>{% endif %}</div>{% endif %}
+      {% if module.ac_bars_k %}{% set mx = [module.ac_bar_a, module.ac_bar_b]|max %}<div class="cp-ac-block"><p class="cp-dw-k">{{ module.ac_bars_k }}</p><span class="cp-ac-big">{{ module.ac_bars_big }}</span><div class="cp-ac-bars">
+        <div class="cp-ac-bar"><i style="width:{{ (module.ac_bar_a / mx * 100)|round(1) }}%"></i><span>{{ module.ac_bar_a_label }}</span></div>
+        <div class="cp-ac-bar is-b"><i style="width:{{ (module.ac_bar_b / mx * 100)|round(1) }}%"></i><span>{{ module.ac_bar_b_label }}</span></div>
+      </div>{% if module.ac_bars_text %}<p>{{ module.ac_bars_text }}</p>{% endif %}</div>{% endif %}
+    </div>
+    {% if module.ac_tb_a or module.ac_tb_b %}<figcaption class="cp-dw-tb"><b>{{ module.ac_tb_a }}</b><span>{{ module.ac_tb_b }}</span></figcaption>{% endif %}
+  </figure>
+</div></section>

@@ -1,0 +1,25 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+{% set W = module.wl_width_ft * 10 %}{% set H = module.wl_height_ft * 10 %}{% set cols = module.wl_cols %}{% set rows = module.wl_rows %}
+<section class="cp cp-dw cp-wl"><div class="cp-in cp-dw-grid">
+  <div class="cp-dw-copy">{% if module.wl_eyebrow %}<p class="cp-eyebrow">{{ module.wl_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.wl_heading }}</h2>{% if module.wl_text %}<p class="cp-lead">{{ module.wl_text }}</p>{% endif %}{% if module.wl_notes %}<ul class="cp-dw-notes">{% for x in module.wl_notes %}<li>{{ x.wl_note }}</li>{% endfor %}</ul>{% endif %}</div>
+  <figure class="cp-dw-fig">
+    <svg class="cp-wl-svg" viewBox="-86 -44 {{ W + 150 }} {{ H + 92 }}" role="img" aria-label="{{ module.wl_desc }}">
+      <rect class="wl-wall" x="0" y="0" width="{{ W }}" height="{{ H }}"/>
+      {% for c in range(1, cols) %}<line class="wl-cell" x1="{{ (W * c / cols)|round(2) }}" y1="0" x2="{{ (W * c / cols)|round(2) }}" y2="{{ H }}"/>{% endfor %}
+      {% for r in range(1, rows) %}<line class="wl-cell" x1="0" y1="{{ (H * r / rows)|round(2) }}" x2="{{ W }}" y2="{{ (H * r / rows)|round(2) }}"/>{% endfor %}
+      <path class="wl-dim" d="M0 -26V-12M{{ W }} -26V-12M0 -19H{{ W }}"/>
+      <text class="wl-big" x="{{ W / 2 }}" y="-28" text-anchor="middle">{{ module.wl_w_label }}</text>
+      <path class="wl-dim" d="M{{ W + 12 }} 0H{{ W + 26 }}M{{ W + 12 }} {{ H }}H{{ W + 26 }}M{{ W + 19 }} 0V{{ H }}"/>
+      <text class="wl-big" x="{{ W + 34 }}" y="{{ H / 2 + 5 }}">{{ module.wl_h_label }}</text>
+      <line class="wl-floor" x1="-86" y1="{{ H }}" x2="{{ W + 64 }}" y2="{{ H }}"/>
+      {% if module.wl_figure %}<g transform="translate(-46,{{ H }})">
+        <circle class="wl-fig-head" cx="0" cy="-55" r="5"/>
+        <path class="wl-fig" d="M0 -49V-24M0 -24L-7 0M0 -24L7 0M-9 -32L0 -44L9 -32"/>
+        <path class="wl-dim" d="M-22 -60H-14M-22 0H-14M-18 -60V0"/>
+        <text x="-26" y="-26" text-anchor="end">{{ module.wl_figure_label }}</text>
+      </g>{% endif %}
+      {% if module.wl_count_label %}<text x="0" y="{{ H + 24 }}">{{ module.wl_count_label }}</text>{% endif %}
+    </svg>
+    {% if module.wl_tb_a or module.wl_tb_b %}<figcaption class="cp-dw-tb"><b>{{ module.wl_tb_a }}</b><span>{{ module.wl_tb_b }}</span></figcaption>{% endif %}
+  </figure>
+</div></section>

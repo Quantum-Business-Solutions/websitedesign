@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-nx">
+  <a class="cp-nx-a" href="{{ module.nx_link }}">
+    <figure class="cp-nx-photo">{% if module.nx_photo.src %}<img src="{{ module.nx_photo.src }}" alt="{{ module.nx_photo.alt }}" loading="lazy" style="object-position:{{ module.nx_focus|default('50% 50%') }}">{% endif %}</figure>
+    <span class="cp-nx-slab">
+      <span class="cp-eyebrow" style="display:block">{{ module.nx_eyebrow }}{% if module.nx_chip %} &nbsp;/&nbsp; {{ module.nx_chip }}{% endif %}</span>
+      <span class="cp-nx-t">{{ module.nx_title }}</span>
+      {% if module.nx_line %}<span class="cp-nx-l">{{ module.nx_line }}</span>{% endif %}
+      <span class="cp-nx-go">{{ module.nx_cta }}</span>
+    </span>
+  </a>
+  {% if module.nx_all_label %}<div class="cp-nx-bar"><div class="cp-in">{% if module.nx_all_text %}<span>{{ module.nx_all_text }}</span>{% endif %}<a class="cp-link" href="{{ module.nx_all_link }}">{{ module.nx_all_label }}</a></div></div>{% endif %}
+</section>

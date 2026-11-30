@@ -1,0 +1,16 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-sc{% if module.sc_theme == 'dark' %} is-dark{% elif module.sc_theme == 'ground' %} is-ground{% endif %}"><div class="cp-in">
+  <div class="cp-sc-grid">
+    <div class="cp-sc-copy">{% if module.sc_eyebrow %}<p class="cp-eyebrow">{{ module.sc_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.sc_heading }}</h2>{% if module.sc_text %}<p class="cp-lead">{{ module.sc_text }}</p>{% endif %}</div>
+    {% if module.sc_items %}<ol class="cp-sc-list">{% for x in module.sc_items %}<li><span>{{ x.sc_item }}</span></li>{% endfor %}</ol>{% endif %}
+  </div>
+  <div class="cp-sc-foot">
+    {% if module.sc_team %}<div class="cp-sc-col{% if not module.sc_tech %} is-full{% endif %}"><h3>{{ module.sc_team_label }}</h3><p>{{ module.sc_team }}</p></div>{% endif %}
+    {% if module.sc_tech %}<div class="cp-sc-col is-wide{% if not module.sc_team %} is-full{% endif %}"><h3>{{ module.sc_tech_label }}</h3><ul class="cp-sc-tech">{% for t in module.sc_tech|split(',') %}{% if t|trim %}<li>{{ t|trim }}</li>{% endif %}{% endfor %}</ul></div>{% endif %}
+    {% if module.sc_s1_name %}<div class="cp-sc-col is-full"><h3>{{ module.sc_serv_label }}</h3><ul class="cp-sc-serv">
+      <li><a href="{{ module.sc_s1_link }}"><b>{{ module.sc_s1_name }}</b>{% if module.sc_s1_text %}<span>{{ module.sc_s1_text }}</span>{% endif %}</a></li>
+      {% if module.sc_s2_name %}<li><a href="{{ module.sc_s2_link }}"><b>{{ module.sc_s2_name }}</b>{% if module.sc_s2_text %}<span>{{ module.sc_s2_text }}</span>{% endif %}</a></li>{% endif %}
+      {% if module.sc_s3_name %}<li><a href="{{ module.sc_s3_link }}"><b>{{ module.sc_s3_name }}</b>{% if module.sc_s3_text %}<span>{{ module.sc_s3_text }}</span>{% endif %}</a></li>{% endif %}
+    </ul></div>{% endif %}
+  </div>
+</div></section>

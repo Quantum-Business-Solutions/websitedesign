@@ -1,0 +1,9 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-gt{% if module.sg_wide %} is-wide{% endif %}{% if module.sg_theme == 'dark' %} is-dark{% elif module.sg_theme == 'ground' %} is-ground{% endif %}"><div class="svc-in">
+  <header class="svc-head"><div class="svc-head-main">{% if module.sg_eyebrow %}<p class="svc-eyebrow">{{ module.sg_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.sg_heading }}</h2></div>{% if module.sg_intro %}<p class="svc-head-side">{{ module.sg_intro }}</p>{% endif %}</header>
+  <div class="svc-gt-grid" data-svc-anim>
+    {% if module.sg_photo.src %}<figure class="svc-gt-fig"><img src="{{ resize_image_url(module.sg_photo.src, 1100) }}" alt="{{ module.sg_photo.alt }}" loading="lazy">{% if module.sg_caption %}<figcaption>{{ module.sg_caption }}</figcaption>{% endif %}</figure>{% endif %}
+    <ol class="svc-gt-list">{% for it in module.sg_items %}<li data-rv style="--i:{{ loop.index0 }}"><span class="svc-num" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span><div><h3>{{ it.sg_title }}</h3><p>{{ it.sg_text }}</p></div></li>{% endfor %}</ol>
+  </div>
+</div></section>

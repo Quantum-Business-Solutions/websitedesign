@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-cu{% if module.cu_theme == 'dark' %} is-dark{% elif module.cu_theme == 'ground' %} is-ground{% endif %}"><div class="svc-in">
+  <header class="svc-head"><div class="svc-head-main">{% if module.cu_eyebrow %}<p class="svc-eyebrow">{{ module.cu_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.cu_heading }}</h2></div>{% if module.cu_intro %}<p class="svc-head-side">{{ module.cu_intro }}</p>{% endif %}</header>
+  {% if module.cu_photo.src %}<figure class="svc-cu-photo"><img src="{{ resize_image_url(module.cu_photo.src, 1600) }}" alt="{{ module.cu_photo.alt }}" loading="lazy">{% if module.cu_caption %}<figcaption>{{ module.cu_caption }}</figcaption>{% endif %}</figure>{% endif %}
+  <ol class="svc-cu-row" data-svc-anim style="--n:{{ module.cu_phases|length }}">{% for p in module.cu_phases %}
+    <li class="svc-cu-phase" style="--p:{{ loop.index0 }}"><span class="svc-cu-seg" aria-hidden="true"></span>
+      <div class="svc-cu-hd"><span class="svc-num" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span>{% if p.cu_k %}<span class="svc-eyebrow">{{ p.cu_k }}</span>{% endif %}</div>
+      <h3>{{ p.cu_name }}</h3>{% if p.cu_sub %}<p class="svc-cu-sub">{{ p.cu_sub }}</p>{% endif %}
+      <ul class="svc-cu-list" data-rv>{% for c in p.cu_cues %}<li><b>{{ c.cu_cue }}</b>{% if c.cu_note %}<span>{{ c.cu_note }}</span>{% endif %}</li>{% endfor %}</ul>
+    </li>{% endfor %}
+  </ol>
+</div></section>

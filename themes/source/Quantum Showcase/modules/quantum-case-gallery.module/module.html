@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-gl{% if module.gl_theme == 'dark' %} is-dark{% elif module.gl_theme == 'ground' %} is-ground{% endif %}"><div class="cp-in">
+  {% if module.gl_heading %}<div class="cp-head">
+    <div class="cp-head-main">{% if module.gl_eyebrow %}<p class="cp-eyebrow">{{ module.gl_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.gl_heading }}</h2></div>
+    {% if module.gl_intro %}<div class="cp-head-side"><p class="cp-lead">{{ module.gl_intro }}</p></div>{% endif %}
+  </div>{% endif %}
+  <div class="cp-gl-grid">{% for x in module.gl_items %}{% if x.gl_image.src %}
+    <figure class="cp-gl-item{% if x.gl_bleed %} is-bleed{% endif %}{% if x.gl_drop %} is-drop{% endif %}" style="--span:{{ x.gl_cols|default('12') }};--ratio:{{ x.gl_ratio|default('16/9') }}">
+      <div class="cp-gl-frame"><img src="{{ x.gl_image.src }}" alt="{{ x.gl_image.alt }}" loading="lazy" style="object-position:{{ x.gl_x|default(50) }}% {{ x.gl_y|default(50) }}%;transform-origin:{{ x.gl_x|default(50) }}% {{ x.gl_y|default(50) }}%;transform:scale({{ (x.gl_zoom|default(100)) / 100 }})"></div>
+      {% if x.gl_caption %}<figcaption class="cp-gl-cap"><b>{{ '%02d'|format(loop.index) }}</b><span>{% if x.gl_tag %}<em>{{ x.gl_tag }}</em>{% endif %}{{ x.gl_caption }}</span></figcaption>{% endif %}
+    </figure>{% endif %}{% endfor %}
+  </div>
+</div></section>

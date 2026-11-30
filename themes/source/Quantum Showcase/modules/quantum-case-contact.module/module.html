@@ -1,0 +1,20 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-ct" id="contact"><div class="cp-in cp-ct-grid">
+  <div class="cp-ct-copy">
+    {% if module.ct_eyebrow %}<p class="cp-eyebrow">{{ module.ct_eyebrow }}</p>{% endif %}
+    <h2 class="cp-h2">{{ module.ct_heading }}</h2>
+    {% if module.ct_text %}<p class="cp-ct-text">{{ module.ct_text }}</p>{% endif %}
+    {% if module.ct_phone %}<p class="cp-ct-phone">{% if module.ct_phone_label %}<span>{{ module.ct_phone_label }}</span>{% endif %}<a href="{{ module.ct_phone_link }}">{{ module.ct_phone }}</a></p>{% endif %}
+  </div>
+  <div class="cp-ct-card">
+    {% if module.ct_form_title %}<h3>{{ module.ct_form_title }}</h3>{% endif %}
+    {% form
+      form_to_use="{{ module.ct_form.form_id }}"
+      response_response_type="{{ module.ct_form.response_type }}"
+      response_message="{{ module.ct_form.message }}"
+      response_redirect_id="{{ module.ct_form.redirect_id }}"
+      response_redirect_url="{{ module.ct_form.redirect_url }}"
+    %}
+    {% if module.ct_note %}<p class="cp-ct-note">{{ module.ct_note }}</p>{% endif %}
+  </div>
+</div></section>

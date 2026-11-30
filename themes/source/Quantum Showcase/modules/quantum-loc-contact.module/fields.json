@@ -1,0 +1,168 @@
+[
+  {
+    "id": "lc_level",
+    "name": "lc_level",
+    "label": "Heading level",
+    "type": "choice",
+    "default": "h2",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "h2",
+        "Section heading"
+      ],
+      [
+        "h1",
+        "Page heading (use as the hero)"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lc_theme",
+    "name": "lc_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "dark",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "dark",
+        "Navy"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lc_anchor",
+    "name": "lc_anchor",
+    "label": "Section id",
+    "type": "text",
+    "default": "start",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_eyebrow",
+    "name": "lc_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_heading",
+    "name": "lc_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_accent",
+    "name": "lc_accent",
+    "label": "Heading, second part (light blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_text",
+    "name": "lc_text",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_phone_label",
+    "name": "lc_phone_label",
+    "label": "Label above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_phone",
+    "name": "lc_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_phone_link",
+    "name": "lc_phone_link",
+    "label": "Phone link (tel:)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_form_title",
+    "name": "lc_form_title",
+    "label": "Form title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_note",
+    "name": "lc_note",
+    "label": "Note under the form",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lc_form",
+    "name": "lc_form",
+    "label": "Form",
+    "type": "form",
+    "required": false,
+    "locked": false,
+    "default": {
+      "response_type": "inline",
+      "message": "Thank you. A person at IMS will call you back."
+    }
+  },
+  {
+    "id": "lc_points",
+    "name": "lc_points",
+    "label": "Short points under the phone number",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "lc_point",
+        "name": "lc_point",
+        "label": "Point",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

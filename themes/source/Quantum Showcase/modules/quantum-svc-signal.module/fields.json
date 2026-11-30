@@ -1,0 +1,176 @@
+[
+  {
+    "id": "sn_eyebrow",
+    "name": "sn_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_heading",
+    "name": "sn_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_intro",
+    "name": "sn_intro",
+    "label": "Introduction, beside the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_src_k",
+    "name": "sn_src_k",
+    "label": "Source: label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_src_title",
+    "name": "sn_src_title",
+    "label": "Source: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_src_text",
+    "name": "sn_src_text",
+    "label": "Source: text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_core_k",
+    "name": "sn_core_k",
+    "label": "Middle: label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_core_title",
+    "name": "sn_core_title",
+    "label": "Middle: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_core_text",
+    "name": "sn_core_text",
+    "label": "Middle: text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_when_k",
+    "name": "sn_when_k",
+    "label": "Word before each 'when to use it' line",
+    "type": "text",
+    "default": "Use it",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_desc",
+    "name": "sn_desc",
+    "label": "Description of the diagram for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "sn_theme",
+    "name": "sn_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "ground",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "sn_outs",
+    "name": "sn_outs",
+    "label": "Ways out",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "sn_out_k",
+        "name": "sn_out_k",
+        "label": "Label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sn_out_title",
+        "name": "sn_out_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sn_out_text",
+        "name": "sn_out_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "sn_out_when",
+        "name": "sn_out_when",
+        "label": "When to use it",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

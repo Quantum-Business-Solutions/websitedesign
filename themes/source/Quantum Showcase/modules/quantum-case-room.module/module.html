@@ -1,0 +1,11 @@
+{{ require_css(get_asset_url('../../css/quantum-casep.css')) }}
+<section class="cp cp-dw cp-rm"><div class="cp-in">
+  <div class="cp-head"><div class="cp-head-main">{% if module.rm_eyebrow %}<p class="cp-eyebrow">{{ module.rm_eyebrow }}</p>{% endif %}<h2 class="cp-h2">{{ module.rm_heading }}</h2></div>{% if module.rm_text %}<div class="cp-head-side"><p class="cp-lead">{{ module.rm_text }}</p></div>{% endif %}</div>
+  <figure class="cp-dw-fig is-full">
+    <ul class="cp-rm-grid">{% for x in module.rm_items %}<li class="is-{{ x.rm_glyph|default('monitor') }}">
+      <div class="cp-rm-marks" aria-hidden="true">{% for i in range(x.rm_count) %}<i></i>{% endfor %}</div>
+      <span class="cp-rm-c">{{ x.rm_count }}</span><span class="cp-rm-t">{{ x.rm_title }}</span>{% if x.rm_note %}<span class="cp-rm-n">{{ x.rm_note }}</span>{% endif %}
+    </li>{% endfor %}</ul>
+    {% if module.rm_tb_a or module.rm_tb_b %}<figcaption class="cp-dw-tb"><b>{{ module.rm_tb_a }}</b><span>{{ module.rm_tb_b }}</span></figcaption>{% endif %}
+  </figure>
+</div></section>

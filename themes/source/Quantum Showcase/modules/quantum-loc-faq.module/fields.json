@@ -1,0 +1,188 @@
+[
+  {
+    "id": "lf_theme",
+    "name": "lf_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lf_layout",
+    "name": "lf_layout",
+    "label": "Layout",
+    "type": "choice",
+    "default": "open",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "accordion",
+        "Accordion with search and topics"
+      ],
+      [
+        "open",
+        "Open list (answers always visible)"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "lf_anchor",
+    "name": "lf_anchor",
+    "label": "Section id",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_eyebrow",
+    "name": "lf_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_heading",
+    "name": "lf_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_intro",
+    "name": "lf_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_search_label",
+    "name": "lf_search_label",
+    "label": "Search box label",
+    "type": "text",
+    "default": "Search the questions",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_search_hint",
+    "name": "lf_search_hint",
+    "label": "Search box placeholder",
+    "type": "text",
+    "default": "Type a word, like awards or event",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_none",
+    "name": "lf_none",
+    "label": "Message when nothing matches",
+    "type": "text",
+    "default": "Nothing matches that. Call and ask a person.",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_phone",
+    "name": "lf_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_phone_link",
+    "name": "lf_phone_link",
+    "label": "Phone link (tel:)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_phone_label",
+    "name": "lf_phone_label",
+    "label": "Label above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "lf_schema",
+    "name": "lf_schema",
+    "label": "Add FAQ structured data",
+    "type": "boolean",
+    "default": true,
+    "required": false,
+    "locked": false,
+    "display": "checkbox"
+  },
+  {
+    "id": "lf_items",
+    "name": "lf_items",
+    "label": "Questions",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 60
+    },
+    "children": [
+      {
+        "id": "lf_group",
+        "name": "lf_group",
+        "label": "Topic (questions with the same topic are grouped)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lf_q",
+        "name": "lf_q",
+        "label": "Question",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "lf_a",
+        "name": "lf_a",
+        "label": "Answer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

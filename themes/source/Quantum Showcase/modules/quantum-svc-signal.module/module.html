@@ -1,0 +1,14 @@
+{{ require_css(get_asset_url('../../css/quantum-svc.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-svc.js'), 'footer') }}
+<section class="svc svc-sg{% if module.sn_theme == 'dark' %} is-dark{% elif module.sn_theme == 'ground' %} is-ground{% endif %}"><div class="svc-in">
+  <header class="svc-head"><div class="svc-head-main">{% if module.sn_eyebrow %}<p class="svc-eyebrow">{{ module.sn_eyebrow }}</p>{% endif %}<h2 class="svc-h2">{{ module.sn_heading }}</h2></div>{% if module.sn_intro %}<p class="svc-head-side">{{ module.sn_intro }}</p>{% endif %}</header>
+  {% set n = module.sn_outs|length %}
+  <figure class="svc-sg-fig" data-svc-signal data-svc-anim>
+    {% if module.sn_desc %}<figcaption class="svc-sr">{{ module.sn_desc }}</figcaption>{% endif %}
+    <div class="svc-sg-box" data-rv style="--i:0"><span class="svc-sg-k">{{ module.sn_src_k }}</span><b>{{ module.sn_src_title }}</b><p>{{ module.sn_src_text }}</p></div>
+    <div class="svc-sg-wire" aria-hidden="true"><svg viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><path d="M0 50H100"/></svg></div>
+    <div class="svc-sg-box is-core" data-rv style="--i:2"><span class="svc-sg-k">{{ module.sn_core_k }}</span><b>{{ module.sn_core_title }}</b><p>{{ module.sn_core_text }}</p></div>
+    <div class="svc-sg-wire" aria-hidden="true"><svg viewBox="0 0 100 {{ n * 100 }}" preserveAspectRatio="none" focusable="false">{% for o in module.sn_outs %}<path data-svc-w="{{ loop.index0 }}" d="M0 {{ n * 50 }}H50V{{ loop.index0 * 100 + 50 }}H100"/>{% endfor %}</svg></div>
+    <ol class="svc-sg-outs">{% for o in module.sn_outs %}<li class="svc-sg-out" data-rv style="--i:{{ loop.index0 + 4 }}"><button type="button" class="svc-sg-pick" data-svc-o="{{ loop.index0 }}" aria-pressed="false"><span class="svc-sg-k">{{ o.sn_out_k }}</span><b>{{ o.sn_out_title }}</b><span class="svc-sg-text">{{ o.sn_out_text }}</span>{% if o.sn_out_when %}<span class="svc-sg-when"><em>{{ module.sn_when_k }}</em>{{ o.sn_out_when }}</span>{% endif %}</button></li>{% endfor %}</ol>
+  </figure>
+</div></section>
