@@ -117,18 +117,24 @@ def office_page(o):
     photo, alt, focus = PHOTO[o["name"]]
     maps = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote_plus(f'IMS Technology Services, {o["street"]}, {o["line2"]}')
     c = s["cards"]
+    # the first office question is answered in the services intro, so the list carries the visit and coverage questions instead
+    cover = secs("locations.html")["faq"]["items"]
+    qa = [s["faq"]["items"][1], cover[1], cover[0], s["faq"]["items"][2]]
+    # the number is on the button and the address plate beside it, so the paragraph does not repeat it
+    sub = re.sub(r"\s*One number reaches every office: [\d-]+\.$", "", h["subhead"])
+    sub = re.sub(r", reached on one number: [\d-]+\.$", ".", sub)
     return [
-        section(M("hero", lh_layout="split", lh_eyebrow=h["eyebrow"], lh_lead=lead, lh_heading=big[0].upper() + big[1:], lh_accent="", lh_sub=h["subhead"],
+        section(M("hero", lh_layout="split", lh_eyebrow=h["eyebrow"], lh_lead=lead, lh_heading=big[0].upper() + big[1:], lh_accent="", lh_sub=sub,
                   lh_p_label=h["primary"]["label"], lh_p_link=route(h["primary"]["href"]), lh_s_label=h["secondary"]["label"], lh_s_link=route(h["secondary"]["href"]),
                   lh_photo=img(photo, alt), lh_focus=focus, lh_caption="",
                   lh_plate_kicker=o["tag"], lh_plate_title="IMS " + o["name"], lh_plate_line1=o["street"], lh_plate_line2=o["line2"],
                   lh_plate_phone=PHONE, lh_plate_phone_link=TEL, lh_plate_go_label="Open in Maps", lh_plate_go_link=maps)),
         section(M("cols", lcl_theme="paper", lcl_anchor="services", lcl_eyebrow=c.get("eyebrow", ""), lcl_heading=c["heading"],
-                  lcl_intro="Systems Integration, Managed Services and Event Staging are one company, reached on one number.", lcl_numbered=False,
+                  lcl_intro=s["faq"]["items"][0][1], lcl_numbered=False,
                   lcl_items=[{"lcl_title": t, "lcl_text": x, "lcl_image": img(UNIT[t][1], UNIT[t][2]), "lcl_more_label": "See " + t, "lcl_more_link": UNIT[t][0]} for t, x in c["items"]])),
         section(office_map(current=o["name"], heading=s["locations"]["heading"],
                            intro="Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village.")),
-        section(faq(s["faq"], eyebrow="Questions")),
+        section(faq(s["faq"], eyebrow="Questions", items=[{"lf_group": "", "lf_q": q, "lf_a": x} for q, x in qa])),
         section(contact(s["leadform"])),
     ]
 

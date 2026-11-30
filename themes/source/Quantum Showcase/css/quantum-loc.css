@@ -19,7 +19,7 @@
 .loc-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 .loc a{color:inherit;text-decoration:none}
 .loc a:focus-visible,.loc summary:focus-visible,.loc input:focus-visible,.loc textarea:focus-visible{outline:2px solid var(--l-accent);outline-offset:3px;border-radius:0}
-.loc p{margin:0}
+:where(.loc) p{margin:0}
 
 .loc-eyebrow{font:700 12px/1.3 var(--l-text);letter-spacing:.16em;text-transform:uppercase;color:var(--l-accent);margin:0}
 .loc .loc-h1,.loc .loc-h2,.loc .loc-h3,.loc .loc-h4{font-family:var(--l-display);text-transform:uppercase;letter-spacing:0;color:var(--l-head);margin:0}
@@ -46,17 +46,17 @@
 /* ---------- hero */
 .loc-hero{padding:0}
 .loc-hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);column-gap:72px}
-.loc-hero-text{padding:76px 0 80px;align-self:center}
-.loc .loc-h1{font-weight:600;font-size:clamp(46px,6.5vw,92px);line-height:.98;margin-top:22px;text-wrap:balance}
+.loc-hero-text{padding:96px 0 104px;align-self:center}
+.loc .loc-h1{font-weight:600;font-size:clamp(46px,7.4vw,104px);line-height:.96;margin-top:22px;text-wrap:balance}
 .loc-h1-lead{display:block;font-weight:400;font-size:clamp(20px,2.3vw,31px);line-height:1.15;color:var(--l-sky);margin-bottom:12px}
 .loc-h1-main{display:block}
 .loc-h1 .is-accent{color:var(--l-sky)}
 .loc-hero-sub{font-size:18px;line-height:1.62;color:var(--l-muted);margin-top:26px;max-width:52ch}
 .loc-hero-fig{position:relative;margin:0 calc(-1 * var(--l-gutter)) 0 0;display:flex;flex-direction:column}
-.loc-hero-photo{flex:1 1 auto;position:relative;min-height:520px;background:#0b3a66}
+.loc-hero-photo{flex:1 1 auto;position:relative;min-height:600px;background:#0b3a66}
 .loc-hero-photo img{position:absolute;inset:0}
 .loc-hero-fig .loc-cap{position:absolute;right:var(--l-gutter);top:14px;margin:0;padding:6px 10px;background:var(--l-navy);color:#fff;font-size:12px;letter-spacing:.02em}
-.loc-plate{position:absolute;left:-112px;bottom:44px;width:344px;background:#fff;color:var(--l-ink);padding:28px 30px 24px;border-left:4px solid var(--l-sky)}
+.loc-plate{position:absolute;left:-112px;bottom:56px;width:344px;background:#fff;color:var(--l-ink);padding:28px 30px 24px;border-left:4px solid var(--l-sky)}
 .loc-plate-k{font:700 11.5px/1.3 var(--l-text);letter-spacing:.16em;text-transform:uppercase;color:var(--l-blue)}
 .loc-plate-t{font-family:var(--l-display);font-weight:500;font-size:27px;line-height:1.1;text-transform:uppercase;color:var(--l-navy);margin-top:8px}
 .loc-plate-a{font-style:normal;font-size:15.5px;line-height:1.55;color:#33404d;margin-top:12px}
@@ -276,7 +276,11 @@
   .loc-cols-grid.is-numbered .loc-col{display:grid;grid-template-columns:44px minmax(0,1fr);padding:22px 0 24px}
   .loc-cols-grid.is-numbered .loc-col>*{grid-column:2}
   .loc-cols-grid.is-numbered .loc-col-n{grid-column:1;grid-row:1/span 3;margin:0;line-height:28px}
-  .loc-col-img{margin-bottom:20px}
+  .loc-col:has(.loc-col-img){display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:18px;align-items:start}
+  .loc-col:has(.loc-col-img)>*{grid-column:2}
+  .loc-col:has(.loc-col-img) .loc-col-img{grid-column:1;grid-row:1/span 4;aspect-ratio:1;margin:4px 0 0}
+  .loc-col p{font-size:15.5px;margin-top:8px}
+  .loc-col .loc-more{margin-top:10px}
 
   .loc-split-grid{display:block}
   .loc-split-fig{margin:0 -20px 36px}

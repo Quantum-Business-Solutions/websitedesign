@@ -6,7 +6,7 @@
     <ul class="cp-ac-key">{% if module.ac_key_a %}<li>{{ module.ac_key_a }}</li>{% endif %}{% if module.ac_key_b %}<li class="is-fill">{{ module.ac_key_b }}</li>{% endif %}</ul>
     <div class="cp-ac-more">
       {% if module.ac_rooms_k %}<div class="cp-ac-block"><p class="cp-dw-k">{{ module.ac_rooms_k }}</p><span class="cp-ac-big">{{ module.ac_rooms_big }}</span><div class="cp-ac-marks" aria-hidden="true">{% for i in range(module.ac_rooms) %}<i></i>{% endfor %}</div>{% if module.ac_rooms_text %}<p>{{ module.ac_rooms_text }}</p>{% endif %}</div>{% endif %}
-      {% if module.ac_bars_k %}{% set mx = [module.ac_bar_a, module.ac_bar_b]|max %}<div class="cp-ac-block"><p class="cp-dw-k">{{ module.ac_bars_k }}</p><span class="cp-ac-big">{{ module.ac_bars_big }}</span><div class="cp-ac-bars">
+      {% if module.ac_bars_k %}{% set mx = module.ac_bar_a if module.ac_bar_a > module.ac_bar_b else module.ac_bar_b %}{% if not mx or mx <= 0 %}{% set mx = 1 %}{% endif %}<div class="cp-ac-block"><p class="cp-dw-k">{{ module.ac_bars_k }}</p><span class="cp-ac-big">{{ module.ac_bars_big }}</span><div class="cp-ac-bars">
         <div class="cp-ac-bar"><i style="width:{{ (module.ac_bar_a / mx * 100)|round(1) }}%"></i><span>{{ module.ac_bar_a_label }}</span></div>
         <div class="cp-ac-bar is-b"><i style="width:{{ (module.ac_bar_b / mx * 100)|round(1) }}%"></i><span>{{ module.ac_bar_b_label }}</span></div>
       </div>{% if module.ac_bars_text %}<p>{{ module.ac_bars_text }}</p>{% endif %}</div>{% endif %}
