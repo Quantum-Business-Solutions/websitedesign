@@ -245,6 +245,19 @@
             "sub_kind": "link"
           },
           {
+            "sub_label": "Voice processing",
+            "sub_to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/services/voice-recognition"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            },
+            "sub_kind": "link"
+          },
+          {
             "sub_label": "Print",
             "sub_to": {
               "url": {
@@ -329,6 +342,19 @@
                 "content_id": null,
                 "type": "EXTERNAL",
                 "href": "/services/document-management"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            },
+            "sub_kind": "link"
+          },
+          {
+            "sub_label": "Business process solutions",
+            "sub_to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/services/business-process-solutions"
               },
               "open_in_new_tab": false,
               "no_follow": false
@@ -565,7 +591,7 @@
             "sub_kind": "link"
           },
           {
-            "sub_label": "Technology Strength Assessment",
+            "sub_label": "Technology Strength Assessment™",
             "sub_to": {
               "url": {
                 "content_id": null,

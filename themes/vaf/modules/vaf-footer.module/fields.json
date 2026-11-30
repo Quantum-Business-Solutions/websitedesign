@@ -83,6 +83,18 @@
           "open_in_new_tab": false,
           "no_follow": false
         }
+      },
+      {
+        "social_label": "Google Business Profile",
+        "social_to": {
+          "url": {
+            "content_id": null,
+            "type": "EXTERNAL",
+            "href": "https://goo.gl/maps/ekbY63gHTu56ifBd8"
+          },
+          "open_in_new_tab": true,
+          "no_follow": false
+        }
       }
     ],
     "children": [
@@ -193,6 +205,18 @@
             }
           },
           {
+            "link_label": "Voice processing",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/services/voice-recognition"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
             "link_label": "Copiers and printers",
             "to": {
               "url": {
@@ -247,6 +271,18 @@
                 "content_id": null,
                 "type": "EXTERNAL",
                 "href": "/services/document-management"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Business process solutions",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/services/business-process-solutions"
               },
               "open_in_new_tab": false,
               "no_follow": false
@@ -421,7 +457,7 @@
             }
           },
           {
-            "link_label": "Technology Strength Assessment",
+            "link_label": "Technology Strength Assessment™",
             "to": {
               "url": {
                 "content_id": null,
@@ -451,6 +487,144 @@
                 "content_id": null,
                 "type": "EXTERNAL",
                 "href": "/cost-calculator"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          }
+        ]
+      },
+      {
+        "col_title": "Service areas",
+        "wide": false,
+        "links": [
+          {
+            "link_label": "Indianapolis",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/indianapolis"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Bloomington",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/bloomington"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Columbus",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/columbus"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Evansville",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/evansville"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Fort Wayne",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/fort-wayne"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Muncie",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/muncie"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "South Bend",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/south-bend"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Fishers",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/fishers"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Carmel",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/carmel"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Noblesville",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/noblesville"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
+            "link_label": "Greenwood",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/locations/greenwood"
               },
               "open_in_new_tab": false,
               "no_follow": false
@@ -653,6 +827,30 @@
             "href": "/policies/cookie"
           },
           "open_in_new_tab": false,
+          "no_follow": false
+        }
+      },
+      {
+        "legal_label": "Disclaimer",
+        "legal_to": {
+          "url": {
+            "content_id": null,
+            "type": "EXTERNAL",
+            "href": "/policies/disclaimer"
+          },
+          "open_in_new_tab": false,
+          "no_follow": false
+        }
+      },
+      {
+        "legal_label": "Do Not Sell My Personal Information",
+        "legal_to": {
+          "url": {
+            "content_id": null,
+            "type": "EXTERNAL",
+            "href": "https://www.atomic8ball.com/ccpa"
+          },
+          "open_in_new_tab": true,
           "no_follow": false
         }
       }

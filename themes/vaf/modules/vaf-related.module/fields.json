@@ -57,6 +57,16 @@
         "default": ""
       },
       {
+        "name": "rel_date",
+        "label": "Date (optional, for articles)",
+        "required": false,
+        "locked": false,
+        "allow_new_line": false,
+        "type": "text",
+        "display_width": null,
+        "default": ""
+      },
+      {
         "id": "rel_copy",
         "name": "rel_copy",
         "label": "Teaser",

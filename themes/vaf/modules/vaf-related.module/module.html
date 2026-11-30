@@ -17,6 +17,7 @@
         <div class="vr__img">{% if it.rel_image.src %}<img src="{{ it.rel_image.src }}" alt="{{ it.rel_image.alt }}" loading="lazy" decoding="async">{% endif %}</div>
         <div class="vr__body">
           {% if it.rel_tag %}<span class="vr__tag">{{ it.rel_tag }}</span>{% endif %}
+          {% if it.rel_date %}<time class="vr__date">{{ it.rel_date }}</time>{% endif %}
           <h3 class="vr__title"><a class="vr__link" href="{{ it.rel_link.url.href }}"{% if it.rel_link.open_in_new_tab %} target="_blank" rel="noopener"{% endif %}>{{ it.rel_title }}</a></h3>
           {% if it.rel_copy %}<p class="vr__copy">{{ it.rel_copy }}</p>{% endif %}
           <span class="vr__cta" aria-hidden="true">{{ module.link_label }}<svg viewBox="0 0 24 24" width="16" height="16" focusable="false" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>

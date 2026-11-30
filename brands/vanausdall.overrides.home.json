@@ -16,12 +16,12 @@
             "Net Promoter Score, audited"
           ],
           [
-            "SOC 2",
+            "SOC 2®",
             "Certified service organization"
           ]
         ],
         "ribbon": [
-          "SOC 2 certified",
+          "SOC 2® certified",
           "NPS 94.6, audited by CEO Juice. World Class since 2019",
           "Mitel Gold, seven consecutive years"
         ],
@@ -30,7 +30,7 @@
             "stats": null,
             "ribbon": [
               "Indianapolis, Indiana. Since 1914.",
-              "SOC 2 certified",
+              "SOC 2® certified",
               "NPS 94.6, audited by CEO Juice"
             ]
           }
@@ -38,7 +38,7 @@
         "heading": "Everything your business runs on, <em>under one roof</em>.",
         "subhead": "IT support, copiers and print, phone systems, document workflow and AI guidance for Indiana businesses. One local partner, one assessment to start, one number to call.",
         "primary": {
-          "label": "Take the Technology Strength Assessment",
+          "label": "Take the Technology Strength Assessment™",
           "href": "technology-strength-assessment.html"
         },
         "secondary": {
@@ -62,7 +62,7 @@
         "heading": "Everything your business runs on, <em>under one roof</em>.",
         "subhead": "IT support, copiers and print, phone systems, document workflow and AI guidance for Indiana businesses. One local partner, one assessment to start, one number to call.",
         "primary": {
-          "label": "Take the Technology Strength Assessment",
+          "label": "Take the Technology Strength Assessment™",
           "href": "technology-strength-assessment.html"
         },
         "secondary": {
@@ -83,7 +83,7 @@
             "Net Promoter Score, audited"
           ],
           [
-            "SOC 2",
+            "SOC 2®",
             "Certified service organization"
           ]
         ],
@@ -124,7 +124,7 @@
             "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team.",
             "services/managed-it.html",
             "Information",
-            "Managed IT|Cybersecurity|Cloud and backup|vCIO|AI governance",
+            "Managed IT|Cybersecurity|Managed security services|Cloud and backup|vCIO|AI governance",
             "SOC 2 certified, 24/7 monitoring"
           ],
           [
@@ -161,7 +161,7 @@
         "id": "flow",
         "eyebrow": "How an engagement runs",
         "heading": "Four stages, and every one of them hands you something",
-        "intro": "Click a stage. It starts with the Technology Strength Assessment and ends with a partner who is watching.",
+        "intro": "Click a stage. It starts with the Technology Strength Assessment™ and ends with a partner who is watching.",
         "steps": [
           {
             "label": "Assess",
@@ -232,8 +232,8 @@
             "Net Promoter Score collected and audited by CEO Juice. World Class every year since 2019. The average US company scores 10."
           ],
           [
-            "SOC 2",
-            "SOC 2 certified",
+            "SOC 2®",
+            "SOC 2® certified",
             "Our SOC for Service Organizations certification means we meet the highest standards for protecting your data."
           ],
           [
@@ -807,7 +807,7 @@
         "id": "is-this-you",
         "alt": true,
         "eyebrow": "Is this you?",
-        "heading": "Six questions from the Technology Strength Assessment",
+        "heading": "Six questions from the Technology Strength Assessment™",
         "intro": "Check the ones you cannot answer yes to. They are six of the eighty.",
         "items": [
           "Is your server data backed up nightly with more than one copy off-site or in the cloud?",
@@ -873,7 +873,7 @@
           ],
           [
             "Can you take over equipment or systems from another vendor?",
-            "Usually. The Technology Strength Assessment covers everything you run regardless of where it came from, and the roadmap says honestly what to eliminate, what to optimize and what to leverage."
+            "Usually. The Technology Strength Assessment™ covers everything you run regardless of where it came from, and the roadmap says honestly what to eliminate, what to optimize and what to leverage."
           ],
           [
             "How fast do you respond?",
@@ -928,21 +928,24 @@
             "Print & Copy Solutions: Where Document Workflows Start",
             "Your multifunction printer is the fastest place to capture a document. How print and copy solutions turn each scan into a routed, searchable workflow.",
             "blog/print-copy-solutions-where-document-workflows-start.html",
-            "https://50498425.fs1.hubspotusercontent-na1.net/hubfs/50498425/vaf/blog/developer-team.jpg"
+            "https://50498425.fs1.hubspotusercontent-na1.net/hubfs/50498425/vaf/blog/developer-team.jpg",
+            "Oct 22, 2026"
           ],
           [
             "Cybersecurity",
             "Data Discovery and Classification: Find Your Sensitive Data",
             "Van Ausdall & Farrar expands data discovery and classification to show where sensitive data lives, who can access it, and how to cut compliance risk.",
             "blog/data-discovery-and-classification.html",
-            "https://50498425.fs1.hubspotusercontent-na1.net/hubfs/50498425/vaf/blog/networking-servers-computers.jpg"
+            "https://50498425.fs1.hubspotusercontent-na1.net/hubfs/50498425/vaf/blog/networking-servers-computers.jpg",
+            "Oct 17, 2026"
           ],
           [
             "Managed IT Services",
             "Digital Transformation: What It Looks Like Mid-Market",
             "Most mid-market digital transformation is not a megaproject. It is a sequence of unglamorous fixes to paper, phones, print, and identity that nobody announces.",
             "blog/digital-transformation-what-it-looks-like-mid-market.html",
-            "https://50498425.fs1.hubspotusercontent-na1.net/hubfs/50498425/vaf/blog/data-visualization.jpg"
+            "https://50498425.fs1.hubspotusercontent-na1.net/hubfs/50498425/vaf/blog/data-visualization.jpg",
+            "Oct 15, 2026"
           ]
         ]
       },
@@ -991,11 +994,12 @@
             "bullets": [
               "Help desk",
               "Cybersecurity",
+              "Managed security services",
               "Cloud and backup",
               "vCIO",
               "AI governance"
             ],
-            "stat": "SOC 2",
+            "stat": "SOC 2®",
             "stat_label": "Certified service organization",
             "href": "services/managed-it.html",
             "image": "assets/svc-3d-it.webp",
@@ -1067,14 +1071,14 @@
           {
             "tag": "Process",
             "title": "AI consulting",
-            "copy": "An AI acceptable use policy, high-impact automation opportunities and a responsible AI roadmap, starting with the free Technology Strength Assessment.",
+            "copy": "An AI acceptable use policy, high-impact automation opportunities and a responsible AI roadmap, starting with the free Technology Strength Assessment™.",
             "bullets": [
               "Acceptable use policy",
               "Automation",
               "AI roadmap"
             ],
             "stat": "Free",
-            "stat_label": "Technology Strength Assessment",
+            "stat_label": "Technology Strength Assessment™",
             "href": "services/ai-consulting.html",
             "image": "assets/svc-3d-ai.webp",
             "alt": "AI consulting, 3D illustration"
@@ -1086,7 +1090,7 @@
         "id": "soc",
         "alt": true,
         "eyebrow": "Certified",
-        "heading": "SOC 2 certified",
+        "heading": "SOC 2® certified",
         "body": "Your data security is our highest priority. Our SOC for Service Organizations certification means we meet the highest standards for protecting your data, and the report is audited by an independent third party.",
         "bullets": [],
         "image": "badges/aicpa-soc",
@@ -1160,7 +1164,7 @@
           },
           {
             "problem": "We are not sure where we stand",
-            "service": "The Technology Strength Assessment",
+            "service": "The Technology Strength Assessment™",
             "copy": "Twenty yes or no questions give you a score and a roadmap.",
             "bullets": [
               "Score for information, print, process and communication",

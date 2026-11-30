@@ -79,8 +79,8 @@ def resources(s):
 
 def related(s):
     return clean({**_common(s), "heading": s.get("heading", "Keep reading"), "intro": s.get("intro", ""), "link_label": "Read more",
-                  "items": [{"rel_tag": tag, "rel_title": t, "rel_copy": d, "rel_link": _lnk(h), "rel_image": image(img or "", "", 1200, 675)}
-                            for tag, t, d, h, img in s.get("items", [])]})
+                  "items": [{"rel_tag": it[0], "rel_title": it[1], "rel_copy": it[2], "rel_link": _lnk(it[3]), "rel_image": image((it[4] if len(it) > 4 else "") or "", "", 1200, 675),
+                               "rel_date": it[5] if len(it) > 5 else ""} for it in s.get("items", [])]})
 
 
 def showcase(s):

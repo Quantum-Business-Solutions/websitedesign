@@ -879,3 +879,7 @@ p,li,.q-lead,.vc__copy,.fcard p{text-wrap:pretty}
 .q-tone-dark .pv-stat b,.q-tone-dark .pv-stat .n{color:#fff}
 .q-tone-dark .pv-stat span,.q-tone-dark .pv-stat small{color:#c5d6e8}
 .vaf-seal .vs__n,.vaf-seal [class*="__num"],.vaf-seal [class*="__n"]{color:#7fb9ee}
+
+/* footer with five link columns (Solutions is wide) and a legal row that clears the back-to-top button */
+@media(min-width:1025px){.q-footer-grid.pv-fcols-5{grid-template-columns:1.05fr 2.3fr repeat(4,1fr);column-gap:36px}.q-footer-legal{padding-right:72px}}
+@media(max-width:600px){.q-footer-legal{padding-left:20px;padding-right:20px;justify-content:flex-start;gap:6px 18px}}
