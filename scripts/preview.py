@@ -37,6 +37,7 @@ import themefix  # noqa: E402
 from preview_hub import hub  # noqa: E402
 import preview_sections  # noqa: E402
 import preview_modules  # noqa: E402
+import preview_lead  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DASH_HITS: list[str] = []
@@ -644,7 +645,7 @@ def r_contact(s, ctx):
     brand = ctx["brand"]
     return f'''{sec_open(s)} <div class="q-container pv-contact"><div><h2 class="q-h2">{E(s["heading"])}</h2><div class="q-lead" style="margin-top:20px">{E(s.get("body"))}</div>
 <div style="margin-top:28px;display:flex;flex-direction:column;gap:14px"><a class="q-btn" style="align-self:flex-start" href="{E(ctx["L"](brand["phone_href"]))}">Call {E(brand["phone"])}</a><a href="mailto:{E(brand["email"])}" style="font-size:15px;color:var(--fg-muted);min-height:44px;display:inline-flex;align-items:center">{E(brand["email"])}</a></div></div>
-<form class="q-form" onsubmit="return false"><label for="f1">Name</label><input id="f1" type="text" autocomplete="name"><label for="f2">Work email</label><input id="f2" type="email" autocomplete="email"><label for="f3">Phone</label><input id="f3" type="tel" autocomplete="tel"><label for="f4">What would you like to look at?</label><select id="f4">{opts}</select><input type="submit" class="hs-button" value="{E(s.get("submit", "Send"))}"><p class="pv-form-note">{E(s.get("note"))}</p></form></div></section>'''
+<form class="q-form" data-lead novalidate><label for="f1">Name</label><input id="f1" type="text" autocomplete="name" required><label for="f2">Work email</label><input id="f2" type="email" autocomplete="email" required><label for="f3">Phone</label><input id="f3" type="tel" autocomplete="tel"><label for="f4">What would you like to look at?</label><select id="f4">{opts}</select><label for="f5" style="margin-top:14px">What are you planning? (optional)</label><textarea id="f5" rows="3"></textarea><input type="submit" class="hs-button" value="{E(s.get("submit", "Send"))}"><p class="pv-form-note">{E(s.get("note"))}</p></form></div></section>'''
 
 
 def r_detail(s, ctx):
@@ -684,9 +685,9 @@ def r_leadform(s, ctx):
     brand = ctx["brand"]
     fid = s.get("id", "lead")
     spec = s.get("fields") or [["Name", "text", "name"], ["Work email", "email", "email"], ["Phone", "tel", "tel"], ["Company", "text", "organization"]]
-    fields = "".join(f'<label for="{E(fid)}-{i}">{E(l)}</label><input id="{E(fid)}-{i}" type="{E(t)}" autocomplete="{E(a)}">' for i, (l, t, a) in enumerate(spec))
+    fields = "".join(f'<label for="{E(fid)}-{i}">{E(l)}</label><input id="{E(fid)}-{i}" type="{E(t)}" autocomplete="{E(a)}"{" required" if a in ("name", "email") else ""}>' for i, (l, t, a) in enumerate(spec))
     return f'''{sec_open(s)} <div class="q-container pv-contact" style="align-items:center"><div><h2 class="q-h2">{E(s["heading"])}</h2><div class="q-lead" style="margin-top:16px">{E(s.get("body"))}</div><p style="margin-top:20px;font-size:15px;color:var(--fg-muted)">Or call <a href="{E(ctx["L"](brand["phone_href"]))}" style="color:var(--fg);font-weight:600;min-height:44px;display:inline-flex;align-items:center">{E(brand["phone"])}</a></p></div>
-<form class="q-form" onsubmit="return false">{fields}<input type="submit" class="hs-button" value="{E(s.get("submit", "Send"))}"><p class="pv-form-note">{E(s.get("note", ""))}</p></form></div></section>'''
+<form class="q-form" data-lead novalidate{f' data-unit="{E(s["unit"])}"' if s.get("unit") else ""}>{fields}<input type="submit" class="hs-button" value="{E(s.get("submit", "Send"))}"><p class="pv-form-note">{E(s.get("note", ""))}</p></form></div></section>'''
 
 
 def r_cta(s, ctx):
@@ -700,6 +701,7 @@ RENDER = {"hero": r_hero, "partners": r_partners, "stats": r_stats, "services": 
           "leadform": r_leadform}
 RENDER.update(preview_sections.RENDER_EXTRA)
 RENDER.update(preview_modules.RENDER_EXTRA2)
+RENDER.update(preview_lead.RENDER_LEAD)
 
 
 # ------------------------------------------------------------------------------ chrome
@@ -1109,6 +1111,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 {PREVIEW_CSS}
 {preview_sections.EXTRA_CSS}
 {preview_modules.EXTRA_CSS2}
+{preview_lead.LEAD_CSS}
 /* ===== direction system: {E(dslug)} ===== */
 {DIRECTION_CSS.get(dslug, "")}
 /* ===== mobile, after the direction system so it wins ===== */
@@ -1128,6 +1131,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 {switcher(themes, theme, page["file"], recommend)}
 <script>{PREVIEW_JS}</script>
 <script>{preview_modules.DEPTH_JS}</script>
+{preview_lead.routing_script(content)}<script>{preview_lead.LEAD_JS}</script><script>{preview_lead.PLANNER_JS}</script>
 </body>
 </html>
 '''

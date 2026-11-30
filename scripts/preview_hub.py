@@ -46,6 +46,46 @@ def _role(roles, t):
     return _re.sub(r"^[A-Za-z ]+:\s*", "", roles[t] if t in roles else "")
 
 
+def _today_vs_new(pitch):
+    """The before and after: today's home page against the new one, with numbers we measured."""
+    t = pitch.get("today_vs_new")
+    if not t:
+        return ""
+    rows = "".join(
+        f'<tr><th scope="row">{_e(r[0])}</th><td class="was">{_e(r[1])}</td><td class="now">{_e(r[2])}</td></tr>' for r in t["rows"])
+    css = """<style>
+.tvn{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:28px}
+.tvn-stage{position:relative;border:1px solid var(--border);border-radius:12px;overflow:hidden;background:#0b1626;aspect-ratio:1440/900;--x:50%;touch-action:pan-y}
+.tvn-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.tvn-stage .nw{clip-path:inset(0 0 0 var(--x))}
+.tvn-line{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.25);pointer-events:none}
+.tvn-line::after{content:"\2194";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;color:#14181d;font-size:20px;line-height:1;font-weight:700}
+.tvn-stage input[type=range]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tvn-stage input[type=range]:focus-visible + .tvn-line::after{outline:3px solid var(--accent);outline-offset:2px}
+.tvn-tag{position:absolute;top:12px;padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:rgba(10,18,32,.78);color:#fff;pointer-events:none}
+.tvn-tag.l{left:12px}.tvn-tag.r{right:12px;background:var(--accent)}
+.tvn-hint{font-size:13px;color:var(--muted);margin:10px 2px 0}
+.tvn table{width:100%;border-collapse:collapse;font-size:14.5px}.tvn th,.tvn td{padding:11px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.tvn thead th{font-size:12px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);border-bottom:2px solid var(--fg)}
+.tvn tbody th{font-weight:600;color:var(--fg)}.tvn td.was{color:var(--muted)}.tvn td.now{color:var(--ink);font-weight:700}
+.tvn-foot{font-size:13px;color:var(--muted);margin-top:12px;line-height:1.5}
+.tvn-ph{display:flex;gap:18px;margin-top:26px;align-items:flex-start;flex-wrap:wrap}.tvn-ph figure{margin:0;flex:0 0 auto;width:min(190px,42vw)}
+.tvn-ph img{width:100%;height:auto;border:1px solid var(--border);border-radius:18px;display:block}.tvn-ph figcaption{font-size:12.5px;color:var(--muted);margin-top:8px;text-align:center}
+@media(max-width:900px){.tvn{grid-template-columns:1fr}}
+</style>"""
+    js = """<script>(function(){var s=document.querySelector('.tvn-stage');if(!s)return;var r=s.querySelector('input');function u(){s.style.setProperty('--x',r.value+'%')}r.addEventListener('input',u);u();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&'IntersectionObserver' in window){var done=false;new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting&&!done){done=true;o.disconnect();var v=50,dir=-1,n=0,t=setInterval(function(){v+=dir*2.2;if(v<18){dir=1}if(v>=50&&dir===1){v=50;clearInterval(t)}r.value=v;u()},16)}})},{threshold:.6}).observe(s)}})();</script>"""
+    return (f'<section id="today"><div class="wrap"><p class="eyebrow">{_e(t.get("eyebrow", "Today and new"))}</p><h2>{_e(t["heading"])}</h2><p class="lead">{_e(t["lead"])}</p>{css}'
+            f'<div class="tvn"><div><div class="tvn-stage"><img src="{_e(t["today_img"])}" alt="{_e(t.get("today_alt", "The current home page"))}" width="1440" height="900" loading="lazy">'
+            f'<img class="nw" src="{_e(t["new_img"])}" alt="{_e(t.get("new_alt", "The new home page"))}" width="1440" height="900" loading="lazy">'
+            f'<input type="range" min="2" max="98" value="50" aria-label="Drag to compare today\'s home page with the new one"><span class="tvn-line"></span>'
+            f'<span class="tvn-tag l">Today</span><span class="tvn-tag r">New</span></div><p class="tvn-hint">Drag the handle, or use the arrow keys.</p>'
+            f'<div class="tvn-ph"><figure><img src="{_e(t["today_m"])}" alt="The current home page on a phone" width="390" height="844" loading="lazy"><figcaption>Today, on a phone</figcaption></figure>'
+            f'<figure><img src="{_e(t["new_m"])}" alt="The new home page on a phone" width="390" height="844" loading="lazy"><figcaption>New, on a phone</figcaption></figure></div></div>'
+            f'<div><table><thead><tr><th scope="col"></th><th scope="col">Today</th><th scope="col">New</th></tr></thead><tbody>{rows}</tbody></table>'
+            f'<p class="tvn-foot">{_e(t.get("measured", ""))}</p></div></div>{js}</div></section>')
+
+
 def hub(content, themes, recommend, base, roles, standard, client_tokens, out_dir=None, seo=None):
     import os
     ds_link = '<a href="design-system.html">Design system</a>' if out_dir and os.path.exists(os.path.join(out_dir, "design-system.html")) else ""
@@ -196,11 +236,12 @@ select{{max-width:100%}}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>{css}{seo["css"] if seo else ""}</style></head><body data-first-dir="{_e(seo["first_dir"]) if seo else ""}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><img src="{_e(b["logo"])}" alt="{_e(content["client"])}" height="36" width="99"><nav aria-label="Sections"><a href="#three">The three</a>{'<a href="#pick">Our pick</a>' if recommend else ''}<a href="#compare">Compare</a><a href="#search">Search</a>{seo["nav"] if seo else ""}<a href="#heard">Fixed</a><a href="#confirm">To confirm</a><a href="#every">Every page</a><a href="#plan">The plan</a><a href="#turn">Your turn</a>{ds_link}</nav></div></header>
+<header class="top"><div class="wrap"><img src="{_e(b["logo"])}" alt="{_e(content["client"])}" height="36" width="99"><nav aria-label="Sections"><a href="#three">The three</a>{'<a href="#pick">Our pick</a>' if recommend else ''}{'<a href="#today">Today vs new</a>' if pitch.get("today_vs_new") else ""}<a href="#compare">Compare</a><a href="#search">Search</a>{seo["nav"] if seo else ""}<a href="#heard">Fixed</a><a href="#confirm">To confirm</a><a href="#every">Every page</a><a href="#plan">The plan</a><a href="#turn">Your turn</a>{ds_link}</nav></div></header>
 <main id="main">
 <section><div class="wrap"><p class="eyebrow">Quantum Business Solutions for {_e(content["client"])}</p><h1>Same site. Three ways to design it.</h1>
 <p class="lead">Each one is the whole site, not a home page and two mockups: every page is built and live in all three. The words are the same in all three and the composition is not, so the decision in front of you is about direction, not copy. Open any one, then use the switcher pinned to the bottom of the page to flip between all three without losing your place.</p></div></section>
 <section id="three"><div class="wrap">{three_head}<div class="dirs">{"".join(specs)}</div>{pick_html}</div></section>
+{_today_vs_new(pitch)}
 <section id="compare"><div class="wrap"><p class="eyebrow">Side by side</p><h2>The same page, all three at once</h2><div class="cmp-bar"><label for="cmp">Pick a page</label><select id="cmp">{page_opts}</select></div><p class="cmp-note">Side by side needs a wider screen. On a phone, open each direction from the cards above.</p><div class="frames">{frames}</div></div></section>
 {search_html}
 <section id="heard"><div class="wrap"><div class="two"><div><p class="eyebrow">What we are treating as fixed</p><h2>What your site and brand profile already say</h2><p class="lead" style="margin-bottom:12px">{_e(heard_intro)}</p><ul>{heard}</ul></div><div><p class="eyebrow">What we found</p><h2>And what we would do about it</h2><ul>{found}</ul></div></div></div></section>

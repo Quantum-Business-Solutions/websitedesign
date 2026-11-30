@@ -243,8 +243,9 @@ def _hero_layered(s, ctx):
     elif s.get("slides"):
         # a crossfading set of the client's own photographs; the first is the LCP image, the rest load lazily
         n = len(s["slides"])
-        imgs = "".join(f'<img src="{E(ctx["rel"](im))}" alt="" width="{s.get("image_w", 1920)}" height="{s.get("image_h", 1080)}" style="--k:{i}"'
-                       f'{" fetchpriority=\"high\"" if i == 0 else " loading=\"lazy\""} decoding="async">' for i, im in enumerate(s["slides"]))
+        # slide 1 is the LCP image; the rest start downloading 1.5 s after the page has loaded, well before the first crossfade at 7 s
+        imgs = "".join(f'<img {"src" if i == 0 else "data-src"}="{E(ctx["rel"](im))}" alt="" width="{s.get("image_w", 1920)}" height="{s.get("image_h", 1080)}" style="--k:{i}"'
+                       f'{" fetchpriority=\"high\"" if i == 0 else ""} decoding="async">' for i, im in enumerate(s["slides"]))
         T, f = n * 7, 1.4  # seconds per cycle, seconds of fade
         on, fd = 100 / n, f / (n * 7) * 100
         kf = (f'<style>@keyframes pv-xf{n}{{0%{{opacity:0;transform:scale(1.03)}}{fd:.2f}%{{opacity:.9}}{on:.2f}%{{opacity:.9}}'
@@ -252,7 +253,8 @@ def _hero_layered(s, ctx):
               f'@keyframes pv-cf{n}{{0%{{opacity:0}}{fd:.2f}%{{opacity:1}}{on - fd / 2:.2f}%{{opacity:1}}{on:.2f}%{{opacity:0}}100%{{opacity:0}}}}'
               f'#{E(hid)} .bg.slides img{{animation:pv-xf{n} {T}s linear infinite;animation-delay:calc(var(--k)*7s)}}'
               f'#{E(hid)} .pv-lh-cap span{{animation:pv-cf{n} {T}s linear infinite;animation-delay:calc(var(--k)*7s)}}</style>')
-        bg = f'{kf}<div class="bg slides" style="--n:{n}">{imgs}</div>'
+        loader = (f'<script>addEventListener("load",function(){{setTimeout(function(){{document.querySelectorAll("#{E(hid)} .bg.slides img[data-src]").forEach(function(i){{i.src=i.getAttribute("data-src");i.removeAttribute("data-src")}})}},1500)}})</script>')
+        bg = f'{kf}<div class="bg slides" style="--n:{n}">{imgs}</div>{loader}'
     else:
         bg = f'<div class="bg"><img src="{E(ctx["rel"](s["image"]))}" alt="" width="{s.get("image_w", 2100)}" height="{s.get("image_h", 900)}" fetchpriority="high" decoding="async"></div>' if s.get("image") else '<div class="bg"></div>'
     stats = ""
@@ -633,7 +635,7 @@ def _work(s, ctx):
         chip = f'<span class="chip">{E(it["chip"])}</span>' if it.get("chip") else ""
         tag = "a" if it.get("href") else "div"
         href = f' href="{E(L(it["href"]))}"' if it.get("href") else ""
-        cards.append(f'<{tag} class="w"{href}><img src="{E(ctx["rel"](it["image"]))}" alt="{E(it.get("alt", it["title"]))}" width="1600" height="1000" loading="{"eager" if i < 3 else "lazy"}" decoding="async">'
+        cards.append(f'<{tag} class="w"{href}><img src="{E(ctx["rel"](it["image"]))}" alt="{E(it.get("alt", it["title"]))}" width="1600" height="1000" loading="lazy" decoding="async">'
                      f'<div class="cap">{chip}<h3>{E(it["title"])}</h3><p>{E(it.get("line", ""))}</p></div></{tag}>')
     eyebrow = f'<div class="q-eyebrow">{E(s["eyebrow"])}</div>' if s.get("eyebrow") else ""
     intro = f'<p class="q-lead">{E(s["intro"])}</p>' if s.get("intro") else ""
