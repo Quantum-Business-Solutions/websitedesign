@@ -1,0 +1,157 @@
+[
+  {
+    "id": "hh_eyebrow",
+    "name": "hh_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_line1",
+    "name": "hh_line1",
+    "label": "Headline, line 1",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_line2",
+    "name": "hh_line2",
+    "label": "Headline, line 2",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_line3",
+    "name": "hh_line3",
+    "label": "Headline, line 3 (in IMS blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_subhead",
+    "name": "hh_subhead",
+    "label": "Paragraph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_p_label",
+    "name": "hh_p_label",
+    "label": "Button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_p_link",
+    "name": "hh_p_link",
+    "label": "Button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_s_label",
+    "name": "hh_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_s_link",
+    "name": "hh_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_image",
+    "name": "hh_image",
+    "label": "Main photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "hh_caption",
+    "name": "hh_caption",
+    "label": "Photograph caption",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hh_inset",
+    "name": "hh_inset",
+    "label": "Small second photograph (optional)",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "hh_stats",
+    "name": "hh_stats",
+    "label": "Proof numbers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "hh_num",
+        "name": "hh_num",
+        "label": "Number",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "hh_stat",
+        "name": "hh_stat",
+        "label": "What it is",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

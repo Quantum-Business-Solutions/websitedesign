@@ -1,0 +1,370 @@
+[
+  {
+    "id": "pl_eyebrow",
+    "name": "pl_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_heading",
+    "name": "pl_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_intro",
+    "name": "pl_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_q1",
+    "name": "pl_q1",
+    "label": "Question 1",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_opts",
+    "name": "pl_opts",
+    "label": "Question 1 answers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "pl_o_title",
+        "name": "pl_o_title",
+        "label": "Answer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_o_sub",
+        "name": "pl_o_sub",
+        "label": "Detail",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_o_route",
+        "name": "pl_o_route",
+        "label": "Leads to",
+        "type": "choice",
+        "display": "select",
+        "choices": [
+          [
+            "build",
+            "A room or building (Systems Integration)"
+          ],
+          [
+            "run",
+            "Keeping AV running (Managed Services)"
+          ],
+          [
+            "event",
+            "An event (Event Staging)"
+          ],
+          [
+            "unsure",
+            "Not sure yet"
+          ]
+        ],
+        "multiple": false,
+        "default": "build",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_o_link",
+        "name": "pl_o_link",
+        "label": "Link used when scripts are off",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "pl_q2",
+    "name": "pl_q2",
+    "label": "Question 2",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_sizes",
+    "name": "pl_sizes",
+    "label": "Question 2 answers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 3
+    },
+    "children": [
+      {
+        "id": "pl_s_title",
+        "name": "pl_s_title",
+        "label": "Answer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_s_key",
+        "name": "pl_s_key",
+        "label": "Size",
+        "type": "choice",
+        "display": "select",
+        "choices": [
+          [
+            "s",
+            "Small"
+          ],
+          [
+            "m",
+            "Medium"
+          ],
+          [
+            "l",
+            "Large"
+          ]
+        ],
+        "multiple": false,
+        "default": "s",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "pl_q3",
+    "name": "pl_q3",
+    "label": "Question 3",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_times",
+    "name": "pl_times",
+    "label": "Question 3 answers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 3
+    },
+    "children": [
+      {
+        "id": "pl_t_title",
+        "name": "pl_t_title",
+        "label": "Answer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_t_note",
+        "name": "pl_t_note",
+        "label": "Note shown with the result (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "pl_result_label",
+    "name": "pl_result_label",
+    "label": "Label above the result",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_said_label",
+    "name": "pl_said_label",
+    "label": "Label above the visitor's answers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_results",
+    "name": "pl_results",
+    "label": "Results",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "pl_r_route",
+        "name": "pl_r_route",
+        "label": "Shown for",
+        "type": "choice",
+        "display": "select",
+        "choices": [
+          [
+            "build",
+            "A room or building (Systems Integration)"
+          ],
+          [
+            "run",
+            "Keeping AV running (Managed Services)"
+          ],
+          [
+            "event",
+            "An event (Event Staging)"
+          ],
+          [
+            "unsure",
+            "Not sure yet"
+          ]
+        ],
+        "multiple": false,
+        "default": "build",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_title",
+        "name": "pl_r_title",
+        "label": "Team",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_text",
+        "name": "pl_r_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_link",
+        "name": "pl_r_link",
+        "label": "Service page link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_link_label",
+        "name": "pl_r_link_label",
+        "label": "Service page link label",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_large",
+        "name": "pl_r_large",
+        "label": "Extra line for a large project (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_case",
+        "name": "pl_r_case",
+        "label": "Case study label (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_case_link",
+        "name": "pl_r_case_link",
+        "label": "Case study link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_case_l",
+        "name": "pl_r_case_l",
+        "label": "Case study label, large project (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "pl_r_case_l_link",
+        "name": "pl_r_case_l_link",
+        "label": "Case study link, large project",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "pl_cta_label",
+    "name": "pl_cta_label",
+    "label": "Result button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pl_cta_link",
+    "name": "pl_cta_link",
+    "label": "Result button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  }
+]

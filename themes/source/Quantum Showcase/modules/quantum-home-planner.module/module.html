@@ -1,0 +1,43 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-pl" id="planner"><div class="hm-in hm-pl-grid">
+  <div class="hm-pl-copy">
+    {% if module.pl_eyebrow %}<p class="hm-eyebrow">{{ module.pl_eyebrow }}</p>{% endif %}
+    <h2 class="hm-h2">{{ module.pl_heading }}</h2>
+    {% if module.pl_intro %}<p class="hm-pl-intro">{{ module.pl_intro }}</p>{% endif %}
+    <ol class="hm-pl-track" aria-hidden="true"><li class="is-on"><i>1</i><span>{{ module.pl_q1 }}</span></li><li><i>2</i><span>{{ module.pl_q2 }}</span></li><li><i>3</i><span>{{ module.pl_q3 }}</span></li></ol>
+  </div>
+  <div class="hm-pl-panel" data-hm-planner>
+    <div class="hm-pl-step" data-step="1">
+      <p class="hm-pl-count">Question 1 of 3</p>
+      <h3 class="hm-pl-q" tabindex="-1">{{ module.pl_q1 }}</h3>
+      <div class="hm-pl-opts">{% for o in module.pl_opts %}<a class="hm-pl-opt" href="{{ o.pl_o_link }}" data-route="{{ o.pl_o_route }}"><strong>{{ o.pl_o_title }}</strong>{% if o.pl_o_sub %}<span>{{ o.pl_o_sub }}</span>{% endif %}<i aria-hidden="true">&rarr;</i></a>{% endfor %}</div>
+    </div>
+    <div class="hm-pl-step" data-step="2" hidden>
+      <p class="hm-pl-count">Question 2 of 3</p>
+      <h3 class="hm-pl-q" tabindex="-1">{{ module.pl_q2 }}</h3>
+      <div class="hm-pl-opts">{% for o in module.pl_sizes %}<button type="button" class="hm-pl-opt" data-size="{{ o.pl_s_key }}"><strong>{{ o.pl_s_title }}</strong><i aria-hidden="true">&rarr;</i></button>{% endfor %}</div>
+    </div>
+    <div class="hm-pl-step" data-step="3" hidden>
+      <p class="hm-pl-count">Question 3 of 3</p>
+      <h3 class="hm-pl-q" tabindex="-1">{{ module.pl_q3 }}</h3>
+      <div class="hm-pl-opts">{% for o in module.pl_times %}<button type="button" class="hm-pl-opt" data-time data-note="{{ o.pl_t_note }}"><strong>{{ o.pl_t_title }}</strong><i aria-hidden="true">&rarr;</i></button>{% endfor %}</div>
+    </div>
+    <div class="hm-pl-step hm-pl-result" data-step="4" hidden>
+      {% for r in module.pl_results %}<div data-result="{{ r.pl_r_route }}" hidden>
+        <p class="hm-pl-count">{{ module.pl_result_label }}</p>
+        <h3 class="hm-pl-q hm-pl-team" tabindex="-1">{{ r.pl_r_title }}</h3>
+        <p class="hm-pl-text">{{ r.pl_r_text }}</p>
+        {% if r.pl_r_large %}<p class="hm-pl-text" data-large hidden>{{ r.pl_r_large }}</p>{% endif %}
+        <p class="hm-pl-text" data-when hidden></p>
+        <div class="hm-pl-said"><span>{{ module.pl_said_label }}</span><ul data-said></ul></div>
+        <div class="hm-pl-actions">
+          {% if module.pl_cta_label %}<a class="hm-btn" href="{{ module.pl_cta_link }}" data-prefill>{{ module.pl_cta_label }}</a>{% endif %}
+          {% if r.pl_r_link_label %}<a class="hm-link" href="{{ r.pl_r_link }}">{{ r.pl_r_link_label }}</a>{% endif %}
+          {% if r.pl_r_case %}<a class="hm-link" href="{{ r.pl_r_case_link }}" data-case="sm">{{ r.pl_r_case }}</a>{% endif %}
+          {% if r.pl_r_case_l %}<a class="hm-link" href="{{ r.pl_r_case_l_link }}" data-case="l" hidden>{{ r.pl_r_case_l }}</a>{% endif %}
+        </div>
+      </div>{% endfor %}
+    </div>
+    <div class="hm-pl-nav"><button type="button" data-back hidden>&larr; Back</button><button type="button" data-restart hidden>Start again</button></div>
+  </div>
+</div></section>

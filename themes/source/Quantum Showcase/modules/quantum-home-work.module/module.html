@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-wk" id="work"><div class="hm-in">
+  <header class="hm-head">
+    <div class="hm-head-main">{% if module.wk_eyebrow %}<p class="hm-eyebrow">{{ module.wk_eyebrow }}</p>{% endif %}<h2 class="hm-h2">{{ module.wk_heading }}</h2></div>
+    {% if module.wk_intro %}<p class="hm-head-side">{{ module.wk_intro }}</p>{% endif %}
+  </header>
+  <div class="hm-wk-grid">{% for it in module.wk_items %}
+    <a class="hm-wk-item" href="{{ it.wk_link }}">
+      <span class="hm-wk-img"><img src="{{ it.wk_image.src }}" alt="{{ it.wk_image.alt or it.wk_title }}" loading="lazy"></span>
+      <span class="hm-wk-meta">{% if it.wk_chip %}<span class="hm-tag">{{ it.wk_chip }}</span>{% endif %}<strong>{{ it.wk_title }}</strong>{% if it.wk_line %}<span class="hm-wk-line">{{ it.wk_line }}</span>{% endif %}</span>
+    </a>{% endfor %}
+  </div>
+</div></section>

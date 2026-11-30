@@ -1,0 +1,20 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-sv" id="services"><div class="hm-in">
+  <header class="hm-head">
+    <div class="hm-head-main">{% if module.sv_eyebrow %}<p class="hm-eyebrow">{{ module.sv_eyebrow }}</p>{% endif %}<h2 class="hm-h2">{{ module.sv_heading }}</h2></div>
+    {% if module.sv_intro %}<p class="hm-head-side">{{ module.sv_intro }}</p>{% endif %}
+  </header>
+  <div class="hm-sv-units">{% for u in module.sv_units %}
+    <a class="hm-sv-unit" href="{{ u.sv_u_link }}">
+      {% if u.sv_u_image.src %}<span class="hm-sv-img"><img src="{{ u.sv_u_image.src }}" alt="{{ u.sv_u_image.alt }}" loading="lazy"></span>{% endif %}
+      <span class="hm-sv-num">0{{ loop.index }}</span>
+      <strong>{{ u.sv_u_name }}</strong>
+      <span class="hm-sv-text">{{ u.sv_u_text }}</span>
+      {% if module.sv_cta %}<span class="hm-link">{{ module.sv_cta }}</span>{% endif %}
+    </a>{% endfor %}
+  </div>
+  {% if module.sv_more %}<div class="hm-sv-more">
+    {% if module.sv_more_title %}<h3 class="hm-sv-more-t">{{ module.sv_more_title }}</h3>{% endif %}
+    <ul>{% for m in module.sv_more %}<li><a href="{{ m.sv_m_link }}"><strong>{{ m.sv_m_name }}</strong><span>{{ m.sv_m_text }}</span><i aria-hidden="true">&rarr;</i></a></li>{% endfor %}</ul>
+  </div>{% endif %}
+</div></section>

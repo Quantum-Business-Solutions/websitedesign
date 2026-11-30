@@ -1,0 +1,28 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-ms" id="managed-services"><div class="hm-in">
+  <div class="hm-ms-top">
+    <div class="hm-ms-copy">
+      {% if module.ms_eyebrow %}<p class="hm-eyebrow">{{ module.ms_eyebrow }}</p>{% endif %}
+      <h2 class="hm-h2 hm-ms-h">{{ module.ms_head }}{% if module.ms_head_accent %} <span>{{ module.ms_head_accent }}</span>{% endif %}</h2>
+      {% if module.ms_lead %}<p class="hm-ms-lead">{{ module.ms_lead }}</p>{% endif %}
+      {% if module.ms_points %}<ul class="hm-ms-points">{% for p in module.ms_points %}<li>{{ p.ms_point }}</li>{% endfor %}</ul>{% endif %}
+      <div class="hm-cta">
+        {% if module.ms_p_label %}<a class="hm-btn is-sky" href="{{ module.ms_p_link }}">{{ module.ms_p_label }}</a>{% endif %}
+        {% if module.ms_s_label %}<a class="hm-link is-light" href="{{ module.ms_s_link }}">{{ module.ms_s_label }}</a>{% endif %}
+      </div>
+    </div>
+    <figure class="hm-ms-fig">
+      {% if module.ms_image.src %}<div class="hm-ms-photo"><img src="{{ module.ms_image.src }}" alt="{{ module.ms_image.alt }}" loading="lazy"></div>{% endif %}
+      {% if module.ms_big %}<div class="hm-ms-slab"><b>{{ module.ms_big }}</b>{% if module.ms_big_label %}<span>{{ module.ms_big_label }}</span>{% endif %}</div>{% endif %}
+      {% if module.ms_caption %}<figcaption class="hm-cap">{{ module.ms_caption }}</figcaption>{% endif %}
+    </figure>
+  </div>
+  {% if module.ms_loop %}<div class="hm-ms-loop">
+    <div class="hm-ms-loop-head">{% if module.ms_loop_title %}<h3>{{ module.ms_loop_title }}</h3>{% endif %}{% if module.ms_loop_text %}<p>{{ module.ms_loop_text }}</p>{% endif %}</div>
+    <ol>{% for s in module.ms_loop %}<li><i>0{{ loop.index }}</i><span>{{ s.ms_step }}</span></li>{% endfor %}</ol>
+  </div>{% endif %}
+  {% if module.ms_items %}<div class="hm-ms-items">
+    {% if module.ms_items_title %}<h3 class="hm-ms-items-t">{{ module.ms_items_title }}</h3>{% endif %}
+    <ul>{% for it in module.ms_items %}<li><h4>{{ it.ms_item_title }}</h4><p>{{ it.ms_item_text }}</p></li>{% endfor %}</ul>
+  </div>{% endif %}
+</div></section>

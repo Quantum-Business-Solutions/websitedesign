@@ -1,0 +1,12 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-fq" id="faq"><div class="hm-in hm-fq-grid">
+  <div class="hm-fq-copy">
+    {% if module.fq_eyebrow %}<p class="hm-eyebrow">{{ module.fq_eyebrow }}</p>{% endif %}
+    <h2 class="hm-h2">{{ module.fq_heading }}</h2>
+    {% if module.fq_text %}<p class="hm-fq-text">{{ module.fq_text }}</p>{% endif %}
+    {% if module.fq_link_label %}<a class="hm-link" href="{{ module.fq_link }}">{{ module.fq_link_label }}</a>{% endif %}
+  </div>
+  <div class="hm-fq-list">{% for it in module.fq_items %}<details{% if loop.first %} open{% endif %}><summary><span>{{ it.fq_q }}</span><i aria-hidden="true"></i></summary><p>{{ it.fq_a }}</p></details>{% endfor %}</div>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{% for it in module.fq_items %}{"@type":"Question","name":"{{ it.fq_q|escapejson }}","acceptedAnswer":{"@type":"Answer","text":"{{ it.fq_a|escapejson }}"}}{% if not loop.last %},{% endif %}{% endfor %}]}</script>
+</section>

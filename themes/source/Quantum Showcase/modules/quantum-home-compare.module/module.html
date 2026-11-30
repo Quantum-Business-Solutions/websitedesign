@@ -1,0 +1,14 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-cp"><div class="hm-in">
+  <header class="hm-head">
+    <div class="hm-head-main">{% if module.cp_eyebrow %}<p class="hm-eyebrow">{{ module.cp_eyebrow }}</p>{% endif %}<h2 class="hm-h2">{{ module.cp_heading }}</h2></div>
+  </header>
+  <div class="hm-cp-grid">
+    <div class="hm-cp-cell is-l is-head">{% if module.cp_l_tag %}<span class="hm-cp-tag">{{ module.cp_l_tag }}</span>{% endif %}<h3>{{ module.cp_l_title }}</h3><p>{{ module.cp_l_text }}</p></div>
+    <div class="hm-cp-cell is-r is-head">{% if module.cp_r_tag %}<span class="hm-cp-tag">{{ module.cp_r_tag }}</span>{% endif %}<h3>{{ module.cp_r_title }}</h3><p>{{ module.cp_r_text }}</p></div>
+    {% for r in module.cp_rows %}
+    <div class="hm-cp-cell is-l{% if loop.last %} is-last{% endif %}"><i aria-hidden="true"></i><span>{{ r.cp_before }}</span></div>
+    <div class="hm-cp-cell is-r{% if loop.last %} is-last{% endif %}"><i aria-hidden="true"></i><span>{{ r.cp_after }}</span></div>
+    {% endfor %}
+  </div>
+</div></section>

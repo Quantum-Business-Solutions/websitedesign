@@ -1,0 +1,62 @@
+[
+  {
+    "id": "vo_eyebrow",
+    "name": "vo_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vo_heading",
+    "name": "vo_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "vo_items",
+    "name": "vo_items",
+    "label": "Quotes (the first is shown largest)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 7
+    },
+    "children": [
+      {
+        "id": "vo_quote",
+        "name": "vo_quote",
+        "label": "Quote",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "vo_who",
+        "name": "vo_who",
+        "label": "Organization",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "vo_role",
+        "name": "vo_role",
+        "label": "Kind of customer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

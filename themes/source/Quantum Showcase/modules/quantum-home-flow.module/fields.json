@@ -1,0 +1,107 @@
+[
+  {
+    "id": "fl_eyebrow",
+    "name": "fl_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fl_heading",
+    "name": "fl_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fl_intro",
+    "name": "fl_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fl_receive_label",
+    "name": "fl_receive_label",
+    "label": "Label above what the customer receives",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fl_steps",
+    "name": "fl_steps",
+    "label": "Stages",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "fl_label",
+        "name": "fl_label",
+        "label": "Stage",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fl_unit",
+        "name": "fl_unit",
+        "label": "Business unit",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fl_title",
+        "name": "fl_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fl_text",
+        "name": "fl_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fl_receive_1",
+        "name": "fl_receive_1",
+        "label": "Receive, line 1",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fl_receive_2",
+        "name": "fl_receive_2",
+        "label": "Receive, line 2",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

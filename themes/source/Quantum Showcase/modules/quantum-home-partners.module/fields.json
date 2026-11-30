@@ -1,0 +1,35 @@
+[
+  {
+    "id": "pt_caption",
+    "name": "pt_caption",
+    "label": "Caption",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "pt_items",
+    "name": "pt_items",
+    "label": "Names",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 16
+    },
+    "children": [
+      {
+        "id": "pt_name",
+        "name": "pt_name",
+        "label": "Name",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

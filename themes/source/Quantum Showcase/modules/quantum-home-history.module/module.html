@@ -1,0 +1,10 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-hi" id="story"><div class="hm-in hm-hi-grid">
+  <div class="hm-hi-copy">
+    {% if module.hi_eyebrow %}<p class="hm-eyebrow">{{ module.hi_eyebrow }}</p>{% endif %}
+    <h2 class="hm-h2">{{ module.hi_heading }}</h2>
+    {% if module.hi_intro %}<p class="hm-hi-intro">{{ module.hi_intro }}</p>{% endif %}
+    {% if module.hi_photo.src %}<figure class="hm-hi-fig"><div class="hm-hi-photo"><img src="{{ module.hi_photo.src }}" alt="{{ module.hi_photo.alt }}" loading="lazy"></div>{% if module.hi_caption %}<figcaption class="hm-cap">{{ module.hi_caption }}</figcaption>{% endif %}</figure>{% endif %}
+  </div>
+  <ol class="hm-hi-list">{% for i in module.hi_items %}<li><span class="hm-hi-year">{{ i.hi_year }}</span><div><h3>{{ i.hi_title }}</h3><p>{{ i.hi_text }}</p></div></li>{% endfor %}</ol>
+</div></section>

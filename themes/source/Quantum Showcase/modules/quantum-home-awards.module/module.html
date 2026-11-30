@@ -1,0 +1,9 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-aw" id="awards"><div class="hm-in">
+  <header class="hm-head">
+    <div class="hm-head-main">{% if module.aw_eyebrow %}<p class="hm-eyebrow">{{ module.aw_eyebrow }}</p>{% endif %}<h2 class="hm-h2">{{ module.aw_heading }}</h2></div>
+    {% if module.aw_intro %}<p class="hm-head-side">{{ module.aw_intro }}</p>{% endif %}
+  </header>
+  {% if module.aw_photo.src %}<figure class="hm-aw-fig"><div class="hm-aw-photo"><img src="{{ module.aw_photo.src }}" alt="{{ module.aw_photo.alt }}" loading="lazy"></div>{% if module.aw_caption %}<figcaption class="hm-cap">{{ module.aw_caption }}</figcaption>{% endif %}</figure>{% endif %}
+  <ul class="hm-aw-grid">{% for a in module.aw_items %}<li>{% if a.aw_image.src %}<span class="hm-aw-img"><img src="{{ a.aw_image.src }}" alt="" loading="lazy"></span>{% endif %}<strong>{{ a.aw_title }}</strong><span>{{ a.aw_by }}</span></li>{% endfor %}</ul>
+</div></section>

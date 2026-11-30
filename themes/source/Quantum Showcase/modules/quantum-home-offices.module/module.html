@@ -1,0 +1,9 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-of" id="offices"><div class="hm-in hm-of-grid">
+  <div class="hm-of-copy">
+    <h2 class="hm-h2">{{ module.of_heading }}</h2>
+    {% if module.of_intro %}<p class="hm-of-intro">{{ module.of_intro }}</p>{% endif %}
+    {% if module.of_phone %}<p class="hm-of-phone">{% if module.of_phone_label %}<span>{{ module.of_phone_label }}</span>{% endif %}<a href="{{ module.of_phone_link }}">{{ module.of_phone }}</a></p>{% endif %}
+  </div>
+  <ul class="hm-of-list">{% for o in module.of_items %}<li><a href="{{ o.of_link }}"><span class="hm-of-name"><strong>{{ o.of_name }}</strong>{% if o.of_tag %}<em>{{ o.of_tag }}</em>{% endif %}</span><span class="hm-of-addr">{{ o.of_addr }}</span>{% if module.of_cta %}<span class="hm-of-go">{{ module.of_cta }} <i aria-hidden="true">&rarr;</i></span>{% endif %}</a></li>{% endfor %}</ul>
+</div></section>

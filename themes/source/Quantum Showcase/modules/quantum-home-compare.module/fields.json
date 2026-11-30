@@ -1,0 +1,107 @@
+[
+  {
+    "id": "cp_eyebrow",
+    "name": "cp_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_heading",
+    "name": "cp_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_l_tag",
+    "name": "cp_l_tag",
+    "label": "Left: tag",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_l_title",
+    "name": "cp_l_title",
+    "label": "Left: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_l_text",
+    "name": "cp_l_text",
+    "label": "Left: text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_r_tag",
+    "name": "cp_r_tag",
+    "label": "Right: tag",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_r_title",
+    "name": "cp_r_title",
+    "label": "Right: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_r_text",
+    "name": "cp_r_text",
+    "label": "Right: text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "cp_rows",
+    "name": "cp_rows",
+    "label": "Rows (each pairs a problem with the IMS answer)",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "cp_before",
+        "name": "cp_before",
+        "label": "Without IMS",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "cp_after",
+        "name": "cp_after",
+        "label": "With IMS",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

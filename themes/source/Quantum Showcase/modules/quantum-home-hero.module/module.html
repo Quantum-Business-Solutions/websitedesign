@@ -1,0 +1,20 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-hero">
+  <div class="hm-in hm-hero-grid">
+    <div class="hm-hero-copy">
+      {% if module.hh_eyebrow %}<p class="hm-eyebrow">{{ module.hh_eyebrow }}</p>{% endif %}
+      <h1 class="hm-hero-h">{% if module.hh_line1 %}<span>{{ module.hh_line1 }}</span> {% endif %}{% if module.hh_line2 %}<span>{{ module.hh_line2 }}</span> {% endif %}{% if module.hh_line3 %}<span class="is-accent">{{ module.hh_line3 }}</span>{% endif %}</h1>
+      {% if module.hh_subhead %}<p class="hm-hero-sub">{{ module.hh_subhead }}</p>{% endif %}
+      <div class="hm-cta">
+        {% if module.hh_p_label %}<a class="hm-btn" href="{{ module.hh_p_link }}">{{ module.hh_p_label }}</a>{% endif %}
+        {% if module.hh_s_label %}<a class="hm-link" href="{{ module.hh_s_link }}">{{ module.hh_s_label }}</a>{% endif %}
+      </div>
+    </div>
+    {% if module.hh_image.src %}<figure class="hm-hero-fig">
+      <div class="hm-hero-photo"><img src="{{ module.hh_image.src }}" alt="{{ module.hh_image.alt }}" width="1920" height="780" fetchpriority="high"></div>
+      {% if module.hh_inset.src %}<div class="hm-hero-inset"><img src="{{ module.hh_inset.src }}" alt="{{ module.hh_inset.alt }}" width="1600" height="657"></div>{% endif %}
+      {% if module.hh_caption %}<figcaption class="hm-cap">{{ module.hh_caption }}</figcaption>{% endif %}
+    </figure>{% endif %}
+  </div>
+  {% if module.hh_stats %}<div class="hm-in"><ul class="hm-stats">{% for st in module.hh_stats %}<li><b>{{ st.hh_num }}</b><span>{{ st.hh_stat }}</span></li>{% endfor %}</ul></div>{% endif %}
+</section>

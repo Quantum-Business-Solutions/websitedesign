@@ -1,0 +1,107 @@
+[
+  {
+    "id": "of_heading",
+    "name": "of_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "of_intro",
+    "name": "of_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "of_phone",
+    "name": "of_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "of_phone_link",
+    "name": "of_phone_link",
+    "label": "Phone link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "of_phone_label",
+    "name": "of_phone_label",
+    "label": "Line above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "of_cta",
+    "name": "of_cta",
+    "label": "Link label on each office",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "of_items",
+    "name": "of_items",
+    "label": "Offices",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 8
+    },
+    "children": [
+      {
+        "id": "of_name",
+        "name": "of_name",
+        "label": "Office",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "of_tag",
+        "name": "of_tag",
+        "label": "Tag (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "of_addr",
+        "name": "of_addr",
+        "label": "Address",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "of_link",
+        "name": "of_link",
+        "label": "Link",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

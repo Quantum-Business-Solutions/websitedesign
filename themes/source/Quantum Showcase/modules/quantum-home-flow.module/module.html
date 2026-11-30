@@ -1,0 +1,16 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-fl"><div class="hm-in">
+  <header class="hm-head">
+    <div class="hm-head-main">{% if module.fl_eyebrow %}<p class="hm-eyebrow">{{ module.fl_eyebrow }}</p>{% endif %}<h2 class="hm-h2">{{ module.fl_heading }}</h2></div>
+    {% if module.fl_intro %}<p class="hm-head-side">{{ module.fl_intro }}</p>{% endif %}
+  </header>
+  <ol class="hm-fl-row">{% for s in module.fl_steps %}
+    <li>
+      <span class="hm-fl-unit">{{ s.fl_unit }}</span>
+      <span class="hm-fl-label">{{ s.fl_label }}</span>
+      <h3>{{ s.fl_title }}</h3>
+      <p>{{ s.fl_text }}</p>
+      {% if s.fl_receive_1 or s.fl_receive_2 %}<div class="hm-fl-rec">{% if module.fl_receive_label %}<span>{{ module.fl_receive_label }}</span>{% endif %}<ul>{% if s.fl_receive_1 %}<li>{{ s.fl_receive_1 }}</li>{% endif %}{% if s.fl_receive_2 %}<li>{{ s.fl_receive_2 }}</li>{% endif %}</ul></div>{% endif %}
+    </li>{% endfor %}
+  </ol>
+</div></section>

@@ -1,0 +1,5 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm-pt"><div class="hm-in">
+  {% if module.pt_caption %}<p class="hm-pt-cap">{{ module.pt_caption }}</p>{% endif %}
+  <ul class="hm-pt-row">{% for l in module.pt_items %}<li>{{ l.pt_name }}</li>{% endfor %}</ul>
+</div></section>

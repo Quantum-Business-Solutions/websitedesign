@@ -1,0 +1,80 @@
+[
+  {
+    "id": "fq_eyebrow",
+    "name": "fq_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fq_heading",
+    "name": "fq_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fq_text",
+    "name": "fq_text",
+    "label": "Line under the heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fq_link_label",
+    "name": "fq_link_label",
+    "label": "Link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fq_link",
+    "name": "fq_link",
+    "label": "Link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fq_items",
+    "name": "fq_items",
+    "label": "Questions",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "fq_q",
+        "name": "fq_q",
+        "label": "Question",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fq_a",
+        "name": "fq_a",
+        "label": "Answer",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  }
+]

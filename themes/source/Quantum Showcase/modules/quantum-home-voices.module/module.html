@@ -1,0 +1,11 @@
+{{ require_css(get_asset_url('../../css/quantum-home.css')) }}
+<section class="hm hm-vo"><div class="hm-in">
+  <header class="hm-head">
+    <div class="hm-head-main">{% if module.vo_eyebrow %}<p class="hm-eyebrow">{{ module.vo_eyebrow }}</p>{% endif %}<h2 class="hm-h2">{{ module.vo_heading }}</h2></div>
+  </header>
+  {% for t in module.vo_items %}{% if loop.first %}
+  <figure class="hm-vo-lead"><blockquote><p>{{ t.vo_quote }}</p></blockquote><figcaption><strong>{{ t.vo_who }}</strong>{% if t.vo_role %}<span>{{ t.vo_role }}</span>{% endif %}</figcaption></figure>
+  <div class="hm-vo-grid">{% else %}
+    <figure><blockquote><p>{{ t.vo_quote }}</p></blockquote><figcaption><strong>{{ t.vo_who }}</strong>{% if t.vo_role %}<span>{{ t.vo_role }}</span>{% endif %}</figcaption></figure>{% endif %}{% if loop.last %}
+  </div>{% endif %}{% endfor %}
+</div></section>
