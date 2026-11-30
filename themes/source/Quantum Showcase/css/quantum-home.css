@@ -395,3 +395,6 @@
   .hm *,.hm *::before,.hm *::after{transition:none!important;animation:none!important}
   .hm-wk-item:hover .hm-wk-img img,.hm-sv-unit:hover .hm-sv-img img{transform:none}
 }
+
+/* IMS MOBILE EYEBROW: balance the two lines instead of leaving one orphan word */
+@media(max-width:560px){.hm-eyebrow{text-wrap:balance;letter-spacing:.12em}}

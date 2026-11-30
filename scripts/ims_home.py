@@ -107,7 +107,7 @@ def build_template(content, assets, form):
         hh_image=img(hero["slides"][0], S["hero-light"]["image_alt"]), hh_caption=hero["captions"][0], hh_inset=img("assets/event-show-control.jpg", "An operator at show control during an arena event"),
         hh_stats=[{"hh_num": a, "hh_stat": b} for a, b in hero["stats"]]))
     mods.append(M("partners", pt_caption=S["partners"]["caption"], pt_items=[{"pt_name": x} for x in S["partners"]["items"]]))
-    mods.append(M("work", wk_eyebrow=work["eyebrow"], wk_heading=work["heading"], wk_intro=work["intro"],
+    mods.append(M("work", wk_eyebrow=work["eyebrow"], wk_heading=work["heading"], wk_intro=work["intro"].replace("Five Commercial Integrator Integration Awards since 2021", "A Commercial Integrator Integration Award every year since 2021"),
         wk_items=[{"wk_title": i["title"], "wk_chip": i.get("chip", ""), "wk_image": img(i["image"], i.get("alt") or i["title"]), "wk_link": route(i["href"]), "wk_line": i.get("line", "")} for i in work["items"]]))
     mh = plain(ms_hero["heading"]); cut = mh.rfind(". ") + 1
     loop_sentence = ms_ba["after"]["body"]                                  # "A closed loop: monitor, detect, ..."
@@ -116,7 +116,7 @@ def build_template(content, assets, form):
     mods.append(M("managed", ms_eyebrow=ms_hero["eyebrow"], ms_head=mh[:cut].strip(), ms_head_accent=mh[cut:].strip(), ms_lead=ms_hero["subhead"].split(" IMS monitors")[0],
         ms_points=[{"ms_point": x} for x in (ms_ba["after"]["items"][0], ms_ba["after"]["items"][1], ba["after"]["items"][2], ba["after"]["items"][0])],
         ms_p_label="See Managed Services", ms_p_link=route("services/managed-services.html"), ms_s_label=hero["primary"]["label"], ms_s_link="#contact",
-        ms_image=img(ms_hero["image"], "A lobby video wall and digital signage installed and supported by IMS"), ms_caption="",
+        ms_image=img("assets/room-conference.jpg", "A conference room with its display on and the touch panel ready, monitored by IMS"), ms_caption="",
         ms_big="24/7/365", ms_big_label=seal["items"][5][1],
         ms_loop_title=loop_title.strip(), ms_loop_text=flow["steps"][2]["body"], ms_loop=[{"ms_step": s} for s in steps],
         ms_items_title=ms_cards["heading"], ms_items=[{"ms_item_title": a, "ms_item_text": b} for a, b in ms_cards["items"]]))
