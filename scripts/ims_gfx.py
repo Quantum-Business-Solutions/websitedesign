@@ -190,13 +190,14 @@ def page_event_staging():
 
 def page_why_ims():
     s = secs("why-ims.html"); seal = s["seal"]; ba = s["beforeafter"]; b, a = ba["before"], ba["after"]
+    aw = dict(s["awards"], heading=s["awards"]["intro"].rstrip("."), intro="")     # the hero already carries the awards heading, word for word
     return [
         section(hero("hb", s["hero"], "team-integrator-of-year.jpg", s["hero"]["image_alt"], s["hero"]["image_alt"] + ".",
                      [("2025", "Integrator of the Year, named by NSCA, Commercial Integrator and Security Sales & Integration."),
                       ("Top 50", "SCN Top 50 Systems Integrators in 2023, 2024 and 2025."),
                       ("ISO/IEC 27001:2022", "Information security management that meets the international standard."),
                       ("AVIXA APEx", "AVIXA AV Provider of Excellence, and InfoComm Diamond level certification.")], hb_theme="dark")),
-        section(awards(s["awards"], secs("about.html")["timeline"], theme="paper")),
+        section(awards(aw, secs("about.html")["timeline"], theme="paper")),
         section(M("card-grid", eyebrow=seal.get("eyebrow", ""), heading=seal["heading"], intro=seal.get("intro", ""),
                   items=[{"cg_num": i[0], "cg_title": i[1], "cg_text": i[2]} for i in seal["items"]]), True),
         section(M("vs-compare", eyebrow=ba.get("eyebrow", ""), heading=ba["heading"],

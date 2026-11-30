@@ -47,6 +47,8 @@
       measure(el);
       el.classList.add('gfx-armed');
       io.observe(el);
+      // keyboard focus landing inside a graphic that has not drawn yet shows it at once
+      el.addEventListener('focusin', function () { if (!el.classList.contains('is-in')) { io.unobserve(el); el.classList.remove('gfx-armed'); el.classList.add('is-in'); } });
     });
     window.addEventListener('resize', function () {
       armed.forEach(function (el) { if (!el.classList.contains('is-in')) measure(el); });
