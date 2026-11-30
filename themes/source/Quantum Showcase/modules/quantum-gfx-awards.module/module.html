@@ -1,0 +1,22 @@
+{{ require_css(get_asset_url('../../css/quantum-gfx.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-gfx.js'), 'footer') }}
+<section class="gfx gfx-aw{% if module.aw_theme == 'dark' %} is-dark{% elif module.aw_theme == 'ground' %} is-ground{% endif %}"><div class="gfx-in">
+  <header class="gfx-head"><div class="gfx-head-main">{% if module.aw_eyebrow %}<p class="gfx-eyebrow">{{ module.aw_eyebrow }}</p>{% endif %}<h2 class="gfx-h2">{{ module.aw_heading }}</h2></div>{% if module.aw_intro %}<p class="gfx-head-side">{{ module.aw_intro }}</p>{% endif %}</header>
+  {% set n = module.aw_to - module.aw_from + 1 %}
+  <div class="gfx-aw-fig" data-gfx-anim>
+  <div class="gfx-aw-chart" style="--n:{{ n }}" role="group" aria-label="{{ module.aw_desc }}">
+    <span class="gfx-aw-axis" aria-hidden="true"></span>{% if module.aw_axis_label %}<span class="gfx-aw-axis-k" aria-hidden="true">{{ module.aw_axis_label }}</span>{% endif %}
+    {% for r in module.aw_rows %}{% set ys = r.aw_marks|map(attribute='aw_year')|sort %}
+    <div class="gfx-aw-rowh" style="--r:{{ loop.index }}"><b>{{ r.aw_series }}</b><span>{{ r.aw_by }}</span></div>
+    <div class="gfx-aw-track" style="--r:{{ loop.index }}" aria-hidden="true">{% if ys|length > 1 %}<i class="gfx-aw-run" style="left:{{ ((ys|first - module.aw_from + 0.5) / n * 100)|round(3) }}%;width:{{ ((ys|last - ys|first) / n * 100)|round(3) }}%"></i>{% endif %}</div>{% endfor %}
+    {% for y in range(module.aw_from, module.aw_to + 1) %}{% set c = loop.index %}
+    <i class="gfx-aw-guide" style="--c:{{ c }};grid-row:2/span {{ module.aw_rows|length }}" aria-hidden="true"></i>
+    <div class="gfx-aw-yr"><div class="gfx-aw-year" style="--c:{{ c }}">{{ y }}</div>{% for r in module.aw_rows %}{% set ri = loop.index %}{% for m in r.aw_marks %}{% if m.aw_year|int == y %}
+      <div class="gfx-aw-mark{% if r.aw_major %} is-major{% endif %}" style="--c:{{ c }};--r:{{ ri }}"><i class="gfx-aw-dot" aria-hidden="true"></i><b class="gfx-aw-what">{{ m.aw_what or r.aw_series }}</b>{% if m.aw_for %}{% if m.aw_link %}<a class="gfx-aw-for" href="{{ m.aw_link }}">{{ m.aw_for }}</a>{% else %}<span class="gfx-aw-for">{{ m.aw_for }}</span>{% endif %}{% endif %}<span class="gfx-aw-by">{% if m.aw_what %}{{ r.aw_series }}, {% endif %}{{ r.aw_by }}</span></div>{% endif %}{% endfor %}{% endfor %}</div>{% endfor %}
+  </div>
+  {% if module.aw_strip_title %}{% set on = module.aw_strip_years|replace(" ", "")|split(",") %}
+  <div class="gfx-aw-strip"><div class="gfx-aw-strip-h"><b>{{ module.aw_strip_title }}</b><span>{{ module.aw_strip_text }}</span></div>
+    <ol class="gfx-aw-ruler" style="--n:{{ module.aw_strip_to - module.aw_strip_from + 1 }}" aria-hidden="true">{% for y in range(module.aw_strip_from, module.aw_strip_to + 1) %}<li{% if y|string in on %} class="is-on"{% endif %} style="--k:{{ loop.index0 }}"><s>{{ (y / 100)|int }}</s>{{ "%02d"|format(y % 100) }}</li>{% endfor %}</ol>
+  </div>{% endif %}
+  </div>
+</div></section>

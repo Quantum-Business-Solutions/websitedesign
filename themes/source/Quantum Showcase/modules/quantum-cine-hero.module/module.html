@@ -2,7 +2,7 @@
 {{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
 <section class="ci ci-dark ci-hero">
   <div class="ci-hero-stage">
-    {% for s in module.ch_slides %}{% if s.ch_image.src %}<div class="ci-hero-slide{% if loop.first %} is-on{% endif %}{% if s.ch_focus and s.ch_focus != 'center' %} is-{{ s.ch_focus }}{% endif %}" data-cap="{{ s.ch_caption|escape }}"><img src="{{ s.ch_image.src }}" alt="{{ s.ch_image.alt }}" width="1920" height="780" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}></div>{% endif %}{% endfor %}
+    {% for s in module.ch_slides %}{% if s.ch_image.src %}<div class="ci-hero-slide{% if loop.first %} is-on{% endif %}{% if s.ch_focus and s.ch_focus != 'center' %} is-{{ s.ch_focus }}{% endif %}" data-cap="{{ s.ch_caption|escape }}"><img src="{{ s.ch_image.src }}" alt="{{ s.ch_image.alt }}" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}></div>{% endif %}{% endfor %}
   </div>
   <div class="ci-hero-grade"></div>
   <div class="ci-hero-body"><div class="ci-in">

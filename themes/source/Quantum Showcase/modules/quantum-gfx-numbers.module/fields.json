@@ -1,0 +1,113 @@
+[
+  {
+    "id": "nm_eyebrow",
+    "name": "nm_eyebrow",
+    "label": "Eyebrow (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_heading",
+    "name": "nm_heading",
+    "label": "Heading (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_intro",
+    "name": "nm_intro",
+    "label": "Intro (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "nm_items",
+    "name": "nm_items",
+    "label": "Numbers",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "nm_key",
+        "name": "nm_key",
+        "label": "Small label above the number",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_value",
+        "name": "nm_value",
+        "label": "Number (digits only)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_suffix",
+        "name": "nm_suffix",
+        "label": "After the number, for example ×",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_label",
+        "name": "nm_label",
+        "label": "What it is",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "nm_note",
+        "name": "nm_note",
+        "label": "Detail",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "nm_theme",
+    "name": "nm_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  }
+]

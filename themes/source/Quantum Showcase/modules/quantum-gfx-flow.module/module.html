@@ -1,0 +1,17 @@
+{{ require_css(get_asset_url('../../css/quantum-gfx.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-gfx.js'), 'footer') }}
+<section class="gfx gfx-fx{% if module.fx_theme == 'dark' %} is-dark{% elif module.fx_theme == 'ground' %} is-ground{% endif %}" data-n="{{ module.fx_steps|length }}"><div class="gfx-in">
+  <header class="gfx-head"><div class="gfx-head-main">{% if module.fx_eyebrow %}<p class="gfx-eyebrow">{{ module.fx_eyebrow }}</p>{% endif %}<h2 class="gfx-h2">{{ module.fx_heading }}</h2></div>{% if module.fx_intro %}<p class="gfx-head-side">{{ module.fx_intro }}</p>{% endif %}</header>
+  <figure class="gfx-fx-fig" data-gfx-anim style="--n:{{ module.fx_steps|length }}">
+    {% if module.fx_desc %}<figcaption class="gfx-sr">{{ module.fx_desc }}</figcaption>{% endif %}
+    <ol class="gfx-fx-row">{% for s in module.fx_steps %}
+      {% set u_start = loop.first or module.fx_steps[loop.index0 - 1].fx_unit != s.fx_unit %}{% set u_end = loop.last or module.fx_steps[loop.index].fx_unit != s.fx_unit %}{% set hand = u_end and not loop.last and module.fx_hand_label %}
+      <li class="gfx-fx-step{% if u_start %} is-unit-start{% endif %}{% if u_end %} is-unit-end{% endif %}{% if hand %} has-hand{% endif %}{% if module.fx_active == loop.index %} is-active{% endif %}" style="--i:{{ loop.index0 }}">
+        <div class="gfx-fx-unit">{% if s.fx_unit %}<span class="gfx-fx-unit-name">{% if u_start %}{% if s.fx_unit_link %}<a href="{{ s.fx_unit_link }}">{{ s.fx_unit }}</a>{% else %}{{ s.fx_unit }}{% endif %}{% else %}<span class="gfx-sr">{{ s.fx_unit }}</span>{% endif %}</span><svg class="gfx-fx-dim" width="100%" height="13" aria-hidden="true" focusable="false"><line class="gfx-d" x1="0" y1="6.5" x2="100%" y2="6.5"/>{% if u_start %}<line class="gfx-tick" x1="0.5" y1="0" x2="0.5" y2="13"/>{% endif %}{% if u_end %}<svg x="100%"><line class="gfx-tick" x1="-0.5" y1="0" x2="-0.5" y2="13"/></svg>{% endif %}</svg>{% endif %}</div>
+        <div class="gfx-fx-wire"><svg width="100%" height="28" aria-hidden="true" focusable="false"><rect class="gfx-node" x="0.75" y="5.75" width="16.5" height="16.5"/><rect class="gfx-node-core" x="6" y="11" width="6" height="6"/>{% if not loop.last %}<line class="gfx-w" x1="24" y1="14" x2="100%" y2="14"/><svg x="100%" y="14"><path class="gfx-w gfx-arrow" d="M-13 -5.5L-3 0L-13 5.5" style="stroke-dasharray:none"/></svg>{% if hand %}<svg x="50%" y="14"><path class="gfx-w gfx-tick" d="M-3 -8v16M3 -8v16" style="stroke-dasharray:none"/></svg>{% endif %}{% endif %}</svg>{% if hand %}<span class="gfx-fx-hand">{{ module.fx_hand_label }}</span>{% endif %}</div>
+        <div class="gfx-fx-body"><span class="gfx-fx-num">{{ "%02d"|format(loop.index) }}{% if module.fx_active == loop.index and module.fx_active_tag %}<em>{{ module.fx_active_tag }}</em>{% endif %}</span><span class="gfx-fx-label">{{ s.fx_label }}</span>{% if s.fx_title %}<h3>{{ s.fx_title }}</h3>{% endif %}{% if s.fx_text %}<p>{{ s.fx_text }}</p>{% endif %}</div>
+        <div class="gfx-fx-out">{% if s.fx_receive_1 or s.fx_receive_2 %}{% if module.fx_receive_label %}<span class="gfx-fx-out-k">{{ module.fx_receive_label }}</span>{% endif %}<ul>{% if s.fx_receive_1 %}<li>{{ s.fx_receive_1 }}</li>{% endif %}{% if s.fx_receive_2 %}<li>{{ s.fx_receive_2 }}</li>{% endif %}</ul>{% endif %}</div>
+      </li>{% endfor %}
+    </ol>
+  </figure>
+</div></section>

@@ -1,0 +1,8 @@
+{{ require_css(get_asset_url('../../css/quantum-gfx.css')) }}
+{{ require_js(get_asset_url('../../js/quantum-gfx.js'), 'footer') }}
+<section class="gfx gfx-nm{% if module.nm_theme == 'dark' %} is-dark{% elif module.nm_theme == 'ground' %} is-ground{% endif %}{% if module.nm_heading %} has-head{% endif %}" data-gfx-anim><div class="gfx-in">
+  {% if module.nm_heading %}<header class="gfx-head"><div class="gfx-head-main">{% if module.nm_eyebrow %}<p class="gfx-eyebrow">{{ module.nm_eyebrow }}</p>{% endif %}<h2 class="gfx-h2">{{ module.nm_heading }}</h2></div>{% if module.nm_intro %}<p class="gfx-head-side">{{ module.nm_intro }}</p>{% endif %}</header>{% endif %}
+  <ul class="gfx-nm-row" style="--n:{{ module.nm_items|length }}">{% for x in module.nm_items %}
+    <li>{% if x.nm_key %}<span class="gfx-nm-k">{{ x.nm_key }}</span>{% endif %}<span class="gfx-sr">{{ x.nm_value }}{{ x.nm_suffix }}</span><span class="gfx-nm-v" aria-hidden="true" data-gfx-count="{{ x.nm_value }}">{{ x.nm_value }}{% if x.nm_suffix %}<i>{{ x.nm_suffix }}</i>{% endif %}</span><span class="gfx-nm-l"><strong>{{ x.nm_label }}</strong>{{ x.nm_note }}</span></li>{% endfor %}
+  </ul>
+</div></section>

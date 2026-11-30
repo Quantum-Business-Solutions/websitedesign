@@ -1,0 +1,178 @@
+[
+  {
+    "id": "fx_eyebrow",
+    "name": "fx_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_heading",
+    "name": "fx_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_intro",
+    "name": "fx_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_receive_label",
+    "name": "fx_receive_label",
+    "label": "Label on the rail of what the customer receives",
+    "type": "text",
+    "default": "What you receive",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_hand_label",
+    "name": "fx_hand_label",
+    "label": "Label where one business unit hands to the next (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_active",
+    "name": "fx_active",
+    "label": "Highlight a stage (its number, 0 for none)",
+    "type": "number",
+    "default": 0,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "fx_active_tag",
+    "name": "fx_active_tag",
+    "label": "Tag on the highlighted stage (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_desc",
+    "name": "fx_desc",
+    "label": "Description of the diagram for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "fx_steps",
+    "name": "fx_steps",
+    "label": "Stages",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "fx_label",
+        "name": "fx_label",
+        "label": "Stage",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fx_unit",
+        "name": "fx_unit",
+        "label": "Business unit (stages that share one are bracketed together)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fx_unit_link",
+        "name": "fx_unit_link",
+        "label": "Business unit page (optional)",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fx_title",
+        "name": "fx_title",
+        "label": "Title",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fx_text",
+        "name": "fx_text",
+        "label": "Text",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fx_receive_1",
+        "name": "fx_receive_1",
+        "label": "Customer receives, first",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "fx_receive_2",
+        "name": "fx_receive_2",
+        "label": "Customer receives, second",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "fx_theme",
+    "name": "fx_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  }
+]

@@ -1,0 +1,294 @@
+[
+  {
+    "id": "mp_eyebrow",
+    "name": "mp_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_heading",
+    "name": "mp_heading",
+    "label": "Heading, first part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_accent",
+    "name": "mp_accent",
+    "label": "Heading, second part (in blue; used when this is the page heading)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_level",
+    "name": "mp_level",
+    "label": "Heading level",
+    "type": "choice",
+    "default": "h2",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "h2",
+        "Section heading"
+      ],
+      [
+        "h1",
+        "Page heading (use as the hero)"
+      ]
+    ],
+    "display": "select"
+  },
+  {
+    "id": "mp_intro",
+    "name": "mp_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_phone_label",
+    "name": "mp_phone_label",
+    "label": "Label above the phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_phone",
+    "name": "mp_phone",
+    "label": "Phone number",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_phone_link",
+    "name": "mp_phone_link",
+    "label": "Phone link, for example tel:+16103611870",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_s_label",
+    "name": "mp_s_label",
+    "label": "Link label (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_s_link",
+    "name": "mp_s_link",
+    "label": "Link (optional)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_desc",
+    "name": "mp_desc",
+    "label": "Description of the map for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_go",
+    "name": "mp_go",
+    "label": "Label of the link to an office page",
+    "type": "text",
+    "default": "Office page",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_detail_key",
+    "name": "mp_detail_key",
+    "label": "Close-up: letter that marks it on the map",
+    "type": "text",
+    "default": "A",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_detail_title",
+    "name": "mp_detail_title",
+    "label": "Close-up: title",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "mp_rail",
+    "name": "mp_rail",
+    "label": "Show the list of offices under the map",
+    "type": "boolean",
+    "default": true,
+    "required": false,
+    "locked": false,
+    "display": "checkbox"
+  },
+  {
+    "id": "mp_items",
+    "name": "mp_items",
+    "label": "Offices",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 12
+    },
+    "children": [
+      {
+        "id": "mp_name",
+        "name": "mp_name",
+        "label": "Office",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "mp_tag",
+        "name": "mp_tag",
+        "label": "Small label, for example Headquarters",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "mp_addr",
+        "name": "mp_addr",
+        "label": "Address",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "mp_link",
+        "name": "mp_link",
+        "label": "Office page",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "mp_lon",
+        "name": "mp_lon",
+        "label": "Longitude (west is negative)",
+        "type": "number",
+        "default": -96,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 0.0001
+      },
+      {
+        "id": "mp_lat",
+        "name": "mp_lat",
+        "label": "Latitude",
+        "type": "number",
+        "default": 38,
+        "required": false,
+        "locked": false,
+        "display": "text",
+        "step": 0.0001
+      },
+      {
+        "id": "mp_hq",
+        "name": "mp_hq",
+        "label": "This is the headquarters",
+        "type": "boolean",
+        "default": false,
+        "required": false,
+        "locked": false,
+        "display": "checkbox"
+      },
+      {
+        "id": "mp_side",
+        "name": "mp_side",
+        "label": "Where the name sits beside the pin",
+        "type": "choice",
+        "default": "right",
+        "required": false,
+        "locked": false,
+        "choices": [
+          [
+            "right",
+            "Right"
+          ],
+          [
+            "left",
+            "Left"
+          ],
+          [
+            "top",
+            "Above"
+          ],
+          [
+            "bottom",
+            "Below"
+          ]
+        ],
+        "display": "select"
+      },
+      {
+        "id": "mp_detail",
+        "name": "mp_detail",
+        "label": "Draw this office in the close-up (for offices too near each other to tell apart)",
+        "type": "boolean",
+        "default": false,
+        "required": false,
+        "locked": false,
+        "display": "checkbox"
+      }
+    ]
+  },
+  {
+    "id": "mp_theme",
+    "name": "mp_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  }
+]

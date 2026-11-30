@@ -1,0 +1,238 @@
+[
+  {
+    "id": "aw_eyebrow",
+    "name": "aw_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_heading",
+    "name": "aw_heading",
+    "label": "Heading",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_intro",
+    "name": "aw_intro",
+    "label": "Intro",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_from",
+    "name": "aw_from",
+    "label": "First year on the axis",
+    "type": "number",
+    "default": 2021,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "aw_to",
+    "name": "aw_to",
+    "label": "Last year on the axis",
+    "type": "number",
+    "default": 2026,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "aw_axis_label",
+    "name": "aw_axis_label",
+    "label": "Label on the axis",
+    "type": "text",
+    "default": "Year awarded",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_desc",
+    "name": "aw_desc",
+    "label": "Description of the chart for screen readers",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_rows",
+    "name": "aw_rows",
+    "label": "Award rows",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 6
+    },
+    "children": [
+      {
+        "id": "aw_series",
+        "name": "aw_series",
+        "label": "Award",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "aw_by",
+        "name": "aw_by",
+        "label": "Who gives it",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "aw_major",
+        "name": "aw_major",
+        "label": "Draw this row's marks larger",
+        "type": "boolean",
+        "default": false,
+        "required": false,
+        "locked": false,
+        "display": "checkbox"
+      },
+      {
+        "id": "aw_marks",
+        "name": "aw_marks",
+        "label": "Years won",
+        "type": "group",
+        "required": false,
+        "locked": false,
+        "default": [],
+        "occurrence": {
+          "min": 0,
+          "max": 16
+        },
+        "children": [
+          {
+            "id": "aw_year",
+            "name": "aw_year",
+            "label": "Year",
+            "type": "number",
+            "default": 2025,
+            "required": false,
+            "locked": false,
+            "display": "text",
+            "step": 1
+          },
+          {
+            "id": "aw_what",
+            "name": "aw_what",
+            "label": "Category or title",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          },
+          {
+            "id": "aw_for",
+            "name": "aw_for",
+            "label": "Project or note",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          },
+          {
+            "id": "aw_link",
+            "name": "aw_link",
+            "label": "Project page (optional)",
+            "type": "text",
+            "default": "",
+            "required": false,
+            "locked": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aw_strip_title",
+    "name": "aw_strip_title",
+    "label": "Second strip: title (leave empty to hide)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_strip_text",
+    "name": "aw_strip_text",
+    "label": "Second strip: text",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_strip_from",
+    "name": "aw_strip_from",
+    "label": "Second strip: first year",
+    "type": "number",
+    "default": 2012,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "aw_strip_to",
+    "name": "aw_strip_to",
+    "label": "Second strip: last year",
+    "type": "number",
+    "default": 2024,
+    "required": false,
+    "locked": false,
+    "display": "text",
+    "step": 1
+  },
+  {
+    "id": "aw_strip_years",
+    "name": "aw_strip_years",
+    "label": "Second strip: years marked, separated by commas",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "aw_theme",
+    "name": "aw_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "paper",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "paper",
+        "White"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ],
+      [
+        "dark",
+        "Navy"
+      ]
+    ],
+    "display": "select"
+  }
+]

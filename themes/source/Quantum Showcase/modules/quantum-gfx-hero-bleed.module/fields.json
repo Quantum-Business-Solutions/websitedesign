@@ -1,0 +1,152 @@
+[
+  {
+    "id": "hb_eyebrow",
+    "name": "hb_eyebrow",
+    "label": "Eyebrow",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_heading",
+    "name": "hb_heading",
+    "label": "Heading, first part",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_accent",
+    "name": "hb_accent",
+    "label": "Heading, second part (in blue)",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_sub",
+    "name": "hb_sub",
+    "label": "Subhead",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_p_label",
+    "name": "hb_p_label",
+    "label": "Primary button label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_p_link",
+    "name": "hb_p_link",
+    "label": "Primary button link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_s_label",
+    "name": "hb_s_label",
+    "label": "Second link label",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_s_link",
+    "name": "hb_s_link",
+    "label": "Second link",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_photo",
+    "name": "hb_photo",
+    "label": "Photograph",
+    "type": "image",
+    "default": {
+      "src": "",
+      "alt": "",
+      "loading": "lazy"
+    },
+    "required": false,
+    "locked": false,
+    "responsive": true,
+    "resizable": true,
+    "show_loading": false
+  },
+  {
+    "id": "hb_caption",
+    "name": "hb_caption",
+    "label": "Caption under the photograph",
+    "type": "text",
+    "default": "",
+    "required": false,
+    "locked": false
+  },
+  {
+    "id": "hb_facts",
+    "name": "hb_facts",
+    "label": "Facts under the hero",
+    "type": "group",
+    "required": false,
+    "locked": false,
+    "default": [],
+    "occurrence": {
+      "min": 0,
+      "max": 4
+    },
+    "children": [
+      {
+        "id": "hb_fact_title",
+        "name": "hb_fact_title",
+        "label": "Fact",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      },
+      {
+        "id": "hb_fact_text",
+        "name": "hb_fact_text",
+        "label": "Detail",
+        "type": "text",
+        "default": "",
+        "required": false,
+        "locked": false
+      }
+    ]
+  },
+  {
+    "id": "hb_theme",
+    "name": "hb_theme",
+    "label": "Background",
+    "type": "choice",
+    "default": "dark",
+    "required": false,
+    "locked": false,
+    "choices": [
+      [
+        "dark",
+        "Navy"
+      ],
+      [
+        "ground",
+        "Pale blue-grey"
+      ]
+    ],
+    "display": "select"
+  }
+]

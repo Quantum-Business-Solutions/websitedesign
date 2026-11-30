@@ -131,12 +131,12 @@
       i = next;
       if (now) now.textContent = pad(i + 1);
       if (cap) { cap.classList.add('is-out'); setTimeout(function () { cap.textContent = slides[i].getAttribute('data-cap') || ''; cap.classList.remove('is-out'); }, 600); }
-      run();
+      run(); warm();
       timer = setTimeout(go, hold);
     }
-    function play() { if (!timer && seen && !doc.hidden) { run(); timer = setTimeout(go, hold); } }
+    function play() { if (!timer && seen && !doc.hidden) { run(); warm(); timer = setTimeout(go, hold); } }
     function stop() { clearTimeout(timer); timer = null; }
-    all('img', el).forEach(function (im) { im.loading = 'eager'; });
+    function warm() { var im = slides[(i + 1) % slides.length].querySelector('img'); if (im) im.loading = 'eager'; }   /* fetch the next photograph while this one holds */
     if (hasIO) new IntersectionObserver(function (es) { seen = es[0].isIntersecting; if (seen) play(); else stop(); }, { threshold: 0.1 }).observe(el);
     doc.addEventListener('visibilitychange', function () { if (doc.hidden) stop(); else play(); });
     play();

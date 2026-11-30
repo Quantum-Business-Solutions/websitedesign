@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-gfx.css')) }}
+<section class="gfx gfx-hero gfx-hb{% if module.hb_theme == 'dark' %} is-dark{% endif %}">
+  <div class="gfx-in"><div class="gfx-hb-top">
+    <div class="gfx-hb-main">
+      {% if module.hb_eyebrow %}<p class="gfx-eyebrow">{{ module.hb_eyebrow }}</p>{% endif %}
+      <h1 class="gfx-h1">{{ module.hb_heading }}{% if module.hb_accent %} <span>{{ module.hb_accent }}</span>{% endif %}</h1>
+    </div>
+    <div class="gfx-hb-side">{% if module.hb_sub %}<p class="gfx-hero-sub">{{ module.hb_sub }}</p>{% endif %}{% if module.hb_p_label or module.hb_s_label %}<div class="gfx-cta">{% if module.hb_p_label %}<a class="gfx-btn" href="{{ module.hb_p_link }}">{{ module.hb_p_label }}</a>{% endif %}{% if module.hb_s_label %}<a class="gfx-link" href="{{ module.hb_s_link }}">{{ module.hb_s_label }}</a>{% endif %}</div>{% endif %}</div>
+  </div></div>
+  <figure class="gfx-hb-photo">{% if module.hb_photo.src %}<img src="{{ module.hb_photo.src }}" alt="{{ module.hb_photo.alt }}" loading="eager" fetchpriority="high">{% endif %}</figure>
+  <div class="gfx-in">{% if module.hb_caption %}<div class="gfx-dim" aria-hidden="true"></div><p class="gfx-dim-cap">{{ module.hb_caption }}</p>{% endif %}
+  {% if module.hb_facts %}<ul class="gfx-facts" style="--n:{{ module.hb_facts|length }}">{% for x in module.hb_facts %}<li><b>{{ x.hb_fact_title }}</b><span>{{ x.hb_fact_text }}</span></li>{% endfor %}</ul>{% endif %}</div>
+</section>

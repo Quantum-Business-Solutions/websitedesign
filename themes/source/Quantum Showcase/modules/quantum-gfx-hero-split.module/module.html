@@ -1,0 +1,13 @@
+{{ require_css(get_asset_url('../../css/quantum-gfx.css')) }}
+<section class="gfx gfx-hero gfx-hs{% if module.hs_theme == 'dark' %} is-dark{% endif %}{% if module.hs_fit == 'natural' %} is-natural{% endif %}"><div class="gfx-in">
+  <div class="gfx-hs-grid">
+    <div class="gfx-hs-text">
+      {% if module.hs_eyebrow %}<p class="gfx-eyebrow">{{ module.hs_eyebrow }}</p>{% endif %}
+      <h1 class="gfx-h1">{{ module.hs_heading }}{% if module.hs_accent %} <span>{{ module.hs_accent }}</span>{% endif %}</h1>
+      {% if module.hs_sub %}<p class="gfx-hero-sub">{{ module.hs_sub }}</p>{% endif %}
+      {% if module.hs_p_label or module.hs_s_label %}<div class="gfx-cta">{% if module.hs_p_label %}<a class="gfx-btn" href="{{ module.hs_p_link }}">{{ module.hs_p_label }}</a>{% endif %}{% if module.hs_s_label %}<a class="gfx-link" href="{{ module.hs_s_link }}">{{ module.hs_s_label }}</a>{% endif %}</div>{% endif %}
+    </div>
+    <figure class="gfx-hs-fig"><div class="gfx-hs-photo">{% if module.hs_photo.src %}<img src="{{ module.hs_photo.src }}" alt="{{ module.hs_photo.alt }}" loading="eager" fetchpriority="high">{% endif %}</div>{% if module.hs_caption %}<div class="gfx-dim" aria-hidden="true"></div><figcaption class="gfx-dim-cap">{{ module.hs_caption }}</figcaption>{% endif %}</figure>
+  </div>
+  {% if module.hs_facts %}<ul class="gfx-facts" style="--n:{{ module.hs_facts|length }}">{% for x in module.hs_facts %}<li><b>{{ x.hs_fact_title }}</b><span>{{ x.hs_fact_text }}</span></li>{% endfor %}</ul>{% endif %}
+</div></section>

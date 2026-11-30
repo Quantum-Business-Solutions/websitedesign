@@ -12,7 +12,7 @@
   <div class="ci-reel-view" tabindex="-1"><ol class="ci-reel-track">
     {% for it in module.cr_items %}<li class="ci-reel-item">
       <a class="ci-reel-card" href="{{ it.cr_link }}">
-        <div class="ci-frame">{% if it.cr_image.src %}<img src="{{ it.cr_image.src }}" alt="{{ it.cr_image.alt }}" width="1600" height="630" loading="lazy">{% endif %}</div>
+        <div class="ci-frame">{% if it.cr_image.src %}<img src="{{ it.cr_image.src }}" alt="{{ it.cr_image.alt }}" loading="lazy">{% endif %}</div>
         {% if it.cr_chip %}<span class="ci-reel-chip">{{ it.cr_chip }}</span>{% endif %}
         <div class="ci-reel-meta">
           <span class="ci-reel-n" aria-hidden="true">{{ "%02d"|format(loop.index) }}</span>

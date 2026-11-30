@@ -2,7 +2,7 @@
 {{ require_js(get_asset_url('../../js/quantum-cine.js'), 'footer') }}
 <section class="ci ci-dark ci-vo">
   {% if module.cv_image.src %}<figure class="ci-vo-photo">
-    <div class="ci-frame" data-ci-drift><img src="{{ module.cv_image.src }}" alt="{{ module.cv_image.alt }}" width="1600" height="657" loading="lazy"></div>
+    <div class="ci-frame" data-ci-drift><img src="{{ module.cv_image.src }}" alt="{{ module.cv_image.alt }}" loading="lazy"></div>
     {% if module.cv_caption %}<figcaption class="ci-vo-cap">{{ module.cv_caption }}</figcaption>{% endif %}
   </figure>{% endif %}
   <div class="ci-in ci-vo-body">

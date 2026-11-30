@@ -6,7 +6,13 @@
 
   function measure(root) {
     root.querySelectorAll('.gfx-w,.gfx-d,.gfx-mp-land,.gfx-mp-leader').forEach(function (el) {
-      try { el.style.setProperty('--len', Math.ceil(el.getTotalLength()) + 2); } catch (e) {}
+      var len = 0;
+      try {
+        // percent-length lines report an unreliable getTotalLength, so a horizontal line takes its svg's width
+        if (el.tagName.toLowerCase() === 'line') len = el.ownerSVGElement.getBoundingClientRect().width;
+        else len = el.getTotalLength();
+      } catch (e) {}
+      if (len) el.style.setProperty('--len', Math.ceil(len) + 8);
     });
   }
   function settle(el) {
@@ -35,11 +41,15 @@
         el.querySelectorAll('[data-gfx-count]').forEach(settle);
         setTimeout(function () { el.classList.add('gfx-done'); }, 5000);
       });
-    }, { threshold: 0.22 });
-    document.querySelectorAll('[data-gfx-anim]').forEach(function (el) {
+    }, { threshold: 0, rootMargin: '0px 0px -18% 0px' });
+    var armed = [].slice.call(document.querySelectorAll('[data-gfx-anim]'));
+    armed.forEach(function (el) {
       measure(el);
       el.classList.add('gfx-armed');
       io.observe(el);
+    });
+    window.addEventListener('resize', function () {
+      armed.forEach(function (el) { if (!el.classList.contains('is-in')) measure(el); });
     });
   }
 
