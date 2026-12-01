@@ -98,12 +98,11 @@ SHOTS = {
     "five-below-medallion-hall": dict(
         hero=("work-five-below.jpg", "50% 30%", "blue", "left"), badge="ci-2024.png", heading="The Lits Brothers Building, Philadelphia",
         gallery=[("work-five-below.jpg", "", "Medallion Hall, a conference theater in the historic Lits Brothers Building.", "12", "21/9", True, False, 50, 50, 100),
-                 ("work-five-below.jpg", "Detail", "Nine pendant speakers and four ceiling microphone arrays cover the tiered seats.", "7", "4/3", False, False, 20, 60, 100),
-                 ("work-five-below.jpg", "Detail", "The three screens, against 125-year-old exposed brick.", "5", "4/5", False, True, 90, 40, 100)]),
+                 ("work-five-below.jpg", "Detail", "Audio in Medallion Hall: two column arrays, nine pendant speakers and four ceiling microphone arrays.", "7", "4/3", False, False, 20, 60, 100),
+                 ("work-five-below.jpg", "Detail", "Medallion Hall, against the building's original exposed brick.", "5", "4/5", False, True, 90, 40, 100)]),
     "west-chester-learning-stair": dict(
         hero=("work-wcu-video-wall.jpg", "60% 45%", "paper", "left"), badge="ci-2023.png", heading="Science and Engineering Commons Center",
         gallery=[("work-wcu-video-wall.jpg", "Detail", "264 direct-view LED panels, 23 by 24 feet, flanked by wall-mounted column line arrays.", "5", "3/4", False, False, 63, 45, 100),
-                 ("hero-video-wall.jpg", "", "Direct-view LED, set flush into the wall.", "7", "4/3", False, True, 70, 50, 100),
                  ("work-wcu-video-wall.jpg", "", "The Learning Stair, beside the dining hall in the Science and Engineering Commons Center.", "12", "21/9", True, False, 50, 50, 100)]),
     "whitney-athletic-center": dict(
         hero=("work-whitney.jpg", "50% 40%", "navy", "right"), badge="ci-2022.png", heading="University of Delaware, Newark",
@@ -156,7 +155,7 @@ def drawing(slug, s):
         return M("wall", wl_eyebrow="Drawn to scale", wl_heading="264 panels, 23 by 24 feet",
                  wl_text="Two stories of direct-view LED, at the heart of a new 175,000 square foot science and engineering building that opened in August 2021. The wall is used for:",
                  wl_tb_a="Elevation, the Learning Stair wall", wl_tb_b="To scale",
-                 wl_width_ft=23, wl_height_ft=24, wl_cols=12, wl_rows=22, wl_w_label="23 ft", wl_h_label="24 ft", wl_count_label="264 direct-view LED panels",
+                 wl_width_ft=23, wl_height_ft=24, wl_cols=12, wl_rows=22, wl_w_label="23 ft", wl_h_label="24 ft", wl_count_label="264 direct-view LED panels (layout illustrative)",
                  wl_figure=True, wl_figure_label="6 ft",
                  wl_desc="An elevation of the Learning Stair video wall drawn to scale: 264 LED panels, 23 feet wide and 24 feet high, beside a six foot figure.",
                  wl_notes=[{"wl_note": x} for x in ("Teaching", "Admissions tours", "Events", "Live streaming", "Recording")])
