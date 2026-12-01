@@ -25,7 +25,7 @@ if(!rm&&matchMedia('(pointer:fine) and (min-width:1025px)').matches){
 var stk=document.querySelector('.pv-sticky'),hb=document.querySelector('main .pv-btns');
 if(stk&&hb&&'IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){stk.classList.toggle('pv-sticky-off',e.isIntersecting)})},{threshold:.2}).observe(hb)}
 /* header: fold the utility bar away after the first scroll */
-var hd=document.querySelector('.q-header');if(hd){var sc=function(){hd.classList.toggle('is-scrolled',scrollY>80)};addEventListener('scroll',sc,{passive:true});sc()}
+var hd=document.querySelector('.q-header');if(hd){var on=false,sc=function(){var y=scrollY;if(!on&&y>140){on=true;hd.classList.add('is-scrolled')}else if(on&&y<40){on=false;hd.classList.remove('is-scrolled')}};addEventListener('scroll',sc,{passive:true});sc()} /* two thresholds: folding the bar shifts the page ~48px, so one threshold made the header flicker near the top */
 /* mobile menu open: hide the bottom bars so the panel is not covered */
 var mn=document.querySelector('.q-mnav');if(mn){mn.addEventListener('toggle',function(){document.documentElement.classList.toggle('menu-open',mn.open)})}
 })();
