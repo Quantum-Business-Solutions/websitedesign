@@ -1,0 +1,16 @@
+{
+ "content": "brands/deskalerts.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "the safe one: a contemporary sans, rounded cards and DeskAlerts' own product images in pale blue frames, closest to how this category already looks",
+  "Clean": "the stretch: white ground, a humanist sans and hairline cards, so the acknowledgment and the log do the talking in a calm, unhurried layout",
+  "Press": "the wildcard: warm paper and a serif, an editorial register that nobody in alert software uses, and the opposite of an alarm"
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/f34b86128be4335192806bc27ec176ba",
+ "out": "../out-deskalerts"
+}
