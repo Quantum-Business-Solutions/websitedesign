@@ -1,0 +1,647 @@
+{
+ "measured": "3 December 2026",
+ "hero": {
+  "heading": "Where spectrumistechnology.com stands, and what it is worth to fix",
+  "intro": "Every number here came from the live HTML of the site, live search results fetched 3 December 2026, or Google Maps listings. Semrush traffic, keyword and backlink data was not available for this pass and is marked not pulled. This is the baseline any work is measured against at 30, 60 and 90 days.",
+  "tiles": [
+   [
+    "80",
+    "average page readiness across 53 pages; 43 score B or better, 3 score D or F"
+   ],
+   [
+    "52",
+    "average entity-graph score out of 100; 20 of 53 pages grade D or F"
+   ],
+   [
+    "1 of 6",
+    "local searches where Spectrum is in the top 3: cybersecurity services El Paso (position 1); managed print is 3; copier lease is 7 through an old URL; managed IT El Paso, IT support El Paso and IT support Las Cruces are not in the top 10"
+   ],
+   [
+    "4.3",
+    "Google rating from 41 reviews, against 4.7 to 5.0 for the IT firms that hold the results"
+   ]
+  ]
+ },
+ "findings": [
+  {
+   "severity": "Critical",
+   "title": "Spectrum is not in the top 10 for managed IT in El Paso or Las Cruces",
+   "evidence": "Live results for managed IT services El Paso, IT support El Paso TX and IT support Las Cruces NM do not include spectrumistechnology.com. The managed IT page is titled 'Managed IT & Technology Services' with no city. Competitor pages that hold these results put the city in the title and run 1,200 to 4,600 words against Spectrum's 808.",
+   "cost": "The core service line of the business is invisible to buyers and to AI answers on the terms they actually type. Volume: not pulled.",
+   "fix": "Move 1 and 2: city titles and a rebuilt managed IT page, then a page each for El Paso and Las Cruces."
+  },
+  {
+   "severity": "High",
+   "title": "Eleven industry pages and the copier page carry no Service or Organization schema",
+   "evidence": "Entity-graph checks: Organization present on 35 of 53 pages, sameAs on 0 of 53, contactPoint on 1 of 53, Person on 0 of 31 pages where it applies, about link on 2 of 51. Industry pages average 19 out of 100 on the entity score.",
+   "cost": "Engines cannot tie the pages to one company, its offices, its people or its profiles, so they cannot confidently name Spectrum in an answer.",
+   "fix": "Move 3: one shared Organization node referenced by id from every page, with sameAs, contactPoint and Service on every service and industry page."
+  },
+  {
+   "severity": "High",
+   "title": "The Google rating is 4.3 from 41 reviews while competitors sit at 4.7 to 5.0",
+   "evidence": "Google Maps: Spectrum 4.3 (41). Excellent Networks 5.0 (84), GCS IT 4.8 (53), GamwellTech 4.9 (42), Varay 5.0 (33), Novatech 5.0 (25), Hardin 5.0 (23).",
+   "cost": "The rating shows beside the result and in map packs. A 0.5 to 0.7 gap loses the click and the recommendation.",
+   "fix": "Move 4: a review request habit after every closed ticket and every install, plus replies to every existing review."
+  },
+  {
+   "severity": "High",
+   "title": "The old copier URL still ranks while the new page does not",
+   "evidence": "For copier lease El Paso the result is the old /printer-copier/ address at position 7. That address now redirects with a 301 to /solutions/copiers-printers/, which is not itself in the top 10.",
+   "cost": "Rank is held by a redirect that will drop out once Google finishes processing it.",
+   "fix": "Move 5: make /solutions/copiers-printers/ the full answer page for copier lease and copier rental in El Paso before the old rank is lost."
+  },
+  {
+   "severity": "Medium",
+   "title": "The home page headline and the home FAQ do not say what Spectrum does",
+   "evidence": "H1 is 'A Lot Has Changed.' The home title and description do name managed IT, cybersecurity and print in El Paso and Las Cruces.",
+   "cost": "The page that earns the most visits gives engines no plain statement of the service or the cities in its main heading.",
+   "fix": "Move 2: state the service and the two cities in the H1 or the line directly beneath it."
+  },
+  {
+   "severity": "Medium",
+   "title": "The Google listing address does not match the three offices on the site",
+   "evidence": "The Google listing found shows 5900 Gtwy Blvd E, El Paso. The site names offices in El Paso and Las Cruces and a third location.",
+   "cost": "Mismatched addresses weaken local ranking and make AI answers hedge.",
+   "fix": "Move 3: one address per office, identical on the site, Google Business Profile, Bing Places and every directory."
+  },
+  {
+   "severity": "Low",
+   "title": "Sitemap has no lastmod and /about/our-story is the weakest page",
+   "evidence": "/about/our-story scores 60 and the /solutions index scores 54 with 91 words.",
+   "cost": "Freshness signals are missing on the pages that explain 120 years of history.",
+   "fix": "Plan, days 10 to 45."
+  }
+ ],
+ "compare": {
+  "columns": [
+   "Spectrum",
+   "Hardin Technology",
+   "Contigo Technology",
+   "OnPoint (Las Cruces)"
+  ],
+  "intro": "Spectrum's managed IT page against pages that hold the El Paso and Las Cruces results, fetched 3 December 2026.",
+  "rows": [
+   [
+    "Organization or LocalBusiness schema",
+    "Organization on 35 of 53 pages, no sameAs",
+    "yes, with GeoCoordinates",
+    "yes, with GeoCoordinates",
+    "LocalBusiness with hours"
+   ],
+   [
+    "FAQPage schema",
+    "42 pages, none on the 11 industry pages",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "Service or Offer schema",
+    "5 pages",
+    "not recorded",
+    "not recorded",
+    "not recorded"
+   ],
+   [
+    "Words on the money page",
+    "808",
+    "4,628",
+    "2,458",
+    "1,210"
+   ],
+   [
+    "City in the title",
+    "no",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "Google rating",
+    "4.3 (41)",
+    "5.0 (23)",
+    "not pulled",
+    "not pulled"
+   ],
+   [
+    "Location pages",
+    "none",
+    "not recorded",
+    "not recorded",
+    "not recorded"
+   ]
+  ],
+  "verdict": "Spectrum's pages are valid and well formed, and its FAQ and article markup is strong. What competitors tell engines that Spectrum does not: the city in the title, a longer answer on the service page, and a reviewed, mapped local business. The gap is pages and reviews, not links, as far as the available data shows. Backlinks were not pulled."
+ },
+ "moves": [
+  {
+   "title": "Put El Paso and Las Cruces in every service title and H1",
+   "when": "Days 1 to 10",
+   "where": "First 30 days",
+   "body": "Managed IT, imaging and asset tagging, web, and the solutions index carry no city. Cybersecurity, managed print and copiers already do, and cybersecurity is the one local search where Spectrum is first."
+  },
+  {
+   "title": "Rebuild the managed IT page as the answer to the buyer's question",
+   "when": "Days 1 to 30",
+   "where": "First 30 days",
+   "body": "From 808 words to 1,500 or more: who it is for, what is included, how onboarding works, security, named industries served, and a visible FAQ. Then one page for El Paso and one for Las Cruces."
+  },
+  {
+   "title": "One shared company record on every page, with offices and people",
+   "when": "Days 10 to 45",
+   "where": "Next 30 days",
+   "body": "Add sameAs, contactPoint, Service on all 11 industry pages and the copier page, named Person authors on posts, and one LocalBusiness page per office. Reference one Organization id everywhere."
+  },
+  {
+   "title": "Close the review gap",
+   "when": "Days 10 to 60",
+   "where": "Next 30 days",
+   "body": "Ask after every closed ticket and install. Reply to all 41 existing reviews. Target 4.7 or better. Reconcile the Google address with the three offices at the same time."
+  },
+  {
+   "title": "Make the new copier page the one that ranks",
+   "when": "Days 30 to 60",
+   "where": "Days 30 to 90",
+   "body": "The old /printer-copier/ address holds position 7 through a redirect. Build /solutions/copiers-printers/ out to a full answer for copier lease and rental, and link to it from managed print."
+  }
+ ],
+ "blog": {
+  "heading": "What the 25 posts do well and where they stop",
+  "intro": "The posts are the strongest part of the site.",
+  "tiles": [
+   [
+    "25",
+    "posts"
+   ],
+   [
+    "88",
+    "average post score"
+   ],
+   [
+    "73",
+    "average post entity score"
+   ],
+   [
+    "25 of 25",
+    "posts with an author in schema"
+   ]
+  ],
+  "found": [
+   "Posts score 88 on readiness, against 78 for industry pages and 54 for the solutions index.",
+   "All 25 posts have an author, but no Person page backs them."
+  ],
+  "do": [
+   [
+    "Build",
+    "Add a Person page and sameAs for each named author."
+   ],
+   [
+    "30 days",
+    "Link each post to the service page it supports."
+   ],
+   [
+    "Ongoing",
+    "Publish one post a month per city question."
+   ]
+  ]
+ },
+ "entity": {
+  "heading": "What connects the company across the web",
+  "intro": "Sixteen checks per page, scored out of 100. The site is valid and clean; what is missing is the connections.",
+  "tiles": [
+   [
+    "52",
+    "entity average"
+   ],
+   [
+    "0 of 53",
+    "pages with sameAs"
+   ],
+   [
+    "1 of 53",
+    "pages with contactPoint"
+   ],
+   [
+    "0 of 31",
+    "pages naming a Person where one applies"
+   ]
+  ],
+  "found": [
+   "Every page resolves and carries no schema errors.",
+   "35 of 53 pages carry Organization; ids are shared on 29.",
+   "Industry pages average 19, posts 73."
+  ],
+  "do": [
+   [
+    "Build",
+    "One Organization record with sameAs and contactPoint referenced by id from every page."
+   ],
+   [
+    "30 days",
+    "Person records for named leaders and authors."
+   ],
+   [
+    "90 days",
+    "LocalBusiness per office."
+   ]
+  ]
+ },
+ "today": [
+  "Semrush traffic, keywords and backlinks: not pulled (sign-in was refused for this pass).",
+  "Home page title 'Managed IT, Cybersecurity & Print | Spectrum Technologies' (57 characters), description 148 characters, H1 'A Lot Has Changed.'",
+  "53 pages in the sitemap: 6 company, 2 form, 3 policy, 11 industry, 25 post, 6 service.",
+  "Schema present: BreadcrumbList on 51 pages, FAQPage on 42, Organization on 35, Article on 25, Service on 5, LocalBusiness on 1.",
+  "Averages: readiness 80, entity 52, 496 words, 0 images without alt text.",
+  "robots.txt names Googlebot, Bingbot and the AI crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, Google-Extended and others) and declares the sitemap.",
+  "llms.txt is published and lists the solutions with their addresses."
+ ],
+ "competitors": {
+  "intro": "Companies holding the results Spectrum is absent from, from live results and Google Maps. Traffic and authority were not pulled.",
+  "rows": [
+   [
+    "Excellent Networks",
+    "not pulled",
+    "not pulled",
+    "rating 5.0 (84)"
+   ],
+   [
+    "GCS IT",
+    "not pulled",
+    "not pulled",
+    "rating 4.8 (53)"
+   ],
+   [
+    "GamwellTech",
+    "not pulled",
+    "not pulled",
+    "rating 4.9 (42)"
+   ],
+   [
+    "Varay",
+    "not pulled",
+    "not pulled",
+    "rating 5.0 (33)"
+   ],
+   [
+    "Novatech",
+    "not pulled",
+    "not pulled",
+    "rating 5.0 (25)"
+   ],
+   [
+    "Hardin Technology",
+    "not pulled",
+    "not pulled",
+    "rating 5.0 (23)"
+   ],
+   [
+    "Spectrum Technologies",
+    "not pulled",
+    "not pulled",
+    "rating 4.3 (41)"
+   ]
+  ]
+ },
+ "opportunities": {
+  "intro": "Volume and difficulty not pulled. Positions are from live results fetched 3 December 2026.",
+  "rows": [
+   [
+    "cybersecurity services el paso",
+    "not pulled",
+    "not pulled",
+    "1",
+    "Spectrum"
+   ],
+   [
+    "managed print services el paso",
+    "not pulled",
+    "not pulled",
+    "3",
+    "Spectrum"
+   ],
+   [
+    "copier lease el paso",
+    "not pulled",
+    "not pulled",
+    "7, via the old /printer-copier/ URL",
+    "Spectrum"
+   ],
+   [
+    "managed it services el paso",
+    "not pulled",
+    "not pulled",
+    "not in top 10",
+    "Hardin, Contigo, Varay"
+   ],
+   [
+    "it support el paso tx",
+    "not pulled",
+    "not pulled",
+    "not in top 10",
+    "local IT firms"
+   ],
+   [
+    "it support las cruces nm",
+    "not pulled",
+    "not pulled",
+    "not in top 10",
+    "Kosh Solutions, OnPoint"
+   ]
+  ]
+ },
+ "clusters": [
+  {
+   "name": "Managed IT",
+   "seed": "managed it services el paso",
+   "rows": [
+    [
+     "managed it services el paso",
+     "not pulled",
+     "not pulled",
+     "not pulled",
+     "commercial"
+    ],
+    [
+     "it support las cruces nm",
+     "not pulled",
+     "not pulled",
+     "not pulled",
+     "commercial"
+    ]
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "topic": "managed IT",
+   "items": [
+    [
+     "What does a managed IT provider do?",
+     "not pulled"
+    ]
+   ]
+  }
+ ],
+ "money_pages": [
+  "/",
+  "/solutions/managed-it/",
+  "/solutions/cybersecurity/",
+  "/solutions/managed-print-services/",
+  "/solutions/copiers-printers/"
+ ],
+ "competitor_pages": [
+  {
+   "domain": "Hardin Technology",
+   "url": "",
+   "title": "El Paso Managed IT Services",
+   "words": 4628,
+   "schema": "FAQPage, Service entities",
+   "faq": true,
+   "pricing": "no",
+   "reviews": false,
+   "form": "no"
+  },
+  {
+   "domain": "Varay",
+   "url": "",
+   "title": "Managed IT Services In El Paso",
+   "words": 1840,
+   "schema": "Organization, Article, Person",
+   "faq": false,
+   "pricing": "no",
+   "reviews": false,
+   "form": "no"
+  },
+  {
+   "domain": "Contigo Technology",
+   "url": "",
+   "title": "Managed IT Services in El Paso",
+   "words": 2458,
+   "schema": "FAQPage, City, GeoCoordinates",
+   "faq": true,
+   "pricing": "no",
+   "reviews": false,
+   "form": "no"
+  },
+  {
+   "domain": "OnPoint",
+   "url": "",
+   "title": "Managed IT Services in Las Cruces",
+   "words": 1210,
+   "schema": "LocalBusiness, FAQPage",
+   "faq": true,
+   "pricing": "no",
+   "reviews": false,
+   "form": "no"
+  },
+  {
+   "domain": "Kosh Solutions",
+   "url": "",
+   "title": "Las Cruces IT Services",
+   "words": 1953,
+   "schema": "ProfessionalService, Service",
+   "faq": false,
+   "pricing": "no",
+   "reviews": false,
+   "form": "no"
+  }
+ ],
+ "aeo": {
+  "intro": "Live results for the buyer queries, fetched 3 December 2026. Presence here is the answer-engine scoreboard. Only results recorded are listed.",
+  "rows": [
+   {
+    "query": "cybersecurity services el paso",
+    "results": [
+     "spectrumistechnology.com"
+    ],
+    "position": 1
+   },
+   {
+    "query": "managed print services el paso",
+    "results": [
+     "spectrumistechnology.com"
+    ],
+    "position": 3
+   },
+   {
+    "query": "copier lease el paso",
+    "results": [
+     "spectrumistechnology.com/printer-copier/"
+    ],
+    "position": 7
+   },
+   {
+    "query": "managed it services el paso",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "it support el paso tx",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "it support las cruces nm",
+    "results": [],
+    "position": null
+   }
+  ]
+ },
+ "crawlers": [
+  [
+   "GPTBot",
+   true
+  ],
+  [
+   "ClaudeBot",
+   true
+  ],
+  [
+   "PerplexityBot",
+   true
+  ],
+  [
+   "Google-Extended",
+   true
+  ],
+  [
+   "Sitemap declared",
+   true
+  ],
+  [
+   "llms.txt published",
+   true
+  ]
+ ],
+ "backlinks": {
+  "heading": "Backlinks and authority",
+  "rows": [
+   [
+    "spectrumistechnology.com",
+    "not pulled",
+    "not pulled",
+    "not pulled"
+   ]
+  ],
+  "top_ref": []
+ },
+ "local": [
+  "Google Business Profile: 4.3 from 41 reviews, 5900 Gtwy Blvd E, El Paso; the address should be reconciled with the three offices on the site",
+  "Competitors: Excellent Networks 5.0 (84), GCS IT 4.8 (53), GamwellTech 4.9 (42), Varay 5.0 (33), Novatech 5.0 (25), Hardin 5.0 (23)",
+  "Site: LocalBusiness schema on 1 of 53 pages; no office pages",
+  "Yelp, Facebook, Bing Places: not pulled"
+ ],
+ "plan": [
+  [
+   "Days 1 to 10",
+   "City in every service title and H1. Fix the home headline. Add lastmod to the sitemap."
+  ],
+  [
+   "Days 10 to 45",
+   "Shared Organization record, sameAs, contactPoint, Service on industry pages. Reply to all reviews and start the review habit."
+  ],
+  [
+   "Days 45 to 60",
+   "Rebuild managed IT. Build El Paso and Las Cruces pages."
+  ],
+  [
+   "Days 60 to 90",
+   "Office pages with LocalBusiness. Full copier answer page. Named authors."
+  ],
+  [
+   "Day 30, 60, 90",
+   "Reads against this baseline. The same report, re-run."
+  ]
+ ],
+ "measure": [
+  [
+   "Organic visits a month",
+   "Semrush domain overview, monthly",
+   "not pulled"
+  ],
+  [
+   "Top-10 rankings for the six local queries",
+   "Live results fetched monthly",
+   "1 of 6 today"
+  ],
+  [
+   "AI answer presence",
+   "The queries above, fetched monthly",
+   "not measured"
+  ],
+  [
+   "Google reviews",
+   "Google Business Profile",
+   "4.3 from 41"
+  ],
+  [
+   "Readiness score",
+   "seo_audit.py on the live site",
+   "80 today"
+  ],
+  [
+   "Entity score",
+   "seo_audit.py on the live site",
+   "52 today"
+  ]
+ ],
+ "hub": {
+  "heading": "Where you stand in search today, and what changes",
+  "intro": "Measured before we touched anything.",
+  "today": [
+   "Semrush traffic, keywords and backlinks: not pulled (sign-in was refused for this pass).",
+   "Home page title 'Managed IT, Cybersecurity & Print | Spectrum Technologies' (57 characters), description 148 characters, H1 'A Lot Has Changed.'",
+   "53 pages in the sitemap: 6 company, 2 form, 3 policy, 11 industry, 25 post, 6 service.",
+   "Schema present: BreadcrumbList on 51 pages, FAQPage on 42, Organization on 35, Article on 25, Service on 5, LocalBusiness on 1."
+  ],
+  "after": [
+   "City in every title",
+   "One company record on every page",
+   "Office pages",
+   "Review habit"
+  ],
+  "keep": [
+   [
+    "/printer-copier/",
+    "/solutions/copiers-printers/",
+    "position 7 for copier lease El Paso"
+   ]
+  ],
+  "note": "We do not promise rankings. We promise every number is re-measured at 30, 60 and 90 days."
+ },
+ "sitewide": [
+  [
+   true,
+   "Served over HTTPS with one canonical host"
+  ],
+  [
+   true,
+   "robots.txt allows Google and the AI crawlers"
+  ],
+  [
+   true,
+   "Sitemap declared"
+  ],
+  [
+   true,
+   "llms.txt published"
+  ],
+  [
+   true,
+   "FAQPage schema on 42 of 53 pages"
+  ],
+  [
+   false,
+   "LocalBusiness schema on every office"
+  ],
+  [
+   false,
+   "sameAs links to company profiles"
+  ],
+  [
+   false,
+   "Service schema on the industry pages"
+  ]
+ ]
+}

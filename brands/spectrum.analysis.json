@@ -1,0 +1,12 @@
+{
+  "client": "Spectrum Technologies",
+  "domain": "spectrumistechnology.com",
+  "accent": "#017894",
+  "chrome": "#020B24",
+  "cities": ["El Paso", "Las Cruces", "Texas", "TX", "New Mexico", "NM"],
+  "sitemaps": ["https://spectrumistechnology.com/sitemap.xml"],
+  "skip": "feed|attachment|\\.(jpg|png|pdf)$",
+  "base_url": "https://qbs-analyses.vercel.app/spectrum",
+  "out": "analyses/spectrum",
+  "note": "Offices from the site: El Paso, Las Cruces and a third location. The Google listing found shows 5900 Gtwy Blvd E, El Paso."
+}

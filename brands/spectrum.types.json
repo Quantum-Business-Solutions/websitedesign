@@ -1,0 +1,2 @@
+[["^/solutions/.+", "service"], ["^/industries/.+", "industry"], ["^/learning-center/.+", "post"],
+ ["^/(contact|support)", "form"], ["^/(terms|privacy|cookies)", "policy"]]
