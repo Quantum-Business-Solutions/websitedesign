@@ -1,0 +1,1881 @@
+{
+ "measured": "2 December 2026",
+ "hero": {
+  "intro": "The numbers below come from a crawl of all 354 pages scored on sixteen checks, a Semrush pull for alert-software.com and the four competitors DeskAlerts and the answer engines name (SnapComms, AlertMedia, Regroup and Everbridge), per-keyword position checks in Semrush phrase_organic for sixteen buyer searches, ten buyer questions put to four answer engines on 2 December 2026, and the competitors' home pages parsed the same way. This is the baseline we measure against at 30, 60 and 90 days. One correction: the automated scorecard below rates AI answer access at 0 of 100. We checked robots.txt by hand on 2 December and every AI crawler can read the site, so read that component as a false alarm, not a finding.",
+  "tiles": [
+   [
+    "4,821",
+    "organic keywords, 2 percent of them branded"
+   ],
+   [
+    "2,915",
+    "organic visits a month, worth about $5,387 a month in equivalent paid clicks"
+   ],
+   [
+    "7 of 16",
+    "top-ten finishes across the buyer searches checked from New York; the eight New York city queries have no Semrush entry at all"
+   ],
+   [
+    "34 of 100",
+    "Authority Score, against Everbridge 43, AlertMedia 41, SnapComms 34, Regroup 33"
+   ]
+  ],
+  "heading": "Where alert-software.com stands, and what it is worth to fix"
+ },
+ "findings": [
+  {
+   "fix": "Rebuild the seven service-line pages as the answer to a buying question, starting with /desktop-alert, /deskalerts-emergency-notifications, /real-time-mass-notifications, /employee-notification-system and /it-alerting: a direct opening answer, question-shaped H2s, Service schema, a marked-up FAQ and a named next step. In the 30-day plan, with the page templates set in the build.",
+   "cost": "People arrive to look up what a hospital code white means or to copy a motivational message, then leave. The IT director comparing notification platforms never meets the site in search, so that demand is being served by alertmedia.com, everbridge.com and the software directories.",
+   "title": "The traffic is real but it is not buyer traffic: only one money page ranks for a term a buyer uses",
+   "evidence": "Semrush records 4,821 organic keywords and 2,915 visits a month. Of the fifteen pages that carry the traffic, /blog/hospital-emergency-codes takes 18.69 percent on 691 keywords and /blog/motivational-messages-for-employees takes 15.33 percent; the home page takes 7.51 percent on 87 keywords. Across the sixteen searches checked from New York, DeskAlerts is in the top ten for seven, and only one of those is a buying term: /it-alerting at position 4 for \"it alerting\", 320 searches a month at difficulty 12. The other six are \"new employee announcement\" at 1, \"staff training\" at 2, \"short motivational message for team\" at 3, \"color alert\" at 8, \"instant messaging for business\" at 9 and \"innovative safety reward programs\" at 10, and Semrush lists no keywords sitting in striking distance of page one.",
+   "severity": "Critical"
+  },
+  {
+   "fix": "In the build: rebuild /customers/testimonials as a reviews page with real named quotes and AggregateRating plus Review schema, and link it from the home page and from /pricing. In the 30-day plan: grow the listings DeskAlerts already has (26 reviews on G2 and 14 on Capterra as of 2 December 2026) and complete the GetApp, Software Advice and SourceForge profiles. CTOs rarely write reviews, so ask the day-to-day users in HR, safety and communications, through an automated HubSpot request after onboarding and at renewal.",
+   "cost": "The highest-intent search in the funnel, somebody checking DeskAlerts before buying, is answered entirely by Capterra, G2, GetApp and SoftwareAdvice, where competitors sit in the same list. The site contributes no proof of its own.",
+   "title": "The site is not in the top ten for its own name with \"reviews\", and no page on it carries review markup",
+   "evidence": "The check for the brand name with \"reviews\" does not return alert-software.com in the top ten. Across all 354 crawled pages there is no Review or AggregateRating markup at all, and /customers/testimonials, 1,118 words, scores 46 of 100 and carries none. In the ten answer-engine questions, capterra.com was cited in 7 answers and g2.com in 6, while alertmedia.com's home page carries both AggregateRating and Review schema.",
+   "severity": "Critical"
+  },
+  {
+   "fix": "In the 30-day plan: rewrite /compare, /compare/deskalerts-vs-alertmedia and /compare/deskalerts-vs-everbridge to open with a one-paragraph verdict, add a feature-by-feature table, add Article and FAQPage schema (both comparison pages currently carry neither), and publish vs SnapComms, vs Regroup and vs Alertus pages on the same template.",
+   "cost": "Four of the ten questions are shortlist questions, and on those the engines hand the shortlist to AlertMedia and Everbridge. The comparison content DeskAlerts already owns is not being read as an answer source.",
+   "title": "Two of the four answer engines barely name DeskAlerts, and no engine names it in the AlertMedia alternatives answer",
+   "evidence": "Ten questions were put to four engines. Claude with web search (claude-sonnet-5) named DeskAlerts in 8 of 10 and cited the site in 4; Gemini with Google Search (gemini-3.8-flash) named it in 5 and cited the site in 0; Perplexity (sonar-pro) named it in 4 and cited it in 5; OpenAI with web search (gpt-4.1) named it in 3 and cited it in 1. No engine failed to answer. On the five supplier questions, where being named is the measure, DeskAlerts was named by at least one engine in 4 and cited by at least one in 3, while AlertMedia was named across 8 questions, Everbridge 8 and SnapComms 3. For \"What are the best alternatives to AlertMedia?\" none of the four engines named DeskAlerts, even though /compare/deskalerts-vs-alertmedia exists; Claude's sources there were capterra.com, trustradius.com, softwaresuggest.com and peerspot.com.",
+   "severity": "High"
+  },
+  {
+   "fix": "In the build: publish llms.txt at the root listing the money pages, the comparison pages and /pricing. Leave robots.txt as it is.",
+   "cost": "Nothing is blocked today. llms.txt is a small, cheap signal that points AI tools straight at the pages that matter; it is housekeeping, not the reason competitors are named more often.",
+   "title": "No llms.txt, though every crawler can already read the site",
+   "evidence": "robots.txt has a single rule group that applies to every crawler, so GPTBot, ClaudeBot, PerplexityBot, Googlebot and Bingbot can read every product, pricing and blog page. It disallows only utility paths: /lp, /cs, site search, tag and topic archives, HubSpot preview paths and tracking-parameter URLs. No llms.txt is published at the root; the address returns a 404.",
+   "severity": "Low"
+  },
+  {
+   "fix": "In the build: add Service schema with name, description, provider and areaServed to all twelve money pages through the page template, and keep SoftwareApplication on the home page alongside it.",
+   "cost": "An engine reading these pages sees a web page with text, not a described product with an audience and a provider, which is exactly the structure that gets quoted when somebody asks which platform does desktop pop-ups or IT outage alerts.",
+   "title": "The pages that sell carry no Service schema",
+   "evidence": "Of the twelve money pages, only /employee-notification-system, /deskalerts-emergency-notifications, /healthcare and /government carry Service schema. /desktop-alert, /real-time-mass-notifications, /it-alerting, /digital-signage, /corporate-screensaver, /pricing, /compare and the home page do not, and across the site 216 of 264 buyer and blog pages carry Service or Article. The home page carries SoftwareApplication and Organization but nothing that names what is sold.",
+   "severity": "High"
+  },
+  {
+   "fix": "In the build: rewrite the home page to open with a plain answer to \"what is DeskAlerts and who is it for\", add six question H2s with a FAQPage block, add Service schema, add AggregateRating once the reviews page is live, and put a tel link next to the form.",
+   "cost": "The page that receives 7.51 percent of all organic traffic and every brand click answers no question in a form an engine can lift, so it sends visitors onward instead of converting or being quoted.",
+   "title": "The home page is the weakest money page at 50 of 100",
+   "evidence": "The home page runs 922 words across 12 H2s with zero question headings, no FAQPage markup, no Service schema, no review markup and no tappable phone number, and scores 50 of 100 on the sixteen checks, a D. The pages that score best, /employee-notification-system and /deskalerts-emergency-notifications, both reach 80 by doing the opposite: question headings, marked-up FAQ and Service schema.",
+   "severity": "High"
+  },
+  {
+   "fix": "In the build: wrap the eleven existing questions on /pricing in FAQPage markup, add Service schema, set the share image, and add a short cost-factors section that states the variables in list form so it can be quoted. Enterprise rivals do not publish list prices, so the aim is a quotable answer on what drives cost, not a price list.",
+   "cost": "A page with eleven buyer questions already written on it is losing the cost answer to content marketing sites that have never sold a notification platform.",
+   "title": "/pricing is not structured, and no engine cited it on the cost question",
+   "evidence": "/pricing runs 2,965 words with 11 question headings, but it carries no FAQPage markup, no Service schema and no share image, and scores 51 of 100. The cost question, \"What factors determine the cost of enterprise employee notification software?\", was answered by all four engines and alert-software.com was cited by none of them; Claude leaned on fitgap.com, teramind.co and guideflow.com, Perplexity on wplegible.com, rankite.com and guideflow.com.",
+   "severity": "High"
+  },
+  {
+   "fix": "In the build: mark up the existing visible FAQs as FAQPage on /government, /finance, /education, /manufacturing, /change-management-communication-tools, /internal-communication-system-for-business and /employee-engagement-software, through the shared FAQ component rather than page by page.",
+   "cost": "The work of writing the questions and answers is already done; the markup that makes them eligible to be shown as an answer is missing on more than a third of them.",
+   "title": "Sixty-four FAQs are visible on the page but invisible to engines",
+   "evidence": "111 of the 175 pages that show an FAQ carry FAQPage markup, and only 14 of 51 service, industry and location pages have five or more marked-up questions. /government has 6 question headings and no FAQ markup, /finance 6, /education 6, /change-management-communication-tools 10, /internal-communication-system-for-business 9, /employee-engagement-software 8. Every FAQPage block that does exist is complete: 114 of 114 pages have answered questions.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "In the build: add PostalAddress and a tel link to the home page markup and the footer, rewrite /about to name the leadership team, the location and the founding date with Organization schema pointing to it, and clean the sameAs list down to one canonical URL per profile.",
+   "cost": "Engines resolving \"who is DeskAlerts\" get a logo, a URL and a name, with nothing to tie the company to a place, a leadership team or a verified profile set, which is what the directory listings supply instead.",
+   "title": "The company entity has no readable address, phone or About page",
+   "evidence": "The home page states a phone number and address in its text, but there is no LocalBusiness schema and no postal address or tel link in the markup on any of the 354 pages. The page the crawler read as the About page, /company/contact-us, is 41 words and names no people or roles; /about is 547 words with no share image and no people named. The entity lists 15 sameAs links that include duplicates of the same LinkedIn and Instagram profiles, an empty https://twitter.com/ entry and a personal LinkedIn profile. The eight New York category queries have no entry in Semrush, so they sit under about 10 searches a month and no city pages are warranted; the gap here is the entity record, not location pages.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "In the build: profile /real-time-mass-notifications and /it-alerting, defer the non-critical scripts, compress the hero media, and fix the tap target and font sizes flagged on the one failing money page.",
+   "cost": "The two pages carrying the mass notification and IT alerting lines are the slowest things a buyer touches on a phone, on exactly the queries the rebuild is pointed at.",
+   "title": "Two money pages score 58 and 59 on a phone against a site median of 86",
+   "evidence": "Six money pages were measured with real visitor data. /real-time-mass-notifications scores 58 and /it-alerting 59, against the home page at 95, /deskalerts-emergency-notifications at 87 and /desktop-alert and /employee-notification-system at 86. Field data across the set is sound: largest contentful paint 2,323 ms, layout shift 0.02, interaction to next paint 79 ms. One of the six fails the readable text and tappable buttons check.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "In the build: add the missing self references to the six hreflang sets in the page editor, and redirect the eleven unclean URLs to lowercase hyphenated paths.",
+   "cost": "Broken hreflang means the Spanish, German and French pages compete with the English ones instead of serving their own markets.",
+   "title": "Six language pages break their own hreflang, and eleven URLs are not clean",
+   "evidence": "Six pages carry hreflang without a self reference, including /fr/blog/avantages-et-inconvenients-de-la-messagerie-instantanee, /es/become-a-partner-es and /de/blog/tipps-fuer-kommunikation-neuer-unternehmensrichtlinien. Eleven URLs are not clean: ten with capital letters or encoded characters such as /es-blog/cuestionario-de-evaluaci%C3%B3n-del-estr%C3%A9s-laboral, and /es/alertas_de_emergencia with an underscore. The host setup itself is sound: alert-software.com and http requests redirect (301) to https://www.alert-software.com.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "In the 30-day plan: add a related-pages block to the blog and service templates, link every service page from at least three body-copy mentions, and rewrite the generic link text on the worst offenders listed in the crawl.",
+   "cost": "Pages nothing links to collect no authority and are crawled last, which is why several service pages that should sell sit at D and F grades.",
+   "title": "Fifty-three pages cannot be reached from the home page and twenty-six have no internal link at all",
+   "evidence": "262 of 339 pages sit within three clicks of the home page, the deepest at six: /blog/communication-in-bank at 6 clicks, /blog/bank-training-programs-for-employees, /blog/ineffective-communication-cost and /blog/internal-communication-case-study at 5. 53 pages are reached by no link from the home page, and 26 of 353 pages have no page linking to them in body copy at all, including /alert-skin-editor, /annual-maintenance and /become-a-partner. 1,448 of 17,808 body links use generic text such as \"here\" or \"read more\".",
+   "severity": "Medium"
+  },
+  {
+   "fix": "In the 90-day plan: rewrite titles to 50 to 60 characters starting with the topic, add Article markup and dateModified to the 20 posts missing it, refresh the 68 stale posts in traffic order, and add two cited outside sources to each of the top twenty posts.",
+   "cost": "Each item is small, but together they cost click-through on search results and make the 213-post library look unmaintained next to pages that cite their sources.",
+   "title": "Titles, dates and citations are loose across the long tail",
+   "evidence": "Only 108 of 339 pages have a title in the 50 to 60 character range: /it-alerting is 33 characters, /fr/ is 101 characters with a 241-character description, /es/ is 93 with 300. Two pages share the title used on /video-alert and /de/video-alert. 20 of 213 posts carry no Article markup, including both comparison pages; 68 of 213 posts have not been published or refreshed within a year; 34 of 213 cite an authoritative outside source such as government, standards or research. Three structured-data blocks fail to parse or lack dateModified, including /blog/business-continuity-communication-plan and /blog/emergency-notification-system-for-schools.",
+   "severity": "Low"
+  }
+ ],
+ "compare": {
+  "rows": [
+   [
+    "Organization schema with a postal address",
+    "Organization and SoftwareApplication, no address",
+    "Organization and Corporation, with PostalAddress",
+    "Organization, no address",
+    "Organization, with PostalAddress"
+   ],
+   [
+    "FAQPage schema on the money page",
+    "None",
+    "None",
+    "None",
+    "None"
+   ],
+   [
+    "Service schema on the money page",
+    "None",
+    "None",
+    "None",
+    "None (carries Offer)"
+   ],
+   [
+    "Review or AggregateRating schema",
+    "None, and none on any of the 354 pages crawled",
+    "AggregateRating and Review",
+    "None",
+    "None"
+   ],
+   [
+    "Words on the money page",
+    "922",
+    "598",
+    "870",
+    "954"
+   ],
+   [
+    "Form or phone on the money page",
+    "Form (HubSpot), no tel link",
+    "Phone only",
+    "Phone only",
+    "Phone only"
+   ],
+   [
+    "Referring domains and Authority Score",
+    "8,022 domains, Authority Score 34",
+    "7,588 domains, 41",
+    "18,492 domains, 43",
+    "7,793 domains, 33"
+   ],
+   [
+    "AI crawlers allowed in robots.txt",
+    "All allowed: one rule group for every crawler, utility paths only",
+    "11 of 11 allowed",
+    "5 of 11 allowed",
+    "11 of 11 allowed"
+   ],
+   [
+    "Top-ten appearances across the sixteen searches checked from New York",
+    "7",
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "intro": "Each company's money page was fetched and parsed the same way on 2 December 2026, alongside its robots.txt and its Semrush link profile. The DeskAlerts column is the home page at alert-software.com.",
+  "columns": [
+   "DeskAlerts (alert-software.com)",
+   "alertmedia.com",
+   "everbridge.com",
+   "regroup.com"
+  ],
+  "verdict": "On raw link strength DeskAlerts is level with the field: 8,022 referring domains is more than AlertMedia and Regroup, and the Authority Score gap to Everbridge is nine points. The differences that matter are structural: AlertMedia is the only one of the four carrying review markup on its money page, and it is also the one the engines named most often, while nobody in the category holds FAQPage or Service schema on their home page. Copy the AlertMedia pattern of review and address markup, then take the FAQ and Service ground that none of the four competitors has claimed."
+ },
+ "moves": [
+  {
+   "body": "robots.txt already lets every crawler read the site: one rule group for all agents, blocking only utility paths such as /lp, site search and tracking URLs, and the bare domain already redirects to www. What is missing is llms.txt: publish it at the root listing the twelve money pages, /pricing and the comparison pages. In the same pass, add the six missing hreflang self references and redirect the eleven unclean URLs to lowercase hyphenated paths.",
+   "when": "Build, week one",
+   "title": "Publish llms.txt and clean up hreflang and URLs",
+   "where": "In the build"
+  },
+  {
+   "body": "Eight of the twelve money pages carry no Service schema, including the home page, /desktop-alert, /real-time-mass-notifications, /it-alerting, /digital-signage, /corporate-screensaver, /pricing and /compare. /pricing already has 11 question headings and the home page has none, and neither carries FAQPage markup. Add Service schema through the money-page template and wrap the existing questions in FAQPage, then write six question H2s and an FAQ for the home page. None of alertmedia.com, everbridge.com, regroup.com or snapcomms.com holds either marker on its money page, so this is open ground.",
+   "when": "Build, weeks one to three",
+   "title": "Put Service schema and marked-up FAQs on all twelve money pages",
+   "where": "In the build"
+  },
+  {
+   "body": "The site does not appear in the top ten for its own name with \"reviews\" and carries no Review or AggregateRating markup on any of 354 pages, while capterra.com was cited in 7 of the 10 answer-engine answers and g2.com in 6. Rebuild /customers/testimonials, currently 1,118 words at 46 of 100, into a named-customer reviews page with AggregateRating and Review schema, and link it from the home page and /pricing. In parallel grow the profiles DeskAlerts already has (26 reviews on G2 and 14 on Capterra as of 2 December 2026) and complete GetApp, Software Advice and SourceForge, asking HR, safety and communications users rather than CTOs. Those two moves put DeskAlerts proof into both the brand search and the sources the engines already read.",
+   "when": "30 days, marketing",
+   "title": "Build the review evidence the brand search is missing",
+   "where": "In the 30-day plan"
+  },
+  {
+   "body": "On \"What are the best alternatives to AlertMedia?\" none of the four engines named DeskAlerts, despite /compare/deskalerts-vs-alertmedia existing, and neither that page nor /compare/deskalerts-vs-everbridge carries Article schema. Across the five supplier questions, AlertMedia was named in 8 questions and Everbridge in 8, against DeskAlerts in 4. Rewrite /compare and both existing comparison pages to open with a one-paragraph verdict, add a feature table, Article schema and a marked-up FAQ, then add vs SnapComms, vs Regroup and vs Alertus on the same template. Claude already cites alert-software.com at rank 1 on the SnapComms versus DeskAlerts question, so the format works when the page exists.",
+   "when": "30 days, product marketing",
+   "title": "Rebuild the comparison hub so the shortlist answers name DeskAlerts",
+   "where": "In the 30-day plan"
+  },
+  {
+   "body": "Two blog posts carry a third of all organic traffic: /blog/hospital-emergency-codes at 18.69 percent on 691 keywords and /blog/motivational-messages-for-employees at 15.33 percent, while only /it-alerting ranks as a buyer page, at position 4 for \"it alerting\". Add a direct, visible path from the highest-traffic posts to the matching money page: /blog/hospital-emergency-codes and /blog/types-of-emergency-alerts to /deskalerts-emergency-notifications and /healthcare, /blog/9-most-useful-it-outage-message-templates and /blog/scheduled-maintenance-email-template to /it-outage and /it-alerting. While in each post, add Article markup to the 20 posts missing it and refresh the 68 posts that have not been updated in a year, in traffic order.",
+   "when": "90 days, content",
+   "title": "Bridge the informational traffic to the pages that sell",
+   "where": "In the 90-day plan"
+  }
+ ],
+ "blog": {
+  "do": [
+   [
+    "Build",
+    "Add Article or BlogPosting markup to the 20 posts missing it, starting with /compare/deskalerts-vs-alertmedia and /compare/deskalerts-vs-everbridge, and add dateModified to /blog/business-continuity-communication-plan and /blog/emergency-notification-system-for-schools."
+   ],
+   [
+    "30 days",
+    "Rewrite the in-body calls to action on the five biggest posts, /blog/hospital-emergency-codes, /blog/motivational-messages-for-employees, /blog/new-employee-announcement, /blog/types-of-emergency-alerts and /blog/9-most-useful-it-outage-message-templates, so each points to the single money page that matches its topic rather than a generic demo link."
+   ],
+   [
+    "60 days",
+    "Publish six posts aimed at buyer questions already measured in Semrush: \"what is a mass notification system\" (20 a month), \"what is desktop alert software\" (20), \"what is emergency notification software\" (40), \"how to select a mass notification system\" (10), \"how to implement an emergency mass notification system for businesses\" (10) and \"how to build an internal employee emergency notification system\" (10). Each opens with a direct two sentence answer and links to its service page in the first screen."
+   ],
+   [
+    "90 days",
+    "Refresh the 68 posts dated more than a year ago, newest traffic first, adding a visible published and modified date and at least one named external source with a link."
+   ]
+  ],
+  "found": [
+   "The four biggest pages on the site are posts: /blog/hospital-emergency-codes, /blog/motivational-messages-for-employees, the home page and /blog/new-employee-announcement. Three of the four bring readers who will never buy alerting software.",
+   "20 posts carry no Article markup at all, and that list includes /compare/deskalerts-vs-alertmedia and /compare/deskalerts-vs-everbridge, the two pages built to win a shortlist decision.",
+   "Only 34 of 213 posts link out to an authoritative source such as a government, university, standards or research site. Engines weigh citation when they decide which page to quote.",
+   "68 of the 213 posts were last dated more than a year ago, and 20 carry no date at all.",
+   "Every post links onward to a service page, 213 of 213, so the plumbing exists; the posts just arrive with the wrong readers."
+  ],
+  "intro": "DeskAlerts has 213 posts with a median length of 2,303 words, and they are the reason the site gets traffic: the top four pages by traffic are all blog posts, led by /blog/hospital-emergency-codes with 691 ranking keywords and 18.69 percent of all site traffic. The problem is what the posts are about. They answer hospital code questions, motivational message questions and safety tip questions, none of which are asked by a person buying employee notification software. The library is an asset that currently points nowhere useful.",
+  "tiles": [
+   [
+    "213",
+    "posts published"
+   ],
+   [
+    "2,303",
+    "median words a post"
+   ],
+   [
+    "193 of 213",
+    "marked up as Article"
+   ],
+   [
+    "89 of 213",
+    "carry an FAQ"
+   ]
+  ],
+  "heading": "213 posts, long and well read, but they sell nothing"
+ },
+ "entity": {
+  "do": [
+   [
+    "Build",
+    "Add LocalBusiness schema with the Herndon, Virginia street address and a phone number to the home page template, and render that address and a tel: link in plain text in the footer so every one of the 354 pages carries it."
+   ],
+   [
+    "Build",
+    "Consolidate the sameAs list to one canonical URL per profile: drop the duplicate trailing slash variants, drop twitter.com in favour of x.com, and remove the personal LinkedIn profile from the company block."
+   ],
+   [
+    "30 days",
+    "Rewrite /about to name the leadership team with roles, the Herndon, Virginia location, founding year and customer count, at 600 words or more, and link to it from the home page body copy."
+   ],
+   [
+    "60 days",
+    "Once real reviews are displayed on the page, add AggregateRating to the home page and Review markup to /customers/testimonials, drawing on the G2 and Capterra profiles the answer engines already cite."
+   ]
+  ],
+  "found": [
+   "The home page carries BreadcrumbList, ContactPoint, EntryPoint, ImageObject, ListItem, Organization, SearchAction, SoftwareApplication, WebPage and WebSite, but the crawler found no address and no phone number in the markup.",
+   "LocalBusiness schema with a street address and phone is absent across the whole site, and no page names Herndon in its title.",
+   "Review or AggregateRating markup is absent on all 354 pages, including /customers/testimonials, which is titled \"Deskalerts Reviews\" and runs 1,118 words of customer quotes with no markup on any of them. AlertMedia's home page carries AggregateRating, Review and Rating.",
+   "The About signal resolved to /company/contact-us: 41 words, a place stated, no people and no roles. /about itself is 547 words and scores 56.",
+   "Across the whole site 15 distinct sameAs URLs appear, including duplicates with and without trailing slashes and both twitter.com and x.com, which splits the signal rather than strengthening it.",
+   "Authority Score is 34 against everbridge.com at 43 and alertmedia.com at 41, but referring domains at 8,022 beat the four competitor median of 7,691."
+  ],
+  "intro": "DeskAlerts has Organization schema on the home page and eight sameAs links out to its own profiles, which is more than most. What is missing is the human layer that engines use to decide a company is real: no readable postal address, no tappable phone number, no LocalBusiness block, no review markup anywhere on 354 pages, and an About page that the crawler read as 41 words with no people and no roles.",
+  "tiles": [
+   [
+    "10",
+    "schema types on the home page"
+   ],
+   [
+    "8",
+    "sameAs links from the home page"
+   ],
+   [
+    "8,022",
+    "referring domains"
+   ],
+   [
+    "0 of 354",
+    "pages with Review markup"
+   ]
+  ],
+  "heading": "The company is well described as a product and barely described as a company"
+ },
+ "today": [
+  "Semrush shows alert-software.com with 4,821 organic keywords, 2,915 estimated monthly organic visits and a rank of 494,845, with 4 paid keywords live.",
+  "Branded search is 2 percent of all organic traffic, so almost nothing arriving is a person who already knows the name.",
+  "The home page title is \"DeskAlerts, Alert Software for Employee Notifications\" at 54 characters and the H1 is \"Elevate Your Workplace Communications with DeskAlerts Software\", which puts a slogan where the product category should be.",
+  "Of the fifteen biggest pages by traffic, fourteen are blog posts: /blog/hospital-emergency-codes alone carries 691 keywords and 18.69 percent of site traffic, and /blog/motivational-messages-for-employees another 15.33 percent.",
+  "The only money page in the top fifteen is the home page itself, at 7.51 percent of traffic across 87 keywords.",
+  "Of the twelve money pages, only /it-alerting ranks for a term a buyer would type, at position 4 for \"it alerting\", 320 searches a month, difficulty 12.",
+  "The twelve money pages average 67 of 100 for readiness, and none of the twelve carries review markup or a readable address; four carry no FAQ markup, including the home page and /pricing.",
+  "DeskAlerts runs ads on 4 keywords while the site has no organic presence for the eight highest value terms Semrush suggests buying, including \"software\" at 246,000 a month and \"alert\" at 33,100."
+ ],
+ "competitors": {
+  "rows": [
+   [
+    "alert-software.com",
+    "2,915",
+    "4,821",
+    "34",
+    "This site"
+   ],
+   [
+    "snapcomms.com",
+    "3,185",
+    "2,538",
+    "34",
+    "Named by DeskAlerts as its main competitor"
+   ],
+   [
+    "alertmedia.com",
+    "12,919",
+    "8,639",
+    "41",
+    "Named by DeskAlerts"
+   ],
+   [
+    "regroup.com",
+    "2,017",
+    "1,084",
+    "33",
+    "Named by DeskAlerts"
+   ],
+   [
+    "everbridge.com",
+    "30,720",
+    "9,974",
+    "43",
+    "Named most often by the answer engines"
+   ]
+  ],
+  "intro": "The four companies compared here sell what DeskAlerts sells: SnapComms, AlertMedia and Regroup, which DeskAlerts names as its competitors, and Everbridge, which the answer engines name most often alongside AlertMedia.",
+  "checked": [
+   [
+    "alertops.com",
+    "Left out",
+    "AlertOps is an incident management and alert orchestration platform for IT operations, not an employee notification system, and does not indicate service in New York. Sells: IT Alerting Software."
+   ],
+   [
+    "asana.com",
+    "Left out",
+    "Asana is a work management and project management software platform, not a provider of employee notification, emergency alerting, digital signage, or IT alerting systems."
+   ],
+   [
+    "changeengine.com",
+    "Left out",
+    "ChangeEngine sells employee communication and intranet software to HR teams, not the emergency alerts, desktop alerts, mass notifications, IT alerting, or digital signage products the client sells, and does not mention s Sells: Employee communication platform, AI-native intranet, Workforce communication orchestration, Two-way SMS."
+   ],
+   [
+    "dialpad.com",
+    "Left out",
+    "Dialpad sells customer experience and contact center solutions, not employee notification, emergency alerts, or digital signage systems that the client sells. Sells: contact center software, AI agents, business communications."
+   ],
+   [
+    "snapcomms.com",
+    "Compared",
+    "Named by DeskAlerts as its main competitor. Sells: Desktop Alert Software, Emergency Notification Software, Digital Signage for Alerts, Corporate Screensaver & Wallpaper."
+   ],
+   [
+    "alertmedia.com",
+    "Compared",
+    "AlertMedia sells mass notification, employee safety monitoring, and emergency notification services to businesses, but the homepage does not name New York or any specific cities/regions in the client's service area, only Sells: Mass Notification System, Employee Safety Monitoring, Emergency Notification Software. Serves: nationwide."
+   ],
+   [
+    "regroup.com",
+    "Compared",
+    "Named by DeskAlerts as a competitor. Sells: Mass Notification System, Emergency Notification Software."
+   ],
+   [
+    "everbridge.com",
+    "Compared",
+    "Everbridge is a major manufacturer/vendor of critical event management and mass notification platforms that directly competes with the client's core offerings, but the homepage does not specify service in New York by nam Sells: Emergency Notification Software, Mass Notification System, Employee Notification System, IT Alerting Software. Serves: nationwide."
+   ]
+  ],
+  "columns": [
+   "Domain",
+   "Organic visits a month",
+   "Keywords",
+   "Authority Score",
+   "Why it is here"
+  ]
+ },
+ "opportunities": {
+  "rows": [
+   [
+    "it alerting",
+    "320",
+    "12",
+    "4",
+    "ilert.com, pagerduty.com, atlassian.com"
+   ],
+   [
+    "new employee announcement",
+    "320",
+    "25",
+    "1",
+    "alert-software.com, winona.edu, workhuman.com"
+   ],
+   [
+    "short motivational message for team",
+    "590",
+    "12",
+    "3",
+    "flowlu.com, atlassian.com, alert-software.com"
+   ],
+   [
+    "staff training",
+    "880",
+    "58",
+    "2",
+    "mitti.com, alert-software.com, stafftraining.co.za"
+   ],
+   [
+    "color alert",
+    "720",
+    "18",
+    "8",
+    "nct911.org, color-hex.com, tristatehomepage.com"
+   ],
+   [
+    "instant messaging for business",
+    "720",
+    "42",
+    "9",
+    "pumble.com, zapier.com, microsoft.com"
+   ],
+   [
+    "innovative safety reward programs",
+    "1600",
+    "25",
+    "10",
+    "alliant.com, cashort.com, reddit.com"
+   ],
+   [
+    "emergency notification system",
+    "1000",
+    "80",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "alertus",
+    "1300",
+    "34",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "regroup",
+    "4400",
+    "56",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "digital signage",
+    "8100",
+    "34",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "yodeck",
+    "14800",
+    "50",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "alert software",
+    "170",
+    "55",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "what is desktop alert software",
+    "20",
+    "no Semrush difficulty entry",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "what is emergency notification software",
+    "40",
+    "no Semrush difficulty entry",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "emergency notification software new york",
+    "no Semrush entry, under 10 a month",
+    "no entry",
+    "not ranking",
+    "not pulled"
+   ]
+  ],
+  "intro": "Every position below that has one was checked against Semrush's own phrase_organic report for that exact phrase, national and not geo-targeted: a real per-keyword lookup, not a live search and not the domain_organic snapshot. Volume and difficulty are Semrush figures for the client's database."
+ },
+ "clusters": [
+  {
+   "name": "IT Alerting Software",
+   "rows": [
+    [
+     "network monitoring",
+     "3,600",
+     "56",
+     "14.54",
+     "informational"
+    ],
+    [
+     "pager duty",
+     "3,600",
+     "54",
+     "9.09",
+     "navigational"
+    ],
+    [
+     "network monitoring tools",
+     "2,900",
+     "54",
+     "19.62",
+     "commercial"
+    ],
+    [
+     "network performance monitoring",
+     "2,400",
+     "28",
+     "20.44",
+     "informational"
+    ],
+    [
+     "company hardware device website analysis",
+     "1,600",
+     "48",
+     "0",
+     "informational"
+    ],
+    [
+     "network monitor program",
+     "1,600",
+     "56",
+     "27.78",
+     "informational,commercial"
+    ],
+    [
+     "network monitoring system",
+     "1,600",
+     "53",
+     "37.41",
+     "informational,commercial"
+    ],
+    [
+     "application monitoring tools",
+     "1,300",
+     "36",
+     "17.75",
+     "informational,commercial"
+    ],
+    [
+     "it monitoring",
+     "1,000",
+     "23",
+     "32.23",
+     "informational"
+    ],
+    [
+     "monitoring software",
+     "1,000",
+     "49",
+     "18.9",
+     "commercial"
+    ],
+    [
+     "monitoring tools",
+     "1,000",
+     "42",
+     "12.8",
+     "commercial"
+    ],
+    [
+     "network monitoring solutions",
+     "1,000",
+     "48",
+     "43.32",
+     "informational,commercial"
+    ]
+   ],
+   "seed": "it alerting software"
+  },
+  {
+   "name": "Desktop Alert Software",
+   "rows": [
+    [
+     "x comm",
+     "6,600",
+     "69",
+     "0",
+     "navigational,transactional"
+    ],
+    [
+     "x comms",
+     "880",
+     "19",
+     "0",
+     "informational,navigational"
+    ],
+    [
+     "x-comms",
+     "880",
+     "13",
+     "0",
+     "informational,navigational"
+    ],
+    [
+     "free alert",
+     "720",
+     "62",
+     "0.31",
+     "informational,transactional"
+    ],
+    [
+     "free alerts",
+     "590",
+     "65",
+     "0.31",
+     "informational"
+    ],
+    [
+     "alertus desktop",
+     "480",
+     "18",
+     "6.21",
+     "informational"
+    ],
+    [
+     "alertus desktop alert",
+     "480",
+     "15",
+     "6.21",
+     "informational,navigational"
+    ],
+    [
+     "xcomms",
+     "390",
+     "7",
+     "0",
+     "navigational,transactional"
+    ],
+    [
+     "x-comm",
+     "320",
+     "46",
+     "0",
+     "informational"
+    ],
+    [
+     "desktop notifications",
+     "210",
+     "27",
+     "0",
+     "informational"
+    ],
+    [
+     "what is alertus desktop",
+     "210",
+     "17",
+     "3.56",
+     "informational"
+    ],
+    [
+     "alert software",
+     "170",
+     "55",
+     "14.8",
+     "informational,commercial"
+    ]
+   ],
+   "seed": "desktop alert software"
+  },
+  {
+   "name": "Digital Signage for Alerts",
+   "rows": [
+    [
+     "yodeck",
+     "14,800",
+     "50",
+     "10.73",
+     "navigational"
+    ],
+    [
+     "digital signage",
+     "8,100",
+     "34",
+     "12.2",
+     "informational,commercial"
+    ],
+    [
+     "digital sign",
+     "4,400",
+     "35",
+     "2.76",
+     "commercial"
+    ],
+    [
+     "screencloud",
+     "4,400",
+     "31",
+     "15.6",
+     "navigational"
+    ],
+    [
+     "display cloud software",
+     "3,600",
+     "11",
+     "0",
+     "informational"
+    ],
+    [
+     "digital signs",
+     "2,900",
+     "48",
+     "12.2",
+     "commercial"
+    ],
+    [
+     "screen cloud",
+     "2,900",
+     "48",
+     "15.6",
+     "navigational"
+    ],
+    [
+     "yodeck login",
+     "2,900",
+     "22",
+     "1.05",
+     "navigational,transactional"
+    ],
+    [
+     "optisign",
+     "2,400",
+     "60",
+     "7.68",
+     "navigational"
+    ],
+    [
+     "ablesign",
+     "1,900",
+     "23",
+     "10.46",
+     "informational"
+    ],
+    [
+     "digital sign software for the shipping and maritime industry",
+     "1,900",
+     "12",
+     "0",
+     "informational"
+    ],
+    [
+     "digital signage scalable",
+     "1,900",
+     "11",
+     "0",
+     "informational"
+    ]
+   ],
+   "seed": "digital signage software"
+  },
+  {
+   "name": "Mass Notification System",
+   "rows": [
+    [
+     "alert",
+     "33,100",
+     "83",
+     "3.47",
+     "informational"
+    ],
+    [
+     "alert alert",
+     "5,400",
+     "50",
+     "3.47",
+     "informational"
+    ],
+    [
+     "regroup",
+     "4,400",
+     "56",
+     "0",
+     "informational,navigational"
+    ],
+    [
+     "alertus",
+     "1,300",
+     "34",
+     "3.65",
+     "navigational"
+    ],
+    [
+     "emergency notification system",
+     "1,000",
+     "80",
+     "9.47",
+     "informational"
+    ],
+    [
+     "emergency response system",
+     "1,000",
+     "64",
+     "7.38",
+     "informational"
+    ],
+    [
+     "warning system",
+     "880",
+     "52",
+     "7.25",
+     "informational"
+    ],
+    [
+     "alertios",
+     "720",
+     "7",
+     "0",
+     "informational"
+    ],
+    [
+     "getrave",
+     "720",
+     "39",
+     "9.35",
+     "navigational"
+    ],
+    [
+     "rave alert",
+     "720",
+     "16",
+     "7.18",
+     "informational"
+    ],
+    [
+     "alert us",
+     "590",
+     "60",
+     "3.65",
+     "informational"
+    ],
+    [
+     "everbridge mass notification",
+     "590",
+     "30",
+     "23.3",
+     "informational,navigational"
+    ]
+   ],
+   "seed": "mass notification system"
+  },
+  {
+   "name": "Employee Notification System",
+   "rows": [
+    [
+     "hatch act",
+     "33,100",
+     "44",
+     "0.03",
+     "informational"
+    ],
+    [
+     "kohls return policy",
+     "22,200",
+     "30",
+     "0.98",
+     "informational"
+    ],
+    [
+     "song i hope the angels know what they have",
+     "14,800",
+     "47",
+     "0",
+     "informational"
+    ],
+    [
+     "dade schools employee portal",
+     "6,600",
+     "25",
+     "0",
+     "informational"
+    ],
+    [
+     "trinet employee login",
+     "5,400",
+     "45",
+     "0",
+     "navigational,transactional"
+    ],
+    [
+     "the hatch act",
+     "4,400",
+     "40",
+     "0.03",
+     "informational"
+    ],
+    [
+     "what is the hatch act",
+     "4,400",
+     "40",
+     "0.03",
+     "informational"
+    ],
+    [
+     "why do horses need shoes",
+     "4,400",
+     "29",
+     "0.03",
+     "informational"
+    ],
+    [
+     "employee onboarding software",
+     "3,600",
+     "15",
+     "35.27",
+     "informational,commercial"
+    ],
+    [
+     "paycor employee",
+     "3,600",
+     "50",
+     "5.33",
+     "navigational"
+    ],
+    [
+     "california employee connect",
+     "2,900",
+     "45",
+     "0",
+     "informational,navigational"
+    ],
+    [
+     "employeis",
+     "2,900",
+     "59",
+     "5.15",
+     "informational"
+    ]
+   ],
+   "seed": "employee notification system"
+  },
+  {
+   "name": "Emergency Notification Software",
+   "rows": [
+    [
+     "software",
+     "246,000",
+     "79",
+     "5.46",
+     ""
+    ],
+    [
+     "meek definition",
+     "40,500",
+     "47",
+     "0.42",
+     "informational"
+    ],
+    [
+     "software adobe cc",
+     "40,500",
+     "100",
+     "1.86",
+     "informational"
+    ],
+    [
+     "infamy definition",
+     "27,100",
+     "46",
+     "0",
+     "informational"
+    ],
+    [
+     "definition stg",
+     "22,200",
+     "39",
+     "0",
+     "informational"
+    ],
+    [
+     "linux kali software",
+     "22,200",
+     "88",
+     "3.07",
+     "informational"
+    ],
+    [
+     "manipulation definition",
+     "18,100",
+     "56",
+     "0.03",
+     "informational"
+    ],
+    [
+     "abolish definition",
+     "14,800",
+     "31",
+     "2.28",
+     "informational"
+    ],
+    [
+     "definition execute",
+     "14,800",
+     "41",
+     "0",
+     "informational"
+    ],
+    [
+     "definition parser",
+     "14,800",
+     "41",
+     "0",
+     "informational"
+    ],
+    [
+     "miasma definition",
+     "14,800",
+     "60",
+     "0",
+     "informational"
+    ],
+    [
+     "biopsy definition",
+     "12,100",
+     "40",
+     "2.36",
+     "informational"
+    ]
+   ],
+   "seed": "emergency notification software"
+  }
+ ],
+ "questions": [
+  {
+   "items": [
+    [
+     "is it best backup software with real time anomaly alerts",
+     "0"
+    ],
+    [
+     "is it best backup software with real-time anomaly alerts",
+     "0"
+    ],
+    [
+     "is it best backup software with realtime anomaly alerts",
+     "0"
+    ],
+    [
+     "is it compare alerting software options that can reduce mttr",
+     "0"
+    ],
+    [
+     "is it compare platforms for alerting software for enterprises",
+     "0"
+    ],
+    [
+     "is it deepfake protection software with alerting features",
+     "0"
+    ],
+    [
+     "is it looking for contract software with compliance alerting",
+     "0"
+    ],
+    [
+     "what is alerting software in it operations",
+     "0"
+    ]
+   ],
+   "topic": "it alerting software"
+  },
+  {
+   "items": [
+    [
+     "what is desktop alert software",
+     "20"
+    ]
+   ],
+   "topic": "desktop alert software"
+  },
+  {
+   "items": [
+    [
+     "how cloud digital signage softwares help nonprofit organizations",
+     "1,900"
+    ],
+    [
+     "what is digital signage software",
+     "110"
+    ],
+    [
+     "what is the best digital signage software",
+     "40"
+    ],
+    [
+     "how to choose the right digital signage software",
+     "20"
+    ],
+    [
+     "what is the best free digital signage software",
+     "20"
+    ],
+    [
+     "which digital signage software offers the best remote management capabilities",
+     "20"
+    ],
+    [
+     "how do you choose the best digital signage software",
+     "10"
+    ],
+    [
+     "how does cloud digital signage software support drag-and-drop content scheduling",
+     "10"
+    ],
+    [
+     "how to install digital signage software",
+     "10"
+    ],
+    [
+     "what is the best digital signage software for schools",
+     "10"
+    ],
+    [
+     "which digital signage software integrates with existing it infrastructure",
+     "10"
+    ],
+    [
+     "how do i choose a digital signage software",
+     "0"
+    ]
+   ],
+   "topic": "digital signage software"
+  },
+  {
+   "items": [
+    [
+     "how is ipaws unlike mass notification systems",
+     "20"
+    ],
+    [
+     "what is a mass notification system",
+     "20"
+    ],
+    [
+     "which of the following describes mass notification systems",
+     "20"
+    ],
+    [
+     "how organizations test and audit mass notification systems",
+     "10"
+    ],
+    [
+     "how to implement an emergency mass notification system for businesses",
+     "10"
+    ],
+    [
+     "how to implement an emergency mass notification system for organizations",
+     "10"
+    ],
+    [
+     "how to select a mass notification system",
+     "10"
+    ],
+    [
+     "what is mass notification system",
+     "10"
+    ],
+    [
+     "what is the best mass notification system for schools",
+     "10"
+    ],
+    [
+     "does camp lemonniere have a central mass notification system",
+     "0"
+    ],
+    [
+     "how do mass notification systems work",
+     "0"
+    ],
+    [
+     "how do organizations test and audit their mass notification systems",
+     "0"
+    ]
+   ],
+   "topic": "mass notification system"
+  },
+  {
+   "items": [
+    [
+     "how to build an internal employee emergency notification system",
+     "10"
+    ]
+   ],
+   "topic": "employee notification system"
+  },
+  {
+   "items": [
+    [
+     "what is emergency notification software",
+     "40"
+    ],
+    [
+     "what emergency notification software does liu post use",
+     "0"
+    ]
+   ],
+   "topic": "emergency notification software"
+  }
+ ],
+ "money_pages": [
+  "/",
+  "/desktop-alert",
+  "/deskalerts-emergency-notifications",
+  "/real-time-mass-notifications",
+  "/employee-notification-system",
+  "/it-alerting",
+  "/digital-signage",
+  "/corporate-screensaver",
+  "/healthcare",
+  "/government",
+  "/pricing",
+  "/compare"
+ ],
+ "competitor_pages": [
+  {
+   "faq": false,
+   "url": "https://snapcomms.com/",
+   "form": "yes",
+   "title": "SnapComms | Employee Communication Platform",
+   "words": 688,
+   "domain": "snapcomms.com",
+   "schema": "none",
+   "pricing": "no",
+   "reviews": false
+  },
+  {
+   "faq": false,
+   "url": "https://alertmedia.com/",
+   "form": "phone only",
+   "title": "AlertMedia - Unified Risk Intelligence & Response",
+   "words": 598,
+   "domain": "alertmedia.com",
+   "schema": "AggregateRating, Corporation, EntryPoint, ImageObject, Organization, Person, PostalAddress, Rating, Review, SearchAction, WebPage, WebSite",
+   "pricing": "yes",
+   "reviews": true
+  },
+  {
+   "faq": false,
+   "url": "https://regroup.com/",
+   "form": "phone only",
+   "title": "Mass Notification System & Emergency Notification Software - Regroup",
+   "words": 954,
+   "domain": "regroup.com",
+   "schema": "BreadcrumbList, ContactPoint, Country, EntryPoint, ListItem, Offer, Organization, Place, PostalAddress, PropertyValueSpecification, ReadAction, SearchAction, WebPage, WebSite",
+   "pricing": "no",
+   "reviews": false
+  },
+  {
+   "faq": false,
+   "url": "https://everbridge.com/",
+   "form": "phone only",
+   "title": "Critical Event Management Platform | Everbridge 360 AI",
+   "words": 870,
+   "domain": "everbridge.com",
+   "schema": "BreadcrumbList, EntryPoint, ImageObject, ListItem, Organization, PropertyValueSpecification, ReadAction, SearchAction, WebPage, WebSite",
+   "pricing": "yes",
+   "reviews": false
+  }
+ ],
+ "aeo": {
+  "rows": [
+   {
+    "query": "desktop alert software new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "emergency notification software new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "mass notification system new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "employee notification system new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "it alerting software new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "digital signage software new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "corporate screensaver software new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "best employee notification software new york",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "deskalerts reviews",
+    "results": [],
+    "position": null
+   },
+   {
+    "query": "innovative safety reward programs",
+    "results": [
+     "alliant.com",
+     "cashort.com",
+     "reddit.com",
+     "safetybydesigninc.com",
+     "assp.org",
+     "safetpros.com",
+     "safetyjackpot.com",
+     "clemson.edu",
+     "oshaeducationcenter.com",
+     "alert-software.com"
+    ],
+    "position": 10
+   },
+   {
+    "query": "staff training",
+    "results": [
+     "mitti.com",
+     "alert-software.com",
+     "stafftraining.co.za",
+     "workforcestafftraining.com",
+     "td.org",
+     "businessnewsdaily.com",
+     "dalecarnegie.com",
+     "rutgers.edu",
+     "docebo.com",
+     "workforcestafftraining.com"
+    ],
+    "position": 2
+   },
+   {
+    "query": "color alert",
+    "results": [
+     "nct911.org",
+     "color-hex.com",
+     "tristatehomepage.com",
+     "colormarketing.org",
+     "compressorsunlimited.com",
+     "dribbble.com",
+     "w3schools.com",
+     "alert-software.com",
+     "reddit.com",
+     "facebook.com"
+    ],
+    "position": 8
+   },
+   {
+    "query": "instant messaging for business",
+    "results": [
+     "pumble.com",
+     "zapier.com",
+     "microsoft.com",
+     "rock.so",
+     "wikipedia.org",
+     "messagenius.com",
+     "dialpad.com",
+     "slack.com",
+     "alert-software.com",
+     "nih.gov"
+    ],
+    "position": 9
+   },
+   {
+    "query": "short motivational message for team",
+    "results": [
+     "flowlu.com",
+     "atlassian.com",
+     "alert-software.com",
+     "pinterest.com",
+     "thanks.com",
+     "quora.com",
+     "successories.com",
+     "peoplegoal.com",
+     "quora.com",
+     "asana.com"
+    ],
+    "position": 3
+   },
+   {
+    "query": "new employee announcement",
+    "results": [
+     "alert-software.com",
+     "winona.edu",
+     "workhuman.com",
+     "changeengine.com",
+     "canva.com",
+     "pinterest.com",
+     "indeed.com",
+     "timechamp.io",
+     "newbalance.com",
+     "youtube.com"
+    ],
+    "position": 1
+   },
+   {
+    "query": "it alerting",
+    "results": [
+     "ilert.com",
+     "pagerduty.com",
+     "atlassian.com",
+     "alert-software.com",
+     "connectwise.com",
+     "onpage.com",
+     "spike.sh",
+     "thectoclub.com",
+     "signl4.com",
+     "alertops.com"
+    ],
+    "position": 4
+   }
+  ],
+  "intro": "On 2 December 2026 we put the same ten buying and explaining questions to four answer engines: Claude with web search (claude-sonnet-5), Perplexity (sonar-pro), OpenAI with web search (gpt-4.1) and Gemini with Google Search (gemini-3.8-flash). All four answered all ten, so every gap below is a gap in what the engine knew, not a failed request: Claude named DeskAlerts in 8 and cited the site in 4, Gemini named it in 5 and cited it in 0, Perplexity named it in 4 and cited it in 5, and OpenAI named it in 3 and cited it in 1."
+ },
+ "crawlers": [
+  [
+   "GPTBot",
+   true
+  ],
+  [
+   "ClaudeBot",
+   true
+  ],
+  [
+   "anthropic-ai",
+   true
+  ],
+  [
+   "PerplexityBot",
+   true
+  ],
+  [
+   "Google-Extended",
+   true
+  ],
+  [
+   "CCBot",
+   true
+  ],
+  [
+   "Bingbot",
+   true
+  ],
+  [
+   "Googlebot",
+   true
+  ],
+  [
+   "OAI-SearchBot",
+   true
+  ],
+  [
+   "ChatGPT-User",
+   true
+  ],
+  [
+   "Claude-SearchBot",
+   true
+  ],
+  [
+   "Perplexity-User",
+   true
+  ],
+  [
+   "Applebot-Extended",
+   true
+  ]
+ ],
+ "backlinks": {
+  "rows": [
+   [
+    "alert-software.com",
+    "34",
+    "8,022",
+    "47,806"
+   ],
+   [
+    "snapcomms.com",
+    "34",
+    "4,820",
+    "29,566"
+   ],
+   [
+    "alertmedia.com",
+    "41",
+    "7,588",
+    "55,359"
+   ],
+   [
+    "regroup.com",
+    "33",
+    "7,793",
+    "137,366"
+   ],
+   [
+    "everbridge.com",
+    "43",
+    "18,492",
+    "196,731"
+   ]
+  ],
+  "heading": "The links are there, the pages are not",
+  "top_ref": [
+   [
+    "apple.com",
+    "100"
+   ],
+   [
+    "google.com",
+    "100"
+   ],
+   [
+    "samsung.com",
+    "100"
+   ],
+   [
+    "wikipedia.org",
+    "100"
+   ],
+   [
+    "yahoo.com",
+    "100"
+   ],
+   [
+    "medium.com",
+    "97"
+   ],
+   [
+    "uptodown.com",
+    "91"
+   ],
+   [
+    "substack.com",
+    "88"
+   ],
+   [
+    "asus.com",
+    "83"
+   ],
+   [
+    "crunchbase.com",
+    "74"
+   ],
+   [
+    "spectrum.com",
+    "74"
+   ],
+   [
+    "habr.com",
+    "73"
+   ],
+   [
+    "dev.to",
+    "69"
+   ],
+   [
+    "informer.com",
+    "69"
+   ],
+   [
+    "journals.sagepub.com",
+    "69"
+   ]
+  ]
+ },
+ "local": [
+  "The brand reviews check was run through Semrush phrase_organic rather than a live search, so there is no result page to describe: for \"deskalerts reviews\", alert-software.com does not appear in the top ten.",
+  "The scorecard records the same thing in one line: the site is not in the top ten for its own name with \"reviews\".",
+  "The sites that answer that question instead are the ones the answer engines lean on: capterra.com appears in 7 of 10 AI answers, g2.com in 6, getapp.com in 4, softwareadvice.com in 3, softwareworld.co in 3 and sourceforge.net in 2.",
+  "No review score was captured for DeskAlerts on any of those profiles in this run, so none is quoted here.",
+  "Across the fifteen searches checked for directory presence, only facebook.com and indeed.com appeared in a top ten, once each.",
+  "DeskAlerts states its headquarters as Herndon, Virginia on its own site, and Semrush records no entry, meaning under about 10 searches a month, for all eight New York service queries such as \"emergency notification software new york\". There is no local map market to compete in; the buyers search nationally."
+ ],
+ "plan": [
+  [
+   "Days 1 to 10",
+   "Publish llms.txt at the root listing the twelve money pages, /pricing and the comparison pages, add the six missing hreflang self references, and redirect the eleven unclean URLs."
+  ],
+  [
+   "Days 10 to 45",
+   "Add Service schema to all twelve money pages and marked-up FAQPage blocks to the four that lack them, /, /pricing, /government and /it-alerting. Mark up the FAQs already visible on the other 64 pages where the questions show on the page but not in the code. Rewrite the home page H1 to name the category and add six question headings and a five question FAQ."
+  ],
+  [
+   "Days 45 to 60",
+   "Rebuild /compare into a hub that names SnapComms, AlertMedia, Everbridge and Regroup with a feature comparison, add Article markup to /compare/deskalerts-vs-alertmedia and /compare/deskalerts-vs-everbridge, publish vs SnapComms and vs Regroup pages on the same template, and add a cost-factors FAQ to /pricing."
+  ],
+  [
+   "Days 60 to 90",
+   "Grow reviews on G2 and Capterra and complete the GetApp, Software Advice, SoftwareWorld and SourceForge profiles, with an automated HubSpot review request to day-to-day users after onboarding and at renewal. Then add AggregateRating to the home page and Review markup to /customers/testimonials, and bring the 53 orphaned pages within three clicks via hub links from /blog and /solutions."
+  ],
+  [
+   "Day 90",
+   "Re-run the ten answer-engine questions against all four engines, re-check the twelve money pages for position on their seed terms, and re-measure the scorecard. Report the change in named and cited counts per engine against the 2 December 2026 baseline."
+  ]
+ ],
+ "measure": [
+  [
+   "Money pages ranking in the top ten for their seed term",
+   "Semrush phrase_organic",
+   "1 of 12 today (/it-alerting at 4 for \"it alerting\"); target 3 by day 60 and 5 by day 90"
+  ],
+  [
+   "Questions where Claude with web search (claude-sonnet-5) names DeskAlerts",
+   "Answer-engine re-run of the same 10 questions",
+   "8 named and 4 cited today; target 9 named and 6 cited by day 90"
+  ],
+  [
+   "Questions where Perplexity (sonar-pro) names DeskAlerts",
+   "Answer-engine re-run of the same 10 questions",
+   "4 named and 5 cited today; target 7 named and 7 cited by day 90"
+  ],
+  [
+   "Questions where OpenAI with web search (gpt-4.1) names DeskAlerts",
+   "Answer-engine re-run of the same 10 questions",
+   "3 named and 1 cited today; target 6 named and 3 cited by day 90"
+  ],
+  [
+   "Questions where Gemini with Google Search (gemini-3.8-flash) names DeskAlerts",
+   "Answer-engine re-run of the same 10 questions",
+   "5 named and 0 cited today; target 7 named and 2 cited by day 90"
+  ],
+  [
+   "Money pages carrying Service schema and a marked-up FAQ",
+   "Site crawl",
+   "4 of 12 carry Service schema and 8 of 12 carry five or more marked-up questions today; target 12 of 12 on both by day 45"
+  ],
+  [
+   "Position for \"deskalerts reviews\"",
+   "Semrush phrase_organic",
+   "Not in the top ten today; target top three by day 90"
+  ]
+ ],
+ "sitewide": [
+  [
+   true,
+   "The site is served over HTTPS and no page carries http:// resources, 354 of 354 clean."
+  ],
+  [
+   true,
+   "alert-software.com and http requests redirect (301) to https://www.alert-software.com, so the site resolves to one host."
+  ],
+  [
+   true,
+   "robots.txt uses one rule group for every crawler, including GPTBot, ClaudeBot, PerplexityBot and Googlebot, and disallows only utility paths such as /lp, site search, tag archives and tracking URLs."
+  ],
+  [
+   false,
+   "llms.txt is not published at the root of the site."
+  ],
+  [
+   true,
+   "One sitemap at https://www.alert-software.com/sitemap.xml lists 354 of 354 pages, all dated across 83 days with the newest 2 December 2026."
+  ],
+  [
+   true,
+   "Organization schema is present on the home page with 8 sameAs links to Facebook, Instagram, LinkedIn, X and YouTube."
+  ],
+  [
+   false,
+   "LocalBusiness schema with a street address and phone number is absent, and no tappable phone link appears on any of the twelve money pages."
+  ],
+  [
+   false,
+   "A branded share image is set on 268 of 339 pages, so 71 pages including /pricing share without one."
+  ],
+  [
+   true,
+   "Forms run on HubSpot and a contact route exists on all 12 of 12 money pages."
+  ],
+  [
+   true,
+   "Every one of the 354 pages carries a self-referencing canonical tag."
+  ],
+  [
+   true,
+   "No page carries an unintended noindex, 0 of 354."
+  ],
+  [
+   true,
+   "Average page length is 1,812 words and 330 of 339 buyer pages clear 300 words."
+  ],
+  [
+   false,
+   "53 pages cannot be reached by any link from the home page, 26 pages have no page linking to them in body copy, and the deepest page sits 6 clicks down."
+  ],
+  [
+   false,
+   "6 language pages break hreflang by not listing themselves, including /es/become-a-partner-es and /fr/blog/avantages-et-inconvenients-de-la-messagerie-instantanee."
+  ]
+ ],
+ "hub": {
+  "heading": "Where you stand in search today, and what changes",
+  "intro": "Measured before we touched anything, so the work can be judged against it.",
+  "today": [
+   "Semrush shows alert-software.com with 4,821 organic keywords, 2,915 estimated monthly organic visits and a rank of 494,845, with 4 paid keywords live.",
+   "Branded search is 2 percent of all organic traffic, so almost nothing arriving is a person who already knows the name.",
+   "The home page title is \"DeskAlerts, Alert Software for Employee Notifications\" at 54 characters and the H1 is \"Elevate Your Workplace Communications with DeskAlerts Software\", which puts a slogan where the product category should be.",
+   "Of the fifteen biggest pages by traffic, fourteen are blog posts: /blog/hospital-emergency-codes alone carries 691 keywords and 18.69 percent of site traffic, and /blog/motivational-messages-for-employees another 15.33 percent.",
+   "The only money page in the top fifteen is the home page itself, at 7.51 percent of traffic across 87 keywords."
+  ],
+  "after": [
+   "The home page names the category in its headline and carries a five-question FAQ with markup.",
+   "Service schema and a marked-up FAQ on all twelve money pages.",
+   "A comparison hub that names SnapComms, AlertMedia, Everbridge and Regroup.",
+   "A phone number and a postal address in the markup on every page.",
+   "Review markup once real G2 and Capterra scores are shown."
+  ],
+  "keep": [
+   [
+    "/",
+    "index.html",
+    "Home: headline rewritten"
+   ],
+   [
+    "/pricing",
+    "pricing.html",
+    "Structured, with a cost FAQ"
+   ],
+   [
+    "/compare",
+    "compare.html",
+    "Rebuilt as a shortlist hub"
+   ],
+   [
+    "/it-alerting",
+    "solutions/it-outage.html",
+    "The one money page that ranks today"
+   ],
+   [
+    "/desktop-alert",
+    "services/desktop-alerts.html",
+    "Redirect"
+   ],
+   [
+    "/deskalerts-emergency-notifications",
+    "services/emergency-alerts.html",
+    "Redirect"
+   ]
+  ],
+  "note": "Rankings and traffic depend on the market. The 30, 60 and 90 day reads are against the 2 December 2026 baseline."
+ },
+ "redirect_overrides": {
+  "/": "index.html",
+  "/pricing": "pricing.html",
+  "/compare": "compare.html",
+  "/it-alerting": "solutions/it-outage.html",
+  "/desktop-alert": "services/desktop-alerts.html",
+  "/deskalerts-emergency-notifications": "services/emergency-alerts.html",
+  "/healthcare": "industries/healthcare.html",
+  "/government": "industries/government.html",
+  "/digital-signage": "services/digital-signage.html",
+  "/corporate-screensaver": "services/corporate-screensaver.html",
+  "/employee-notification-system": "product.html",
+  "/real-time-mass-notifications": "services/sms-notification.html",
+  "/about": "about.html",
+  "/company/contact-us": "contact.html",
+  "/how-it-works": "how-it-works.html",
+  "/security-center": "security.html",
+  "/support": "support.html",
+  "/desktop-ticker": "services/ticker.html",
+  "/panic-button-one-click-alert": "services/panic-button.html",
+  "/corporate-wallpaper": "services/corporate-wallpaper.html",
+  "/lockscreen-software": "services/corporate-lockscreen.html",
+  "/sms-notifications": "services/sms-notification.html",
+  "/email-notifications": "services/email-notification.html",
+  "/survey": "services/survey.html",
+  "/employee-quiz": "services/quiz.html",
+  "/rsvp-invitations": "services/rsvp-invitation.html",
+  "/video-alert": "services/video-alert.html",
+  "/alert-skin-editor": "services/skin-editor.html",
+  "/mobile-apps": "services/mobile-client-app.html",
+  "/products/deskalerts-extended-statistics": "services/extended-reports.html",
+  "/finance": "industries/finance.html",
+  "/manufacturing": "industries/manufacturing.html",
+  "/education": "industries/education.html",
+  "/engineering": "industries/engineering.html",
+  "/oil-and-gas": "industries/oil-and-gas.html",
+  "/learning-center/faq": "faq.html",
+  "/customers/testimonials": "customers.html",
+  "/it-outage": "solutions/it-outage.html",
+  "/compliance-communication": "solutions/compliance-hr.html",
+  "/blog": "blog.html"
+ },
+ "redirect_rules": [
+  [
+   "^/(tag|category|author)/",
+   "blog.html"
+  ],
+  [
+   "^/customers/case-studies/",
+   "customers.html"
+  ],
+  [
+   "^/compare/",
+   "compare.html"
+  ]
+ ],
+ "retire": [],
+ "retire_target": "index.html",
+ "merge_target": "index.html",
+ "post_target": "blog.html",
+ "build_types": [
+  [
+   "^/services/",
+   "service"
+  ],
+  [
+   "^/industries/",
+   "industry"
+  ],
+  [
+   "^/solutions/",
+   "service"
+  ],
+  [
+   "^/blog/",
+   "post"
+  ]
+ ]
+}

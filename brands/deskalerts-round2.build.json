@@ -1,0 +1,16 @@
+{
+ "content": "brands/deskalerts-round2.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Signal",
+  "Quantum Journal"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "the safe one: light enterprise SaaS, a contemporary sans, the outcome and the proof first, then a four-step walk-through of compose, deliver, acknowledge and report",
+  "Signal": "the stretch: a dark ground and a layered product hero, the walk-through and the path an alert takes before the proof, closest to the dark product pages the brief likes",
+  "Journal": "the wildcard: warm paper and a serif, evidence before features, the audit, the case studies and the comparison read like a report for a CTO"
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/959284ac31d8b9226da923804bf78378",
+ "out": "../out-deskalerts-round2"
+}
