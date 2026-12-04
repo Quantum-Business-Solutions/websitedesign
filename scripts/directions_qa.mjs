@@ -20,7 +20,7 @@ try {
   process.exit(0);
 }
 
-const HOUSE = { showcase: 'Open Sans', clean: 'Open Sans', press: 'Playfair Display' };
+const HOUSE = { showcase: 'Plus Jakarta Sans', clean: 'Open Sans', press: 'Playfair Display' };
 const lum = (r, g, b) => { const f = v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b); };
 const ratio = (a, b) => { const [hi, lo] = a > b ? [a, b] : [b, a]; return (hi + 0.05) / (lo + 0.05); };
 

@@ -31,10 +31,10 @@ measure under `pitch["confirm"]`. A red or gold placeholder accent that is nobod
 
 ## 2. Type
 
-- **House type: Open Sans headings and Inter body on Showcase and Clean; Playfair Display on Press.** Kelly and Van Ausdall
-  both shipped this (Van Ausdall set `type_from: {"showcase": "clean"}`; Kelly's Showcase renders Open Sans 800). Showcase's own
-  face, Bricolage Grotesque at weight 800 with negative tracking, reads as whimsical on a B2B site and is no longer
-  used in a client build. `scripts/preview.py` applies the house type whenever the brand sets no type of its own.
+- **House type: Plus Jakarta Sans on Showcase, Open Sans headings and Inter body on Clean, Playfair Display on Press.** Showcase
+  ships Plus Jakarta Sans itself (the face on Revolution Office's real site). Its old face, Bricolage Grotesque at weight 800 with
+  negative tracking, reads as whimsical on a B2B site and is retired. Kelly and Van Ausdall shipped before this and render Open Sans
+  on Showcase through `type_from`; a brand can still borrow another direction's type that way.
 - **No route back to a rejected face.** `REJECTED_FACES` in `scripts/preview.py` lists the theme display faces
   (Bricolage Grotesque, Fraunces, Instrument Serif) and the script and rounded display faces a brief could name. The
   house mapping is the base even when a brand sets `type_from` or `fonts`; a rejected face named by a theme, a borrowed

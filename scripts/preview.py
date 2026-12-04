@@ -285,7 +285,9 @@ DIRECTION_CSS = {
 ''',
 }
 
-HOUSE_TYPE_FROM = {"Quantum Showcase": "Quantum Clean"}
+# Showcase now ships Plus Jakarta Sans itself (the face on Revolution Office's real site), so it no longer borrows Clean's
+# Open Sans. A brand can still borrow with brand.type_from.
+HOUSE_TYPE_FROM = {}
 HOUSE_HEADING = "'Open Sans',Arial,'Helvetica Neue',sans-serif"
 HOUSE_BODY = "'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif"
 HOUSE_PRESS = "'Playfair Display',Georgia,'Times New Roman',serif"
