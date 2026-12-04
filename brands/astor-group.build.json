@@ -1,0 +1,16 @@
+{
+ "content": "brands/astor-group.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "Image-led and contemporary: the booth photography and renders carry the first screen, with the Book a consultation button beside them",
+  "Clean": "The plain, fast, easy-to-read site that puts the awards, the client list and the booking button in front of an exhibit manager quickly",
+  "Press": "Editorial and serif: reads as the established firm with forty years on the show floor"
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/2e539d2c96633ead75f3131fbd22ef46",
+ "out": "../out-astor-group"
+}

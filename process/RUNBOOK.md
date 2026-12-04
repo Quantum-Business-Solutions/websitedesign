@@ -138,7 +138,7 @@ critic, Fact checker and Mobile reviewer on the hub and the home page. **The cli
 URL only, and only after the gate and the agents pass.** Inputs: `process/INTAKE.md`.
 The content file is written by `brands/<slug>.content.py` (constants in, JSON out); edit the script,
 rerun it, rerun `preview.py`. Every rendered page must resolve its links from nested folders, so run
-the link and image check (`node scripts/preview_check.mjs <dir>/<page>.html ...`, run from this repo) before the gate. Motion (count-up, hero
+the link and image check (`node scripts/preview_check.mjs <dir>/<page>.html ...`, run from this repo) and the alignment check (`node scripts/qa_alignment.mjs <dir>/<page>.html ...`, which must pass at 1440 and 390) before the gate. Motion (count-up, hero
 parallax, card tilt, logo marquee) is on by default and turns itself off under
 `prefers-reduced-motion`; nothing on the page depends on it.
 
@@ -410,7 +410,7 @@ Two build facts from Revolution go in every plan: layout sections pushed through
 Every client starts from `brands/_starter.content.py`, which places the full signature set by default: layered hero with the network canvas and a 3D hero object, wheel, process chart on the home and every service page, before/after on every service page, seal, fleet rail, floor plan hotspots, scroll story, history rail, map (region per client), film slot, launcher, depth layer. Removing a module is a decision; adding one is not.
 
 Rules that came from Shawn this week:
-- No recommended direction unless we have a reason we can say out loud. Showcase first in the order. Run `preview.py` without `--recommend` and the hub shows "Your call".
+- No recommended direction, ever (Shawn, 2026-11-13). Showcase first in the order. The hub shows "Your call".
 - A direction may borrow another's typefaces (`brand.type_from`). Kelly runs Showcase in Clean's Open Sans.
 - Floor plan hotspots on every client with a physical place. Generate the isometric with the client's rooms named, measure once, place the points.
 - The history rail on every client with a founding date. Sourced years only; decades as honest placeholders, listed under To confirm.

@@ -1,0 +1,1800 @@
+{
+ "measured": "1 December 2026",
+ "hero": {
+  "intro": "Every figure here was measured on 1 December 2026: a crawl of all 51 pages scored on sixteen checks plus a schema and FAQ check of all 70 sitemap addresses, a Semrush pull, twelve months of session and contact data from Astor's HubSpot, eleven live searches run from Portland, and 29 buyer and explaining questions put to answer engines (19 questions to four engines, plus 10 national exhibit-buyer questions to three). Astor's buyers are mid-to-large exhibitors across the country who shop by booth size, show and show city, so the national exhibit searches carry the most weight here. This is the baseline we measure against at 30, 60 and 90 days.",
+  "tiles": [
+   [
+    "7",
+    "contacts from organic search in 12 months (HubSpot); 3 were Client Login submissions and about 1 was a real prospect"
+   ],
+   [
+    "0 of 10",
+    "national exhibit-buyer questions where ChatGPT, Perplexity or Gemini named Astor"
+   ],
+   [
+    "720 a month",
+    "searches for 20x20 trade show booth at difficulty 4, with no Astor page targeting it"
+   ],
+   [
+    "14 of 100",
+    "Authority Score; the gap to peers is mostly missing pages, not links"
+   ]
+  ],
+  "heading": "Where astor-group.com stands, and what it is worth to fix"
+ },
+ "findings": [
+  {
+   "fix": "Build booth-size pages (20x20 first, then 20x30, 10x20 and large island), a rental vs purchase page, a cost page, an installation, dismantle and storage page, and show-city pages for the cities Astor's clients exhibit in most (Las Vegas, Orlando, Chicago to start). Each shows real Astor builds at that size, a short FAQ and a consultation button. In the build.",
+   "cost": "20x20 is Astor's sweet spot and the lowest-difficulty demand in the category, yet a buyer planning a 20x20 for a spring or fall show finds booth-size pages from other builders. Higher-volume terms such as trade show displays (9,900) and portable displays fit shopforexhibits.com better than astor-group.com.",
+   "theme": "Content and demand",
+   "title": "The national exhibit searches Astor's buyers use have no page on the site",
+   "evidence": "Semrush (US, December 2026): 20x20 trade show booth 720 searches a month at difficulty 4, 20x20 booth 260 at 7, 20x30 trade show booth 210 at 0, 20x20 island booth 110 at 5, trade show booth rental 1,600 at 20, trade show exhibit rental 720 at 20, custom trade show booth 1,300 at 32, custom trade show exhibits 1,900 at 49, trade show booth design 3,600 at 35, trade show booth cost 140 at 15, trade show installation and dismantle 210 at 11, exhibit storage 110 at 5, trade show booth las vegas 390 at 3, trade show exhibits orlando 170 at 22, trade show booth chicago 110 at 10. Astor ranks for none of them. The pages that do rank for 20x20 trade show booth are booth-size pages (buildwithfoster.com /booth-sizes/booth-20-x-20/, worldclassdisplays.com /sizes/20x20, expomarketing.com). Foster, at Authority Score 25, earns about 1,180 visits a month largely from booth-size and city pages; Astor, at 14, earns 38.",
+   "severity": "Critical"
+  },
+  {
+   "fix": "Stop HubSpot capturing the login form, link Client Login straight to the Exhibit Force portal and take /client-login/ out of the sitemap and index. Replace the Gravity Form with one HubSpot consultation form (show, booth size, show date, budget range, phone) used on every page, set notifications, and add source tracking. Archive stale forms. Quick win (S), then in the build.",
+   "cost": "Marketing data mixes portal users with prospects, a real enquiry may not alert anyone, and the sales team gets no show, size or timing detail to qualify a lead. In 12 months organic search produced about one real consultation request.",
+   "theme": "Conversion and HubSpot",
+   "title": "Website forms do not feed HubSpot cleanly, and the Client Login form creates fake leads",
+   "evidence": "The /client-login/ page posts usernames and passwords to Exhibit Force, and HubSpot's non-HubSpot form capture is attached to it, so any email-style username becomes a HubSpot contact ('Client Login - Astor Group: Unidentified Form'). 3 of the 7 organic-search contacts in 12 months came from it. The main /contact/ page uses a Gravity Form (Name, Company, Email, About your project, How did you hear) captured by HubSpot since 2020, while a better HubSpot form built in August 2024 ('Website-main-contact-form', with phone and services) is not on the page. A second HubSpot form ('Website-services-contact-form') sits only on secondary pages. The HubSpot forms API shows no notification recipients on the three website forms. No form asks for show, booth size, show date or budget, and none carries hidden source fields. The portal holds 22 forms, many of them tests or from 2020 to 2022.",
+   "severity": "Critical"
+  },
+  {
+   "fix": "Publish the booth-size, cost, rent vs buy and logistics pages with plain-language answers, put the awards and named healthcare builds on the service and portfolio pages, and claim the directory profiles in the finding below. Re-run both question sets quarterly. In the build, then the 30-day plan.",
+   "cost": "The shortlist a buyer now reads first never includes Astor, even for healthcare exhibits and award-winning 20x20 islands, where Astor has real proof.",
+   "theme": "AI answers",
+   "title": "Answer engines name other builders for every general buying question",
+   "evidence": "Across 19 questions put to Claude with web search, OpenAI with web search, Perplexity and Gemini, Astor was named in 2 answers and cited once (Gemini, for trade show logistics). A second run of 10 national exhibit-buyer questions (best custom builders, who can build a 20x20, healthcare exhibit specialists, program management, storage and I&D, rent vs buy, 20x20 cost, Las Vegas and Orlando builders, hiring an exhibit house) named and cited Astor 0 times on ChatGPT, Perplexity and Gemini. Astor appears only when the question already names Astor, a client (OMNIA, HCA, HealthTrust) or the EXHIBITORLIVE People's Choice award, and credit there is shared with Classic Exhibits. The engines lean on skyline.com, metroexhibits.com, capitalexhibits.com, exhibitoronline.com, themanifest.com and clutch.co. HubSpot records 17 sessions from AI assistants in 12 months.",
+   "severity": "High"
+  },
+  {
+   "fix": "Publish typical price ranges (20x20 custom build, rental per show, program management, logistics) and add a five to eight question FAQ to the home page and each service page. The visible questions and answers are what engines quote; FAQPage markup is worth adding but Google shows FAQ rich results only for government and health sites, so expect no change in how results look. In the 30-day plan.",
+   "cost": "Every buyer who asks what a booth or a program costs is handed another firm's figures and, usually, that firm's name in the same answer. This is the cheapest ground on the site to win because it needs copy, not links.",
+   "theme": "AI answers",
+   "title": "Cost and how-to questions are answered by other firms' pages",
+   "evidence": "The eight cost and definition questions, for example how much does trade show exhibit design cost for a small business, were answered by all four engines and cited astor-group.com in 0 of 8. There is no pricing page and no price anywhere in the copy, no comparison page, and no page on the site has an FAQ section. The engines pulled their numbers from american-image.com, exhibitorly.com, cvent.com and moddisplays.com.",
+   "severity": "High"
+  },
+  {
+   "fix": "Build /event-services/trade-show-logistics/ covering drayage, advance warehousing, freight, installation and dismantle, storage between shows and the online inventory portal, with Service schema and the question phrases as H2 headings. In the build.",
+   "cost": "The one demand pocket where an engine already reaches for Astor has no page to send anyone to, so the citation lands on a home page that does not describe the service.",
+   "theme": "Content and demand",
+   "title": "The one service an engine cited has no page on the site",
+   "evidence": "Trade show logistics is a named service line with no page: the site has /event-services/design/, /marketing/ and /event-program-management/ and nothing for logistics. Gemini with Google Search named Astor second and cited astor-group.com for trade show logistics, the only citation any engine gave. Semrush shows trade show logistics at 880 searches a month (difficulty 23), installation and dismantle at 210 and exhibit storage at 110, plus twelve logistics questions at 10 to 20 searches a month each.",
+   "severity": "High"
+  },
+  {
+   "fix": "Rebuild the hub and the three service pages on one template: an H1 that names the service, four to six H2 questions from the buyer question list, 700 words or more, named client proof, Service schema, an FAQ and a consultation button. Rename Design toward custom exhibit design and builds so the offer matches buyer searches. In the build.",
+   "cost": "An engine matching a query to a page has nothing to lift: no question, no answer paragraph, no service definition it can trust. That is why the service pages hold one Semrush keyword each and 0 percent of traffic share.",
+   "theme": "Content and demand",
+   "title": "The service pages are thin, have no section structure and carry no answer markup",
+   "evidence": "Answer-shaped content scores 23 of 100. /event-services/ is 212 words and scores 30 of 100, /event-services/marketing/ is 520 words and scores 36, /event-services/design/ and /event-services/event-program-management/ are 557 words and score 40. Their H1s read Services, Design, Marketing and Management. None of the 36 service, industry, location and company pages has two or more H2 sections, and none carries Service or FAQPage markup.",
+   "severity": "High"
+  },
+  {
+   "fix": "Put one line naming the offer (custom exhibits and 20x20 islands, with program management) and a 'Book a consultation' button on the first screen, add the button to every portfolio and service page, move Client Login and Upload Art out of the main footer buttons, fix the typo and rename the booking page. Quick win (S).",
+   "cost": "Of 2,171 sessions in 12 months, half start on the home page, and most leave without seeing a reason or a way to book.",
+   "theme": "Conversion and HubSpot",
+   "title": "The site does not ask a visitor to book a consultation until well down the page",
+   "evidence": "The desktop home page opens on a full-width booth photo with no headline and no button; the headline and 'See How We Work' sit below the fold. On a phone the first screen has a headline and paragraph but no button. The first consultation button is the second section down and reads 'Get Your Free Consulation Today!'. The footer's most prominent buttons are Client Login and Upload Art. Portfolio pages, the proof buyers look at, have no button, form or booking calendar. The booking calendar is labelled 'Schedule a Time to Meet' and uses the meetings link annie102/hubspot; a second link, annie102/free-consulatation, also gets traffic.",
+   "severity": "High"
+  },
+  {
+   "fix": "Connect Google Search Console to measure branded and non-branded clicks, then build the booth-size, cost, rental and logistics pages to the depth of the glossary. Measured again at 30, 60 and 90 days.",
+   "cost": "Outside people already looking for the company by name, the site earns close to nothing. Non-brand demand, which is where new buyers come from, is captured by other builders and directories.",
+   "theme": "Content and demand",
+   "title": "The organic footprint is 46 keywords and most of it is the company's own name",
+   "evidence": "Semrush shows 46 organic keywords, about 38 organic visits a month and an organic paid equivalent of $0, and estimates that the phrase astor group is 84 percent of organic traffic. HubSpot confirms 42 to 65 organic sessions a month but cannot show search terms. The keyword count has fallen from 118 in December 2024. The glossary at /resources/definitions/ carries 16 keywords, more than every service page combined. Several ranking phrases are mistaken-identity terms such as astound group las vegas, austro group and astor shopping center.",
+   "severity": "High"
+  },
+  {
+   "fix": "Confirm the street address with Annie, then add it in plain text to the footer and contact page, add LocalBusiness (or ProfessionalService) schema to the home and contact pages, and claim or complete the Google Business Profile. In the build.",
+   "cost": "Engines and buyers cannot confirm where the company is or that it is a real, established builder, which weakens every other trust signal. Portland-specific searches are small (under about 10 a month each), so the value here is credibility rather than local traffic.",
+   "theme": "Entity and trust",
+   "title": "No address or location anywhere on the site",
+   "evidence": "Local visibility scores 3 of 100. No postal address is present in the page text or markup, 0 of 51 pages carry LocalBusiness schema, and there is no link to a Google Business Profile. A client review on the site mentions working with a vendor in Oregon, and Semrush shows a ranking for custom trade show displays gresham or.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "Remove Google Optimize, the Maps plugin and Contact Form 7, load reCAPTCHA only where a form exists, compress and resize images to modern formats, and lazy-load below the fold. Re-measure at 30 days. Quick win for the script removals (S), images in the build (M).",
+   "cost": "A buyer on a phone leaves before the page paints, and a portfolio-led site that loads this slowly loses the one thing it sells on, the imagery.",
+   "theme": "Technical",
+   "title": "Mobile pages take 8 to 40 seconds to show their main content",
+   "evidence": "Two lab runs on 1 December 2026, no real-visitor data available. Six money pages had a median score of 38 of 100 and 0 of 6 showed main content within 2.5 seconds (/event-services/marketing/ 41.9 s, /event-services/event-program-management/ 19.7 s, home 11.9 s). A second Lighthouse run measured home 28 of 100 (13.8 s), contact 32 (7.5 s) and portfolio 30 (19.8 s), with pages of 4.0 to 5.6 MB. Causes: uncompressed JPGs (about 1.9 MB savable on the home page), 1.15 MB unused JavaScript, and scripts that load on every page without a purpose: Google Optimize (shut down by Google in 2023, container GTM-5HM3JK9), a Google Maps plugin with no map, reCAPTCHA on pages with no form, and Contact Form 7 with no Contact Form 7 form. Desktop home scores 72. Layout is stable on all pages.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "Publish a real About page (founder, location, years, awards, named clients), extend sameAs to LinkedIn, Instagram, BBB, Clutch and The Manifest, add the awards to the markup, and name the reviewers with title and company. Review markup helps machines read the reviews, but Google does not show stars for reviews a company publishes about itself. In the build.",
+   "cost": "Engines build a company profile from the About page and the profile links. With few verified links and a brand split across two domains, Astor reads as a smaller, less verified entity than it is.",
+   "theme": "Entity and trust",
+   "title": "The company entity is thin: three profile links, no standard About page, anonymous reviews",
+   "evidence": "Organization schema is on every page but lists only x.com, Pinterest and the site itself as profiles; no address, phone, founder, founding year, awards or LinkedIn. About content sits at /about-event-marketing-advisors/ (357 words, no H2 sections). The four testimonials on /client-reviews/ have company logos but no named reviewer. The brand search astor group reviews returns Indeed and Trustpilot results about other companies named Astor above Astor's own page. Perplexity describes Astor using shopforexhibits.com and the LinkedIn page shopforexhibits-com-inc.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "Claim and complete The Manifest, Clutch, GoodFirms and the LinkedIn company page with identical address, phone and service wording, and pursue the EXHIBITOR and Event Marketer lists and award coverage. In the 30-day plan.",
+   "cost": "These lists are the raw material for both the first page of Google and the supplier shortlists the engines read out. Being absent removes Astor before any judgement about quality is made.",
+   "theme": "Entity and trust",
+   "title": "The directories the AI answers are built from do not carry Astor",
+   "evidence": "Across the nineteen answers, themanifest.com was cited in 13, clutch.co in 9, linkedin.com in 8, bbb.org in 4, mapquest.com in 4, goodfirms.co in 3 and threebestrated.com in 3. In the national exhibit questions, the engines also leaned on the EXHIBITOR Magazine Find It Top 40 and Event Marketer Fab 50 lists. Astor is currently found on X, Better Business Bureau, Facebook, Glassdoor and Trustpilot, not on The Manifest, Clutch, GoodFirms or Three Best Rated.",
+   "severity": "Medium"
+  },
+  {
+   "fix": "Repoint links at final addresses, redirect or remove the dead URLs, unpublish the test pages, set tag and author archives to noindex, and give each portfolio page its own title naming client, booth size and show. In the 30-day plan.",
+   "cost": "Crawl and link value leak into redirects, dead ends and placeholder pages, and the duplicate titles make the portfolio pages compete with each other.",
+   "theme": "Technical",
+   "title": "Broken links, test pages and thin archives dilute the site",
+   "evidence": "128 internal links point at a redirect, five internal links lead to missing pages (including /event-services/exhibitor-services and /event-services/event-marketing-services, still getting visits per HubSpot), and six pages cannot be reached from the home page. /test-script/, /read-more-example/ (placeholder text), /company-processes/ and /product-request/ are indexable and in the sitemap, as are 27 thin tag, category and author archive pages. Four portfolio pages share the title 'Sophisticated Elegance the Parallon Way', and /portfolio/healthtrust/ and /portfolio/ljm-group/ have no meta description. About's 'Our Process' link points to '#'. /resources/client-tools/calculators/ loads a resource over http.",
+   "severity": "Low"
+  },
+  {
+   "fix": "Refresh the four strongest posts, add anchor links and DefinedTermSet markup to the glossary, publish llms.txt listing the service, booth-size, cost and glossary pages, and connect Search Console. In the 30-day plan.",
+   "cost": "The library is static and dated, which engines discount, and the best asset is hard for a reader or an engine to navigate.",
+   "theme": "Content and demand",
+   "title": "Eight blog posts, none refreshed within a year, and no llms.txt",
+   "evidence": "The blog holds 8 posts, the newest from 2021, with a median length of 994 words; one is about office room dividers. 1 of 8 cites an outside source. All 13 AI crawlers checked are allowed, but llms.txt is not published. The glossary (/resources/definitions/, about 6,250 words and 190 terms) is the strongest explaining page but has no jump links and no glossary markup.",
+   "severity": "Low"
+  },
+  {
+   "fix": "Covered by the address, Google Business Profile and directory work above. A dedicated Portland page is optional and lower priority than the booth-size and show-city pages.",
+   "cost": "Small in traffic terms, since Astor's buyers are national, but home-market lists and answers currently feature other firms.",
+   "theme": "Entity and trust",
+   "title": "Astor does not appear for Portland searches",
+   "evidence": "Seven geo-targeted Portland searches (for example trade show exhibit design portland, exhibit design company portland) returned astor-group.com in 0 of 70 results; classicexhibits.com, earnestimages.com and alchemyofdesign.com lead. Semrush has no volume entry for these phrases, so each is under about 10 searches a month.",
+   "severity": "Low"
+  }
+ ],
+ "compare": {
+  "rows": [
+   [
+    "Authority Score",
+    "14 of 100",
+    "16",
+    "8"
+   ],
+   [
+    "Referring domains",
+    "2,396",
+    "2,299",
+    "2,358"
+   ],
+   [
+    "Organic keywords",
+    "46",
+    "144",
+    "96"
+   ],
+   [
+    "Organic visits a month",
+    "38",
+    "91",
+    "77"
+   ],
+   [
+    "Position, trade show exhibit design portland",
+    "not in the top 10",
+    "not in the top 10",
+    "2"
+   ],
+   [
+    "Position, exhibit design company portland",
+    "not in the top 10",
+    "1",
+    "not in the top 10"
+   ],
+   [
+    "Top-ten places across the seven Portland buyer searches",
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "AI crawlers allowed in robots.txt",
+    "13 of 13 allowed",
+    "11 of 11 allowed",
+    "robots.txt not readable"
+   ]
+  ],
+  "intro": "The two Portland firms that appeared in the live buyer searches were measured the same way as Astor: Semrush for authority, links and keywords, the live Portland results for position, and robots.txt for AI crawler access.",
+  "columns": [
+   "Astor Group",
+   "alchemyofdesign.com",
+   "earnestimages.com"
+  ],
+  "verdict": "On authority and links the three are level: Astor has the most referring domains of the three and an Authority Score within two points of alchemyofdesign.com. The gap is entirely pages and placement, and the bar is low: alchemyofdesign.com is first for exhibit design company portland with a 256-word home page that carries no schema, no FAQ, no pricing and no form. The pattern to copy is earnestimages.com, which takes second place for trade show exhibit design portland with a page titled for the city and the product, Trade Show Displays Portland OR, Custom Booth Design and Rentals."
+ },
+ "moves": [
+  {
+   "body": "Stop HubSpot capturing the Client Login form, link Client Login straight to the Exhibit Force portal and remove /client-login/ from the index. Replace the Gravity contact form with one HubSpot consultation form asking for show, booth size, show date and budget, used on every page, with notifications set. Put a 'Book a consultation' button on the first screen of the home page and on every portfolio and service page, fix the 'Consulation' typo, and remove Google Optimize, the unused Maps plugin and Contact Form 7.",
+   "when": "Week one",
+   "title": "Fix the lead plumbing before adding traffic",
+   "where": "Quick wins"
+  },
+  {
+   "body": "Publish a 20x20 booth page first (720 searches a month at difficulty 4), then 20x30, 10x20 and large island, a rental vs purchase page, a cost page, a trade show logistics page (880 a month, the one service an engine already cites Astor for) and show-city pages for Las Vegas, Orlando and Chicago. Each page shows real Astor builds at that size, plain-language answers to the buyer questions and a consultation button.",
+   "when": "Build, weeks one to six",
+   "title": "Build the pages exhibit buyers search for",
+   "where": "In the build"
+  },
+  {
+   "body": "Rebuild /event-services/ and the three service pages to 700 words or more with question headings, named client proof, Service schema and an FAQ. Give every portfolio page its own title with client, booth size and show, the award where it applies, and a consultation button. Publish a real About page and name the reviewers on the reviews page.",
+   "when": "Build, weeks two to six",
+   "title": "Rebuild the service pages and portfolio as proof",
+   "where": "In the build"
+  },
+  {
+   "body": "Confirm the street address with Annie, add it to the footer and LocalBusiness schema, claim the Google Business Profile, The Manifest, Clutch and GoodFirms with identical details, extend sameAs to LinkedIn and the directories, and pursue the EXHIBITOR and Event Marketer lists. Add price ranges and FAQs to the service pages so cost questions can be answered with Astor as the source.",
+   "when": "30 days",
+   "title": "Give engines a verified company to cite",
+   "where": "In the 30-day plan"
+  },
+  {
+   "body": "Compress and resize every portfolio and hero image to modern formats with width and height set, lazy-load everything below the fold, and load reCAPTCHA only where a form exists. Target the home page under 4 seconds and the portfolio under 5 seconds on mobile at 30 days.",
+   "when": "Build, weeks two to four",
+   "title": "Fix the load time on the money pages",
+   "where": "In the build"
+  }
+ ],
+ "blog": {
+  "do": [
+   [
+    "Build",
+    "Add an FAQ block to the post template with FAQPage markup, and add an author field and a visible 'last reviewed' date to every post."
+   ],
+   [
+    "30 days",
+    "Refresh the four posts that do not open with a direct answer: /packaging-that-delivers-real-savings/, /the-invisible-trade-show-audience/, /starting-an-event-program-management/ and /workplace-return-with-office-safety-room-dividers/. Put the answer in the first 60 words and set the heading as the question."
+   ],
+   [
+    "30 days",
+    "Mark /resources/definitions/ up as Article, give it a named author and a 2026 review date, and split the glossary into H2 sections so each term can be quoted on its own."
+   ],
+   [
+    "60 days",
+    "Publish four cost posts, one per service line, each titled with the question buyers actually ask: what trade show exhibit design costs, what trade show logistics costs, what trade show marketing costs, what event program management costs. These are the eight explaining questions the site was cited in none of."
+   ],
+   [
+    "90 days",
+    "Publish a buying guide for trade show logistics, the one service with no page at all, and link it from every post and from /event-services/."
+   ]
+  ],
+  "found": [
+   "None of the eight posts carries a date inside the last year. The newest sitemap entry is 18 September 2026, and the posts themselves all read as older.",
+   "Four of the eight posts open with a direct answer to a question; the other four do not, so an engine has to infer the answer rather than lift it.",
+   "No post carries FAQPage markup. Across all 51 pages the count of marked up FAQs is zero.",
+   "Only one of the eight posts links to an authoritative outside source such as a government, standards or research site, even though all eight link out somewhere.",
+   "The strongest asset is /resources/definitions/, at 6,062 words and carrying 16 Semrush keywords, but it is not marked up as Article and it carries no author.",
+   "/resources/definitions/ already earns rankings for 'is tradeshow one word or two' at 110 searches a month and 'trade show definition' at 260 a month, which shows the explaining content works when it exists."
+  ],
+  "intro": "Astor has published eight posts. The writing is long enough to be useful, with a median of 994 words, and every one of them links onward to a service page. The problem is age and shape: not one post carries a date inside the last twelve months, only four open with a direct answer, none carries an FAQ, and only one cites an outside source by name. Answer engines prefer sources that are current, question shaped and verifiable, which is part of why eight explaining questions produced zero citations of the site.",
+  "tiles": [
+   [
+    "8",
+    "posts published"
+   ],
+   [
+    "994",
+    "median words"
+   ],
+   [
+    "7 of 8",
+    "marked up as Article"
+   ],
+   [
+    "0 of 8",
+    "with an FAQ"
+   ]
+  ],
+  "heading": "Eight posts, none touched in a year"
+ },
+ "entity": {
+  "do": [
+   [
+    "Build",
+    "Add LocalBusiness schema to the home page and the contact page with the street address, city, state, postcode and phone number, and put the same address in plain text in the footer of every page."
+   ],
+   [
+    "Build",
+    "Extend the sameAs array in the Organization block to name the LinkedIn company page, the Better Business Bureau listing, the Clutch profile, The Manifest profile, the Facebook page and the Glassdoor page, and drop the self-referencing astor-group.com entry."
+   ],
+   [
+    "Build",
+    "Add Service schema to /event-services/, /event-services/event-program-management/, /event-services/design/, /event-services/marketing/, the new logistics page and the booth-size pages, each naming the service, the provider and the area served (United States, with the shows and cities Astor works)."
+   ],
+   [
+    "30 days",
+    "Publish /about/ as a real About page: who founded Astor, where the office is, how many people, which shows they work, with the address in the copy. Redirect /about-event-marketing-advisors/ to it."
+   ],
+   [
+    "60 days",
+    "Name the reviewers (name, title, company) on /design-portfolio-case-studies/client-reviews/ and add Review markup so engines can read them. Google will not show stars for reviews a company publishes about itself, so add AggregateRating only if a public review count exists to support it."
+   ]
+  ],
+  "found": [
+   "The home page carries Organization, WebSite, WebPage, BreadcrumbList, ImageObject, ListItem, SearchAction, ReadAction, EntryPoint and PropertyValueSpecification. Organization and BreadcrumbList appear on all 51 pages.",
+   "The three sameAs links are the company's own http://astor-group.com/, a Pinterest profile and an X profile. The profile sites engines actually read for company facts, LinkedIn, Clutch, The Manifest, Better Business Bureau, are not named in the markup.",
+   "No postal address is in the page markup anywhere on the site, and the local scorecard records both 'an address a search engine can read' and 'a phone number a buyer can tap' as not found, although a phone number and email do appear in the text of the home and contact pages.",
+   "There is no About page at a common address. /about-event-marketing-advisors/ exists but scores 38 of 100, has no H2 sections and no question headings, so a crawler reading for 'who is this company' finds little.",
+   "/design-portfolio-case-studies/client-reviews/ displays client reviews on the page but carries no Review or AggregateRating markup, so the reviews are invisible to engines.",
+   "Only 7 of 12 buyer and blog pages carry Service or Article schema; the four service pages carry neither.",
+   "The brand search 'astor group reviews' returns Astor at position 3, behind Indeed and Trustpilot, both of which are talking about a different ASTOR."
+  ],
+  "intro": "Answer engines build a picture of a company from its own markup plus the profiles and directories that mention it. Astor has Organization schema on every one of its 51 pages, which is the right start, but the supporting detail is thin: three sameAs links, one of which points back at its own domain, no readable postal address, no LocalBusiness markup and no About page at a standard address. That is why a company with 2,396 referring domains is still invisible in the answers.",
+  "tiles": [
+   [
+    "10",
+    "schema types on the home page"
+   ],
+   [
+    "3",
+    "sameAs links in the markup"
+   ],
+   [
+    "2,396",
+    "referring domains"
+   ],
+   [
+    "0",
+    "Review or AggregateRating markup"
+   ]
+  ],
+  "heading": "What the web knows about Astor Group"
+ },
+ "today": [
+  "Semrush records 46 organic keywords for astor-group.com with an estimated 38 monthly organic visits, an Authority Score of 14 and a rank of 5,683,237.",
+  "Astor's HubSpot records 647 organic sessions in the 12 months to 30 November 2026, between 42 and 65 a month, which confirms the Semrush estimate is in the right range. HubSpot cannot split these by search term; Semrush estimates about 84 percent comes from the company's own name 'astor group'. Google Search Console is needed to measure the split.",
+  "Across all website sources HubSpot records 2,171 sessions in 12 months: 60 percent direct, 30 percent organic, 9 percent referral (from only 30 visitors, mostly returning) and 1 percent from AI assistants (17 sessions).",
+  "Of 878 new contacts in those 12 months, 817 came from imports and show lists, 52 from direct visits and 7 from organic search. Of the 7 organic contacts, 3 were Client Login form submissions, not prospects.",
+  "The home page title is 'Events + Exhibits Management + Design' and the H1 is 'End-to-End Brand Program Partner'; neither names custom exhibits, booth sizes or trade shows, and the desktop first screen shows a photo with no headline or button.",
+  "After the home page, the pages that earn the visits are /resources/definitions/ (the trade show glossary), /workplace-return-with-office-safety-room-dividers/ and /starting-an-event-program-management/, all explaining pages rather than selling pages.",
+  "The three service pages and the /event-services/ hub carry one Semrush keyword each and zero percent of traffic between them.",
+  "Every page carries only the default Yoast schema (Organization, WebSite, WebPage, BreadcrumbList; Article on blog posts). No page carries Service, LocalBusiness, FAQPage, Review, CreativeWork or DefinedTermSet markup, and no page has an FAQ section.",
+  "Across all 51 pages the average score is 35 of 100, 46 pages grade D or F, 31 are under 300 words and the average page runs 461 words.",
+  "Astor runs no Google Ads: Semrush records zero paid keywords, and the client's own HubSpot shows zero contacts from paid search, paid social or display in the 90 days since 2 September 2026."
+ ],
+ "competitors": {
+  "rows": [
+   [
+    "astor-group.com",
+    "38",
+    "46",
+    "14",
+    "This site"
+   ],
+   [
+    "earnestimages.com",
+    "77",
+    "96",
+    "8",
+    "In the top ten of 2 of 10 buyer searches"
+   ],
+   [
+    "alchemyofdesign.com",
+    "91",
+    "144",
+    "16",
+    "In the top ten of 1 of 10 buyer searches"
+   ]
+  ],
+  "intro": "The two competitors in the side-by-side are the exhibit and design firms that actually appeared in the top ten of the Portland buyer searches run this week: earnestimages.com, which showed in two of them, and alchemyofdesign.com, which took position 1 for 'exhibit design company portland'.",
+  "checked": [
+   [
+    "classicexhibits.com",
+    "Left out",
+    "Classic Exhibits is a manufacturer and distributor of trade show display products and materials, not a provider of event program management, event marketing & lead capture, or trade show logistics services that would com Sells: Trade Show Exhibit Design. Serves: Portland, Oregon."
+   ],
+   [
+    "displaystar.com",
+    "Left out",
+    "DisplayStar is a manufacturer/maker of trade show display products and graphics printing services, not a dealer or provider of event management services to businesses in Portland. Sells: Trade Show Exhibit Design."
+   ],
+   [
+    "expomarketing.com",
+    "Left out",
+    "ExpoMarketing is based in Tustin, California and does not mention serving Portland, Oregon or the Pacific Northwest by name. Sells: Trade Show Exhibit Design. Serves: Tustin, California."
+   ],
+   [
+    "1525.co",
+    "Left out",
+    "1525 sells branded merchandise and promotional products, not event program management, trade show exhibit design, event marketing & lead capture, or trade show logistics. Sells: custom promotional products, branded merchandise, company swag. Serves: Portland, Oregon."
+   ],
+   [
+    "ejpevents.com",
+    "Left out",
+    "EJP Events plans conferences and meetings but does not sell trade show exhibit design, event marketing & lead capture, or trade show logistics. Sells: Event Program Management. Serves: Portland, Oregon."
+   ],
+   [
+    "tradeshowbooth.com",
+    "Left out",
+    "TradeshowBooth.com is a national e-commerce vendor of trade show display products with no stated local or regional presence in Portland, Oregon or the Pacific Northwest. Sells: Trade Show Exhibit Design."
+   ],
+   [
+    "brickdynamics.com",
+    "Left out",
+    "Brick Dynamics is a logistics and warehousing infrastructure provider for physical operations and national events, not an event program management, trade show exhibit design, event marketing, or trade show logistics spec Sells: logistics, warehousing, field operations. Serves: nationwide, 65+ metros."
+   ],
+   [
+    "cardinalexpo.com",
+    "Left out",
+    "Cardinal Expo is based in New Orleans, Louisiana and serves nationwide without naming Portland, Oregon or the Pacific Northwest as a service area. Sells: Trade Show Exhibit Design, Trade Show Exhibit Rentals, Trade Show Logistics, Event Program Management. Serves: Nationwide."
+   ],
+   [
+    "classicmodul.com",
+    "Left out",
+    "ClassicMODUL is a manufacturer of aluminum extrusions and components for exhibits, not a provider of event program management, exhibit design services, event marketing, or logistics to businesses. Sells: Trade Show Exhibit Design. Serves: Portland, Oregon."
+   ],
+   [
+    "cvent.com",
+    "Left out",
+    "Cvent is a national software vendor (SaaS platform) with no stated office or service area in Portland, Oregon or the Pacific Northwest, making it a maker/platform provider rather than a local or regional peer competitor. Sells: Event Program Management, Event Marketing & Lead Capture, Trade Show Lead Capture."
+   ],
+   [
+    "eventplanningblueprint.com",
+    "Left out",
+    "This is a resource/educational site for event planners, not a provider that sells event management services to businesses in Portland or Oregon. Sells: event planning resources."
+   ],
+   [
+    "eventpro.net",
+    "Left out",
+    "EventPro is a software vendor that sells venue and event management software, not a provider of event program management, trade show exhibit design, event marketing, or trade show logistics services to businesses. Sells: event management software."
+   ],
+   [
+    "eventseye.com",
+    "Left out",
+    "EventsEye is a directory and lead-generation site listing trade shows worldwide, not a provider of event management, exhibit design, marketing, or logistics services to businesses."
+   ],
+   [
+    "theastorgroup.com",
+    "Left out",
+    "Astor Group is a financial advisory and management consulting firm that does not sell event program management, trade show exhibit design, event marketing, or trade show logistics services."
+   ],
+   [
+    "astorgroup.se",
+    "Left out",
+    "Astor Group is a Swedish defense and industrial manufacturer with no mention of event management, trade show exhibits, event marketing, or trade show logistics services, and does not serve Portland, Oregon or any U.S. ma"
+   ],
+   [
+    "insideout.events",
+    "Left out",
+    "Insideout Events is a UK-based stand design and build company with no mention of serving Portland, Oregon or any US locations. Sells: Trade Show Exhibit Design. Serves: UK, Europe."
+   ],
+   [
+    "intralean.pl",
+    "Left out",
+    "IntraLean PSA is a Polish logistics and warehouse equipment provider with no presence in Portland, Oregon or the Pacific Northwest. Sells: logistics solutions, warehouse equipment. Serves: Poland."
+   ],
+   [
+    "exhibitexpressions.com",
+    "Left out",
+    "Exhibit Expressions serves Atlanta and Denver, not Portland, Oregon, so it is not a competitor in the client's market area. Sells: Trade Show Exhibit Design. Serves: Atlanta, GA, Denver, CO."
+   ],
+   [
+    "attendir.com",
+    "Left out",
+    "Attendir is a software tool for event marketing via LinkedIn sharing that does not sell event program management, trade show exhibit design, or trade show logistics, and does not indicate serving Portland, Oregon or any  Sells: Event Marketing & Lead Capture."
+   ],
+   [
+    "alchemyofdesign.com",
+    "Compared",
+    "Alchemy of Design is a full-service exhibit planning and design firm with projects throughout Oregon including Portland-area museums and visitor centers, making it a direct competitor for exhibit design services in the c Sells: Trade Show Exhibit Design. Serves: Portland, Oregon, Oregon."
+   ]
+  ],
+  "columns": [
+   "Domain",
+   "Organic visits a month",
+   "Keywords",
+   "Authority Score",
+   "Why it is here"
+  ]
+ },
+ "opportunities": {
+  "rows": [
+   [
+    "trade show exhibit design portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "classicexhibits.com, earnestimages.com, alphagraphics.com"
+   ],
+   [
+    "trade show exhibits portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "classicexhibits.com, cardinalexpo.com, alphagraphics.com"
+   ],
+   [
+    "exhibit design company portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "alchemyofdesign.com, projectrenate.com, formationsinc.com"
+   ],
+   [
+    "event program management portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "treadwayevents.com, partyslate.com, gomomentous.com"
+   ],
+   [
+    "trade show marketing portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "displaystar.com, exhibitsusa.com, expomarketing.com"
+   ],
+   [
+    "trade show logistics portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "nxtpointlogistics.com, brickdynamics.com, ges.com"
+   ],
+   [
+    "best event management company portland",
+    "under 10 a month",
+    "no Semrush entry",
+    "not ranking",
+    "partyslate.com, travelportland.com, ejpevents.com"
+   ],
+   [
+    "custom trade show displays gresham or",
+    "50",
+    "14",
+    "not ranking",
+    "skyline.com, alphagraphics.com, tradeshowdisplaypros.com"
+   ],
+   [
+    "trade show displays",
+    "9,900",
+    "26",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "trade show booth",
+    "5,400",
+    "27",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "trade show booth displays",
+    "5,400",
+    "28",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "creative exhibit booth design ideas",
+    "3,600",
+    "25",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "trade show booth design",
+    "3,600",
+    "35",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "exhibition booth design in usa",
+    "2,400",
+    "8",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "portable trade show displays",
+    "2,400",
+    "23",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "trade show exhibits",
+    "2,400",
+    "31",
+    "not ranking",
+    "not pulled"
+   ],
+   [
+    "event program management",
+    "50",
+    "50",
+    "not ranking in the live Portland search",
+    "pmi.org, eventbrite.com, projectmanagement.com"
+   ],
+   [
+    "tradeshow marketing",
+    "320",
+    "31",
+    "not pulled",
+    "not pulled"
+   ],
+   [
+    "trade show marketing near me",
+    "260",
+    "18",
+    "not pulled",
+    "not pulled"
+   ],
+   [
+    "what is trade show marketing",
+    "70",
+    "not pulled",
+    "not pulled",
+    "not pulled"
+   ]
+  ],
+  "intro": "Every position below that has one was checked with a live, geo-targeted search from Portland, done this run. Volumes and difficulty are Semrush figures for the client's database; where Semrush holds no entry for a phrase the demand is under about 10 searches a month and is written that way."
+ },
+ "clusters": [
+  {
+   "name": "Trade Show Logistics",
+   "rows": [
+    [
+     "trade",
+     "74,000",
+     "94",
+     "4.64",
+     ""
+    ],
+    [
+     "lakers trade",
+     "60,500",
+     "43",
+     "0",
+     "informational"
+    ],
+    [
+     "first trade days canton",
+     "22,200",
+     "43",
+     "0.09",
+     "navigational"
+    ],
+    [
+     "westmarine",
+     "22,200",
+     "38",
+     "0.52",
+     "navigational"
+    ],
+    [
+     "trade school near me",
+     "14,800",
+     "63",
+     "6.69",
+     "transactional"
+    ],
+    [
+     "regal warren west",
+     "12,100",
+     "45",
+     "0.1",
+     "informational,transactional"
+    ],
+    [
+     "trade deadline nfl",
+     "12,100",
+     "52",
+     "0",
+     "informational"
+    ],
+    [
+     "boston celtics trade rumors",
+     "9,900",
+     "55",
+     "0",
+     "informational"
+    ],
+    [
+     "trade meaning",
+     "9,900",
+     "40",
+     "5.51",
+     "informational"
+    ],
+    [
+     "samsung trade in",
+     "8,100",
+     "64",
+     "3.38",
+     "informational,navigational"
+    ],
+    [
+     "trade definition",
+     "8,100",
+     "56",
+     "5.51",
+     "informational"
+    ],
+    [
+     "travel to key west",
+     "8,100",
+     "52",
+     "0.94",
+     "informational"
+    ]
+   ],
+   "seed": "trade show logistics"
+  },
+  {
+   "name": "Event Marketing & Lead Capture",
+   "rows": [
+    [
+     "tradeshow marketing",
+     "320",
+     "31",
+     "5.03",
+     "informational"
+    ],
+    [
+     "network show",
+     "260",
+     "56",
+     "0",
+     "informational"
+    ],
+    [
+     "tips for a successful trade show",
+     "260",
+     "12",
+     "0",
+     "informational"
+    ],
+    [
+     "trade show marketing materials",
+     "260",
+     "24",
+     "6.76",
+     "informational"
+    ],
+    [
+     "trade show marketing near me",
+     "260",
+     "18",
+     "0",
+     "transactional"
+    ],
+    [
+     "trade show marketing strategy",
+     "260",
+     "21",
+     "0",
+     "informational"
+    ],
+    [
+     "b2b trade show marketing",
+     "210",
+     "0",
+     "0",
+     "informational"
+    ],
+    [
+     "btwn exhibits",
+     "210",
+     "20",
+     "6.19",
+     "navigational"
+    ],
+    [
+     "tradeshow and event marketing",
+     "210",
+     "15",
+     "6.09",
+     "informational"
+    ],
+    [
+     "do trade shows take a year to shwo awareness",
+     "170",
+     "11",
+     "0",
+     "informational"
+    ],
+    [
+     "how can brands stand out at trade shows",
+     "170",
+     "11",
+     "0",
+     "informational"
+    ],
+    [
+     "how can my brand stand out at trade shows",
+     "170",
+     "0",
+     "0",
+     "informational"
+    ]
+   ],
+   "seed": "trade show marketing"
+  },
+  {
+   "name": "Event Program Management",
+   "rows": [
+    [
+     "project management",
+     "1,830,000",
+     "87",
+     "6.69",
+     ""
+    ],
+    [
+     "ai assistant",
+     "49,500",
+     "68",
+     "4.13",
+     "informational"
+    ],
+    [
+     "ghg",
+     "33,100",
+     "91",
+     "1.99",
+     "informational"
+    ],
+    [
+     "adobe firefly ai photo generator",
+     "27,100",
+     "79",
+     "5.17",
+     "informational,transactional"
+    ],
+    [
+     "state of emergency",
+     "27,100",
+     "60",
+     "0",
+     "informational"
+    ],
+    [
+     "eternal ai",
+     "18,100",
+     "50",
+     "1.5",
+     "navigational"
+    ],
+    [
+     "tax planning",
+     "18,100",
+     "68",
+     "13.51",
+     "commercial"
+    ],
+    [
+     "governor of florida",
+     "14,800",
+     "70",
+     "0",
+     "informational"
+    ],
+    [
+     "what is project management",
+     "14,800",
+     "75",
+     "3.7",
+     "informational"
+    ],
+    [
+     "aggressive bear activity national park",
+     "12,100",
+     "26",
+     "0",
+     "informational"
+    ],
+    [
+     "consultancy and management",
+     "12,100",
+     "34",
+     "5.79",
+     "commercial"
+    ],
+    [
+     "disaster assistance",
+     "12,100",
+     "50",
+     "4.89",
+     "informational"
+    ]
+   ],
+   "seed": "event program management"
+  },
+  {
+   "name": "Trade Show Exhibit Design",
+   "rows": [
+    [
+     "booth",
+     "40,500",
+     "64",
+     "4.2",
+     ""
+    ],
+    [
+     "trade show displays",
+     "9,900",
+     "26",
+     "0",
+     "commercial"
+    ],
+    [
+     "trade show booth",
+     "5,400",
+     "27",
+     "13.1",
+     "commercial"
+    ],
+    [
+     "trade show booth displays",
+     "5,400",
+     "28",
+     "13.1",
+     "informational"
+    ],
+    [
+     "creative exhibit booth design ideas",
+     "3,600",
+     "25",
+     "0",
+     "informational"
+    ],
+    [
+     "trade show booth design",
+     "3,600",
+     "35",
+     "15.46",
+     "informational"
+    ],
+    [
+     "exhibit booth builders usa",
+     "2,900",
+     "77",
+     "0",
+     "commercial"
+    ],
+    [
+     "trade show display services usa",
+     "2,900",
+     "67",
+     "0",
+     "informational"
+    ],
+    [
+     "exhibition booth design in usa",
+     "2,400",
+     "8",
+     "0",
+     "informational"
+    ],
+    [
+     "portable trade show displays",
+     "2,400",
+     "23",
+     "6.26",
+     "commercial"
+    ],
+    [
+     "trade show exhibits",
+     "2,400",
+     "31",
+     "9.97",
+     "commercial"
+    ],
+    [
+     "custom trade show displays",
+     "1,900",
+     "62",
+     "13.81",
+     "commercial"
+    ]
+   ],
+   "seed": "trade show exhibit design"
+  }
+ ],
+ "questions": [
+  {
+   "items": [
+    [
+     "how logistics teams handle customs for international exhibitors trade shows",
+     "20"
+    ],
+    [
+     "how to coordinate exhibit logistics for back-to-back trade shows",
+     "10"
+    ],
+    [
+     "how to plan international trade show booth logistics",
+     "10"
+    ],
+    [
+     "which agencies handle trade show design fabrication and logistics",
+     "10"
+    ],
+    [
+     "which agencies handle trade show logistics and on site execution",
+     "10"
+    ],
+    [
+     "who can handle complex trade show logistics",
+     "10"
+    ],
+    [
+     "who can handle global trade show execution and logistics",
+     "10"
+    ],
+    [
+     "who can handle trade show planning execution and logistics",
+     "10"
+    ],
+    [
+     "who handles logistics and execution for medical trade shows",
+     "10"
+    ],
+    [
+     "who handles trade show logistics and regulations globally",
+     "10"
+    ],
+    [
+     "who manages trade show booth logistics end to end",
+     "10"
+    ],
+    [
+     "who manages trade show exhibit logistics",
+     "10"
+    ]
+   ],
+   "topic": "trade show logistics"
+  },
+  {
+   "items": [
+    [
+     "what is trade show marketing",
+     "70"
+    ],
+    [
+     "how to plan a life science trade show marketing strategy",
+     "30"
+    ],
+    [
+     "what is the best trade show marketing agency",
+     "30"
+    ],
+    [
+     "how to market a trade show",
+     "20"
+    ],
+    [
+     "what do event marketers recommend for trade show lead capture",
+     "20"
+    ],
+    [
+     "what is a trade show in marketing",
+     "20"
+    ],
+    [
+     "are trade show worth it for b2b marketing",
+     "10"
+    ],
+    [
+     "how freelancers can contribute to trade show marketing",
+     "10"
+    ],
+    [
+     "how to leverage social media marketing for trade shows",
+     "10"
+    ],
+    [
+     "what are trade shows in marketing",
+     "10"
+    ],
+    [
+     "what is trade shows marketing",
+     "10"
+    ],
+    [
+     "why are trade shows so popular for b2b marketing",
+     "10"
+    ]
+   ],
+   "topic": "trade show marketing"
+  },
+  {
+   "items": [
+    [
+     "which event production company has the best strategic program management",
+     "30"
+    ],
+    [
+     "how corporate event planners manage multi-city event programs large companies",
+     "10"
+    ],
+    [
+     "how do i apply to the event management certificate program",
+     "10"
+    ],
+    [
+     "what's the best strategic program management firm for sports events",
+     "10"
+    ],
+    [
+     "who can manage global enterprise event programs",
+     "10"
+    ],
+    [
+     "are there master programs for event management",
+     "0"
+    ],
+    [
+     "does a master's program look good for event management companies",
+     "0"
+    ],
+    [
+     "how hospitality and event management programs prepare students for workforce",
+     "0"
+    ],
+    [
+     "how to manage event sponsorship programs best practices",
+     "0"
+    ],
+    [
+     "what are the best strategic event management programs in boston",
+     "0"
+    ],
+    [
+     "what does an event program manager do",
+     "0"
+    ],
+    [
+     "what is an event program manager",
+     "0"
+    ]
+   ],
+   "topic": "event program management"
+  },
+  {
+   "items": [
+    [
+     "how to design a modular trade show exhibit",
+     "30"
+    ],
+    [
+     "why interactive exhibition design matters for modern trade shows",
+     "30"
+    ],
+    [
+     "which companies design and build trade show exhibits",
+     "20"
+    ],
+    [
+     "who designs and builds custom trade show exhibits",
+     "20"
+    ],
+    [
+     "does 3d exhibits design and build custom trade show exhibits",
+     "10"
+    ],
+    [
+     "where can i find pennsylvania custom trade show exhibit designers",
+     "10"
+    ],
+    [
+     "which exhibition design companies build trade show booths",
+     "10"
+    ],
+    [
+     "which exhibition design companies support global trade shows",
+     "10"
+    ],
+    [
+     "who can adapt one exhibit design across multiple trade shows",
+     "10"
+    ],
+    [
+     "who can design and build custom trade show exhibits",
+     "10"
+    ],
+    [
+     "who designs and builds award winning trade show exhibits",
+     "10"
+    ],
+    [
+     "who designs and builds enterprise trade show exhibits",
+     "10"
+    ]
+   ],
+   "topic": "trade show exhibit design"
+  }
+ ],
+ "money_pages": [
+  "/",
+  "/event-services",
+  "/event-services/event-program-management",
+  "/event-services/design",
+  "/event-services/marketing",
+  "/design-portfolio-case-studies",
+  "/design-portfolio-case-studies/design-portfolio",
+  "/design-portfolio-case-studies/event-exhibit-case-studies",
+  "/about-event-marketing-advisors",
+  "/contact",
+  "/company-processes",
+  "/resources/definitions"
+ ],
+ "competitor_pages": [
+  {
+   "faq": false,
+   "url": "https://alchemyofdesign.com/",
+   "form": "no",
+   "title": "Alchemy of Design",
+   "words": 256,
+   "domain": "alchemyofdesign.com",
+   "schema": "none",
+   "pricing": "no",
+   "reviews": false
+  }
+ ],
+ "aeo": {
+  "rows": [
+   {
+    "query": "event program management portland",
+    "results": [
+     "treadwayevents.com",
+     "partyslate.com",
+     "gomomentous.com",
+     "oregonfestivals.org",
+     "indeed.com",
+     "nationaleventpros.com",
+     "linkedin.com",
+     "ejpevents.com",
+     "pcg.live",
+     "themanifest.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "trade show exhibit design portland",
+    "results": [
+     "classicexhibits.com",
+     "earnestimages.com",
+     "alphagraphics.com",
+     "displaystar.com",
+     "themanifest.com",
+     "fastsigns.com",
+     "tradeshowbooth.com",
+     "expomarketing.com",
+     "1525.co",
+     "classicmodul.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "trade show marketing portland",
+    "results": [
+     "displaystar.com",
+     "themanifest.com",
+     "exhibitsusa.com",
+     "eventbrite.com",
+     "ziprecruiter.com",
+     "expomarketing.com",
+     "linkedin.com",
+     "ama-pdx.org",
+     "facebook.com",
+     "linkedin.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "trade show logistics portland",
+    "results": [
+     "nxtpointlogistics.com",
+     "brickdynamics.com",
+     "ges.com",
+     "xpo.com",
+     "threeway.com",
+     "interwestmoving.com",
+     "youtube.com",
+     "averitt.com",
+     "aafaglobal.org",
+     "usexpressfreight.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "best event management company portland",
+    "results": [
+     "partyslate.com",
+     "yelp.com",
+     "reddit.com",
+     "reddit.com",
+     "travelportland.com",
+     "kelseytimberlake.com",
+     "themanifest.com",
+     "revenuebase.ai",
+     "oregonfestivals.org",
+     "ejpevents.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "exhibit design company portland",
+    "results": [
+     "alchemyofdesign.com",
+     "projectrenate.com",
+     "formationsinc.com",
+     "dexigner.com",
+     "neopangea.com",
+     "classicexhibits.com",
+     "facebook.com",
+     "perchmade.com",
+     "designdirectory.com",
+     "portlandbg.org"
+    ],
+    "position": null
+   },
+   {
+    "query": "trade show exhibits portland",
+    "results": [
+     "classicexhibits.com",
+     "cardinalexpo.com",
+     "alphagraphics.com",
+     "tradeshowbooth.com",
+     "displaystar.com",
+     "themanifest.com",
+     "expocenter.org",
+     "expomarketing.com",
+     "functionalfabricfair.com",
+     "eventseye.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "astor group reviews",
+    "results": [
+     "indeed.com",
+     "trustpilot.com",
+     "astor-group.com",
+     "glassdoor.com",
+     "indeed.com",
+     "justanswer.com",
+     "bbb.org",
+     "facebook.com",
+     "indeed.com",
+     "tradersunion.com"
+    ],
+    "position": 3
+   },
+   {
+    "query": "event planning programme",
+    "results": [
+     "lyyti.com",
+     "fliplet.com",
+     "guidebook.com",
+     "eventpro.net",
+     "eventplanningblueprint.com",
+     "monday.com",
+     "pinterest.com",
+     "qceventplanning.com",
+     "msicertified.com",
+     "youtube.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "event program management",
+    "results": [
+     "pmi.org",
+     "eventbrite.com",
+     "projectmanagement.com",
+     "cvent.com",
+     "starbridge.ai",
+     "managementcenter.org",
+     "pinnaclemanagement.com",
+     "eventbrite.com",
+     "youtube.com",
+     "wiz-team.com"
+    ],
+    "position": null
+   },
+   {
+    "query": "custom trade show displays gresham or",
+    "results": [
+     "skyline.com",
+     "alphagraphics.com",
+     "tradeshowdisplaypros.com",
+     "displaystar.com",
+     "1525.co",
+     "signsnow.com",
+     "peszbros.com",
+     "youtube.com",
+     "earnestimages.com",
+     "classicexhibits.com"
+    ],
+    "position": null
+   }
+  ],
+  "intro": "On 1 December 2026 we put 19 buyer and explaining questions to four answer engines, 11 asking who to hire and 8 asking what something is or costs, covering all four Astor service lines. The engines asked were Claude with web search (claude-sonnet-5), Perplexity (sonar-pro), OpenAI with web search (gpt-4.1) and Gemini with Google Search (gemini-3.8-flash); all four answered all 19 questions, and none failed to respond."
+ },
+ "crawlers": [
+  [
+   "GPTBot",
+   true
+  ],
+  [
+   "ClaudeBot",
+   true
+  ],
+  [
+   "anthropic-ai",
+   true
+  ],
+  [
+   "PerplexityBot",
+   true
+  ],
+  [
+   "Google-Extended",
+   true
+  ],
+  [
+   "CCBot",
+   true
+  ],
+  [
+   "Bingbot",
+   true
+  ],
+  [
+   "Googlebot",
+   true
+  ],
+  [
+   "OAI-SearchBot",
+   true
+  ],
+  [
+   "ChatGPT-User",
+   true
+  ],
+  [
+   "Claude-SearchBot",
+   true
+  ],
+  [
+   "Perplexity-User",
+   true
+  ],
+  [
+   "Applebot-Extended",
+   true
+  ]
+ ],
+ "backlinks": {
+  "rows": [
+   [
+    "astor-group.com",
+    "14",
+    "2,396",
+    "4,039"
+   ],
+   [
+    "earnestimages.com",
+    "8",
+    "2,358",
+    "2,900"
+   ],
+   [
+    "alchemyofdesign.com",
+    "16",
+    "2,299",
+    "4,166"
+   ]
+  ],
+  "heading": "The links are there; the pages are not",
+  "top_ref": [
+   [
+    "worldweatheronline.com",
+    "57"
+   ],
+   [
+    "datanyze.com",
+    "43"
+   ],
+   [
+    "appsruntheworld.com",
+    "42"
+   ],
+   [
+    "omniapartners.com",
+    "40"
+   ],
+   [
+    "exhibitoronline.com",
+    "38"
+   ],
+   [
+    "trustfinance.com",
+    "36"
+   ],
+   [
+    "emailsherlock.com",
+    "32"
+   ],
+   [
+    "hc.org.sa",
+    "30"
+   ],
+   [
+    "classicexhibits.com",
+    "28"
+   ],
+   [
+    "bye.fyi",
+    "24"
+   ],
+   [
+    "thulo.com",
+    "24"
+   ],
+   [
+    "hubzonedepot.com",
+    "16"
+   ],
+   [
+    "romark.com",
+    "16"
+   ],
+   [
+    "best-seo-domains.com",
+    "14"
+   ],
+   [
+    "seo-revealed.club",
+    "13"
+   ]
+  ]
+ },
+ "local": [
+  "The live search 'astor group reviews' from Portland returns Astor's own /design-portfolio-case-studies/client-reviews/ page at position 3.",
+  "Positions 1, 5 and 9 are Indeed, including 'Working at ASTOR: 23 Reviews', which is a different company with the same name.",
+  "Position 2 is Trustpilot, showing reviews of astorgrp.com, again not this Astor.",
+  "Position 4 is Glassdoor, position 7 is Better Business Bureau, position 8 is Facebook and position 10 is tradersunion.com.",
+  "Astor does not hold the first result for its own brand plus reviews, and three of the top ten results describe other companies called Astor, so a buyer checking the company can easily read the wrong reviews.",
+  "No Google Business Profile result, no Clutch profile and no Manifest profile for Astor appears in this result set, and Astor is absent from the directory listings the Portland buyer searches return: themanifest.com appears in 5 of 10 searches, partyslate.com in 2, yelp.com in 1 and revenuebase.ai in 1, none of them carrying Astor."
+ ],
+ "plan": [
+  [
+   "Days 1 to 10",
+   "Fix the Client Login capture and link, swap in one HubSpot consultation form with notifications, add the first-screen consultation button and portfolio buttons, fix the typo, remove Google Optimize, the Maps plugin and Contact Form 7, unpublish the test pages, and connect Google Search Console and GA4 access for QBS."
+  ],
+  [
+   "Days 10 to 45",
+   "Publish the 20x20 booth page, the trade show logistics page, a rental vs purchase page and a cost page. Rebuild /event-services/ and the three service pages with question headings, named proof, Service schema and FAQs. Retitle every portfolio page with client, booth size and show."
+  ],
+  [
+   "Days 45 to 60",
+   "Confirm the address, add it to the footer and LocalBusiness schema, claim the Google Business Profile, The Manifest, Clutch and GoodFirms, extend sameAs, publish the About page, and compress and resize the site's images."
+  ],
+  [
+   "Days 60 to 90",
+   "Publish 20x30, 10x20 and large island pages and the first three show-city pages (Las Vegas, Orlando, Chicago). Refresh the four strongest blog posts, add jump links and glossary markup to /resources/definitions/, publish llms.txt, and repoint the internal links that hit redirects or 404s."
+  ],
+  [
+   "Day 90",
+   "Re-run the 19 answer-engine questions and the 10 national exhibit-buyer questions, the Semrush keyword pull, the mobile speed tests and the HubSpot source report against this baseline."
+  ]
+ ],
+ "measure": [
+  [
+   "Consultation requests from the website",
+   "HubSpot contacts from the consultation form and meetings link, excluding Client Login",
+   "About 1 real prospect from organic search in the last 12 months; target 2 a month from all website sources by day 90"
+  ],
+  [
+   "Fake leads from the Client Login form",
+   "HubSpot submissions on 'Client Login - Astor Group: Unidentified Form'",
+   "3 organic contacts in 12 months today; target 0 from day 10"
+  ],
+  [
+   "Non-branded search clicks",
+   "Google Search Console, once connected",
+   "Not measurable today; set the baseline at day 10"
+  ],
+  [
+   "Organic keywords and buying terms",
+   "Semrush organic positions for astor-group.com",
+   "46 keywords, none for booth size, rental, cost or show-city terms today; target 90 keywords and 10 buying terms in the top 30 at 90 days"
+  ],
+  [
+   "Organic sessions",
+   "HubSpot sources report",
+   "42 to 65 a month today; target 100 a month at 90 days"
+  ],
+  [
+   "Answer-engine mentions, 10 national exhibit-buyer questions",
+   "Re-run on ChatGPT, Perplexity and Gemini",
+   "0 named today; target 3 named at 90 days"
+  ],
+  [
+   "Answer-engine mentions, the 19 original questions",
+   "Re-run on Claude, OpenAI, Perplexity and Gemini",
+   "2 named and 1 cited today; target 8 named and 3 cited at 90 days"
+  ],
+  [
+   "Mobile speed on the home and portfolio pages",
+   "Lighthouse lab run on the same URLs",
+   "Home 28 of 100 (13.8 s), portfolio 30 (19.8 s) today; target 60 of 100 and main content under 4 seconds at 90 days"
+  ]
+ ],
+ "hub": {
+  "heading": "Where you stand in search today, and what changes",
+  "intro": "Measured on 1 December 2026, before anything was changed, so the work can be judged against it.",
+  "today": [
+   "Semrush records 46 organic keywords for astor-group.com with an estimated 38 monthly organic visits, an Authority Score of 14 and a rank of 5,683,237.",
+   "Astor's HubSpot records 647 organic sessions in the 12 months to 30 November 2026, between 42 and 65 a month, which confirms the Semrush estimate is in the right range. HubSpot cannot split these by search term; Semrush estimates about 84 percent comes from the company's own name 'astor group'. Google Search Console is needed to measure the split.",
+   "Across all website sources HubSpot records 2,171 sessions in 12 months: 60 percent direct, 30 percent organic, 9 percent referral (from only 30 visitors, mostly returning) and 1 percent from AI assistants (17 sessions).",
+   "Of 878 new contacts in those 12 months, 817 came from imports and show lists, 52 from direct visits and 7 from organic search. Of the 7 organic contacts, 3 were Client Login form submissions, not prospects."
+  ],
+  "after": [
+   "One consultation button on the first screen of every page, linked to a single form and the booking calendar.",
+   "Pages for the searches exhibit buyers make: a 20x20 booth page, rental vs purchase and cost, logistics, and three show cities.",
+   "Portfolio pages that name client, booth size and the award, each with a consultation button.",
+   "Client Login moved to a small client portal link, so it stops creating contact records."
+  ],
+  "keep": [
+   [
+    "/event-services/",
+    "services.html",
+    "The company's own name and service terms"
+   ],
+   [
+    "/event-services/design/",
+    "services/design.html",
+    "Design terms"
+   ],
+   [
+    "/event-services/marketing/",
+    "services/marketing.html",
+    "Marketing terms"
+   ],
+   [
+    "/event-services/event-program-management/",
+    "services/management.html",
+    "Management and program terms"
+   ],
+   [
+    "/design-portfolio-case-studies/",
+    "portfolio.html",
+    "The portfolio and case studies"
+   ],
+   [
+    "/design-portfolio-case-studies/client-reviews/",
+    "reviews.html",
+    "The brand plus reviews search, position 3 today"
+   ],
+   [
+    "/contact/",
+    "contact.html",
+    "Contact"
+   ],
+   [
+    "/about-event-marketing-advisors/team/",
+    "about.html",
+    "Team names"
+   ]
+  ],
+  "note": "Rankings or traffic. Those depend on the market and on what you publish after launch. What we promise is that nothing about the build is the reason they do not come, that every number above is re-measured at 30, 60 and 90 days, and that you see the same report we do."
+ },
+ "sitewide": [
+  [
+   true,
+   "The site is served over HTTPS and http, https, www and the bare domain all resolve to one address."
+  ],
+  [
+   true,
+   "robots.txt is readable and all four AI crawlers asked about, GPTBot, ClaudeBot, PerplexityBot and Google-Extended, are allowed, along with nine other named agents."
+  ],
+  [
+   false,
+   "There is no llms.txt at the root of the site. Publish one listing the service pages, the glossary and the cost answers."
+  ],
+  [
+   true,
+   "Seven sitemaps are published and all 51 listed pages answer directly, with 70 dated entries across 24 days, the newest 18 September 2026."
+  ],
+  [
+   true,
+   "Organization schema is present on the home page and on all 51 pages."
+  ],
+  [
+   false,
+   "There is no LocalBusiness schema anywhere and no postal address a search engine can read."
+  ],
+  [
+   false,
+   "A branded share image is set on only 22 of 36 service, company and location pages, and the home page has none."
+  ],
+  [
+   false,
+   "Forms do not feed HubSpot cleanly: the main contact page uses a Gravity Form captured by HubSpot rather than the HubSpot form built for it, no notification recipients show on the website forms, and the Client Login form creates contacts from portal logins."
+  ],
+  [
+   true,
+   "All 51 pages carry a self-referencing canonical tag."
+  ],
+  [
+   true,
+   "No page carries an unintended noindex, and all 51 pages allow snippets."
+  ],
+  [
+   false,
+   "The average page is 461 words and 31 of 51 are under 300, with zero of 36 buyer pages broken into two or more H2 sections."
+  ],
+  [
+   false,
+   "128 internal links point at a redirect, five internal links lead to pages that return 404, and six pages cannot be reached by any link from the home page."
+  ]
+ ],
+ "redirect_overrides": {
+  "/": "index.html",
+  "/event-services/": "services.html",
+  "/event-services/design/": "services/design.html",
+  "/event-services/marketing/": "services/marketing.html",
+  "/event-services/event-program-management/": "services/management.html",
+  "/event-services/event-program-management/ag-omnia-partners/": "omnia-partners.html",
+  "/design-portfolio-case-studies/": "portfolio.html",
+  "/design-portfolio-case-studies/design-portfolio/": "portfolio.html",
+  "/design-portfolio-case-studies/client-reviews/": "reviews.html",
+  "/design-portfolio-case-studies/event-exhibit-case-studies/": "portfolio.html",
+  "/about-event-marketing-advisors/": "about.html",
+  "/about-event-marketing-advisors/team/": "about.html",
+  "/about-event-marketing-advisors/process/": "about.html",
+  "/about-event-marketing-advisors/schedule/": "contact.html",
+  "/contact/": "contact.html",
+  "/contact/contact-ag-omnia/": "omnia-partners.html",
+  "/client-login/": "contact.html",
+  "/portfolio/hca-healthcare/": "portfolio/hca-healthcare.html",
+  "/portfolio/healthtrust/": "portfolio/healthtrust.html",
+  "/portfolio/parallon-business-systems/": "portfolio/parallon.html",
+  "/portfolio/omnia/": "portfolio/omnia.html",
+  "/portfolio/conifer-health-solutions/": "portfolio/conifer-health-solutions.html",
+  "/portfolio/ljm-group/": "portfolio/ljm-group.html",
+  "/portfolio/nextiva/": "portfolio/nextiva.html",
+  "/portfolio/sidra-medical-research-center/": "portfolio/sidra.html",
+  "/test-script/": "index.html",
+  "/read-more-example/": "index.html"
+ },
+ "redirect_rules": [
+  [
+   "^/(tag|category|author)/",
+   "index.html"
+  ],
+  [
+   "^/resources/",
+   "about.html"
+  ]
+ ],
+ "retire": [
+  "^/test-script",
+  "^/read-more-example",
+  "^/client-login"
+ ],
+ "retire_target": "index.html",
+ "merge_target": "index.html",
+ "post_target": "index.html",
+ "build_types": [
+  [
+   "^/event-services/",
+   "service"
+  ],
+  [
+   "^/portfolio/",
+   "case"
+  ],
+  [
+   "^/blog/",
+   "post"
+  ]
+ ]
+}

@@ -119,6 +119,39 @@ try {
       if (hid && hid.bg !== 'none' && hid.bg.includes(hid.color)) add('FAIL', `emphasis-${d}`, `"${hid.text}" is drawn in ${hid.color} on a stroke of the same colour`, `${d}/index.html`);
       else if (hid) add('PASS', `emphasis-${d}`, '');
 
+      // layout rules that kept being fixed by hand: a card grid never ends in a left-hand orphan row, and text never prints over other text
+      const lay = await page.evaluate(() => {
+        const orphans = [];
+        for (const el of document.querySelectorAll('body *')) {
+          if (el.closest('nav,header,footer,.q-footer,.pv-mega-in,[data-nobalance]')) continue;
+          const kids = [...el.children].filter(c => { const r = c.getBoundingClientRect(); const cs = getComputedStyle(c); return r.width > 80 && r.height > 60 && cs.position !== 'absolute' && cs.display !== 'none'; });
+          if (kids.length < 3 || kids.length > 12) continue;
+          const rs = kids.map(k => k.getBoundingClientRect()); const w0 = rs[0].width;
+          if (!rs.every(r => Math.abs(r.width - w0) < w0 * .12)) continue;
+          const rows = []; rs.forEach(r => { const t = Math.round(r.top + scrollY); let row = rows.find(x => Math.abs(x.t - t) < 12); if (!row) rows.push(row = { t, items: [] }); row.items.push(r); });
+          if (rows.length < 2) continue;
+          const first = rows[0].items.length, last = rows[rows.length - 1].items;
+          if (last.length === first) continue;
+          const pr = el.getBoundingClientRect(); const cx = pr.left + pr.width / 2;
+          const lc = (Math.min(...last.map(r => r.left)) + Math.max(...last.map(r => r.right))) / 2;
+          if (Math.abs(lc - cx) >= 14) orphans.push(rows.map(r => r.items.length).join(' over ') + ' in ' + String(el.className || el.tagName).slice(0, 30));
+        }
+        const leaves = [...document.querySelectorAll('h1,h2,h3,h4,p,b,strong,li,a,span,label,small')].filter(e => !e.children.length && e.textContent.trim().length > 1).map(e => ({ e, r: e.getBoundingClientRect() })).filter(x => x.r.width > 8 && x.r.height > 8 && x.r.top + scrollY < 12000);
+        const abs = e => { if (e.closest('.pv-ba,[data-overlay]')) return true; for (let n = e, i = 0; n && i < 6; n = n.parentElement, i++) { const p = getComputedStyle(n).position; if (p === 'absolute' || p === 'fixed' || p === 'sticky') return true; } return false; };
+        const flow = leaves.filter(x => !abs(x.e) && getComputedStyle(x.e).visibility !== 'hidden' && getComputedStyle(x.e).opacity !== '0');
+        const overlaps = [];
+        for (let i = 0; i < flow.length && overlaps.length < 4; i++) for (let j = i + 1; j < flow.length; j++) {
+          const a = flow[i], b = flow[j]; if (a.e.contains(b.e) || b.e.contains(a.e)) continue;
+          const w = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left), h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top);
+          if (w > 6 && h > 6 && (w * h) / Math.min(a.r.width * a.r.height, b.r.width * b.r.height) > .25) { overlaps.push(`"${a.e.textContent.trim().slice(0, 24)}" over "${b.e.textContent.trim().slice(0, 24)}"`); break; }
+        }
+        return { orphans, overlaps };
+      });
+      if (lay.orphans.length) add('FAIL', `balance-${d}`, `card grid ends in an uncentred short row: ${lay.orphans.slice(0, 3).join('; ')}`, `${d}/index.html`);
+      else add('PASS', `balance-${d}`, '');
+      if (lay.overlaps.length) add('FAIL', `overlap-${d}`, `text prints over other text: ${lay.overlaps.join('; ')}`, `${d}/index.html`);
+      else add('PASS', `overlap-${d}`, '');
+
       const tf = (opt.typeFrom || {})[d];  // a brand that borrows another direction's type is judged against that direction's face
       const want = (d === 'press' && !tf) ? HOUSE.press : (opt.heading ? null : HOUSE[tf || d]);
       if (want && font.toLowerCase() !== want.toLowerCase()) add('FAIL', `font-${d}`, `headline is set in ${font}; expected ${want}`, `${d}/index.html`);

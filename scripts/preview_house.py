@@ -244,3 +244,91 @@ html.pv-js [data-dir="showcase"] .pv-lh .hero3d{animation:pv-in3d .9s var(--ease
   a.q-card:hover,.pv-res a:hover,.q-btn:hover,[data-dir="showcase"] .pv-svc a:hover{translate:none}
 }
 """
+
+
+# ===== layout rules that were fixed by hand on every build, now applied to every build =====
+# 1. A grid of cards never ends in a left-hand orphan row (4 over 2, 5 over 1). The columns are chosen so the rows
+#    are even when they can be (6 is 3 and 3, 8 is 4 and 4, 9 is 3, 3 and 3), and a row that cannot be even is centred.
+# 2. A big number or short stat never runs into its neighbour: it wraps or shrinks until it fits its own cell.
+# Both are measured by the gate (directions_qa.mjs: balance-<dir>, overlap-<dir>), so a module added later that
+# breaks them fails the build instead of reaching a client.
+HOUSE_LAYOUT_CSS = r"""
+/* stat values wrap inside their own cell rather than printing over the next one */
+.pv-hero-stats>*,.pv-stats>*,.rx-stats>*{min-width:0}
+/* the footer never forces the phone wider than the screen (a long address or link would otherwise set the column's minimum) */
+.q-footer-grid>*,.q-footer *{min-width:0;overflow-wrap:anywhere}
+.pv-hero-stats b,.pv-stat b,.rx-stats b{white-space:normal!important;overflow-wrap:break-word;hyphens:manual;line-height:1.05}
+"""
+
+BALANCE_JS = r"""
+(function(){
+  var MIN_W = 700;
+  function kidsOf(el){
+    return [].filter.call(el.children, function(c){
+      var r = c.getBoundingClientRect(), cs = getComputedStyle(c);
+      return r.width > 80 && r.height > 60 && cs.position !== 'absolute' && cs.display !== 'none';
+    });
+  }
+  function rowsOf(kids){
+    var rows = [];
+    kids.forEach(function(k){
+      var t = Math.round(k.getBoundingClientRect().top + scrollY), row = null;
+      for (var i = 0; i < rows.length; i++) if (Math.abs(rows[i].t - t) < 12) row = rows[i];
+      if (!row) rows.push(row = {t: t, items: []});
+      row.items.push(k);
+    });
+    return rows;
+  }
+  function reset(el){
+    if (el.__bal === undefined) return;
+    el.style.cssText = el.__bal; [].forEach.call(el.children, function(c){ if (c.__bal !== undefined) c.style.cssText = c.__bal; });
+    el.__bal = undefined;
+  }
+  function pick(n, cols0, width, gap){
+    // an even split if one exists near the current column count, never narrower than ~200px a card
+    var best = null;
+    for (var c = 2; c <= 6; c++){
+      if (n % c) continue;
+      if ((width - gap * (c - 1)) / c < 200) continue;
+      if (c < 3 && n > 4) continue;
+      if (best === null || Math.abs(c - cols0) < Math.abs(best - cols0)) best = c;
+    }
+    return best;
+  }
+  function balance(){
+    if (innerWidth < MIN_W) return;
+    [].forEach.call(document.querySelectorAll('body *'), function(el){
+      if (el.closest('nav,header,footer,.q-footer,.pv-mega-in,[data-nobalance]')) return;
+      var kids = kidsOf(el);
+      if (kids.length < 3 || kids.length > 12) return;
+      var rs = kids.map(function(k){ return k.getBoundingClientRect(); });
+      var w0 = rs[0].width;
+      if (!rs.every(function(r){ return Math.abs(r.width - w0) < w0 * .12; })) return;
+      var rows = rowsOf(kids);
+      if (rows.length < 2) return;
+      var cols0 = rows[0].items.length, n = kids.length;
+      if (n % cols0 === 0) return;
+      var cs = getComputedStyle(el), gap = parseFloat(cs.columnGap) || parseFloat(cs.gap) || 20;
+      var width = el.getBoundingClientRect().width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+      var c = pick(n, cols0, width, gap) || cols0;
+      el.__bal = el.style.cssText;
+      el.style.display = 'flex'; el.style.flexWrap = 'wrap'; el.style.justifyContent = 'center';
+      el.style.gridTemplateColumns = 'none'; el.style.columnGap = gap + 'px';
+      kids.forEach(function(k){
+        k.__bal = k.style.cssText;
+        k.style.flex = '0 0 calc((100% - ' + (gap * (c - 1)) + 'px) / ' + c + ')';
+        k.style.maxWidth = 'calc((100% - ' + (gap * (c - 1)) + 'px) / ' + c + ')';
+        k.style.gridColumn = 'auto'; k.style.gridRow = 'auto';
+      });
+    });
+  }
+  function run(){
+    [].forEach.call(document.querySelectorAll('body *'), reset);
+    balance();
+  }
+  var t;
+  addEventListener('load', function(){ setTimeout(run, 60); });
+  addEventListener('resize', function(){ clearTimeout(t); t = setTimeout(run, 150); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(function(){ setTimeout(run, 60); });
+})();
+"""

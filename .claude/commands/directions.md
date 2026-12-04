@@ -74,9 +74,8 @@ Press uses Playfair Display (the house type; Bricolage Grotesque is not used in 
 
 - `themes`: three, safe first.
 - `roles`: one line each, written for this client, not the starter's generic text.
-- `recommend`: our pick. A pitch that refuses to have an opinion reads as hedging (`process/decisions.md`),
-  so recommend unless `brief.notes` says not to, and give the reasons in `pitch["pick_reasons"]` tied to
-  what they said.
+- `recommend`: **always `null`.** We do not recommend a direction to the client; the three are presented as
+  equals and they choose (`design/guardrails.md`). Do not write `pick_reasons`, `pick_change` or an "our pick" anywhere.
 - `base_url` stays what `cc.py scaffold` set (Client Command's address), `out` stays `../out-<slug>`.
 
 ## 4 — The content file
@@ -133,13 +132,16 @@ direction's home page at 1280 and 390) into the output folder. **Fix every FAIL 
 file (not the output) and rerun.** The checks: starter text, em dashes, unsourced claims, near-duplicate pages, the home page kit, brand
 accent, logo, the rendered heading face, corner shape, headline and lead contrast against the photograph behind them, sideways scroll on a phone,
 and the measurable half of the beauty bar (`process/directions-standard.md`, rule 8): no rejected face, no text under 12px, heading order,
-at most three saturated colour families, the contrast floor, no axe violation.
+at most three saturated colour families, the contrast floor, no axe violation, no card grid ending in an uncentred orphan row, and no text printed over other text (`process/layout-rules.md`).
 Then **look**: Read `../out-<slug>/qa/contact-sheet.jpg`, then `screenshots/hub-1280.jpg` and `hub-390.jpg` (the Read tool shows images), and check
 what a machine cannot, against the beauty bar:
 
 - The colours, face and corners look like the client's own site (open it in your head against the fetched CSS), not like a Quantum template.
 - The logo shows, is sharp and is theirs; the navigation names their services; card grids balance (2, 3, 4, 5, 6, 8).
 - Section buttons and headings are centred where the section is centred and no heading wraps one word onto a line.
+- **Alignment.** `node scripts/qa_alignment.mjs ../out-<slug>/showcase/index.html ../out-<slug>/clean/index.html ../out-<slug>/press/index.html`
+  must print `alignment: all rows sit on the axis of their neighbours`. A row of badges, dots, buttons or stats
+  that is not on the same axis as the text around it is a defect, not a style (`design/guardrails.md`). Fix the CSS, rerun.
 - The first-direction score `build.py` prints is 80 or more. Under 80: titles carry the city, descriptions
   are 120 to 160 characters, one h1 per page, the description is not the title. Fix, rerun.
 

@@ -40,7 +40,7 @@ MODULES = {
 }
 # Only the house faces. The faces a direction actually renders are imported from its own stylesheet's @import lines
 # (face_links below), so a brand face (Montserrat for Gotham) shows as itself and no rejected display face is loaded.
-FACE_LINKS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@600;700;800&family=Playfair+Display:wght@500;700&display=swap"
+FACE_LINKS = "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Open+Sans:wght@600;700;800&family=Playfair+Display:wght@500;700&display=swap"
 
 
 def face_links(css_list) -> str:

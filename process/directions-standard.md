@@ -133,3 +133,5 @@ WARN and FAIL. They upload with the site, so the person who opens the build in C
 `schema_blocks()` in `scripts/preview.py` emits Organization and the headquarters LocalBusiness on every page, while
 `design/guardrails.md` says Organization belongs on the home page or one about page. The entity-graph score (11 Sep 2026)
 rewards connected references, so changing the code changes the score. Decide which rule wins before changing either.
+
+Layout rules that were fixed by hand on earlier builds are listed in `process/layout-rules.md`, each with the check that now enforces it (`balance`, `overlap`, `overflow`, `alignment`).

@@ -49,6 +49,7 @@ import preview_dw1  # noqa: E402
 import preview_dw2  # noqa: E402
 import preview_vis  # noqa: E402
 import preview_house  # noqa: E402
+import preview_wow  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DASH_HITS: list[str] = []
@@ -420,6 +421,7 @@ def brand_shape_css(brand: dict) -> str:
 
 FALLBACKS = {"open sans": "'Open Sans',Arial,'Helvetica Neue',sans-serif",
              "playfair display": "'Playfair Display',Georgia,'Times New Roman',serif",
+             "plus jakarta sans": "'Plus Jakarta Sans','Helvetica Neue',Arial,sans-serif",
              "inter": "'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif"}
 
 PREVIEW_CSS = r'''
@@ -463,7 +465,7 @@ h1,h2,h3{text-wrap:balance}
 .pv-hero-stats b{display:block;font-family:var(--q-serif);font-size:40px;line-height:1;font-weight:800;letter-spacing:-.03em;color:var(--accent-ink)}
 .pv-hero-stats span{display:block;margin-top:8px;font-size:13px;line-height:1.45;color:var(--fg-muted)}
 .pv-ribbon{background:var(--chrome-bg);color:var(--chrome-fg)}
-.pv-ribbon .q-container{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:center;min-height:56px;padding-top:12px;padding-bottom:12px;font-size:14px}
+.pv-ribbon .q-container{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:center;justify-content:center;text-align:center;min-height:56px;padding-top:12px;padding-bottom:12px;font-size:14px}
 .pv-ribbon span{display:inline-flex;align-items:center;gap:10px}.pv-ribbon span::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--q-gold)}
 /* proof numeral */
 .pv-proof{text-align:center}.pv-proof b{display:block;font-family:var(--q-serif);font-size:clamp(96px,14vw,200px);line-height:.95;font-weight:800;letter-spacing:-.04em;color:var(--accent-ink)}
@@ -936,6 +938,7 @@ RENDER.update(preview_pop3.RENDER_POP3)
 RENDER.update(preview_dw1.RENDER_DW1)
 RENDER.update(preview_dw2.RENDER_DW2)
 preview_dw2.wrap(RENDER)
+RENDER.update(preview_wow.RENDER_WOW)   # opt-in: only a content file that names these types gets them
 
 
 # ------------------------------------------------------------------------------ chrome
@@ -1313,6 +1316,7 @@ def _h1_fit(m):
 
 
 def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir, dslug):
+    recommend = None  # house rule: no recommended direction (design/guardrails.md)
     b = content["brand"]
     partners_dir = os.path.join(out_dir, "assets", "partners")
     depth = page["file"].count("/")           # blog/post.html -> 1
@@ -1366,6 +1370,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
         secs = secs[:-1]   # two "start with the assessment" blocks in a row read as a template bug
     body = "".join(RENDER[s["type"]](s, ctx) for s in secs)
     body = re.sub(r'<h1 class="q-h1"([^>]*)>(.*?)</h1>', _h1_fit, body, flags=re.S)
+    wow = preview_wow.uses(secs)   # the opt-in sections bring their own CSS and JS, and only to pages that use them
     if not b.get("email"):
         body = re.sub(r'<a href="mailto:"[^>]*></a>', "", body)
     canonical = f"{base}/{dslug}/" if page["file"] == "index.html" else f"{base}/{dslug}/{page['file']}"
@@ -1417,10 +1422,11 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 {preview_pop1.POP1_CSS}
 {preview_house.HOUSE_CSS}
 /* ===== direction system: {E(dslug)} ===== */
-{DIRECTION_CSS.get(dslug, "")}
+{DIRECTION_CSS.get(dslug, "")}{preview_wow.WOW_CSS if wow else ""}
 /* ===== client heading setting (brand.heading): one headline weight and tracking across the directions ===== */
 {(lambda h: f".q-h1,.q-h2{{font-weight:{h.get('weight', 800)};letter-spacing:{h.get('tracking', '-.03em')};font-style:normal}}" if h else "")(b.get("heading"))}
 {preview_house.HOUSE_FINISH_CSS}
+{preview_house.HOUSE_LAYOUT_CSS}
 /* ===== the client's corner shape, after the direction system so square stays square ===== */
 {brand_shape_css(content["brand"])}
 /* ===== mobile, after the direction system so it wins ===== */
@@ -1452,10 +1458,12 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 <script>{preview_pop1.POP1_JS}</script>
 <script>{preview_notice.NOTICE_JS}</script>
 <script>{preview_polish.POLISH_JS}</script>
+<script>{preview_house.BALANCE_JS}</script>
 <script>{preview_pop3.POP3_JS}</script>
 <script>{preview_pop2.POP2_JS}</script>
 <script>{preview_dw1.DW1_JS}</script>
 <script>{preview_dw2.DW2_JS}</script>
+{f'<script>{preview_wow.WOW_JS}</script>' if wow else ''}
 </body>
 </html>
 '''

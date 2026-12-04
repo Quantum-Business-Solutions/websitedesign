@@ -1,0 +1,4915 @@
+{
+ "client": "Ramtech Building Systems",
+ "slug": "ramtech-building-systems",
+ "domain_hint": "ramtechmodular.com",
+ "brand": {
+  "accent": "#cd2122",
+  "ink_secondary": "#181818",
+  "chrome": "light",
+  "logo": "assets/logo-color.png",
+  "logo_alt": "Ramtech Building Systems",
+  "logo_w": 295,
+  "logo_h": 132,
+  "phone": "(817) 473-9376",
+  "phone_href": "tel:+18174739376",
+  "email": "sales@ramtechmodular.com",
+  "utility": [
+   {
+    "label": "Warranty",
+    "href": "about.html#warranty"
+   },
+   {
+    "label": "FAQ",
+    "href": "faq.html"
+   }
+  ],
+  "cta": {
+   "label": "Start with no cost planning",
+   "href": "contact.html"
+  },
+  "sticky": {
+   "primary": "Start with no cost planning",
+   "primary_href": "contact.html",
+   "secondary": "Call Ramtech",
+   "secondary_href": "tel:+18174739376"
+  },
+  "launcher": {
+   "label": "Plan a project",
+   "eyebrow": "The fast lane",
+   "title": "What do you need?",
+   "links": [
+    [
+     "Education",
+     "services/education.html"
+    ],
+    [
+     "Healthcare",
+     "services/healthcare.html"
+    ],
+    [
+     "Commercial",
+     "services/commercial.html"
+    ],
+    [
+     "Government",
+     "services/government.html"
+    ],
+    [
+     "Frequently asked questions",
+     "faq.html"
+    ]
+   ],
+   "note": "A person at the Mansfield plant replies.",
+   "phone": "(817) 473-9376",
+   "phone_href": "tel:+18174739376"
+  },
+  "social": {
+   "facebook": "https://www.facebook.com/RamtechBuildingSystems/",
+   "linkedin": "https://www.linkedin.com/company/ramtech-building-systems-inc-",
+   "youtube": "https://www.youtube.com/user/RamtechGroup",
+   "x": "https://x.com/RamtechModular"
+  },
+  "tagline": "Design-build leader in commercial modular construction since 1982. A direct manufacturer in Mansfield, Texas.",
+  "footer_columns": [
+   {
+    "title": "What we build",
+    "links": [
+     [
+      "Education",
+      "services/education.html"
+     ],
+     [
+      "Healthcare",
+      "services/healthcare.html"
+     ],
+     [
+      "Commercial",
+      "services/commercial.html"
+     ],
+     [
+      "Government",
+      "services/government.html"
+     ],
+     [
+      "Permanent Modular Construction",
+      "services/permanent-modular-construction.html"
+     ],
+     [
+      "Relocatable Modular Buildings",
+      "services/relocatable-modular-buildings.html"
+     ]
+    ]
+   },
+   {
+    "title": "Specialty",
+    "links": [
+     [
+      "Multi-family and student housing",
+      "specialty/multi-family-and-student-housing.html"
+     ],
+     [
+      "SCIF buildings",
+      "specialty/scif-buildings.html"
+     ],
+     [
+      "Disaster recovery",
+      "specialty/disaster-recovery.html"
+     ]
+    ]
+   },
+   {
+    "title": "Company",
+    "links": [
+     [
+      "About",
+      "about.html"
+     ],
+     [
+      "Locations",
+      "locations.html"
+     ],
+     [
+      "FAQ",
+      "faq.html"
+     ],
+     [
+      "Contact",
+      "contact.html"
+     ]
+    ]
+   }
+  ],
+  "legal": [
+   [
+    "Privacy policy",
+    "https://www.ramtechmodular.com/privacy-policy/"
+   ],
+   [
+    "Terms of use",
+    "https://www.ramtechmodular.com/terms-of-service/"
+   ]
+  ]
+ },
+ "schema": {
+  "org_name": "Ramtech Building Systems, Inc.",
+  "org_url": "https://www.ramtechmodular.com/",
+  "org_logo": "https://y4f9m6d2.delivery.rocketcdn.me/wp-content/uploads/2017/11/Ramtech-Logo.png",
+  "org_description": "Design-build leader in commercial modular construction since 1982 and a direct manufacturer of relocatable and permanent modular buildings for education, healthcare, commercial and government buyers in the Southwest, from Mansfield, Texas.",
+  "sameAs": [
+   "https://www.facebook.com/RamtechBuildingSystems/",
+   "https://www.linkedin.com/company/ramtech-building-systems-inc-",
+   "https://www.youtube.com/user/RamtechGroup",
+   "https://x.com/RamtechModular"
+  ],
+  "telephone": "+1-817-473-9376",
+  "founded": "1982",
+  "short_name": "Ramtech",
+  "title_city": "Mansfield, TX",
+  "cities": [
+   "Mansfield",
+   "Arlington",
+   "Dallas-Fort Worth",
+   "DFW",
+   "Texas",
+   "TX",
+   "Southwest"
+  ],
+  "area_served": [
+   {
+    "@type": "City",
+    "name": "Mansfield, TX"
+   },
+   {
+    "@type": "City",
+    "name": "Arlington, TX"
+   },
+   {
+    "@type": "AdministrativeArea",
+    "name": "Dallas-Fort Worth"
+   },
+   {
+    "@type": "State",
+    "name": "Texas"
+   },
+   {
+    "@type": "State",
+    "name": "Oklahoma"
+   }
+  ],
+  "meta_tail": "Ramtech Building Systems, a modular design-build manufacturer in Mansfield, Texas since 1982.",
+  "local": [
+   {
+    "slug": "mansfield",
+    "name": "Ramtech Building Systems",
+    "street": "1400 US Hwy 287 South",
+    "city": "Mansfield",
+    "region": "TX",
+    "postal": "76063",
+    "telephone": "+1-817-473-9376",
+    "lat": 32.5632,
+    "lon": -97.1417
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "What we build",
+   "href": "services.html",
+   "children": [
+    [
+     "Education",
+     "services/education.html"
+    ],
+    [
+     "Healthcare",
+     "services/healthcare.html"
+    ],
+    [
+     "Commercial",
+     "services/commercial.html"
+    ],
+    [
+     "Government",
+     "services/government.html"
+    ],
+    [
+     "Permanent Modular Construction",
+     "services/permanent-modular-construction.html"
+    ],
+    [
+     "Relocatable Modular Buildings",
+     "services/relocatable-modular-buildings.html"
+    ]
+   ]
+  },
+  {
+   "label": "Specialty",
+   "href": "industries.html",
+   "children": [
+    [
+     "Multi-family and student housing",
+     "specialty/multi-family-and-student-housing.html"
+    ],
+    [
+     "SCIF buildings",
+     "specialty/scif-buildings.html"
+    ],
+    [
+     "Disaster recovery",
+     "specialty/disaster-recovery.html"
+    ]
+   ]
+  },
+  {
+   "label": "About",
+   "href": "about.html",
+   "children": [
+    [
+     "About Ramtech",
+     "about.html"
+    ],
+    [
+     "Locations",
+     "locations.html"
+    ],
+    [
+     "FAQ",
+     "faq.html"
+    ],
+    [
+     "Contact",
+     "contact.html"
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "file": "index.html",
+   "title": "Modular Buildings | Ramtech Building Systems",
+   "compose": {
+    "showcase": [
+     "hero-light",
+     "explorer",
+     "tracks",
+     "flow",
+     "proof",
+     "story",
+     "faq",
+     "contact"
+    ],
+    "clean": [
+     "hero-light",
+     "tracks",
+     "routes",
+     "explorer",
+     "seal",
+     "flow",
+     "story",
+     "faq",
+     "contact"
+    ],
+    "press": [
+     "hero-light",
+     "story",
+     "tracks",
+     "services",
+     "seal",
+     "proof",
+     "flow",
+     "faq",
+     "contact"
+    ]
+   },
+   "description": "A design-build leader in commercial modular construction since 1982. Direct manufacturer of relocatable and permanent modular buildings, Mansfield, Texas.",
+   "sections": [
+    {
+     "type": "rxhero",
+     "id": "hero-light",
+     "look": "photo",
+     "eyebrow": "Mansfield, Texas. Modular construction since 1982.",
+     "stats": [
+      [
+       "1982",
+       "Specializing in commercial modular since"
+      ],
+      [
+       "3,500+",
+       "Projects completed"
+      ],
+      [
+       "31",
+       "MBI Awards of Distinction"
+      ],
+      [
+       "20 acres",
+       "Manufacturing site in Mansfield"
+      ]
+     ],
+     "affiliations": {
+      "caption": "Affiliations Ramtech shows on its own site",
+      "items": [
+       "Modular Building Institute",
+       "Better Business Bureau",
+       "BuyBoard",
+       "TIPS"
+      ]
+     },
+     "now": {
+      "label": "At the same time",
+      "a": "In the plant: your building sections",
+      "b": "On your site: the foundation"
+     },
+     "variants": {
+      "clean": {
+       "look": "ledger",
+       "now": null,
+       "receive": {
+        "label": "No cost planning returns",
+        "items": [
+         "A basic floor plan",
+         "A site plan",
+         "An exterior rendering",
+         "Outlined specifications",
+         "A preliminary budget"
+        ]
+       }
+      },
+      "press": {
+       "look": "plate",
+       "now": null,
+       "stats": null,
+       "caption": "A two-story Ramtech modular building. Photograph: Ramtech.",
+       "note": null
+      }
+     },
+     "heading": "Your building is made in our plant <em>while your site is prepared</em>, so you move in sooner, at a firm fixed price.",
+     "subhead": "A design-build leader in modular construction since 1982. Ramtech designs, manufactures and installs relocatable and permanent buildings for schools, healthcare providers, government agencies and commercial buyers, starting with no cost project planning and budgeting.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "See what Ramtech builds",
+      "href": "services.html"
+     },
+     "note": "Photographs are Ramtech's own, from ramtechmodular.com",
+     "image": "assets/hero-main.jpg",
+     "image_alt": "A two-story Ramtech modular building with a red metal roof and brick exterior",
+     "image_w": 1920,
+     "image_h": 1080
+    },
+    {
+     "type": "partners",
+     "id": "partners",
+     "caption": "Affiliations Ramtech shows on its own site.",
+     "items": [
+      "Modular Building Institute",
+      "Better Business Bureau",
+      "BuyBoard",
+      "TIPS"
+     ]
+    },
+    {
+     "type": "seal",
+     "id": "seal",
+     "eyebrow": "What every Ramtech customer gets",
+     "heading": "Not a slogan. A list you can check.",
+     "intro": "Each line is published on ramtechmodular.com.",
+     "items": [
+      [
+       "Direct",
+       "A manufacturer, not a broker",
+       "Ramtech designs, engineers, manufactures and installs its own buildings, from a 20 acre plant in Mansfield, Texas."
+      ],
+      [
+       "One year",
+       "Written warranty",
+       "A full one-year written warranty on every new relocatable or permanent modular building Ramtech manufactures and installs in the continental U.S."
+      ],
+      [
+       "31",
+       "Modular Building Institute Awards of Distinction",
+       "Received since the program started in 1987."
+      ],
+      [
+       "No cost",
+       "Project planning and budgeting",
+       "A floor plan, a site plan, an exterior rendering, outlined specifications and a preliminary budget before any design fee."
+      ],
+      [
+       "Fixed",
+       "A firm fixed price",
+       "Ramtech states the price before any construction activity takes place."
+      ],
+      [
+       "Co-ops",
+       "Buy through a purchasing cooperative",
+       "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS."
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com warranty, awards, design-build, procurement options and relocatable purchase options pages."
+    },
+    {
+     "type": "explorer",
+     "id": "explorer",
+     "eyebrow": "What Ramtech builds",
+     "heading": "Four markets. Choose yours.",
+     "intro": "Each one changes what is built and how it is usually bought.",
+     "tabs_label": "Building type",
+     "builds_label": "What Ramtech builds",
+     "routes_label": "Ways to buy and build",
+     "items": [
+      {
+       "label": "Education",
+       "image": "assets/hero-education.jpg",
+       "title": "From one classroom to a whole campus",
+       "body": "Portable classrooms to complete permanent campuses for public, private, charter and faith-based schools, colleges and vocational schools.",
+       "builds": [
+        "Portable classrooms and classroom wings, 4 to 16 classrooms",
+        "Labs, cafeterias, administrative offices and restroom buildings",
+        "Complete permanent campuses"
+       ],
+       "routes": [
+        [
+         "Purchasing cooperative",
+         "BuyBoard or TIPS, where the district is a member"
+        ],
+        [
+         "Relocatable or permanent",
+         "Chosen to fit the budget and how long the space is needed"
+        ]
+       ],
+       "href": "services/education.html",
+       "link": "See education buildings",
+       "alt": "A single-story modular education building with a stone entry wall and a landscaped lawn",
+       "focus": "50% 100%"
+      },
+      {
+       "label": "Healthcare",
+       "image": "assets/healthcare.jpg",
+       "title": "Clinics and medical offices, permanent or relocatable",
+       "body": "Clinics, medical offices, imaging centers and specialty healthcare space, permanent or relocatable, in rural, remote and urban settings.",
+       "builds": [
+        "Community health clinics and rural clinics",
+        "Medical office buildings and additions",
+        "Diagnostic imaging centers and specialty space"
+       ],
+       "routes": [
+        [
+         "Design-build, one company",
+         "Design, manufacturing, installation and finish-out"
+        ],
+        [
+         "Permanent or relocatable",
+         "Slab-on-grade or pier and beam, or relocatable for interim or leased space"
+        ]
+       ],
+       "href": "services/healthcare.html",
+       "link": "See healthcare buildings",
+       "alt": "A modular medical building with a covered entry canopy",
+       "focus": "50% 100%"
+      },
+      {
+       "label": "Commercial",
+       "image": "assets/commercial.jpg",
+       "title": "Offices, industrial, retail and hospitality",
+       "body": "Offices, industrial, retail and hospitality buildings, from small temporary facilities to large permanent ones.",
+       "builds": [
+        "Relocatable job-site offices",
+        "Permanent commercial offices, new or as an addition",
+        "Designs made to be repeated across locations"
+       ],
+       "routes": [
+        [
+         "Purchase or lease",
+         "Relocatable buildings and finance leases"
+        ],
+        [
+         "One contract",
+         "Design-build, with no separate architect and contractor to manage"
+        ]
+       ],
+       "href": "services/commercial.html",
+       "link": "See commercial buildings",
+       "alt": "A relocatable modular office complex at an industrial site",
+       "focus": "50% 100%"
+      },
+      {
+       "label": "Government",
+       "image": "assets/government.jpg",
+       "title": "Built to the procurement requirements",
+       "body": "Federal, regional, state and local agencies, from administrative offices and clinics to barracks and correctional facilities.",
+       "builds": [
+        "Administrative offices, medical clinics and labs",
+        "Barracks, crew quarters and public safety buildings",
+        "SCIFs and data centers, to ICD-705 requirements"
+       ],
+       "routes": [
+        [
+         "Purchasing cooperative",
+         "Ramtech is a vendor for select local, state and regional cooperatives"
+        ],
+        [
+         "Delivery method",
+         "Design-build, construction manager at risk and others"
+        ]
+       ],
+       "href": "services/government.html",
+       "link": "See government buildings",
+       "alt": "A two-story brick modular building with a standing-seam metal roof",
+       "focus": "50% 100%"
+      }
+     ]
+    },
+    {
+     "type": "routes",
+     "id": "routes",
+     "alt": true,
+     "eyebrow": "Which route is yours?",
+     "heading": "Two answers, and the way in is on the page",
+     "intro": "Who is buying and how long the space is needed decide how the building is made and how it is bought.",
+     "buyer_legend": "Who is buying?",
+     "need_legend": "What do you need?",
+     "buyers": [
+      [
+       "school",
+       "A school district or college"
+      ],
+      [
+       "gov",
+       "A government agency"
+      ],
+      [
+       "health",
+       "A healthcare provider"
+      ],
+      [
+       "co",
+       "A company or developer"
+      ]
+     ],
+     "needs": [
+      [
+       "perm",
+       "A permanent building"
+      ],
+      [
+       "reloc",
+       "Interim space, or space that may move"
+      ]
+     ],
+     "labels": [
+      "How it is built",
+      "How you buy",
+      "The first step"
+     ],
+     "first": [
+      "No cost project planning and budgeting",
+      "A floor plan, a site plan, an exterior rendering, outlined specifications and a preliminary budget, before any design fee."
+     ],
+     "cta": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "results": [
+      {
+       "key": "school-perm",
+       "title": "For a school district or college that needs a permanent building",
+       "build": [
+        "Permanent modular construction",
+        "Slab-on-grade for grade-level entries, medium to large projects and additions. Pier and beam for small to medium projects. Site-applied finishes, and the same life expectancy as a site-built building."
+       ],
+       "buy": [
+        [
+         "Through a purchasing cooperative",
+         "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS. Ask which one you belong to."
+        ],
+        [
+         "Directly from Ramtech",
+         "Design-build under one contract, with a firm fixed price before any construction activity takes place."
+        ]
+       ]
+      },
+      {
+       "key": "school-reloc",
+       "title": "For a school district or college that needs space that is interim or may move",
+       "build": [
+        "A relocatable modular building",
+        "Built 60 to 80 percent complete in the plant, set on a site-specific concrete block foundation, and designed to be moved, reused or repurposed."
+       ],
+       "buy": [
+        [
+         "Through a purchasing cooperative",
+         "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS. Ask which one you belong to."
+        ],
+        [
+         "Purchase, lease or finance",
+         "Ramtech's relocatable purchase options cover purchase, leasing and financing alternatives."
+        ]
+       ]
+      },
+      {
+       "key": "gov-perm",
+       "title": "For a government agency that needs a permanent building",
+       "build": [
+        "Permanent modular construction",
+        "Slab-on-grade for grade-level entries, medium to large projects and additions. Pier and beam for small to medium projects. Site-applied finishes, and the same life expectancy as a site-built building."
+       ],
+       "buy": [
+        [
+         "Through a purchasing cooperative",
+         "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS. Ask which one you belong to."
+        ],
+        [
+         "By the delivery method you require",
+         "Design-build, construction manager at risk, or as a subcontractor to your prime contractor."
+        ]
+       ]
+      },
+      {
+       "key": "gov-reloc",
+       "title": "For a government agency that needs space that is interim or may move",
+       "build": [
+        "A relocatable modular building",
+        "Built 60 to 80 percent complete in the plant, set on a site-specific concrete block foundation, and designed to be moved, reused or repurposed."
+       ],
+       "buy": [
+        [
+         "Through a purchasing cooperative",
+         "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS. Ask which one you belong to."
+        ],
+        [
+         "Purchase, lease or finance",
+         "Ramtech's relocatable purchase options cover purchase, leasing and financing alternatives."
+        ]
+       ]
+      },
+      {
+       "key": "health-perm",
+       "title": "For a healthcare provider that needs a permanent building",
+       "build": [
+        "Permanent modular construction",
+        "Slab-on-grade for grade-level entries, medium to large projects and additions. Pier and beam for small to medium projects. Site-applied finishes, and the same life expectancy as a site-built building."
+       ],
+       "buy": [
+        [
+         "Directly from Ramtech",
+         "Design-build under one contract, with a firm fixed price before any construction activity takes place."
+        ],
+        [
+         "With third-party financing",
+         "Ramtech works with third-party finance companies, including finance leases, and can help you compare options."
+        ]
+       ]
+      },
+      {
+       "key": "health-reloc",
+       "title": "For a healthcare provider that needs space that is interim or may move",
+       "build": [
+        "A relocatable modular building",
+        "Built 60 to 80 percent complete in the plant, set on a site-specific concrete block foundation, and designed to be moved, reused or repurposed."
+       ],
+       "buy": [
+        [
+         "Purchase, lease or finance",
+         "Ramtech's relocatable purchase options cover purchase, leasing and financing alternatives."
+        ],
+        [
+         "Directly from Ramtech",
+         "Design-build under one contract, with a firm fixed price before any construction activity takes place."
+        ]
+       ]
+      },
+      {
+       "key": "co-perm",
+       "title": "For a company or developer that needs a permanent building",
+       "build": [
+        "Permanent modular construction",
+        "Slab-on-grade for grade-level entries, medium to large projects and additions. Pier and beam for small to medium projects. Site-applied finishes, and the same life expectancy as a site-built building."
+       ],
+       "buy": [
+        [
+         "Directly from Ramtech",
+         "Design-build under one contract, with a firm fixed price before any construction activity takes place."
+        ],
+        [
+         "With third-party financing",
+         "Ramtech works with third-party finance companies, including finance leases, and can help you compare options."
+        ]
+       ]
+      },
+      {
+       "key": "co-reloc",
+       "title": "For a company or developer that needs space that is interim or may move",
+       "build": [
+        "A relocatable modular building",
+        "Built 60 to 80 percent complete in the plant, set on a site-specific concrete block foundation, and designed to be moved, reused or repurposed."
+       ],
+       "buy": [
+        [
+         "Purchase, lease or finance",
+         "Ramtech's relocatable purchase options cover purchase, leasing and financing alternatives."
+        ],
+        [
+         "Directly from Ramtech",
+         "Design-build under one contract, with a firm fixed price before any construction activity takes place."
+        ]
+       ]
+      }
+     ],
+     "source": "Sources: ramtechmodular.com procurement options, relocatable purchase options, permanent modular construction and design-build pages."
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in our plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages.",
+     "image": "assets/modular.jpg",
+     "image_alt": "A modular building section being moved into position by a telehandler",
+     "caption": "A building section on the move. Photograph: Ramtech.",
+     "variants": {
+      "clean": {
+       "image": null
+      },
+      "press": {
+       "alt": false
+      }
+     }
+    },
+    {
+     "type": "wheel",
+     "id": "wheel",
+     "eyebrow": "What Ramtech builds",
+     "heading": "Four markets, two ways to build",
+     "intro": "Hover a segment. Education, healthcare, commercial and government, in permanent or relocatable construction.",
+     "items": [
+      [
+       "Education",
+       "Portable classrooms to complete permanent campuses for public, private, charter and faith-based schools, colleges and vocational schools.",
+       "services/education.html",
+       "Education"
+      ],
+      [
+       "Healthcare",
+       "Clinics, medical offices, imaging centers and specialty healthcare space, permanent or relocatable, in rural, remote and urban settings.",
+       "services/healthcare.html",
+       "Healthcare"
+      ],
+      [
+       "Commercial",
+       "Offices, industrial, retail and hospitality buildings, from small temporary facilities to large permanent ones.",
+       "services/commercial.html",
+       "Commercial"
+      ],
+      [
+       "Government",
+       "Federal, regional, state and local agencies, from administrative offices and clinics to barracks and correctional facilities.",
+       "services/government.html",
+       "Government"
+      ],
+      [
+       "Permanent Modular Construction",
+       "Two ways to build a permanent modular building: slab-on-grade and pier and beam.",
+       "services/permanent-modular-construction.html",
+       "Permanent Modular Construction"
+      ],
+      [
+       "Relocatable Modular Buildings",
+       "Buildings built 60 to 80 percent complete in the plant, set on a concrete block foundation, and designed to be moved.",
+       "services/relocatable-modular-buildings.html",
+       "Relocatable Modular Buildings"
+      ]
+     ],
+     "hub": "Ramtech",
+     "hub_sub": "design-build",
+     "ring": "MODULAR BUILDINGS FOR THE SOUTHWEST",
+     "panel_eyebrow": "Hover a segment",
+     "link_label": "See the building type"
+    },
+    {
+     "type": "checklist",
+     "id": "is-this-you",
+     "alt": true,
+     "eyebrow": "Is this you?",
+     "heading": "Six signs modular is worth pricing",
+     "intro": "Check what sounds familiar.",
+     "items": [
+      "Enrollment grew faster than the building plan",
+      "A lease on portable buildings is ending",
+      "The space is needed before a site-built schedule can deliver it",
+      "A clinic is needed where there is none",
+      "The budget has to be known before design starts",
+      "The building may need to move someday"
+     ],
+     "messages": [
+      "Check what sounds familiar.",
+      "One is normal.",
+      "Two is worth a conversation.",
+      "Three or more, and the no cost planning step is the place to start."
+     ],
+     "cta_label": "Start with no cost planning",
+     "cta_href": "contact.html"
+    },
+    {
+     "type": "services",
+     "id": "services",
+     "heading": "What Ramtech builds",
+     "intro": "Four markets and two ways to build, each with its own page.",
+     "items": [
+      [
+       "Education",
+       "Portable classrooms to complete permanent campuses for public, private, charter and faith-based schools, colleges and vocational schools.",
+       "services/education.html"
+      ],
+      [
+       "Healthcare",
+       "Clinics, medical offices, imaging centers and specialty healthcare space, permanent or relocatable, in rural, remote and urban settings.",
+       "services/healthcare.html"
+      ],
+      [
+       "Commercial",
+       "Offices, industrial, retail and hospitality buildings, from small temporary facilities to large permanent ones.",
+       "services/commercial.html"
+      ],
+      [
+       "Government",
+       "Federal, regional, state and local agencies, from administrative offices and clinics to barracks and correctional facilities.",
+       "services/government.html"
+      ],
+      [
+       "Permanent Modular Construction",
+       "Two ways to build a permanent modular building: slab-on-grade and pier and beam.",
+       "services/permanent-modular-construction.html"
+      ],
+      [
+       "Relocatable Modular Buildings",
+       "Buildings built 60 to 80 percent complete in the plant, set on a concrete block foundation, and designed to be moved.",
+       "services/relocatable-modular-buildings.html"
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "How a project runs",
+     "heading": "Four stages, and the first one costs nothing",
+     "intro": "Ramtech describes its design-build process on its own site. Click a stage.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Plan",
+       "when": "Before any fee",
+       "summary": "A programming meeting, then no cost project planning and budgeting.",
+       "title": "No cost project planning and budgeting",
+       "body": "After an initial programming meeting Ramtech prepares the first set of drawings and a preliminary budget.",
+       "receive": [
+        "A basic floor plan and site plan",
+        "An exterior rendering",
+        "Outlined building specifications",
+        "A preliminary budget"
+       ]
+      },
+      {
+       "label": "Design",
+       "when": "After the budget is approved",
+       "summary": "A more in-depth programming meeting and design review.",
+       "title": "Design and a firm price",
+       "body": "The design phase begins with a fee that Ramtech states rarely exceeds 2 percent of the preliminary budget.",
+       "receive": [
+        "Detailed design",
+        "A firm fixed price before construction begins"
+       ]
+      },
+      {
+       "label": "Build",
+       "when": "Two tracks at once",
+       "summary": "The foundation on your site, the building in the plant.",
+       "title": "Manufacturing and site work together",
+       "body": "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       "receive": [
+        "Site development",
+        "Building sections made in the plant"
+       ]
+      },
+      {
+       "label": "Set and finish",
+       "when": "Delivery",
+       "summary": "Sections are shipped, set, weathered in and finished out.",
+       "title": "Installation and finish-out",
+       "body": "The sections are set on the foundation and the final finish-out is performed by Ramtech.",
+       "receive": [
+        "A finished building",
+        "A one-year written warranty from occupancy"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "Drag to compare site-built with the Ramtech sequence",
+     "before": {
+      "eyebrow": "Site-built",
+      "title": "One step, then the next",
+      "body": "On a conventional site-built project, foundation, structure and finishes follow one another in order.",
+      "items": [
+       "Work waits on weather",
+       "More general conditions cost",
+       "Multiple contractors to coordinate"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Ramtech",
+      "title": "Two tracks at once",
+      "body": "At Ramtech the foundation is built on site while the building sections are made in the plant. Ramtech states this is typically 25 to 40 percent faster than site construction.",
+      "items": [
+       "Factory-controlled production",
+       "Up to 10 to 25 percent lower design and construction costs, as Ramtech states",
+       "Design, manufacturing and construction under one roof"
+      ]
+     }
+    },
+    {
+     "type": "proof",
+     "id": "proof",
+     "alt": true,
+     "eyebrow": "Counted, not claimed",
+     "value": "31",
+     "text": "Modular Building Institute Awards of Distinction received since the program started in 1987, for excellence in design, manufacturing and construction.",
+     "source": "Source: ramtechmodular.com/awards"
+    },
+    {
+     "type": "timeline",
+     "id": "story",
+     "eyebrow": "Since 1982",
+     "heading": "From a dealership in Arlington to a 20 acre plant",
+     "intro": "The dates Ramtech publishes on its own site.",
+     "items": [
+      [
+       "1982",
+       "Ramtech Modular Design opens",
+       "A small modular dealership in Arlington, Texas, in an industry then controlled by large leasing companies."
+      ],
+      [
+       "The plant",
+       "A direct manufacturer in Mansfield",
+       "Frustrated by the product available for complex projects, Ramtech opened its own manufacturing plant on the 20 acre site it still occupies."
+      ],
+      [
+       "1987",
+       "First Awards of Distinction year",
+       "The Modular Building Institute awards program starts. Ramtech has since received 31."
+      ],
+      [
+       "Today",
+       "More than 3,500 projects",
+       "Ramtech serves on the Texas Industrial Building Code Council and holds leadership positions with the Modular Building Institute."
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "id": "faq",
+     "alt": true,
+     "heading": "Questions we get on the first call",
+     "items": [
+      [
+       "How much faster is modular?",
+       "Ramtech states that modular construction is usually 25 to 40 percent faster than site construction, because the foundation and the building are made at the same time."
+      ],
+      [
+       "Is modular as durable as site-built?",
+       "Ramtech states that modular buildings use the same materials and are built to the same codes as site construction, and last as long when maintained."
+      ],
+      [
+       "What does the no cost planning cover?",
+       "A floor plan, a site plan, an exterior rendering, outlined specifications and a preliminary budget, before any design fee."
+      ],
+      [
+       "Can we buy through a purchasing cooperative?",
+       "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS."
+      ],
+      [
+       "What is the warranty?",
+       "A full one-year written warranty from the date of occupancy on every new building Ramtech manufactures and installs in the continental U.S."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "contact",
+     "alt": false,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services.html",
+   "title": "What We Build | Modular buildings | Ramtech Building Systems",
+   "description": "Education, healthcare, commercial and government buildings, in permanent or relocatable modular construction. Ramtech designs, manufactures and installs.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "What we build",
+     "heading": "Four markets, <em>two ways to build</em>.",
+     "subhead": "Ramtech designs, manufactures and installs modular buildings for education, healthcare, commercial and government buyers, in permanent or relocatable construction.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "explorer",
+     "id": "explorer",
+     "eyebrow": "What Ramtech builds",
+     "heading": "Four markets. Choose yours.",
+     "intro": "Each one changes what is built and how it is usually bought.",
+     "tabs_label": "Building type",
+     "builds_label": "What Ramtech builds",
+     "routes_label": "Ways to buy and build",
+     "items": [
+      {
+       "label": "Education",
+       "image": "assets/hero-education.jpg",
+       "title": "From one classroom to a whole campus",
+       "body": "Portable classrooms to complete permanent campuses for public, private, charter and faith-based schools, colleges and vocational schools.",
+       "builds": [
+        "Portable classrooms and classroom wings, 4 to 16 classrooms",
+        "Labs, cafeterias, administrative offices and restroom buildings",
+        "Complete permanent campuses"
+       ],
+       "routes": [
+        [
+         "Purchasing cooperative",
+         "BuyBoard or TIPS, where the district is a member"
+        ],
+        [
+         "Relocatable or permanent",
+         "Chosen to fit the budget and how long the space is needed"
+        ]
+       ],
+       "href": "services/education.html",
+       "link": "See education buildings",
+       "alt": "A single-story modular education building with a stone entry wall and a landscaped lawn",
+       "focus": "50% 100%"
+      },
+      {
+       "label": "Healthcare",
+       "image": "assets/healthcare.jpg",
+       "title": "Clinics and medical offices, permanent or relocatable",
+       "body": "Clinics, medical offices, imaging centers and specialty healthcare space, permanent or relocatable, in rural, remote and urban settings.",
+       "builds": [
+        "Community health clinics and rural clinics",
+        "Medical office buildings and additions",
+        "Diagnostic imaging centers and specialty space"
+       ],
+       "routes": [
+        [
+         "Design-build, one company",
+         "Design, manufacturing, installation and finish-out"
+        ],
+        [
+         "Permanent or relocatable",
+         "Slab-on-grade or pier and beam, or relocatable for interim or leased space"
+        ]
+       ],
+       "href": "services/healthcare.html",
+       "link": "See healthcare buildings",
+       "alt": "A modular medical building with a covered entry canopy",
+       "focus": "50% 100%"
+      },
+      {
+       "label": "Commercial",
+       "image": "assets/commercial.jpg",
+       "title": "Offices, industrial, retail and hospitality",
+       "body": "Offices, industrial, retail and hospitality buildings, from small temporary facilities to large permanent ones.",
+       "builds": [
+        "Relocatable job-site offices",
+        "Permanent commercial offices, new or as an addition",
+        "Designs made to be repeated across locations"
+       ],
+       "routes": [
+        [
+         "Purchase or lease",
+         "Relocatable buildings and finance leases"
+        ],
+        [
+         "One contract",
+         "Design-build, with no separate architect and contractor to manage"
+        ]
+       ],
+       "href": "services/commercial.html",
+       "link": "See commercial buildings",
+       "alt": "A relocatable modular office complex at an industrial site",
+       "focus": "50% 100%"
+      },
+      {
+       "label": "Government",
+       "image": "assets/government.jpg",
+       "title": "Built to the procurement requirements",
+       "body": "Federal, regional, state and local agencies, from administrative offices and clinics to barracks and correctional facilities.",
+       "builds": [
+        "Administrative offices, medical clinics and labs",
+        "Barracks, crew quarters and public safety buildings",
+        "SCIFs and data centers, to ICD-705 requirements"
+       ],
+       "routes": [
+        [
+         "Purchasing cooperative",
+         "Ramtech is a vendor for select local, state and regional cooperatives"
+        ],
+        [
+         "Delivery method",
+         "Design-build, construction manager at risk and others"
+        ]
+       ],
+       "href": "services/government.html",
+       "link": "See government buildings",
+       "alt": "A two-story brick modular building with a standing-seam metal roof",
+       "focus": "50% 100%"
+      }
+     ],
+     "alt": true
+    },
+    {
+     "type": "resources",
+     "heading": "The six lines",
+     "intro": "What Ramtech builds, what is included, and the questions people ask.",
+     "items": [
+      [
+       "Education",
+       "Education",
+       "Portable classrooms to complete permanent campuses for public, private, charter and faith-based schools, colleges and vocational schools.",
+       "See education",
+       "services/education.html"
+      ],
+      [
+       "Healthcare",
+       "Healthcare",
+       "Clinics, medical offices, imaging centers and specialty healthcare space, permanent or relocatable, in rural, remote and urban settings.",
+       "See healthcare",
+       "services/healthcare.html"
+      ],
+      [
+       "Commercial",
+       "Commercial",
+       "Offices, industrial, retail and hospitality buildings, from small temporary facilities to large permanent ones.",
+       "See commercial",
+       "services/commercial.html"
+      ],
+      [
+       "Government",
+       "Government",
+       "Federal, regional, state and local agencies, from administrative offices and clinics to barracks and correctional facilities.",
+       "See government",
+       "services/government.html"
+      ],
+      [
+       "Permanent Modular Construction",
+       "Permanent Modular Construction",
+       "Two ways to build a permanent modular building: slab-on-grade and pier and beam.",
+       "See permanent modular construction",
+       "services/permanent-modular-construction.html"
+      ],
+      [
+       "Relocatable Modular Buildings",
+       "Relocatable Modular Buildings",
+       "Buildings built 60 to 80 percent complete in the plant, set on a concrete block foundation, and designed to be moved.",
+       "See relocatable modular buildings",
+       "services/relocatable-modular-buildings.html"
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services/education.html",
+   "title": "Education | Ramtech Building Systems",
+   "description": "Portable classrooms to complete permanent campuses for public, private, charter and faith-based schools, colleges and vocational schools. Since 1982.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "What we build",
+     "services.html"
+    ],
+    [
+     "Education",
+     "services/education.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Education",
+     "heading": "Modular school buildings, <em>from one classroom to a whole campus</em>.",
+     "subhead": "Since 1982 Ramtech has built relocatable and permanent modular school buildings for public, private and faith-based K-12 schools, colleges and vocational schools throughout the Southwest.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All building types",
+      "href": "services.html"
+     },
+     "image": "assets/hero-education.jpg",
+     "image_alt": "A single-story modular education building with a stone entry wall and a landscaped lawn",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 100%",
+     "facts": [
+      [
+       "4 to 16",
+       "classrooms in a multiple classroom building"
+      ],
+      [
+       "69,776 sq ft",
+       "in 17 relocatable buildings for West ISD"
+      ],
+      [
+       "BuyBoard, TIPS",
+       "cooperative purchasing where the district is a member"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What Ramtech builds",
+     "heading": "What Ramtech brings to education buildings",
+     "items": [
+      [
+       "Portable classrooms and wings",
+       "Single classrooms, and multiple classroom buildings from 4 to 16 classrooms, from standard floor plans or a custom design."
+      ],
+      [
+       "Labs, cafeterias and offices",
+       "Computer lab classrooms, science labs, cafeterias and dining halls, administrative offices and restroom buildings."
+      ],
+      [
+       "Complete campuses",
+       "Ramtech built 17 relocatable buildings, 69,776 square feet in all, for West ISD after the 2013 fertilizer plant explosion."
+      ],
+      [
+       "Three ways to build",
+       "Relocatable, pier and beam permanent, or slab-on-grade permanent, chosen to fit the budget and how long the space is needed."
+      ]
+     ]
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in the plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages."
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Everything below is published on ramtechmodular.com. The planning step comes first and carries no cost.",
+     "bullets": [
+      "Relocatable buildings for growth, interim space or leased use",
+      "Permanent modular construction with site-applied finishes",
+      "In-house space planning, design and engineering",
+      "School-based health centers, content mastery and life skills classrooms",
+      "Purchase through cooperatives such as BuyBoard and TIPS where the district is a member"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about education",
+     "items": [
+      [
+       "Can a school district buy through a cooperative?",
+       "For schools and government agencies, many Ramtech relocatable buildings are available through the purchasing cooperatives Ramtech is a vendor for. Ask which cooperative your district belongs to."
+      ],
+      [
+       "Does Ramtech build more than portable classrooms?",
+       "Yes. Ramtech builds classroom wings, labs, cafeterias, administrative offices, restroom buildings and complete permanent campuses."
+      ],
+      [
+       "Can the building be moved later?",
+       "Relocatable buildings are designed for that. Permanent modular construction is designed to match the life expectancy of a site-built building."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services/healthcare.html",
+   "title": "Healthcare | Ramtech Building Systems",
+   "description": "Clinics, medical offices, imaging centers and specialty healthcare space, permanent or relocatable, in rural, remote and urban settings. Ramtech has built.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "What we build",
+     "services.html"
+    ],
+    [
+     "Healthcare",
+     "services/healthcare.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Healthcare",
+     "heading": "Modular healthcare buildings, <em>permanent or relocatable</em>.",
+     "subhead": "Ramtech has built modular medical facilities, medical office buildings and specialty healthcare facilities for over three decades, with standard and customizable floor plans.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All building types",
+      "href": "services.html"
+     },
+     "image": "assets/healthcare.jpg",
+     "image_alt": "A modular medical building with a covered entry canopy",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 100%",
+     "facts": [
+      [
+       "Three decades",
+       "building modular medical facilities"
+      ],
+      [
+       "Two ways",
+       "permanent or relocatable construction"
+      ],
+      [
+       "One company",
+       "design, manufacturing, installation and finish-out"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What Ramtech builds",
+     "heading": "What Ramtech brings to healthcare buildings",
+     "items": [
+      [
+       "Clinics and medical offices",
+       "Community health clinics, single-practitioner rural clinics and large medical office additions."
+      ],
+      [
+       "Diagnostic and specialty space",
+       "Diagnostic imaging centers and other specialty healthcare facilities built to the technical needs of the use."
+      ],
+      [
+       "Where the need is",
+       "Healthcare providers in remote, rural and urban locations, with a design-build team that handles the regulatory requirements."
+      ],
+      [
+       "Additions to what you have",
+       "New facilities and additions designed to join existing structures."
+      ]
+     ]
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in the plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages."
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Everything below is published on ramtechmodular.com. The planning step comes first and carries no cost.",
+     "bullets": [
+      "Slab-on-grade or pier and beam permanent modular construction",
+      "Relocatable medical buildings for interim or leased space",
+      "Standard medical floor plans and custom design",
+      "Design, manufacturing, installation and finish-out from one company"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about healthcare",
+     "items": [
+      [
+       "Do modular medical buildings meet the same codes?",
+       "Ramtech states that its modular buildings are built to meet or exceed the same codes and standards as site-built facilities."
+      ],
+      [
+       "Can Ramtech build a small rural clinic?",
+       "Yes. Ramtech names single-practitioner rural clinics and large urban medical office additions among the facilities it builds."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services/commercial.html",
+   "title": "Commercial | Ramtech Building Systems",
+   "description": "Offices, industrial, retail and hospitality buildings, from small temporary facilities to large permanent ones. Ramtech has worked with many of the.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "What we build",
+     "services.html"
+    ],
+    [
+     "Commercial",
+     "services/commercial.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Commercial",
+     "heading": "Commercial modular buildings <em>that fit the schedule</em>.",
+     "subhead": "Ramtech has worked with many of the country's largest companies, providing small and large modular buildings for industrial, office and retail use across the Southwest.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All building types",
+      "href": "services.html"
+     },
+     "image": "assets/commercial.jpg",
+     "image_alt": "A relocatable modular office complex at an industrial site",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 100%",
+     "facts": [
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ],
+      [
+       "7,168 sq ft",
+       "steel terminal expansion, Panama City-Bay County Airport"
+      ],
+      [
+       "Buy or lease",
+       "relocatable buildings and finance leases"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What Ramtech builds",
+     "heading": "What Ramtech brings to commercial buildings",
+     "items": [
+      [
+       "Offices and industrial",
+       "Relocatable job-site offices and permanent commercial offices, new or as an addition to a building you have."
+      ],
+      [
+       "Repeatable designs",
+       "A pier and beam dealership design built for Payne Automotive Group was made to be replicated across several South Texas locations."
+      ],
+      [
+       "Airport and hospitality",
+       "Panama City-Bay County Airport selected Ramtech for a 7,168 square foot steel terminal expansion."
+      ],
+      [
+       "One team to manage",
+       "Design-build removes the need to manage separate relationships with architects and contractors."
+      ]
+     ]
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in the plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages."
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Everything below is published on ramtechmodular.com. The planning step comes first and carries no cost.",
+     "bullets": [
+      "No cost project planning and budgeting",
+      "Slab-on-grade permanent modular construction for mid-size to large buildings",
+      "Pier and beam permanent modular construction for small to medium buildings",
+      "Relocatable buildings, purchased or leased"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about commercial",
+     "items": [
+      [
+       "How much can modular save?",
+       "Ramtech states that its commercial approaches can save 10 to 25 percent in design and construction costs. The no cost planning step gives you a preliminary budget to check that against."
+      ],
+      [
+       "Can I lease a commercial modular building?",
+       "Ramtech offers finance leases and relocatable leasing. A finance lease can allow 100 percent financing, and Ramtech's procurement page describes a $1 purchase at the end of the fixed term."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services/government.html",
+   "title": "Government | Ramtech Building Systems",
+   "description": "Federal, regional, state and local agencies, from administrative offices and clinics to barracks and correctional facilities. Since 1982 Ramtech has.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "What we build",
+     "services.html"
+    ],
+    [
+     "Government",
+     "services/government.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Government",
+     "heading": "Modular buildings for government, <em>built to the procurement requirements</em>.",
+     "subhead": "Since 1982 Ramtech has provided prefabricated building solutions to federal, regional, state and local government agencies, and has experience with their contracting requirements.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All building types",
+      "href": "services.html"
+     },
+     "image": "assets/government.jpg",
+     "image_alt": "A two-story brick modular building with a standing-seam metal roof",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 100%",
+     "facts": [
+      [
+       "6,550 sq ft",
+       "fire crew quarters at Vance Air Force Base"
+      ],
+      [
+       "4,760 sq ft",
+       "police station for the City of Clyde, Texas"
+      ],
+      [
+       "ICD-705",
+       "requirements Ramtech builds SCIFs to"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What Ramtech builds",
+     "heading": "What Ramtech brings to government buildings",
+     "items": [
+      [
+       "Offices, clinics and labs",
+       "Administrative offices, medical clinics and medical labs for government agencies."
+      ],
+      [
+       "Barracks and quarters",
+       "A 6,550 square foot temporary fire crew quarters at Vance Air Force Base in Enid, Oklahoma."
+      ],
+      [
+       "Public safety",
+       "A 4,760 square foot police station and holding facility for the City of Clyde, Texas, and a 2,184 square foot police headquarters in Cottonwood Shores, Texas."
+      ],
+      [
+       "Secure facilities",
+       "SCIFs, data and communication centers, built to ICD-705 requirements."
+      ]
+     ]
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in the plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages."
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Everything below is published on ramtechmodular.com. The planning step comes first and carries no cost.",
+     "bullets": [
+      "Design-build, construction manager at risk and other delivery methods",
+      "Purchase through cooperatives and directly from Ramtech",
+      "Relocatable and permanent modular construction",
+      "A one-year written warranty on every new building"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about government",
+     "items": [
+      [
+       "Which agencies does Ramtech work with?",
+       "Ramtech names federal, regional, state and local agencies, including the Department of Defense and the Army Corps of Engineers, and has worked with FEMA on disaster recovery."
+      ],
+      [
+       "Can a government agency buy through a cooperative?",
+       "In many cases yes. Ramtech is a vendor for select local, state and regional purchasing cooperatives."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services/permanent-modular-construction.html",
+   "title": "Permanent Modular Construction | Ramtech Building Systems",
+   "description": "Two ways to build a permanent modular building: slab-on-grade and pier and beam. Permanent modular construction combines the speed of prefabrication with.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "What we build",
+     "services.html"
+    ],
+    [
+     "Permanent Modular Construction",
+     "services/permanent-modular-construction.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Permanent modular construction",
+     "heading": "A permanent building that <em>comes off a factory floor</em>.",
+     "subhead": "Permanent modular construction combines the speed of prefabrication with site-applied interior and exterior finishes, at the same amenities and life expectancy as a site-built building.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All building types",
+      "href": "services.html"
+     },
+     "image": "assets/hero-main.jpg",
+     "image_alt": "A two-story Ramtech modular building with a red metal roof and brick exterior",
+     "image_w": 1920,
+     "image_h": 1080,
+     "focus": "50% 62%",
+     "facts": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "Two",
+       "foundations: slab-on-grade, pier and beam"
+      ],
+      [
+       "2 percent",
+       "of the preliminary budget is rarely exceeded by the design fee"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What Ramtech builds",
+     "heading": "What Ramtech brings to permanent modular construction",
+     "items": [
+      [
+       "Slab-on-grade",
+       "Sections built with ceiling and walls attached but no floor, then crane set onto a concrete slab. For grade-level entries, medium to large projects and additions."
+      ],
+      [
+       "Pier and beam",
+       "Small to medium projects with faster completion and less cost than site construction, and several forms of financing."
+      ],
+      [
+       "Two tracks at once",
+       "The foundation is built on your site while the building sections are built in the plant."
+      ],
+      [
+       "Design-build",
+       "Ramtech's own engineers, manufacturing and construction managers, working under one contract."
+      ]
+     ]
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in the plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages."
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Everything below is published on ramtechmodular.com. The planning step comes first and carries no cost.",
+     "bullets": [
+      "No cost project planning and budgeting",
+      "In-house engineering and design",
+      "Site development and installation",
+      "Delivery as design-build, construction manager at risk, or as a subcontractor to your prime contractor"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about permanent modular construction",
+     "items": [
+      [
+       "Is it as durable as site-built?",
+       "Ramtech states that modular buildings use the same materials and are built to the same codes as site construction, and that they last as long as site-built structures when maintained."
+      ],
+      [
+       "What does design cost?",
+       "After the preliminary budget is approved, Ramtech states the design fee rarely exceeds 2 percent of that budget."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "services/relocatable-modular-buildings.html",
+   "title": "Relocatable Modular Buildings | Ramtech Building Systems",
+   "description": "Buildings built 60 to 80 percent complete in the plant, set on a concrete block foundation, and designed to be moved. From a double-wide portable.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "What we build",
+     "services.html"
+    ],
+    [
+     "Relocatable Modular Buildings",
+     "services/relocatable-modular-buildings.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Relocatable modular buildings",
+     "heading": "Relocatable buildings, <em>delivered and set where you need them</em>.",
+     "subhead": "From a double-wide portable classroom to a multiple-building complex, Ramtech builds relocatable modular buildings in Type V (wood) and Type II (steel) construction.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All building types",
+      "href": "services.html"
+     },
+     "image": "assets/modular.jpg",
+     "image_alt": "A modular building section being moved into position by a telehandler",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 55%",
+     "facts": [
+      [
+       "60 to 80%",
+       "complete when sections leave the plant"
+      ],
+      [
+       "Type V, Type II",
+       "wood and steel construction"
+      ],
+      [
+       "Buy or lease",
+       "with financing alternatives"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What Ramtech builds",
+     "heading": "What Ramtech brings to relocatable modular buildings",
+     "items": [
+      [
+       "Fast",
+       "Sections are typically built to 60 to 80 percent completion in the plant, then installed on a site-specific concrete block foundation."
+      ],
+      [
+       "Lower cost",
+       "A less costly option for temporary or interim facilities, or space you lease for a limited period."
+      ],
+      [
+       "Less site disruption",
+       "Final finish-out happens after the buildings are set and weathered in."
+      ],
+      [
+       "Move them later",
+       "Designed to be reused or repurposed when the need changes."
+      ]
+     ]
+    },
+    {
+     "type": "tracks",
+     "id": "tracks",
+     "alt": false,
+     "eyebrow": "Two tracks at once",
+     "heading": "Made in the plant while your site is prepared",
+     "intro": "On a site-built project the foundation, the structure and the finishes follow one another. At Ramtech the foundation is built on your site while the building sections are made in the plant.",
+     "figures": [
+      [
+       "25 to 40%",
+       "faster than site construction, as Ramtech states"
+      ],
+      [
+       "10 to 25%",
+       "lower design and construction costs in its commercial approaches, as Ramtech states"
+      ]
+     ],
+     "aria": "Diagram comparing the Ramtech sequence with a site-built sequence",
+     "modular": {
+      "title": "With Ramtech",
+      "sub": "two tracks at once",
+      "end": 0.67,
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "In the plant",
+        "bars": [
+         [
+          "Building sections made",
+          0,
+          0.44
+         ]
+        ]
+       },
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.36
+         ],
+         [
+          "Set",
+          0.44,
+          0.54
+         ],
+         [
+          "Finish",
+          0.54,
+          0.67
+         ]
+        ]
+       }
+      ]
+     },
+     "sitebuilt": {
+      "title": "Site-built",
+      "sub": "one step, then the next",
+      "flag": "Move in",
+      "lanes": [
+       {
+        "key": "On your site",
+        "bars": [
+         [
+          "Foundation",
+          0,
+          0.3
+         ],
+         [
+          "Structure",
+          0.3,
+          0.68
+         ],
+         [
+          "Finishes",
+          0.68,
+          1
+         ]
+        ]
+       }
+      ]
+     },
+     "zone": "Shaded band: where a modular project finishes if it is 25 to 40 percent faster, the range Ramtech states. The diagram shows the order of work, not a schedule for your building.",
+     "steps": [
+      [
+       "Both tracks start together",
+       "Ramtech builds a site-specific foundation while the building sections are manufactured in Mansfield.",
+       0.02
+      ],
+      [
+       "The sections are shipped and set",
+       "Each section is delivered and set on the foundation.",
+       0.44
+      ],
+      [
+       "Weathered in and finished out",
+       "The final finish-out is performed by Ramtech once the building is set and weathered in.",
+       0.54
+      ],
+      [
+       "You move in",
+       "With a one-year written warranty that runs from the date of occupancy.",
+       0.67
+      ]
+     ],
+     "source": "Sources: ramtechmodular.com design-build, permanent modular construction, FAQ and warranty pages."
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Everything below is published on ramtechmodular.com. The planning step comes first and carries no cost.",
+     "bullets": [
+      "Needs analysis by designers, engineers and manufacturing and construction specialists",
+      "A floor plan to fit your requirement and budget",
+      "Delivery, set, skirting and final finish-out",
+      "Concurrent multi-site capability"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about relocatable modular buildings",
+     "items": [
+      [
+       "Can I lease instead of buy?",
+       "Yes. Ramtech's relocatable purchase options page covers purchase, leasing and financing alternatives."
+      ],
+      [
+       "Do relocatable buildings need a foundation?",
+       "Yes, a site-specific concrete block foundation system."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "industries.html",
+   "title": "Specialty Buildings | Housing, SCIF, disaster recovery | Ramtech Building Systems",
+   "description": "Multi-family and student housing, SCIF buildings and disaster recovery space, built as modular construction by Ramtech Building Systems in Mansfield, Texas.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Specialty",
+     "heading": "Housing, secure facilities and <em>disaster recovery</em>.",
+     "subhead": "Three kinds of project that Ramtech builds across its markets, each with its own page.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "resources",
+     "heading": "Specialty buildings",
+     "intro": "Where Ramtech's design-build team is most often asked for something particular.",
+     "items": [
+      [
+       "Multi-family and student housing",
+       "Multi-family and student housing",
+       "Apartments, student housing, hospitality, assisted living and specialty housing, built as permanent modular construction.",
+       "See multi-family and student housing",
+       "specialty/multi-family-and-student-housing.html"
+      ],
+      [
+       "SCIF buildings",
+       "SCIF buildings",
+       "Temporary and permanent modular buildings for SCIFs, data and communication centers and other secure computing facilities.",
+       "See scif buildings",
+       "specialty/scif-buildings.html"
+      ],
+      [
+       "Disaster recovery",
+       "Disaster recovery",
+       "Temporary modular buildings and permanent space solutions to get a school, healthcare facility or business running again.",
+       "See disaster recovery",
+       "specialty/disaster-recovery.html"
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "specialty/multi-family-and-student-housing.html",
+   "title": "Multi-family and student housing | Ramtech Building Systems",
+   "description": "Apartments, student housing, hospitality, assisted living and specialty housing, built as permanent modular construction. Developers, owners and.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Specialty",
+     "industries.html"
+    ],
+    [
+     "Multi-family and student housing",
+     "specialty/multi-family-and-student-housing.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Specialty",
+     "heading": "<em>Multi-family and student housing</em>, built modular.",
+     "subhead": "Apartments, student housing, hospitality, assisted living and specialty housing, built as permanent modular construction.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "See what Ramtech builds",
+      "href": "services.html"
+     },
+     "image": "assets/hero-main.jpg",
+     "image_alt": "A two-story Ramtech modular building with a red metal roof and brick exterior",
+     "image_w": 1920,
+     "image_h": 1080,
+     "focus": "50% 62%",
+     "facts": null
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What Ramtech does here",
+     "heading": "Multi-family and student housing with Ramtech",
+     "body": "Developers, owners and architects bring Ramtech projects with aggressive timelines, labor challenges and site constraints. Ramtech's project managers work through design, specification, engineering, construction and installation.",
+     "bullets": [
+      "Student housing and university residence halls",
+      "Workforce and employee housing",
+      "Assisted living and senior housing",
+      "Military and government housing",
+      "Transitional and specialty housing"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about multi-family and student housing",
+     "items": [
+      [
+       "Who is this for?",
+       "Developers, owners, architects and investors planning multi-family apartments, student housing, hospitality, assisted living or specialty housing."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "specialty/scif-buildings.html",
+   "title": "SCIF buildings | Ramtech Building Systems",
+   "description": "Temporary and permanent modular buildings for SCIFs, data and communication centers and other secure computing facilities. Ramtech has provided these.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Specialty",
+     "industries.html"
+    ],
+    [
+     "SCIF buildings",
+     "specialty/scif-buildings.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Specialty",
+     "heading": "<em>SCIF buildings</em>, built modular.",
+     "subhead": "Temporary and permanent modular buildings for SCIFs, data and communication centers and other secure computing facilities.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "See what Ramtech builds",
+      "href": "services.html"
+     },
+     "image": "assets/government.jpg",
+     "image_alt": "A two-story brick modular building with a standing-seam metal roof",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 100%",
+     "facts": null
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What Ramtech does here",
+     "heading": "SCIF buildings with Ramtech",
+     "body": "Ramtech has provided these buildings for government and commercial clients for over 30 years, with experience working for the Department of Defense and the Army Corps of Engineers.",
+     "bullets": [
+      "Sensitive Compartmented Information Facilities",
+      "Data and communication centers",
+      "Requirements of ICD-705",
+      "Design-build delivery from one company"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about scif buildings",
+     "items": [
+      [
+       "Which standards apply?",
+       "Ramtech's SCIF page names ICD-705 among the technical requirements it builds to."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "specialty/disaster-recovery.html",
+   "title": "Disaster recovery | Ramtech Building Systems",
+   "description": "Temporary modular buildings and permanent space solutions to get a school, healthcare facility or business running again. Ramtech has worked with.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Specialty",
+     "industries.html"
+    ],
+    [
+     "Disaster recovery",
+     "specialty/disaster-recovery.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "rxhero",
+     "look": "page",
+     "eyebrow": "Specialty",
+     "heading": "<em>Disaster recovery</em>, built modular.",
+     "subhead": "Temporary modular buildings and permanent space solutions to get a school, healthcare facility or business running again.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "See what Ramtech builds",
+      "href": "services.html"
+     },
+     "image": "assets/modular.jpg",
+     "image_alt": "A modular building section being moved into position by a telehandler",
+     "image_w": 600,
+     "image_h": 400,
+     "focus": "50% 55%",
+     "facts": null
+    },
+    {
+     "type": "detail",
+     "alt": true,
+     "eyebrow": "What Ramtech does here",
+     "heading": "Disaster recovery with Ramtech",
+     "body": "Ramtech has worked with education, healthcare, government and commercial organizations after flooding, tornadoes, earthquakes, hurricanes and blast explosions, and with local, state and federal agencies including FEMA.",
+     "bullets": [
+      "Temporary school campuses, including West ISD after the 2013 fertilizer plant explosion",
+      "Schools destroyed by hurricane in the U.S. Virgin Islands",
+      "A FEMA-funded temporary campus after flooding",
+      "Navigation of the rebuilding process with local, state and federal authorities"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about disaster recovery",
+     "items": [
+      [
+       "Does Ramtech work with FEMA?",
+       "Ramtech states it has experience working with FEMA and with local, state and regional authorities on rebuilding."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "about.html",
+   "title": "About Ramtech Building Systems | Modular design-build since 1982",
+   "description": "Ramtech began as a small modular dealership in Arlington, Texas in 1982 and now manufactures its own buildings on a 20 acre site in Mansfield.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "About Ramtech",
+     "heading": "Design, manufacturing and construction, <em>since 1982</em>.",
+     "subhead": "Ramtech has provided more modular buildings to government agencies, schools, healthcare providers and commercial organizations than any other company in the Southwest, by its own account.",
+     "primary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "Locations",
+      "href": "locations.html"
+     },
+     "image": "assets/difference.jpg",
+     "image_alt": "Ramtech modular building",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "stats",
+     "alt": true,
+     "items": [
+      [
+       "1982",
+       "Specializing in commercial modular"
+      ],
+      [
+       "3,500+",
+       "Projects completed"
+      ],
+      [
+       "31",
+       "MBI Awards of Distinction"
+      ],
+      [
+       "20 acres",
+       "Manufacturing site in Mansfield"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "eyebrow": "The Ramtech difference",
+     "heading": "Three capabilities",
+     "items": [
+      [
+       "Design",
+       "Experienced designers across every discipline produce efficient, economical building layouts and facades."
+      ],
+      [
+       "Manufacturing",
+       "Complete in-house space planning, design, manufacturing and engineering on every project."
+      ],
+      [
+       "Construction",
+       "A single-source solution for site development and building installation, from start to finish."
+      ]
+     ]
+    },
+    {
+     "type": "timeline",
+     "id": "story",
+     "eyebrow": "Since 1982",
+     "heading": "From a dealership in Arlington to a 20 acre plant",
+     "intro": "The dates Ramtech publishes on its own site.",
+     "items": [
+      [
+       "1982",
+       "Ramtech Modular Design opens",
+       "A small modular dealership in Arlington, Texas, in an industry then controlled by large leasing companies."
+      ],
+      [
+       "The plant",
+       "A direct manufacturer in Mansfield",
+       "Frustrated by the product available for complex projects, Ramtech opened its own manufacturing plant on the 20 acre site it still occupies."
+      ],
+      [
+       "1987",
+       "First Awards of Distinction year",
+       "The Modular Building Institute awards program starts. Ramtech has since received 31."
+      ],
+      [
+       "Today",
+       "More than 3,500 projects",
+       "Ramtech serves on the Texas Industrial Building Code Council and holds leadership positions with the Modular Building Institute."
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "id": "warranty",
+     "alt": true,
+     "eyebrow": "Warranty",
+     "heading": "One year, in writing",
+     "body": "Ramtech provides a full one-year written warranty on every new relocatable or permanent modular building it manufactures and installs in the continental U.S. The period runs from the date of occupancy and covers defects in materials and workmanship under normal use. Equipment Ramtech buys from recognized manufacturers, such as heating and air-conditioning equipment and water heaters, typically carries its own warranty.",
+     "bullets": [
+      "Covers defects in materials and workmanship",
+      "Repair or replacement at no charge during the year",
+      "Applies to relocatable and permanent buildings"
+     ]
+    },
+    {
+     "type": "partners",
+     "id": "affiliations",
+     "caption": "Affiliations Ramtech shows on its own site.",
+     "items": [
+      "Modular Building Institute",
+      "Better Business Bureau",
+      "BuyBoard",
+      "TIPS"
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "locations.html",
+   "title": "Locations | Ramtech Building Systems, Mansfield, Texas",
+   "description": "Ramtech Building Systems is at 1400 US Hwy 287 South, Mansfield, Texas 76063, with a 20 acre manufacturing site. Call (817) 473-9376 or email sales.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Locations",
+     "heading": "One plant, <em>markets across the USA</em>.",
+     "subhead": "Ramtech designs and manufactures in Mansfield, Texas. Call (817) 473-9376.",
+     "primary": {
+      "label": "Call (817) 473-9376",
+      "href": "tel:+18174739376"
+     }
+    },
+    {
+     "type": "locations",
+     "detailed": true,
+     "heading": "Where we are",
+     "intro": "Headquarters and manufacturing site.",
+     "items": [
+      [
+       "Mansfield, Texas",
+       "1400 US Hwy 287 South",
+       "Mansfield, TX 76063",
+       "(817) 473-9376",
+       "tel:+18174739376"
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "locations/mansfield.html",
+   "title": "Modular Buildings in Mansfield, TX | Ramtech Building Systems",
+   "description": "Ramtech Building Systems designs, manufactures and installs modular buildings from its plant at 1400 US Hwy 287 South, Mansfield, TX 76063. Call (817) 473-9376.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Locations",
+     "locations.html"
+    ],
+    [
+     "Mansfield, Texas",
+     "locations/mansfield.html"
+    ]
+   ],
+   "schema": [
+    {
+     "@context": "https://schema.org",
+     "@type": "GeneralContractor",
+     "@id": "https://www.ramtechmodular.com/#mansfield",
+     "name": "Ramtech Building Systems",
+     "telephone": "+1-817-473-9376",
+     "email": "sales@ramtechmodular.com",
+     "url": "https://www.ramtechmodular.com/",
+     "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "1400 US Hwy 287 South",
+      "addressLocality": "Mansfield",
+      "addressRegion": "TX",
+      "postalCode": "76063",
+      "addressCountry": "US"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 32.5632,
+      "longitude": -97.1417
+     }
+    }
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Headquarters and plant",
+     "heading": "Designed, built and shipped from <em>Mansfield, Texas</em>.",
+     "subhead": "Ramtech's manufacturing plant sits on a 20 acre site in Mansfield, where the company has operated since it became a direct manufacturer.",
+     "primary": {
+      "label": "Call (817) 473-9376",
+      "href": "tel:+18174739376"
+     },
+     "secondary": {
+      "label": "Start with no cost planning",
+      "href": "contact.html"
+     },
+     "image": "assets/hero-main.jpg",
+     "image_alt": "A Ramtech modular building",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "locations",
+     "heading": "Visit or call",
+     "intro": "1400 US Hwy 287 South, Mansfield, TX 76063. Email sales@ramtechmodular.com.",
+     "items": [
+      [
+       "Mansfield, Texas",
+       "1400 US Hwy 287 South",
+       "Mansfield, TX 76063",
+       "(817) 473-9376",
+       "tel:+18174739376"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about where Ramtech works",
+     "items": [
+      [
+       "Where does Ramtech build?",
+       "Ramtech serves markets across the USA and has built throughout the Southwest, with projects in Texas, Oklahoma and Arkansas, among others."
+      ],
+      [
+       "Does Ramtech work outside Texas?",
+       "Yes. Ramtech's own project profiles include buildings in Oklahoma and Arkansas and disaster recovery work in the U.S. Virgin Islands."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "faq.html",
+   "title": "FAQ | Modular construction questions | Ramtech Building Systems",
+   "description": "Straight answers on modular construction: cost, speed, durability, relocatable versus permanent, purchasing cooperatives, financing and warranty.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "FAQ",
+     "heading": "Questions, <em>answered plainly</em>.",
+     "subhead": "Answers drawn from Ramtech's own FAQ. If yours is not here, call or send the form."
+    },
+    {
+     "type": "faq",
+     "heading": "About modular construction",
+     "items": [
+      [
+       "How much faster is modular?",
+       "Ramtech states that modular construction is usually 25 to 40 percent faster than site construction, because the foundation and the building are made at the same time."
+      ],
+      [
+       "Is modular as durable as site-built?",
+       "Ramtech states that modular buildings use the same materials and are built to the same codes as site construction, and last as long when maintained."
+      ],
+      [
+       "What does the no cost planning cover?",
+       "A floor plan, a site plan, an exterior rendering, outlined specifications and a preliminary budget, before any design fee."
+      ],
+      [
+       "Can we buy through a purchasing cooperative?",
+       "For schools and government agencies, many buildings are available through the cooperatives Ramtech is a vendor for, including BuyBoard and TIPS."
+      ],
+      [
+       "What is the warranty?",
+       "A full one-year written warranty from the date of occupancy on every new building Ramtech manufactures and installs in the continental U.S."
+      ],
+      [
+       "What is modular construction?",
+       "Controlled off-site factory production of engineered building sections, typically built 50 to 90 percent complete, then transported to the site, assembled and finished."
+      ],
+      [
+       "What is the difference between relocatable and permanent?",
+       "Both are made in the plant with the same materials as site-built structures. Relocatable buildings sit on a concrete block foundation and can be moved. Permanent buildings use a pier and beam or slab-on-grade foundation and site-applied finishes."
+      ],
+      [
+       "Can I finance a modular building?",
+       "Ramtech works with third-party finance companies, including finance leases, and can help you compare options."
+      ]
+     ]
+    },
+    {
+     "type": "plan",
+     "id": "start",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    }
+   ]
+  },
+  {
+   "file": "contact.html",
+   "title": "Contact | Start a project | Ramtech Building Systems",
+   "description": "Call Ramtech at (817) 473-9376 or send the form. 1400 US Hwy 287 South, Mansfield, TX 76063. Start with no cost project planning and budgeting.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Contact",
+     "heading": "Start a project, <em>or just call</em>.",
+     "subhead": "Tell us what you are building, where and when. Call (817) 473-9376 or email sales@ramtechmodular.com."
+    },
+    {
+     "type": "plan",
+     "id": "form",
+     "alt": true,
+     "eyebrow": "The first step costs nothing",
+     "heading": "Start with no cost project planning and budgeting",
+     "body": "Tell us what you are building, where, and when you need it. Ramtech returns five things before any design fee.",
+     "sheets_label": "What Ramtech returns",
+     "sheets": [
+      [
+       "floor",
+       "A basic floor plan"
+      ],
+      [
+       "site",
+       "A site plan"
+      ],
+      [
+       "render",
+       "An exterior rendering"
+      ],
+      [
+       "spec",
+       "Outlined building specifications"
+      ],
+      [
+       "budget",
+       "A preliminary budget"
+      ]
+     ],
+     "next": [
+      [
+       "A programming meeting.",
+       "Ramtech starts with a meeting about what the building has to do."
+      ],
+      [
+       "Drawings and a preliminary budget.",
+       "The first set of drawings and the budget come back at no cost."
+      ],
+      [
+       "Design, only if you approve the budget.",
+       "Ramtech states the design fee rarely exceeds 2 percent of the preliminary budget, and gives a firm fixed price before construction begins."
+      ]
+     ],
+     "form_title": "Request planning and budgeting",
+     "fields": [
+      [
+       "Name",
+       "text",
+       "name"
+      ],
+      [
+       "Organization",
+       "text",
+       "organization"
+      ],
+      [
+       "Work email",
+       "email",
+       "email"
+      ],
+      [
+       "Phone",
+       "tel",
+       "tel"
+      ],
+      [
+       "What are you building?",
+       "select",
+       "",
+       true
+      ],
+      [
+       "Where is the site?",
+       "text",
+       "address-level2"
+      ],
+      [
+       "When is the space needed?",
+       "text",
+       ""
+      ]
+     ],
+     "options": [
+      "Education",
+      "Healthcare",
+      "Commercial",
+      "Government",
+      "Permanent modular construction",
+      "Relocatable modular buildings",
+      "Multi-family or student housing",
+      "Something else"
+     ],
+     "submit": "Request planning and budgeting",
+     "note": "A person replies, not an autoresponder.",
+     "call_label": "Or call the plant at"
+    },
+    {
+     "type": "locations",
+     "heading": "Or visit the plant",
+     "intro": "Headquarters and manufacturing.",
+     "items": [
+      [
+       "Mansfield, Texas",
+       "1400 US Hwy 287 South",
+       "Mansfield, TX 76063",
+       "(817) 473-9376",
+       "tel:+18174739376"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pitch": {
+  "qbs_contact": {
+   "name": "Shawn",
+   "email": "shawn@thequantumleap.business",
+   "phone": ""
+  },
+  "prepared_for": "Ramtech Building Systems",
+  "heard_intro": "What we were given, in your words where we have them. Tell us where it is wrong; your words outrank ours.",
+  "heard": [
+   "The promise a visitor must believe: 'Your building is made in our plant while your site is prepared, so you move in sooner, at a firm fixed price.' It is the first thing on the home page, word for word.",
+   "Light ground. Straightforward, professional typography only; no whimsical or quirky display fonts and no heavy black backgrounds. All three directions are light, and the header sits on white.",
+   "Showcase is set in Plus Jakarta Sans, as asked.",
+   "Design-build leader in commercial modular construction since 1982; a direct manufacturer on a 20 acre site in Mansfield, Texas; more than 3,500 projects; permanent (pier and beam, slab-on-grade) and relocatable modular; SCIF buildings, disaster recovery, multi-family and student housing.",
+   "Contract vehicles on the site today: MBI, BuyBoard and TIPS.",
+   "The lead offer is no cost project planning and budgeting. It is the button on every page."
+  ],
+  "found": [
+   "Semrush credits ramtechmodular.com with 2,084 organic keywords and about 2,343 visits a month, on an Authority Score of 24. Nearly nine visits in ten come from people who did not type the company name.",
+   "The site is 635 pages with an average page score of 49 of 100 (grade D); 424 of those pages score D or F. 13 findings, ranked on the Search page of this hub.",
+   "The home page title runs to 72 characters and its heading is the company's claim, which contains no term a buyer searches for. The home page has no form on it.",
+   "Every money page carries Article markup; none carries Service or FAQPage markup, and none shows a review.",
+   "Live searches from Mansfield put Ramtech first for six of seven local service searches, and absent from the top ten for the national head terms such as 'modular construction' and 'portable school buildings'.",
+   "All 13 AI crawlers tested are allowed in, but there is no llms.txt at the root of the site."
+  ],
+  "choose_heading": "Three directions. Your call.",
+  "choose_intro": "The words, the pages and the proof are identical in all three. What differs is the register. Open each one on your phone and tell us which feels like Ramtech.",
+  "choose_reasons": [
+   [
+    "If a plain, procedural site is the argument",
+    "Clean: white ground, a humanist sans, hairline cards. Built for the facility manager, school business officer or procurement lead reading a page in order."
+   ],
+   [
+    "If a contemporary, confident look is the argument",
+    "Showcase: Plus Jakarta Sans, image-led and rounded. Shows the buildings first."
+   ],
+   [
+    "If established is the argument",
+    "Press: warm paper and a serif. Reads like the company that has been building since 1982."
+   ]
+  ],
+  "plan": [
+   [
+    "Days 1 to 10",
+    "Choose a direction. Confirm the project count and the contact for each form."
+   ],
+   [
+    "Days 10 to 30",
+    "Copy review with Ramtech: the project profiles, the floor plans library, and which blog posts are worth keeping."
+   ],
+   [
+    "Days 30 to 55",
+    "Build in HubSpot: theme, templates, every page, forms routed to the right person at the plant."
+   ],
+   [
+    "Days 55 to 70",
+    "Review rounds, a permanent redirect for every URL that exists today, QA on the same gate this preview passed."
+   ],
+   [
+    "Day 70",
+    "Launch with the baseline captured the day before."
+   ],
+   [
+    "Days 70 to 90",
+    "Measure against the baseline and decide the first articles from the questions buyers ask."
+   ]
+  ],
+  "confirm": [
+   "Contact at Ramtech for this proposal. The brief names no one; Kelly Williams is shown on Ramtech's site as Vice President of Business Development.",
+   "Project count. The home page and the Ramtech story say more than 3,500, the brief says 3,500+, the Ramtech difference page says more than 4,000. Pages use 3,500.",
+   "Accent. #cd2122 is from the brief. It matches the roofs in the photographs; it was not checked against brand guidelines.",
+   "Logo. The colour logo (navy and maroon, 295 by 132 pixels) is taken from the live site, so the header is white. A vector file would sharpen it.",
+   "Photographs are Ramtech's own, 2017 to 2019, taken from the live site. The site does not caption which project is which, so alt text is descriptive only. A current set of finished buildings would help the hero.",
+   "Cities. Arlington is where Ramtech began in 1982 and Dallas-Fort Worth is the market; the site lists one address, in Mansfield. No Arlington or Dallas-Fort Worth office is shown.",
+   "No written testimonials are published (the video narrations are not quoted), so none appear.",
+   "The design team page names nobody, so no team section appears and no Person records are in the schema.",
+   "Mansfield coordinates (32.5632, -97.1417) are approximate and used only for schema markup.",
+   "No map section: the Texas map outline is not in the module and Ramtech lists one location.",
+   "Financing and lease terms ($1 end-of-lease purchase, 100 percent financing) come from Ramtech's procurement pages; confirm they still apply.",
+   "The SCIF page was only partly readable in our fetch; ICD-705 is the only standard named.",
+   "The 31 Awards of Distinction and 'since 1987' come from the awards page; confirm the current count.",
+   "Form recipient. Every form needs a named person at the plant before launch."
+  ],
+  "footer": "Prepared for Ramtech Building Systems. Photographs are Ramtech's own, taken from ramtechmodular.com. Search figures are from the analysis run on 12 November 2026."
+ }
+}
