@@ -95,3 +95,6 @@ body .q-section .q-h2.vd__h.vd__h--l,body .q-section h2.q-h2.vd__h.vd__h--l{font
 
 /* keyboard focus is always visible, including on form fields and cards that act as links */
 input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible,.hs-button:focus-visible{outline:2px solid var(--q-gold,#c9a227);outline-offset:3px;border-radius:4px}
+
+/* a long closing heading (Brian: "Not sure where to start? Start with the Technology Strength Score.") steps down so it stays within three lines */
+body .q-section .vf-lf__copy h2.q-h2.vf-lf__long{font-size:clamp(28px,2.6vw,36px)!important;line-height:1.12!important}

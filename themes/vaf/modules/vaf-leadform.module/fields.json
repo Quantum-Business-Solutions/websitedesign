@@ -27,7 +27,7 @@
     "required": false,
     "locked": false,
     "type": "text",
-    "default": "Not sure where to start? Start with the score."
+    "default": "Not sure where to start? Start with the Technology Strength Score."
   },
   {
     "id": "copy",

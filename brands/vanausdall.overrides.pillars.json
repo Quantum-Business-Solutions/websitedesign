@@ -491,10 +491,6 @@
           [
             "20%",
             "Of new system deployments are outside Indiana"
-          ],
-          [
-            "7",
-            "Consecutive years as a Mitel MiExclusive Gold Partner"
           ]
         ]
       },
@@ -520,7 +516,7 @@
           ],
           [
             "Mitel",
-            "MiVoice Connect (Premise) Gold Certified. Enterprise Contact Center Gold Certified. Connect Mobility Gold Certified."
+            "MiVoice Connect (Premise) Certified. Enterprise Contact Center Certified. Connect Mobility Certified."
           ],
           [
             "8x8",
@@ -751,7 +747,7 @@
           [
             "Wide Format Printing and Scanning",
             "Large format printers up to 60 inches wide with photo-like quality.",
-            "services/wids-format.html"
+            "services/wide-format.html"
           ],
           [
             "Free Print Assessment",
@@ -1406,7 +1402,7 @@
         "type": "hero",
         "layout": "centered",
         "eyebrow": "Solutions",
-        "heading": "Four pillars. Twelve solutions. <em>One roof.</em>",
+        "heading": "Four pillars. Fourteen solutions. <em>One roof.</em>",
         "subhead": "Every line below is designed, installed, serviced and supported by VAF's own people in Indiana. Most customers start with one pillar and add from there.",
         "primary": {
           "label": "Take the assessment",
@@ -1528,15 +1524,6 @@
             "body": "Desktop printers right-sized to how many the office needs, folded into the same managed print report as the copiers.",
             "href": "services/managed-print.html",
             "label": "Managed print"
-          },
-          {
-            "x": 62,
-            "y": 38,
-            "k": "Process",
-            "title": "The meeting area",
-            "body": "Where AI shows up first: drafting, summarizing, automating. An acceptable use policy and a roadmap before the tools.",
-            "href": "services/ai-consulting.html",
-            "label": "AI consulting"
           }
         ]
       },
@@ -1716,7 +1703,7 @@
                 "services/sd-wan.html"
               ],
               [
-                "Scan Documents with Your i Phone",
+                "Scan Documents with Your iPhone",
                 "services/iphone-scanning.html"
               ],
               [
@@ -1785,27 +1772,27 @@
                 "services/project-deployment.html"
               ],
               [
-                "Know Be4, Can Hackers Spoof Your Email Domain",
+                "KnowBe4, Can Hackers Spoof Your Email Domain",
                 "services/knowbe4-can-hackers-spoof-email-address-domain.html"
               ],
               [
-                "Know Be4, Free Phish Alert Button",
+                "KnowBe4, Free Phish Alert Button",
                 "services/knowbe4-free-phish-alert-button.html"
               ],
               [
-                "Know Be4, Free Phishing Security Test",
+                "KnowBe4, Free Phishing Security Test",
                 "services/knowbe4-start-free-phishing-security-test.html"
               ],
               [
-                "Know Be4, Get Your Free Email Exposure Check",
+                "KnowBe4, Get Your Free Email Exposure Check",
                 "services/knowbe4-get-free-email-exposure-check.html"
               ],
               [
-                "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+                "KnowBe4, Get Your Free Ransomware Simulator Tool",
                 "services/knowbe4-get-free-ransomware-simulator-tool.html"
               ],
               [
-                "Know Be4, Get Your Free Weak Password Test",
+                "KnowBe4, Get Your Free Weak Password Test",
                 "services/knowbe4-get-free-weak-password-test.html"
               ],
               [
@@ -1851,7 +1838,7 @@
               ],
               [
                 "Wide Format Printing & Scanning",
-                "services/wids-format.html"
+                "services/wide-format.html"
               ]
             ]
           },
@@ -1933,7 +1920,7 @@
         "type": "leadform",
         "alt": true,
         "id": "consult",
-        "heading": "Not sure where to start? Start with the score.",
+        "heading": "Not sure where to start? Start with the Technology Strength Score.",
         "body": "A specialist walks it with you.",
         "submit": "Take the assessment",
         "note": "A person from the Indianapolis office replies, not an autoresponder."

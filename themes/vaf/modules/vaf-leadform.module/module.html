@@ -1,7 +1,7 @@
 <section class="q-section{% if module.alt_bg %} q-bg-alt{% endif %} vf-lf"{% if module.anchor %} id="{{ module.anchor }}"{% endif %} data-vf-lf data-submit="{{ module.submit_label|escape_attr }}">
   <div class="q-container vf-lf__grid">
     <div class="vf-lf__copy">
-      <h2 class="q-h2">{{ module.heading }}</h2>
+      <h2 class="q-h2{% if module.heading|length > 44 %} vf-lf__long{% endif %}">{{ module.heading }}</h2>
       {% if module.copy %}<p class="q-lead">{{ module.copy }}</p>{% endif %}
       {% if module.phone_text %}<p class="vf-lf__call">{{ module.phone_prefix }} <a href="{{ module.phone_link.url.href }}">{{ module.phone_text }}</a></p>{% endif %}
     </div>

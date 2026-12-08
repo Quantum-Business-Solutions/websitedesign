@@ -1825,7 +1825,7 @@
     "alt": true,
     "eyebrow": "Go-live support",
     "heading": "Training and engineers on the day it goes live",
-    "body": "VAF provides support for every cloud deployment: hands-on end-user and administrator training, plus on-site engineering support on the day of go-live. VAF has been in the telecom business since 1983, with more than 4,000 systems deployed, and has held Mitel Gold status seven years running.",
+    "body": "VAF provides support for every cloud deployment: hands-on end-user and administrator training, plus on-site engineering support on the day of go-live. VAF has been in the telecom business since 1983, with more than 4,000 systems deployed.",
     "bullets": [
      "End-user training before and after cutover",
      "Administrator training for whoever manages the system",
@@ -3994,7 +3994,7 @@
      [
       "Process",
       "Automated Forms Processing",
-      "Kofax capture and exchange software for forms and inbound documents.",
+      "Capture and exchange software for forms and inbound documents.",
       "Open the page",
       "services/automated-forms-processing.html"
      ],
@@ -4180,7 +4180,7 @@
      [
       "Process",
       "Automated Forms Processing",
-      "Kofax capture and exchange software for forms and inbound documents.",
+      "Capture and exchange software for forms and inbound documents.",
       "Open the page",
       "services/automated-forms-processing.html"
      ],
@@ -4388,7 +4388,7 @@
      [
       "Process",
       "Automated Forms Processing",
-      "Kofax capture and exchange software for forms and inbound documents.",
+      "Capture and exchange software for forms and inbound documents.",
       "Open the page",
       "services/automated-forms-processing.html"
      ],
@@ -5315,7 +5315,7 @@
     "items": [
      [
       "Mitel",
-      "MiExclusive Gold Partner seven consecutive years; MiVoice Connect, MiCloud Connect and Enterprise Contact Center Gold Certified."
+      "MiVoice Connect and Enterprise Contact Center Certified."
      ],
      [
       "RingCentral",
@@ -5393,7 +5393,7 @@
      ],
      [
       "Which phone systems does Van Ausdall & Farrar install?",
-      "Mitel (MiExclusive Gold Partner), RingCentral, 8x8 and Elevate cloud communications, with Fortinet networking and a vendor-neutral carrier evaluation."
+      "Mitel, RingCentral, 8x8 and Elevate cloud communications, with Fortinet networking and a vendor-neutral carrier evaluation."
      ],
      [
       "Which security vendors does Van Ausdall & Farrar use?",
@@ -5457,7 +5457,6 @@
     "body": "VAF says it fully supports every product it recommends with its own local team, and that it re-evaluates partnerships regularly so customers get best of breed in each area.",
     "bullets": [
      "Gartner Magic Quadrant leaders among its partners, including Fortinet, Sophos, 8x8 and RingCentral",
-     "Mitel Gold for seven consecutive years, the top 7 percent of 1,400 partners in North America",
      "Fortinet Engaged Advanced Partner with NSE-7 certified engineers and the first SD-WAN Specialization in the Great Lakes region",
      "In the telecom business since 1983 with more than 4,000 systems deployed"
     ]
@@ -6163,7 +6162,7 @@
    }
   ]
  },
- "services/wids-format.html": {
+ "services/wide-format.html": {
   "title": "Wide Format Printing and Scanning | VAF Indiana",
   "description": "Large format printers with photo-like quality up to 60 inches wide for designers, architects, engineers and construction teams, from VAF in Indiana.",
   "sections": [
@@ -7321,7 +7320,7 @@
       "Wide Format Printing and Scanning",
       "Output for designers, architects and engineers.",
       "Open the page",
-      "services/wids-format.html"
+      "services/wide-format.html"
      ],
      [
       "Process",
@@ -7430,7 +7429,7 @@
     "heading": "Which VAF platform fits",
     "body": "VAF delivers unified communications on Mitel, 8x8, RingCentral and Elevate, in cloud, premise or hybrid form. The right choice depends on locations, headcount, contact center needs and what you already own.",
     "bullets": [
-     "Mitel for premise and cloud with Gold partner support",
+     "Mitel for premise and cloud",
      "Elevate for AI-assisted cloud communications",
      "Conferencing and collaboration for desktop sharing",
      "Mobility apps for staff who are rarely at a desk"
@@ -7455,7 +7454,7 @@
      ],
      [
       "Which vendors does VAF use?",
-      "Mitel, 8x8, RingCentral and Elevate, with Mitel Gold partner status for seven years running."
+      "Mitel, 8x8, RingCentral and Elevate."
      ],
      [
       "How is unified communications different from a phone system?",
@@ -8033,7 +8032,7 @@
       "Wide Format Printing and Scanning",
       "Output for designers, architects and engineers.",
       "Open the page",
-      "services/wids-format.html"
+      "services/wide-format.html"
      ],
      [
       "Process",
@@ -9849,7 +9848,9 @@
     "image": "assets/process-1200.jpg",
     "image_alt": "Document management",
     "image_w": 1200,
-    "image_h": 800
+    "image_h": 800,
+    "stats": [],
+    "ribbon": []
    },
    {
     "type": "cards",
@@ -9859,7 +9860,7 @@
     "items": [
      [
       "Automated forms processing",
-      "Exchange information automatically with anyone, anywhere, in any format, with Kofax intelligent capture."
+      "Exchange information automatically with anyone, anywhere, in any format, with intelligent capture."
      ],
      [
       "Content management and workflow",
@@ -9868,10 +9869,6 @@
      [
       "Document scanning",
       "Workgroup, low-volume and high-volume scanners for any size document, in color or black and white."
-     ],
-     [
-      "Document finishing",
-      "Pro-Bind thermal binding equipment and supplies for professional documents every time."
      ]
     ]
    },
@@ -9910,11 +9907,6 @@
       "Security",
       "2D bar code",
       "Document security on print and mail"
-     ],
-     [
-      "Purchasing",
-      "1 site manager",
-      "Departmental purchases streamlined through FM"
      ]
     ]
    },
@@ -9937,7 +9929,7 @@
     "items": [
      [
       "Which platforms do you implement?",
-      "OnBase by Hyland and Square 9 Smart Search, with Kofax intelligent capture for forms. We recommend the platform after the assessment, not before."
+      "OnBase by Hyland and Square 9 Smart Search, with intelligent capture for forms. We recommend the platform after the assessment, not before."
      ],
      [
       "Where do most organizations start?",
@@ -9945,7 +9937,7 @@
      ],
      [
       "What does document management include?",
-      "Automated forms processing, content management and workflow, document scanning and document finishing."
+      "Automated forms processing, content management and workflow, and document scanning."
      ],
      [
       "Can VAF scan from our existing copiers?",
@@ -9977,7 +9969,7 @@
      [
       "Process",
       "Automated Forms Processing",
-      "Kofax capture and exchange software for forms and inbound documents.",
+      "Capture and exchange software for forms and inbound documents.",
       "Open the page",
       "services/automated-forms-processing.html"
      ],
@@ -9990,7 +9982,7 @@
      ],
      [
       "Process",
-      "Document Scanning",
+      "Back-File Scanning",
       "Closed-loop scanning in the secure Document Conversion Center.",
       "Open the page",
       "services/document-conversion.html"

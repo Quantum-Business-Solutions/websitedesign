@@ -2,6 +2,8 @@
 .vf-lf__grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
 .vf-lf__copy{min-width:0}
 .vf-lf__copy .q-h2{margin:0}
+/* a long heading (Brian's "Not sure where to start? Start with the Technology Strength Score.") steps down so it stays within three lines */
+.vf-lf__copy .q-h2.vf-lf__long{font-size:clamp(28px,2.6vw,36px);line-height:1.12}
 .vf-lf__copy .q-lead{margin:16px 0 0}
 .vf-lf__call{margin:20px 0 0;font-size:15px;color:var(--fg-muted)}
 .vf-lf__call a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--fg);text-decoration:underline;text-decoration-color:var(--q-gold);text-underline-offset:4px}

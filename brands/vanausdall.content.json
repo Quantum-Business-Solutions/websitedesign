@@ -552,8 +552,7 @@
      ],
      "ribbon": [
       "SOC 2 certified",
-      "NPS 95.6, audited by CEO Juice. World Class since 2019",
-      "Mitel Gold, seven consecutive years"
+      "NPS 95.6, audited by CEO Juice. World Class since 2019"
      ],
      "variants": {
       "press": {
@@ -769,11 +768,6 @@
        "SOC 2",
        "SOC 2 certified",
        "Our SOC for Service Organizations certification means we meet the highest standards for protecting your data."
-      ],
-      [
-       "Gold",
-       "Mitel Gold, seven years running",
-       "Top 7% of 1,400 Mitel partners in North America. In the telecom business since 1983, over 4,000 systems deployed."
       ],
       [
        "250+",
@@ -1508,7 +1502,7 @@
   {
    "file": "solutions.html",
    "title": "Technology Solutions Indianapolis | Van Ausdall & Farrar",
-   "description": "Four pillars, twelve solutions, one partner: managed IT, cybersecurity, cloud, backup and recovery, business phone systems, copiers, managed print, copier.",
+   "description": "Four pillars, fourteen solutions, one partner: managed IT, cybersecurity, cloud, backup and recovery, business phone systems, copiers, managed print, copier.",
    "crumbs": [
     [
      "Home",
@@ -1524,7 +1518,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions",
-     "heading": "Four pillars. Twelve solutions. <em>One roof.</em>",
+     "heading": "Four pillars. Fourteen solutions. <em>One roof.</em>",
      "subhead": "Every line below is designed, installed, serviced and supported by VAF's own people in Indiana. Most customers start with one pillar and add from there.",
      "primary": {
       "label": "Take the assessment",
@@ -1843,7 +1837,7 @@
       ],
       [
        "Communication",
-       "Scan Documents with Your i Phone",
+       "Scan Documents with Your iPhone",
        "As many of us are working from home these days, sooner or later you’ll find the need to scan a document and send it to someone at another.",
        "Open the page",
        "services/iphone-scanning.html"
@@ -1955,42 +1949,42 @@
       ],
       [
        "Information",
-       "Know Be4, Can Hackers Spoof Your Email Domain",
+       "KnowBe4, Can Hackers Spoof Your Email Domain",
        "Are you aware that one of the first things hackers try is to see if they can spoof the email address of someone in your own domain?",
        "Open the page",
        "services/knowbe4-can-hackers-spoof-email-address-domain.html"
       ],
       [
        "Information",
-       "Know Be4, Free Phish Alert Button",
+       "KnowBe4, Free Phish Alert Button",
        "Do your users know what to do when they receive a suspicious email?",
        "Open the page",
        "services/knowbe4-free-phish-alert-button.html"
       ],
       [
        "Information",
-       "Know Be4, Free Phishing Security Test",
+       "KnowBe4, Free Phishing Security Test",
        "Find out what percentage of your employees are Phish-prone",
        "Open the page",
        "services/knowbe4-start-free-phishing-security-test.html"
       ],
       [
        "Information",
-       "Know Be4, Get Your Free Email Exposure Check",
+       "KnowBe4, Get Your Free Email Exposure Check",
        "Find out which of your users emails are exposed before the bad guys do.",
        "Open the page",
        "services/knowbe4-get-free-email-exposure-check.html"
       ],
       [
        "Information",
-       "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+       "KnowBe4, Get Your Free Ransomware Simulator Tool",
        "Bad guys are constantly coming out with new versions of ransomware strains to evade detection.",
        "Open the page",
        "services/knowbe4-get-free-ransomware-simulator-tool.html"
       ],
       [
        "Information",
-       "Know Be4, Get Your Free Weak Password Test",
+       "KnowBe4, Get Your Free Weak Password Test",
        "Are your user’s passwords…P@ssw0rd? Verizon’s recent Data Breach Report showed that 81% of hacking-related breaches used either stolen.",
        "Open the page",
        "services/knowbe4-get-free-weak-password-test.html"
@@ -2063,7 +2057,7 @@
        "Wide Format Printing & Scanning",
        "Whether you’re a photographer, designer, architect, engineer or a construction professional, you need output solutions that are as big as.",
        "Open the page",
-       "services/wids-format.html"
+       "services/wide-format.html"
       ],
       [
        "Process",
@@ -2174,7 +2168,7 @@
      "type": "leadform",
      "alt": true,
      "id": "consult",
-     "heading": "Not sure where to start? Start with the score.",
+     "heading": "Not sure where to start? Start with the Technology Strength Score.",
      "body": "A specialist walks it with you.",
      "submit": "Take the assessment",
      "note": "A person from the Indianapolis office replies, not an autoresponder."
@@ -2250,7 +2244,9 @@
      "image": "assets/gen-soc-1200.jpg",
      "image_alt": "Managed IT services",
      "image_w": 1200,
-     "image_h": 800
+     "image_h": 800,
+     "stats": [],
+     "ribbon": []
     },
     {
      "type": "cards",
@@ -2283,6 +2279,71 @@
        "Extend your existing IT team with specialty expertise, security and monitoring alongside your staff."
       ]
      ]
+    },
+    {
+     "type": "detail",
+     "id": "managed-security",
+     "alt": false,
+     "eyebrow": "Managed services",
+     "heading": "Managed Cybersecurity for Companies with IT Teams",
+     "body": "<p>Already have an IT team? You can still get our security. Managed cybersecurity is a standalone offering for larger companies that keep day-to-day IT in-house but want best-in-class protection.</p><p><a href=\"/services/cybersecurity\">See how it works: managed security services.</a></p>",
+     "bullets": [
+      "We learn how your security framework compares to best-in-class standards",
+      "We identify the gaps in your current protection",
+      "We cover those gaps with proven security services",
+      "We provide, implement, support, and maintain them: ongoing"
+     ],
+     "flip": false
+    },
+    {
+     "type": "detail",
+     "id": "managed-continuity",
+     "alt": true,
+     "eyebrow": "Managed services",
+     "heading": "Managed Continuity",
+     "body": "<p>Business continuity starts with a question: how long can you go without operating? Your recovery time objective (RTO) drives the solution, backup, disaster recovery, and the plan that gets you working again. Many SMBs believe they have continuity when they really only have backup. We close that gap, tailoring your continuity plan around the downtime you can actually survive. <a href=\"/services/business-continuity\">Learn more about business continuity and compliance.</a></p>",
+     "bullets": [],
+     "flip": true
+    },
+    {
+     "type": "detail",
+     "id": "managed-voice",
+     "alt": false,
+     "eyebrow": "Managed services",
+     "heading": "Managed Voice",
+     "body": "<p>Managed voice brings your phone system into the modern workplace, VoIP and hosted phone service, unified communications, and file sharing, managed by the same team that handles the rest of your IT. <a href=\"/services/business-phone-systems\">Explore business phone systems from Van Ausdall &amp; Farrar.</a></p>",
+     "bullets": [],
+     "flip": false
+    },
+    {
+     "type": "detail",
+     "id": "managed-cloud",
+     "alt": true,
+     "eyebrow": "Managed services",
+     "heading": "Managed Cloud",
+     "body": "<p>Move out of the server closet. Managed cloud puts your servers and files where they’re secure, redundant, and reachable from anywhere, hosted servers, SharePoint-type solutions, and highly governed file sharing through our Egnyte partnership. Every cloud deployment is built on security, redundancy, and trusted partners. <a href=\"/services/cloud\">See what’s possible with cloud solutions from Van Ausdall &amp; Farrar.</a></p>",
+     "bullets": [],
+     "flip": true
+    },
+    {
+     "type": "detail",
+     "id": "managed-ai",
+     "alt": false,
+     "eyebrow": "Managed services",
+     "heading": "Managed AI",
+     "body": "<p>AI is ready, right at the finish line. But we don’t just hand companies AI tools. We start with the business problem: the friction, the repeatable processes, the places where AI actually pays off. That starts with AI readiness, an AI policy and guardrails that let your team adopt it safely, then the use cases that deliver. <a href=\"/services/ai-consulting\">Talk to us about AI consulting for your business.</a></p>",
+     "bullets": [],
+     "flip": false
+    },
+    {
+     "type": "detail",
+     "id": "managed-soc",
+     "alt": true,
+     "eyebrow": "Managed services",
+     "heading": "24/7 Security Operations Center",
+     "body": "<p>Security never clocks out, and neither do we. Our security operations center delivers SOC-as-a-service with managed detection and response: trained analysts watching your network around the clock, finding and stopping threats before they become headlines. Most companies can’t, or can’t afford to, build a SOC of their own. With Van Ausdall &amp; Farrar, you don’t have to.</p>",
+     "bullets": [],
+     "flip": true
     },
     {
      "type": "proof",
@@ -2323,65 +2384,6 @@
        "A vCIO with a roadmap and a budget"
       ]
      }
-    },
-    {
-     "type": "flow",
-     "id": "flow",
-     "alt": true,
-     "eyebrow": "How managed IT starts",
-     "heading": "Four steps to a network someone is watching",
-     "intro": "Click a step.",
-     "receive_label": "What you receive",
-     "steps": [
-      {
-       "label": "Assess",
-       "when": "Week 1",
-       "summary": "Your Technology Strength Score.",
-       "title": "The information assessment",
-       "body": "Vulnerability scans, MFA, password policy, backup, patching, firewall reviews, disaster recovery and end-of-life systems: the twenty questions in the Information part of the assessment, answered and verified.",
-       "receive": [
-        "A scorecard",
-        "Every system and risk listed",
-        "A recommendation in writing"
-       ]
-      },
-      {
-       "label": "Plan",
-       "when": "Week 2",
-       "summary": "Eliminate, optimize, leverage.",
-       "title": "A plan with a fixed monthly number",
-       "body": "What to fix now, what to replace, what to monitor, and the monthly amount that covers it.",
-       "receive": [
-        "Remediation list, ranked",
-        "Monthly scope and price",
-        "Microsoft or Google licensing reviewed"
-       ]
-      },
-      {
-       "label": "Onboard",
-       "when": "Weeks 3 to 4",
-       "summary": "Agents, backup, security.",
-       "title": "Monitoring and protection go live",
-       "body": "Monitoring agents, backup, MDR and MFA are deployed, awareness training begins, and users learn how to reach the help desk.",
-       "receive": [
-        "Monitoring on every device",
-        "Backup running and verified",
-        "Help desk live"
-       ]
-      },
-      {
-       "label": "Run",
-       "when": "Ongoing",
-       "summary": "Reviewed with your vCIO.",
-       "title": "Run, report and review",
-       "body": "Patching, backup checks and security alerts are handled as they arise. The vCIO reviews the roadmap and the budget with you on a schedule.",
-       "receive": [
-        "Patch and backup reports",
-        "Security alerts handled by the SOC",
-        "Scheduled vCIO planning"
-       ]
-      }
-     ]
     },
     {
      "type": "detail",
@@ -3201,7 +3203,7 @@
      "@id": "https://www.vanausdall.com/services/business-phone-systems#service",
      "name": "Business phone systems",
      "serviceType": "Business phone systems",
-     "description": "VoIP, unified messaging and contact center technology for single locations and multi-office teams, designed, deployed and supported by one local partner. We do not dabble in phone systems: a dedicated engineering staff, more than 4,000 systems deployed, and Mitel Gold status seven years running.",
+     "description": "VoIP, unified messaging and contact center technology for single locations and multi-office teams, designed, deployed and supported by one local partner. We do not dabble in phone systems: a dedicated engineering staff and more than 4,000 systems deployed.",
      "provider": {
       "@id": "https://www.vanausdall.com/#organization"
      },
@@ -3247,7 +3249,7 @@
      "layout": "split",
      "eyebrow": "Unified communications",
      "heading": "One partner for every phone, <em>since 1983</em>.",
-     "subhead": "VoIP, unified messaging and contact center technology for single locations and multi-office teams, designed, deployed and supported by one local partner. We do not dabble in phone systems: a dedicated engineering staff, more than 4,000 systems deployed, and Mitel Gold status seven years running.",
+     "subhead": "VoIP, unified messaging and contact center technology for single locations and multi-office teams, designed, deployed and supported by one local partner. We do not dabble in phone systems: a dedicated engineering staff and more than 4,000 systems deployed.",
      "primary": {
       "label": "Schedule a consultation",
       "href": "contact.html"
@@ -3259,7 +3261,9 @@
      "image": "assets/gen-phone-1200.jpg",
      "image_alt": "Business phone systems",
      "image_w": 1200,
-     "image_h": 800
+     "image_h": 800,
+     "stats": [],
+     "ribbon": []
     },
     {
      "type": "cards",
@@ -3277,7 +3281,7 @@
       ],
       [
        "Call recording",
-       "OakSi RecordX unified recording for fixed line, mobile and VoIP that meets PCI DSS requirements."
+       "Call recording built into Elevate, RingCentral and 8x8, for fixed line, mobile and VoIP, meeting PCI DSS and HIPAA requirements."
       ],
       [
        "Audio conferencing and collaboration",
@@ -3330,8 +3334,8 @@
      "heading": "What you get, and what it rests on",
      "body": "Everything below is on vanausdall.com today or in a certification we hold. Nothing on the list is an add-on.",
      "bullets": [
-      "Mitel MiVoice Connect, MiCloud Connect and Enterprise Contact Center Gold Certified",
-      "RingCentral Customer Delivery Partner Certified and 8x8 Sales Engineer Certified",
+      "Mitel MiVoice Connect and Enterprise Contact Center Certified",
+      "RingCentral Certified Delivery Partner and 8x8 Sales Engineer Certified",
       "Fortinet NSE 1 to 4 and Adtran ASP, ATSA, ATSP and ATSE certified",
       "A computer-dispatched, vendor-certified service fleet covering the Indianapolis metro and the entire state",
       "Sourcewell cooperative pricing, a 40% discount on Mitel products, free to eligible organizations"
@@ -3444,7 +3448,7 @@
     {
      "type": "hero",
      "layout": "split",
-     "eyebrow": "Copier sales, lease and rental",
+     "eyebrow": "Copier sales, lease, rental and service",
      "heading": "The right copier, backed by service that <em>answers within 24 hours</em>.",
      "subhead": "From a single multifunction printer for a startup to a fleet of production copiers across multiple locations, we help you choose the right equipment: Canon, Kyocera and HP, with local sales, service and support since 1914.",
      "primary": {
@@ -3458,7 +3462,9 @@
      "image": "assets/gen-technician-1200.jpg",
      "image_alt": "Copiers and printers",
      "image_w": 1200,
-     "image_h": 800
+     "image_h": 800,
+     "stats": [],
+     "ribbon": []
     },
     {
      "type": "cards",
@@ -3468,7 +3474,7 @@
      "items": [
       [
        "Canon",
-       "Award-winning imageRUNNER ADVANCE copiers and multifunction printers for offices of every size."
+       "Award-winning imageFORCE copiers and multifunction printers for offices of every size."
       ],
       [
        "Kyocera",
@@ -3479,19 +3485,6 @@
        "LaserJet and PageWide multifunction printers for teams that need dependable everyday output."
       ]
      ]
-    },
-    {
-     "type": "model3d",
-     "id": "model",
-     "alt": true,
-     "eyebrow": "Take a closer look",
-     "heading": "Walk around one",
-     "intro": "Drag to rotate a multifunction device.",
-     "poster": "assets/mfp-poster-1200.jpg",
-     "cta": {
-      "label": "See copiers and printers",
-      "href": "services/copiers.html"
-     }
     },
     {
      "type": "flow",
@@ -3506,7 +3499,7 @@
        "label": "Assess",
        "when": "Visit 1",
        "summary": "Devices, volumes and costs.",
-       "title": "A free print assessment",
+       "title": "A free print and security assessment",
        "body": "We map your devices, volumes and costs, then show exactly where you save. Free and without obligation.",
        "receive": [
         "Fleet inventory with volumes",
@@ -3518,7 +3511,7 @@
        "label": "Recommend",
        "when": "Week 1",
        "summary": "The device and the terms.",
-       "title": "The right device, priced three ways",
+       "title": "The right device for your environment",
        "body": "Canon, Kyocera or HP matched to your volume and security requirements, with purchase, lease and rental shown side by side.",
        "receive": [
         "Model and configuration",
@@ -3545,7 +3538,7 @@
        "title": "Supported for the life of the equipment",
        "body": "Request service by phone, email or website. The Customer Care Center responds within 24 hours, and technicians perform a 25-point inspection on every visit.",
        "receive": [
-        "Same-day service for most metro calls",
+        "Onsite response in an average of 4 hours",
         "Remote diagnostics",
         "Preventative maintenance plans"
        ]
@@ -3573,11 +3566,12 @@
       {
        "title": "Desktop printers",
        "band": "Desk and small team",
-       "brands": "HP, Brother, Kyocera",
+       "brands": "HP, Brother, Kyocera, Zebra",
        "image": "assets/fleet/printer.png",
        "bullets": [
         "Color and mono",
-        "Folded into managed print"
+        "Folded into managed print",
+        "Thermal printer support"
        ],
        "href": "services/managed-print.html",
        "label": "Managed print"
@@ -3644,11 +3638,6 @@
        "Contracts",
        "1",
        "Vendor and location managing every contract"
-      ],
-      [
-       "Next",
-       "DM and MPS",
-       "Document and print management being added"
       ]
      ]
     },
@@ -3691,7 +3680,7 @@
       ],
       [
        "Do new copiers include service and maintenance?",
-       "Every new copier agreement includes service and support options from our Customer Care Center, including preventative maintenance and same-day repairs for most metro-area calls."
+       "Every new copier agreement includes service and support options from our Customer Care Center, including preventative maintenance and onsite response in an average of 4 hours."
       ],
       [
        "How much does it cost?",
@@ -4644,7 +4633,7 @@
      "items": [
       [
        "Automated forms processing",
-       "Exchange information automatically with anyone, anywhere, in any format, with Kofax intelligent capture."
+       "Exchange information automatically with anyone, anywhere, in any format, with intelligent capture."
       ],
       [
        "Content management and workflow",
@@ -4695,11 +4684,6 @@
        "Security",
        "2D bar code",
        "Document security on print and mail"
-      ],
-      [
-       "Purchasing",
-       "1 site manager",
-       "Departmental purchases streamlined through FM"
       ]
      ]
     },
@@ -4726,7 +4710,7 @@
      "items": [
       [
        "Which platforms do you implement?",
-       "OnBase by Hyland and Square 9 Smart Search, with Kofax intelligent capture for forms. We recommend the platform after the assessment, not before."
+       "OnBase by Hyland and Square 9 Smart Search, with intelligent capture for forms. We recommend the platform after the assessment, not before."
       ],
       [
        "Where do most organizations start?",
@@ -6131,11 +6115,6 @@
        "Contracts",
        "1",
        "Vendor and location managing every contract"
-      ],
-      [
-       "Next",
-       "DM and MPS",
-       "Document and print management being added"
       ]
      ]
     },
@@ -6908,7 +6887,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -7033,11 +7012,6 @@
        "Security",
        "2D bar code",
        "Document security on print and mail"
-      ],
-      [
-       "Purchasing",
-       "1 site manager",
-       "Departmental purchases streamlined through FM"
       ]
      ]
     },
@@ -7750,11 +7724,6 @@
        "Contracts",
        "1",
        "Vendor and location managing every contract"
-      ],
-      [
-       "Next",
-       "DM and MPS",
-       "Document and print management being added"
       ]
      ]
     },
@@ -7907,7 +7876,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -8206,11 +8175,6 @@
        "Security",
        "2D bar code",
        "Document security on print and mail"
-      ],
-      [
-       "Purchasing",
-       "1 site manager",
-       "Departmental purchases streamlined through FM"
       ]
      ]
     },
@@ -8740,7 +8704,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -8990,7 +8954,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -9230,7 +9194,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -9384,7 +9348,6 @@
      "bullets": [
       "Vsecure IT staff with over 250 years of combined IT experience and CISSP personnel on staff",
       "In the telecom business since 1983 with over 4,000 systems deployed and a dedicated engineering staff",
-      "Mitel Gold for seven consecutive years, the top 7% of 1,400 partners in North America",
       "Fortinet Engaged Advanced Partner with NSE-7 certified engineers and the first SD-WAN Specialization in the Great Lakes region",
       "Average tenure of IT and UC sales staff of 15 years, with over 150 years of industry experience"
      ],
@@ -9670,7 +9633,7 @@
      "items": [
       [
        "Mitel",
-       "MiExclusive Gold Partner seven consecutive years; MiVoice Connect, MiCloud Connect and Enterprise Contact Center Gold Certified."
+       "MiVoice Connect and Enterprise Contact Center Certified."
       ],
       [
        "RingCentral",
@@ -9748,7 +9711,7 @@
       ],
       [
        "Which phone systems does Van Ausdall & Farrar install?",
-       "Mitel (MiExclusive Gold Partner), RingCentral, 8x8 and Elevate cloud communications, with Fortinet networking and a vendor-neutral carrier evaluation."
+       "Mitel, RingCentral, 8x8 and Elevate cloud communications, with Fortinet networking and a vendor-neutral carrier evaluation."
       ],
       [
        "Which security vendors does Van Ausdall & Farrar use?",
@@ -9878,7 +9841,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -10131,7 +10094,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -10455,7 +10418,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -11919,7 +11882,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -12136,7 +12099,7 @@
        "title": "Eight questions to ask any vendor",
        "paras": [
         "ul:Who installs it, and who answers when it breaks?;;How many systems have you deployed, and since when?;;What certifications do your engineers hold on this platform?;;Is the mobile app included or licensed separately?;;What happens to calls when the internet is down?;;Can call recording meet our compliance requirement?;;Is cooperative purchasing pricing available to us?;;What does year three cost, not year one?",
-        "VAF has been in the telecom business since 1983, has deployed more than 4,000 systems, and holds Mitel Gold status for seven consecutive years, which places the company in the top 7% of 1,400 Mitel partners in North America. We support every system we install with our own local engineers."
+        "VAF has been in the telecom business since 1983 and has deployed more than 4,000 systems. We support every system we install with our own local engineers."
        ]
       }
      ],
@@ -13056,7 +13019,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -13258,7 +13221,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -13522,7 +13485,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -13723,7 +13686,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -13924,7 +13887,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -14153,7 +14116,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -14567,7 +14530,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -14729,7 +14692,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -14825,7 +14788,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -15881,7 +15844,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -16268,7 +16231,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -16592,7 +16555,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -16785,7 +16748,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -17041,7 +17004,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -17277,7 +17240,7 @@
        "id": "c3",
        "title": "THE SOLUTION",
        "paras": [
-        "The answer came to Ellinger Riggs in the form of Mitel’s Mi Voice Connect, formerly known as Shore Tel Connect, an on-site unified communications and business phone system offering robust features and integrations. The solution was recommended by Van Ausdall & Farrar, a Mitel Gold Partner with a long history with Ellinger Riggs, and quickly beat out solutions from other vendors.",
+        "The answer came to Ellinger Riggs in the form of Mitel’s Mi Voice Connect, formerly known as Shore Tel Connect, an on-site unified communications and business phone system offering robust features and integrations. The solution was recommended by Van Ausdall & Farrar, a Mitel Partner with a long history with Ellinger Riggs, and quickly beat out solutions from other vendors.",
         "He worked closely with Van Ausdall & Farrar’s Vice President of Converged Communications Groups, Trent Smith, to select the right solution and orchestrate its initial deployment at two locations.",
         "Mi Voice Connect integrated with their AMS 360 management system without difficulty, making installation and setup simple. Van Ausdall & Farrar was closely involved, offering support throughout the process."
        ]
@@ -17761,7 +17724,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -18080,7 +18043,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -18491,7 +18454,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -18753,7 +18716,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -18967,7 +18930,7 @@
      "alt": false,
      "eyebrow": "Communication",
      "heading": "About Phone Systems in Columbus, IN",
-     "body": "Many of our customers are moving their communications system to the cloud. Let us help you weigh the benefits, leveraging our vast knowledge and expertise. A premise-based system still makes a lot of sense for many of our customers. VA&F is proudly a Mitel Gold Partner, the leading premise-based communications system in the world. So, no matter which type of system we evaluate for you, cloud or premise-based, Van Ausdall & Farrar has you covered. In addition, Van Ausdall & Farrar employs a dedicated end-user training staff, assuring your company optimizes your technology investment. Van Ausdall & Farrar has built powerful long-term relationships with the top names in the communications industry. We can guarantee that you will get an unbeatable system and be provided with highest quality communications technology solutions tailored to your needs.",
+     "body": "Many of our customers are moving their communications system to the cloud. Let us help you weigh the benefits, leveraging our vast knowledge and expertise. A premise-based system still makes a lot of sense for many of our customers. VA&F is proudly a Mitel Partner, the leading premise-based communications system in the world. So, no matter which type of system we evaluate for you, cloud or premise-based, Van Ausdall & Farrar has you covered. In addition, Van Ausdall & Farrar employs a dedicated end-user training staff, assuring your company optimizes your technology investment. Van Ausdall & Farrar has built powerful long-term relationships with the top names in the communications industry. We can guarantee that you will get an unbeatable system and be provided with highest quality communications technology solutions tailored to your needs.",
      "bullets": [
       "Extreme Networks",
       "Fortinet",
@@ -18988,7 +18951,7 @@
       ],
       [
        "What does Van Ausdall & Farrar provide in Columbus?",
-       "Many of our customers are moving their communications system to the cloud. Let us help you weigh the benefits, leveraging our vast knowledge and expertise. A premise-based system still makes a lot of sense for many of our customers. VA&F is proudly a Mitel Gold Partner, the leading premise-based communications system in the world."
+       "Many of our customers are moving their communications system to the cloud. Let us help you weigh the benefits, leveraging our vast knowledge and expertise. A premise-based system still makes a lot of sense for many of our customers. VA&F is proudly a Mitel Partner, the leading premise-based communications system in the world."
       ],
       [
        "How do we get started in Columbus?",
@@ -19662,7 +19625,7 @@
       "Ring Central Ignite Certified",
       "Ring Central Administrator Certified",
       "Ring Central Contact Center Administrator Certified",
-      "Mitel Mi Voice Connect (Premise) Gold Certified"
+      "Mitel Mi Voice Connect (Premise) Certified"
      ]
     },
     {
@@ -20023,7 +19986,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -20741,7 +20704,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -20982,7 +20945,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -21487,7 +21450,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -21897,7 +21860,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -22302,7 +22265,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -23359,7 +23322,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -23640,7 +23603,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -23802,7 +23765,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -23925,7 +23888,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -25159,7 +25122,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -26535,7 +26498,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -26776,7 +26739,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -27038,7 +27001,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -27900,7 +27863,7 @@
   },
   {
    "file": "services/iphone-scanning.html",
-   "title": "Scan Documents with Your i Phone, Indiana | VAF",
+   "title": "Scan Documents with Your iPhone, Indiana | VAF",
    "description": "As many of us are working from home these days, sooner or later you’ll find the need to scan a document and send it to someone at another location (I’m.",
    "crumbs": [
     [
@@ -27912,7 +27875,7 @@
      "solutions.html"
     ],
     [
-     "Scan Documents with Your i Phone",
+     "Scan Documents with Your iPhone",
      "services/iphone-scanning.html"
     ]
    ],
@@ -27932,7 +27895,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-phone-1200.jpg",
-     "image_alt": "Scan Documents with Your i Phone",
+     "image_alt": "Scan Documents with Your iPhone",
      "image_w": 1200,
      "image_h": 800
     },
@@ -27940,7 +27903,7 @@
      "type": "detail",
      "alt": false,
      "eyebrow": "Communication",
-     "heading": "About Scan Documents with Your i Phone",
+     "heading": "About Scan Documents with Your iPhone",
      "body": "This thirty-year veteran of the information technology field finds himself learning much from young people these days. Yesterday was no different. I was home after work no more than 15 minutes, about to show my 18 year old daughter my blog post about Audio Conferencing, when I happened to take interest in what she was doing. As you might have guessed by now, she was scanning many pages of homework with her i Phone and about to upload it to her teacher. Needless to say, I became dis-interested with my now seemingly boring blog post, and instead, more curious about the application she was utilizing. “No big deal dad, we do this stuff all the time!”",
      "bullets": []
     },
@@ -27959,22 +27922,22 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Scan Documents with Your i Phone",
+     "heading": "Questions about Scan Documents with Your iPhone",
      "items": [
       [
-       "What is Scan Documents with Your i Phone?",
+       "What is Scan Documents with Your iPhone?",
        "This thirty-year veteran of the information technology field finds himself learning much from young people these days. Yesterday was no different. I was home after work no more than 15 minutes, about to show my 18 year old daughter my blog post about Audio Conferencing, when I happened to take interest in what she was doing."
       ],
       [
-       "Who is Scan Documents with Your i Phone for?",
+       "Who is Scan Documents with Your iPhone for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want communication technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Scan Documents with Your i Phone cost?",
+       "How much does Scan Documents with Your iPhone cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Scan Documents with Your i Phone available?",
+       "Where is Scan Documents with Your iPhone available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -28105,8 +28068,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Scan Documents with Your i Phone",
-     "serviceType": "Scan Documents with Your i Phone",
+     "name": "Scan Documents with Your iPhone",
+     "serviceType": "Scan Documents with Your iPhone",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -28122,7 +28085,7 @@
    "migrated_from": "/iphone-scanning",
    "ptype": "service",
    "pillar": "Communication",
-   "name": "Scan Documents with Your i Phone",
+   "name": "Scan Documents with Your iPhone",
    "one": "As many of us are working from home these days, sooner or later you’ll find the need to scan a document and send it to someone at another."
   },
   {
@@ -28206,7 +28169,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -28398,7 +28361,7 @@
   },
   {
    "file": "services/knowbe4-can-hackers-spoof-email-address-domain.html",
-   "title": "Know Be4, Can Hackers Spoof Your Email Domain, Indiana | VAF",
+   "title": "KnowBe4, Can Hackers Spoof Your Email Domain, Indiana | VAF",
    "description": "Are you aware that one of the first things hackers try is to see if they can spoof the email address of someone in your own domain?",
    "crumbs": [
     [
@@ -28410,7 +28373,7 @@
      "solutions.html"
     ],
     [
-     "Know Be4, Can Hackers Spoof Your Email Domain",
+     "KnowBe4, Can Hackers Spoof Your Email Domain",
      "services/knowbe4-can-hackers-spoof-email-address-domain.html"
     ]
    ],
@@ -28419,7 +28382,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Information",
-     "heading": "Know Be4, Can Hackers Spoof an Email Address from Your Own Domain?",
+     "heading": "KnowBe4, Can Hackers Spoof an Email Address from Your Own Domain?",
      "subhead": "Are you aware that one of the first things hackers try is to see if they can spoof the email address of someone in your own domain?",
      "primary": {
       "label": "Schedule a consultation",
@@ -28430,7 +28393,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-soc-1200.jpg",
-     "image_alt": "Know Be4, Can Hackers Spoof Your Email Domain",
+     "image_alt": "KnowBe4, Can Hackers Spoof Your Email Domain",
      "image_w": 1200,
      "image_h": 800
     },
@@ -28438,8 +28401,8 @@
      "type": "detail",
      "alt": false,
      "eyebrow": "Information",
-     "heading": "About Know Be4, Can Hackers Spoof Your Email Domain",
-     "body": "Now they can launch a “CEO fraud” spear phishing attack on your organization, and that type of attack is very hard to defend against, unless your users are highly ‘security awareness’ trained. Know Be4 can help you find out if this is the case with our free Domain Spoof Test. It’s quick, easy and often a shocking discovery.",
+     "heading": "About KnowBe4, Can Hackers Spoof Your Email Domain",
+     "body": "Now they can launch a “CEO fraud” spear phishing attack on your organization, and that type of attack is very hard to defend against, unless your users are highly ‘security awareness’ trained. KnowBe4 can help you find out if this is the case with our free Domain Spoof Test. It’s quick, easy and often a shocking discovery.",
      "bullets": []
     },
     {
@@ -28460,7 +28423,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -28484,22 +28447,22 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Know Be4, Can Hackers Spoof Your Email Domain",
+     "heading": "Questions about KnowBe4, Can Hackers Spoof Your Email Domain",
      "items": [
       [
-       "What is Know Be4, Can Hackers Spoof Your Email Domain?",
+       "What is KnowBe4, Can Hackers Spoof Your Email Domain?",
        "Now they can launch a “CEO fraud” spear phishing attack on your organization, and that type of attack is very hard to defend against, unless your users are highly ‘security awareness’ trained."
       ],
       [
-       "Who is Know Be4, Can Hackers Spoof Your Email Domain for?",
+       "Who is KnowBe4, Can Hackers Spoof Your Email Domain for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want information technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Know Be4, Can Hackers Spoof Your Email Domain cost?",
+       "How much does KnowBe4, Can Hackers Spoof Your Email Domain cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Know Be4, Can Hackers Spoof Your Email Domain available?",
+       "Where is KnowBe4, Can Hackers Spoof Your Email Domain available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -28517,8 +28480,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Know Be4, Can Hackers Spoof Your Email Domain",
-     "serviceType": "Know Be4, Can Hackers Spoof Your Email Domain",
+     "name": "KnowBe4, Can Hackers Spoof Your Email Domain",
+     "serviceType": "KnowBe4, Can Hackers Spoof Your Email Domain",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -28534,12 +28497,12 @@
    "migrated_from": "/knowbe4/can-hackers-spoof-email-address-domain",
    "ptype": "service",
    "pillar": "Information",
-   "name": "Know Be4, Can Hackers Spoof Your Email Domain",
+   "name": "KnowBe4, Can Hackers Spoof Your Email Domain",
    "one": "Are you aware that one of the first things hackers try is to see if they can spoof the email address of someone in your own domain?"
   },
   {
    "file": "services/knowbe4-free-phish-alert-button.html",
-   "title": "Know Be4, Free Phish Alert Button, Indiana | VAF",
+   "title": "KnowBe4, Free Phish Alert Button, Indiana | VAF",
    "description": "Do your users know what to do when they receive a suspicious email? From Van Ausdall & Farrar, one of Indiana's largest independently owned office technology providers since 1914.",
    "crumbs": [
     [
@@ -28551,7 +28514,7 @@
      "solutions.html"
     ],
     [
-     "Know Be4, Free Phish Alert Button",
+     "KnowBe4, Free Phish Alert Button",
      "services/knowbe4-free-phish-alert-button.html"
     ]
    ],
@@ -28560,7 +28523,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Information",
-     "heading": "Know Be4, Free Phish Alert Button",
+     "heading": "KnowBe4, Free Phish Alert Button",
      "subhead": "Do your users know what to do when they receive a suspicious email?",
      "primary": {
       "label": "Schedule a consultation",
@@ -28571,7 +28534,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-soc-1200.jpg",
-     "image_alt": "Know Be4, Free Phish Alert Button",
+     "image_alt": "KnowBe4, Free Phish Alert Button",
      "image_w": 1200,
      "image_h": 800
     },
@@ -28580,7 +28543,7 @@
      "alt": false,
      "eyebrow": "Information",
      "heading": "GIVE YOUR EMPLOYEES A SAFE WAY TO REPORT PHISHING ATTACKS WITH ONE CLICK!",
-     "body": "Should they call the help desk, or forward it? Should they forward to IT including all headers? Delete and not report it, forfeiting a possible early warning? Know Be4’s Phish Alert add-in button gives your users a safe way to forward email threats to the security team for analysis and deletes the email from the user’s inbox to prevent future exposure. All with just one click!",
+     "body": "Should they call the help desk, or forward it? Should they forward to IT including all headers? Delete and not report it, forfeiting a possible early warning? KnowBe4’s Phish Alert add-in button gives your users a safe way to forward email threats to the security team for analysis and deletes the email from the user’s inbox to prevent future exposure. All with just one click!",
      "bullets": []
     },
     {
@@ -28603,7 +28566,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -28627,22 +28590,22 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Know Be4, Free Phish Alert Button",
+     "heading": "Questions about KnowBe4, Free Phish Alert Button",
      "items": [
       [
-       "What is Know Be4, Free Phish Alert Button?",
+       "What is KnowBe4, Free Phish Alert Button?",
        "Should they call the help desk, or forward it? Should they forward to IT including all headers? Delete and not report it, forfeiting a possible early warning?"
       ],
       [
-       "Who is Know Be4, Free Phish Alert Button for?",
+       "Who is KnowBe4, Free Phish Alert Button for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want information technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Know Be4, Free Phish Alert Button cost?",
+       "How much does KnowBe4, Free Phish Alert Button cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Know Be4, Free Phish Alert Button available?",
+       "Where is KnowBe4, Free Phish Alert Button available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -28773,8 +28736,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Know Be4, Free Phish Alert Button",
-     "serviceType": "Know Be4, Free Phish Alert Button",
+     "name": "KnowBe4, Free Phish Alert Button",
+     "serviceType": "KnowBe4, Free Phish Alert Button",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -28790,12 +28753,12 @@
    "migrated_from": "/knowbe4/free-phish-alert-button",
    "ptype": "service",
    "pillar": "Information",
-   "name": "Know Be4, Free Phish Alert Button",
+   "name": "KnowBe4, Free Phish Alert Button",
    "one": "Do your users know what to do when they receive a suspicious email?"
   },
   {
    "file": "services/knowbe4-get-free-email-exposure-check.html",
-   "title": "Know Be4, Get Your Free Email Exposure Check, Indiana | VAF",
+   "title": "KnowBe4, Get Your Free Email Exposure Check, Indiana | VAF",
    "description": "Find out which of your users emails are exposed before the bad guys do.",
    "crumbs": [
     [
@@ -28807,7 +28770,7 @@
      "solutions.html"
     ],
     [
-     "Know Be4, Get Your Free Email Exposure Check",
+     "KnowBe4, Get Your Free Email Exposure Check",
      "services/knowbe4-get-free-email-exposure-check.html"
     ]
    ],
@@ -28816,7 +28779,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Information",
-     "heading": "Know Be4, Get Your Free Email Exposure Check",
+     "heading": "KnowBe4, Get Your Free Email Exposure Check",
      "subhead": "Find out which of your users emails are exposed before the bad guys do.",
      "primary": {
       "label": "Schedule a consultation",
@@ -28827,7 +28790,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-soc-1200.jpg",
-     "image_alt": "Know Be4, Get Your Free Email Exposure Check",
+     "image_alt": "KnowBe4, Get Your Free Email Exposure Check",
      "image_w": 1200,
      "image_h": 800
     },
@@ -28835,7 +28798,7 @@
      "type": "detail",
      "alt": false,
      "eyebrow": "Information",
-     "heading": "About Know Be4, Get Your Free Email Exposure Check",
+     "heading": "About KnowBe4, Get Your Free Email Exposure Check",
      "body": "Find out which of your users emails are exposed before the bad guys do.",
      "bullets": []
     },
@@ -28851,7 +28814,7 @@
      "type": "detail",
      "alt": false,
      "eyebrow": "Information",
-     "heading": "Know Be4 Can Help! Our Email Exposure Check Is a One-Time Free Service.",
+     "heading": "KnowBe4 Can Help! Our Email Exposure Check Is a One-Time Free Service.",
      "body": "We will email you a report containing the list of exposed addresses and where we were found within 2 business days, or less! NOTE: We need your organization’s email address (your own domain name) to run the EEC, not an email from an ISP like Hotmail or gmail.",
      "bullets": []
     },
@@ -28860,7 +28823,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -28884,26 +28847,26 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Know Be4, Get Your Free Email Exposure Check",
+     "heading": "Questions about KnowBe4, Get Your Free Email Exposure Check",
      "items": [
       [
        "Which Email Addresses Are Exposed on the Internet and Are a Target for Phishing Attacks?",
        "Security Awareness Training Today, your employees are frequently exposed to advanced phishing attacks. Trend Micro reported that 91% of successful data breaches started with a spear phishing attack."
       ],
       [
-       "What is Know Be4, Get Your Free Email Exposure Check?",
+       "What is KnowBe4, Get Your Free Email Exposure Check?",
        "Security Awareness Training Today, your employees are frequently exposed to advanced phishing attacks. Trend Micro reported that 91% of successful data breaches started with a spear phishing attack."
       ],
       [
-       "Who is Know Be4, Get Your Free Email Exposure Check for?",
+       "Who is KnowBe4, Get Your Free Email Exposure Check for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want information technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Know Be4, Get Your Free Email Exposure Check cost?",
+       "How much does KnowBe4, Get Your Free Email Exposure Check cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Know Be4, Get Your Free Email Exposure Check available?",
+       "Where is KnowBe4, Get Your Free Email Exposure Check available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -28921,8 +28884,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Know Be4, Get Your Free Email Exposure Check",
-     "serviceType": "Know Be4, Get Your Free Email Exposure Check",
+     "name": "KnowBe4, Get Your Free Email Exposure Check",
+     "serviceType": "KnowBe4, Get Your Free Email Exposure Check",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -28938,12 +28901,12 @@
    "migrated_from": "/knowbe4/get-free-email-exposure-check",
    "ptype": "service",
    "pillar": "Information",
-   "name": "Know Be4, Get Your Free Email Exposure Check",
+   "name": "KnowBe4, Get Your Free Email Exposure Check",
    "one": "Find out which of your users emails are exposed before the bad guys do."
   },
   {
    "file": "services/knowbe4-get-free-ransomware-simulator-tool.html",
-   "title": "Know Be4, Get Your Free Ransomware Simulator, Indiana | VAF",
+   "title": "KnowBe4, Get Your Free Ransomware Simulator, Indiana | VAF",
    "description": "Bad guys are constantly coming out with new versions of ransomware strains to evade detection.",
    "crumbs": [
     [
@@ -28955,7 +28918,7 @@
      "solutions.html"
     ],
     [
-     "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+     "KnowBe4, Get Your Free Ransomware Simulator Tool",
      "services/knowbe4-get-free-ransomware-simulator-tool.html"
     ]
    ],
@@ -28964,7 +28927,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Information",
-     "heading": "Know Be4, Get Your Free Ransomware Simulator Tool",
+     "heading": "KnowBe4, Get Your Free Ransomware Simulator Tool",
      "subhead": "Bad guys are constantly coming out with new versions of ransomware strains to evade detection. Is your network effective in blocking ransomware when employees fall for social engineering attacks?",
      "primary": {
       "label": "Schedule a consultation",
@@ -28975,7 +28938,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-soc-1200.jpg",
-     "image_alt": "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+     "image_alt": "KnowBe4, Get Your Free Ransomware Simulator Tool",
      "image_w": 1200,
      "image_h": 800
     },
@@ -28984,7 +28947,7 @@
      "alt": false,
      "eyebrow": "Information",
      "heading": "How Vulnerable Is Your Network against Ransomware Attacks?",
-     "body": "Know Be4’s Ransomware Simulator “Ran Sim” gives you a quick look at the effectiveness of your existing network protection. Ran Sim will simulate 13 ransomware infection scenarios and show you if a workstation is vulnerable to infection.",
+     "body": "KnowBe4’s Ransomware Simulator “Ran Sim” gives you a quick look at the effectiveness of your existing network protection. Ran Sim will simulate 13 ransomware infection scenarios and show you if a workstation is vulnerable to infection.",
      "bullets": []
     },
     {
@@ -29005,8 +28968,8 @@
      "type": "detail",
      "alt": false,
      "eyebrow": "Information",
-     "heading": "About Know Be4",
-     "body": "Know Be4 is the world’s most popular integrated platform for security awareness training combined with simulated phishing attacks. We help thousands of organizations to manage the continuing problem of social engineering. Our mission: Train your employees to make smarter security decisions.",
+     "heading": "About KnowBe4",
+     "body": "KnowBe4 is the world’s most popular integrated platform for security awareness training combined with simulated phishing attacks. We help thousands of organizations to manage the continuing problem of social engineering. Our mission: Train your employees to make smarter security decisions.",
      "bullets": []
     },
     {
@@ -29014,7 +28977,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -29038,26 +29001,26 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+     "heading": "Questions about KnowBe4, Get Your Free Ransomware Simulator Tool",
      "items": [
       [
        "How Vulnerable Is Your Network against Ransomware Attacks?",
        "Bad guys are constantly coming out with new versions of ransomware strains to evade detection. Is your network effective in blocking ransomware when employees fall for social engineering attacks?"
       ],
       [
-       "What is Know Be4, Get Your Free Ransomware Simulator Tool Servi?",
-       "Know Be4’s Ransomware Simulator “Ran Sim” gives you a quick look at the effectiveness of your existing network protection. Ran Sim will simulate 13 ransomware infection scenarios and show you if a workstation is vulnerable to infection."
+       "What is KnowBe4, Get Your Free Ransomware Simulator Tool?",
+       "KnowBe4’s Ransomware Simulator “Ran Sim” gives you a quick look at the effectiveness of your existing network protection. Ran Sim will simulate 13 ransomware infection scenarios and show you if a workstation is vulnerable to infection."
       ],
       [
-       "Who is Know Be4, Get Your Free Ransomware Simulator Tool Servi for?",
+       "Who is KnowBe4, Get Your Free Ransomware Simulator Tool for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want information technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Know Be4, Get Your Free Ransomware Simulator Tool Servi cost?",
+       "How much does KnowBe4, Get Your Free Ransomware Simulator Tool cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Know Be4, Get Your Free Ransomware Simulator Tool Servi available?",
+       "Where is KnowBe4, Get Your Free Ransomware Simulator Tool available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -29075,8 +29038,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
-     "serviceType": "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+     "name": "KnowBe4, Get Your Free Ransomware Simulator Tool",
+     "serviceType": "KnowBe4, Get Your Free Ransomware Simulator Tool",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -29092,12 +29055,12 @@
    "migrated_from": "/knowbe4/get-free-ransomware-simulator-tool",
    "ptype": "service",
    "pillar": "Information",
-   "name": "Know Be4, Get Your Free Ransomware Simulator Tool Servi",
+   "name": "KnowBe4, Get Your Free Ransomware Simulator Tool",
    "one": "Bad guys are constantly coming out with new versions of ransomware strains to evade detection."
   },
   {
    "file": "services/knowbe4-get-free-weak-password-test.html",
-   "title": "Know Be4, Get Your Free Weak Password Test, Indiana | VAF",
+   "title": "KnowBe4, Get Your Free Weak Password Test, Indiana | VAF",
    "description": "Are your user’s passwords…P@ssw0rd? Verizon’s recent Data Breach Report showed that 81% of hacking-related breaches used either stolen and/or weak passwords.",
    "crumbs": [
     [
@@ -29109,7 +29072,7 @@
      "solutions.html"
     ],
     [
-     "Know Be4, Get Your Free Weak Password Test",
+     "KnowBe4, Get Your Free Weak Password Test",
      "services/knowbe4-get-free-weak-password-test.html"
     ]
    ],
@@ -29118,7 +29081,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Information",
-     "heading": "Know Be4, Get Your Free Weak Password Test",
+     "heading": "KnowBe4, Get Your Free Weak Password Test",
      "subhead": "Are your user’s passwords…P@ssw0rd? Verizon’s recent Data Breach Report showed that 81% of hacking-related breaches used either stolen and/or weak passwords.",
      "primary": {
       "label": "Schedule a consultation",
@@ -29129,7 +29092,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-soc-1200.jpg",
-     "image_alt": "Know Be4, Get Your Free Weak Password Test",
+     "image_alt": "KnowBe4, Get Your Free Weak Password Test",
      "image_w": 1200,
      "image_h": 800
     },
@@ -29138,7 +29101,7 @@
      "alt": false,
      "eyebrow": "Information",
      "heading": "GET YOUR FREE WEAK PASSWORD TEST",
-     "body": "Know Be4’s complimentary Weak Password Test (WPT) checks your Active Directory for several different types of weak password related threats. WPT gives you a quick look at the effectiveness of your password policies and any fails so that you can take action. This tests against 10 types of weak password related threats for example; Weak, Duplicate, Empty, Never Expires, plus 6 more.",
+     "body": "KnowBe4’s complimentary Weak Password Test (WPT) checks your Active Directory for several different types of weak password related threats. WPT gives you a quick look at the effectiveness of your password policies and any fails so that you can take action. This tests against 10 types of weak password related threats for example; Weak, Duplicate, Empty, Never Expires, plus 6 more.",
      "bullets": []
     },
     {
@@ -29159,8 +29122,8 @@
      "type": "detail",
      "alt": false,
      "eyebrow": "Information",
-     "heading": "About Know Be4",
-     "body": "Know Be4 is the world’s most popular integrated platform for security awareness training combined with simulated phishing attacks. We help thousands of organizations to manage the continuing problem of social engineering. Our mission: Train your employees to make smarter security decisions.",
+     "heading": "About KnowBe4",
+     "body": "KnowBe4 is the world’s most popular integrated platform for security awareness training combined with simulated phishing attacks. We help thousands of organizations to manage the continuing problem of social engineering. Our mission: Train your employees to make smarter security decisions.",
      "bullets": []
     },
     {
@@ -29179,22 +29142,22 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Know Be4, Get Your Free Weak Password Test",
+     "heading": "Questions about KnowBe4, Get Your Free Weak Password Test",
      "items": [
       [
-       "What is Know Be4, Get Your Free Weak Password Test?",
-       "Know Be4’s complimentary Weak Password Test (WPT) checks your Active Directory for several different types of weak password related threats."
+       "What is KnowBe4, Get Your Free Weak Password Test?",
+       "KnowBe4’s complimentary Weak Password Test (WPT) checks your Active Directory for several different types of weak password related threats."
       ],
       [
-       "Who is Know Be4, Get Your Free Weak Password Test for?",
+       "Who is KnowBe4, Get Your Free Weak Password Test for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want information technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Know Be4, Get Your Free Weak Password Test cost?",
+       "How much does KnowBe4, Get Your Free Weak Password Test cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Know Be4, Get Your Free Weak Password Test available?",
+       "Where is KnowBe4, Get Your Free Weak Password Test available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -29325,8 +29288,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Know Be4, Get Your Free Weak Password Test",
-     "serviceType": "Know Be4, Get Your Free Weak Password Test",
+     "name": "KnowBe4, Get Your Free Weak Password Test",
+     "serviceType": "KnowBe4, Get Your Free Weak Password Test",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -29342,13 +29305,13 @@
    "migrated_from": "/knowbe4/get-free-weak-password-test",
    "ptype": "service",
    "pillar": "Information",
-   "name": "Know Be4, Get Your Free Weak Password Test",
+   "name": "KnowBe4, Get Your Free Weak Password Test",
    "one": "Are your user’s passwords…P@ssw0rd? Verizon’s recent Data Breach Report showed that 81% of hacking-related breaches used either stolen."
   },
   {
    "file": "services/knowbe4-start-free-phishing-security-test.html",
-   "title": "Know Be4, Free Phishing Security Test, Indiana | VAF",
-   "description": "Know Be4, Start Your Free Phishing Security Test Servic from Van Ausdall & Farrar. Call (317) 634-2913 for more information. Learn more. Learn more.",
+   "title": "KnowBe4, Free Phishing Security Test, Indiana | VAF",
+   "description": "KnowBe4, Start Your Free Phishing Security Test Servic from Van Ausdall & Farrar. Call (317) 634-2913 for more information. Learn more. Learn more.",
    "crumbs": [
     [
      "Home",
@@ -29359,7 +29322,7 @@
      "solutions.html"
     ],
     [
-     "Know Be4, Free Phishing Security Test",
+     "KnowBe4, Free Phishing Security Test",
      "services/knowbe4-start-free-phishing-security-test.html"
     ]
    ],
@@ -29368,7 +29331,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Information",
-     "heading": "Know Be4, Start Your Free Phishing Security Test",
+     "heading": "KnowBe4, Start Your Free Phishing Security Test",
      "subhead": "Find out what percentage of your employees are Phish-prone",
      "primary": {
       "label": "Schedule a consultation",
@@ -29379,7 +29342,7 @@
       "href": "technology-strength-assessment.html"
      },
      "image": "assets/gen-soc-1200.jpg",
-     "image_alt": "Know Be4, Free Phishing Security Test",
+     "image_alt": "KnowBe4, Free Phishing Security Test",
      "image_w": 1200,
      "image_h": 800
     },
@@ -29411,7 +29374,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -29435,22 +29398,22 @@
     {
      "type": "faq",
      "alt": true,
-     "heading": "Questions about Know Be4, Free Phishing Security Test",
+     "heading": "Questions about KnowBe4, Free Phishing Security Test",
      "items": [
       [
-       "What is Know Be4, Free Phishing Security Test?",
+       "What is KnowBe4, Free Phishing Security Test?",
        "Did you know that 91% of successful data breaches started with spear-phishing attack? Find out what percentage of your employees are Phish-prone™ with your free phishing security test."
       ],
       [
-       "Who is Know Be4, Free Phishing Security Test for?",
+       "Who is KnowBe4, Free Phishing Security Test for?",
        "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want information technology from one local partner rather than several vendors."
       ],
       [
-       "How much does Know Be4, Free Phishing Security Test cost?",
+       "How much does KnowBe4, Free Phishing Security Test cost?",
        "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
       ],
       [
-       "Where is Know Be4, Free Phishing Security Test available?",
+       "Where is KnowBe4, Free Phishing Security Test available?",
        "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
       ]
      ]
@@ -29581,8 +29544,8 @@
     {
      "@context": "https://schema.org",
      "@type": "Service",
-     "name": "Know Be4, Free Phishing Security Test",
-     "serviceType": "Know Be4, Free Phishing Security Test",
+     "name": "KnowBe4, Free Phishing Security Test",
+     "serviceType": "KnowBe4, Free Phishing Security Test",
      "provider": {
       "@type": "Organization",
       "name": "Van Ausdall & Farrar, Inc.",
@@ -29598,7 +29561,7 @@
    "migrated_from": "/knowbe4/start-free-phishing-security-test",
    "ptype": "service",
    "pillar": "Information",
-   "name": "Know Be4, Free Phishing Security Test",
+   "name": "KnowBe4, Free Phishing Security Test",
    "one": "Find out what percentage of your employees are Phish-prone"
   },
   {
@@ -29673,7 +29636,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -30518,7 +30481,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -31024,7 +30987,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -31286,7 +31249,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -32602,7 +32565,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -33908,7 +33871,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -34169,7 +34132,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -34426,7 +34389,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -34819,7 +34782,7 @@
      "alt": false,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -35592,7 +35555,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -37353,7 +37316,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -37674,7 +37637,7 @@
    "one": "Winscribe provides flexible front end speech recognition and back end server processing."
   },
   {
-   "file": "services/wids-format.html",
+   "file": "services/wide-format.html",
    "title": "Wide Format Printing & Scanning, Indiana | VAF",
    "description": "Whether you’re a photographer, designer, architect, engineer or a construction professional, you need output solutions that are as big as your ideas.",
    "crumbs": [
@@ -37688,7 +37651,7 @@
     ],
     [
      "Wide Format Printing & Scanning",
-     "services/wids-format.html"
+     "services/wide-format.html"
     ]
    ],
    "sections": [
@@ -37724,7 +37687,7 @@
      "alt": true,
      "eyebrow": "Why VAF",
      "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. Mitel Gold partner seven years running, in the telecom business since 1983 with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
+     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
      "bullets": [
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
@@ -49706,7 +49669,7 @@
       {
        "url": "/services/iphone-scanning.html",
        "type": "service",
-       "title": "Scan Documents with Your i Phone, Indiana | VAF",
+       "title": "Scan Documents with Your iPhone, Indiana | VAF",
        "title_len": 47,
        "city": true,
        "meta_len": 152,
@@ -49774,7 +49737,7 @@
       {
        "url": "/services/knowbe4-can-hackers-spoof-email-address-domain.html",
        "type": "service",
-       "title": "Know Be4, Can Hackers Spoof Your Email Domain, Indiana | VAF",
+       "title": "KnowBe4, Can Hackers Spoof Your Email Domain, Indiana | VAF",
        "title_len": 60,
        "city": true,
        "meta_len": 131,
@@ -49808,7 +49771,7 @@
       {
        "url": "/services/knowbe4-free-phish-alert-button.html",
        "type": "service",
-       "title": "Know Be4, Free Phish Alert Button, Indiana | VAF",
+       "title": "KnowBe4, Free Phish Alert Button, Indiana | VAF",
        "title_len": 48,
        "city": true,
        "meta_len": 151,
@@ -49842,7 +49805,7 @@
       {
        "url": "/services/knowbe4-get-free-email-exposure-check.html",
        "type": "service",
-       "title": "Know Be4, Get Your Free Email Exposure Check, Indiana | VAF",
+       "title": "KnowBe4, Get Your Free Email Exposure Check, Indiana | VAF",
        "title_len": 59,
        "city": true,
        "meta_len": 71,
@@ -49876,7 +49839,7 @@
       {
        "url": "/services/knowbe4-get-free-ransomware-simulator-tool.html",
        "type": "service",
-       "title": "Know Be4, Get Your Free Ransomware Simulator, Indiana | VAF",
+       "title": "KnowBe4, Get Your Free Ransomware Simulator, Indiana | VAF",
        "title_len": 59,
        "city": true,
        "meta_len": 94,
@@ -49910,7 +49873,7 @@
       {
        "url": "/services/knowbe4-get-free-weak-password-test.html",
        "type": "service",
-       "title": "Know Be4, Get Your Free Weak Password Test, Indiana | VAF",
+       "title": "KnowBe4, Get Your Free Weak Password Test, Indiana | VAF",
        "title_len": 57,
        "city": true,
        "meta_len": 157,
@@ -49944,7 +49907,7 @@
       {
        "url": "/services/knowbe4-start-free-phishing-security-test.html",
        "type": "service",
-       "title": "Know Be4, Free Phishing Security Test, Indiana | VAF",
+       "title": "KnowBe4, Free Phishing Security Test, Indiana | VAF",
        "title_len": 52,
        "city": true,
        "meta_len": 148,
@@ -50894,7 +50857,7 @@
        "issues": 1
       },
       {
-       "url": "/services/wids-format.html",
+       "url": "/services/wide-format.html",
        "type": "service",
        "title": "Wide Format Printing & Scanning, Indiana | VAF",
        "title_len": 46,
@@ -51377,7 +51340,7 @@
       "/voice-data-circuits": "services/voice-data-circuits.html",
       "/voice-processing": "services/voice-processing.html",
       "/voice-recognition": "services/voice-recognition.html",
-      "/wids-format": "services/wids-format.html"
+      "/wids-format": "services/wide-format.html"
      },
      "deepened": 96
     }
@@ -51707,7 +51670,7 @@
     "/voice-data-circuits": "services/voice-data-circuits.html",
     "/voice-processing": "services/voice-processing.html",
     "/voice-recognition": "services/voice-recognition.html",
-    "/wids-format": "services/wids-format.html"
+    "/wids-format": "services/wide-format.html"
    },
    "deepened": 96
   }

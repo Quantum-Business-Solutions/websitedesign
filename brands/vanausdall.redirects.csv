@@ -144,7 +144,7 @@ Old URL,New URL,Type,Reason
 /voice-data-circuits,/services/voice-data-circuits,301,Mapped to the rebuilt page
 /voice-processing,/services/voice-processing,301,Mapped to the rebuilt page
 /voice-recognition,/services/voice-recognition,301,Mapped to the rebuilt page
-/wids-format,/services/wids-format,301,Mapped to the rebuilt page
+/wids-format,/services/wide-format,301,Mapped to the rebuilt page
 https://vanausdall.com/*,https://www.vanausdall.com/$1,301,Bare domain to www (domain setting)
 /blog?p=<slug>-<YYMMDD>,/blog/<slug>,301,"Legacy query-string blog links, one rule per post, from the sitemap"
 "/images/..., /pdf/...",unchanged or re-hosted,none,Press release PDFs and images need the files hosted at the same path or a rule each

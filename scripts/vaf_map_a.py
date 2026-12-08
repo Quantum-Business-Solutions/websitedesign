@@ -53,9 +53,9 @@ def hero(s):
     if s.get("badge"):
         out["badge_value"] = s["badge"]["value"]
         out["badge_label"] = s["badge"]["label"]
-    if s.get("stats"):
+    if "stats" in s:                # an empty list is a choice: the page shows no stats bar
         out["stats"] = [{"stat_figure": v, "stat_caption": c} for v, c in s["stats"]]
-    if s.get("ribbon"):
+    if "ribbon" in s:
         out["ribbon"] = [{"ribbon_text": r} for r in s["ribbon"]]
     a = s.get("card_a")
     if a:
