@@ -685,6 +685,18 @@
             }
           },
           {
+            "link_label": "Virtual site visit",
+            "to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/virtualsitevisit"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            }
+          },
+          {
             "link_label": "Careers",
             "to": {
               "url": {

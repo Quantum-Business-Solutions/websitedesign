@@ -711,6 +711,19 @@
             "sub_kind": "link"
           },
           {
+            "sub_label": "Virtual site visit",
+            "sub_to": {
+              "url": {
+                "content_id": null,
+                "type": "EXTERNAL",
+                "href": "/virtualsitevisit"
+              },
+              "open_in_new_tab": false,
+              "no_follow": false
+            },
+            "sub_kind": "link"
+          },
+          {
             "sub_label": "Careers",
             "sub_to": {
               "url": {

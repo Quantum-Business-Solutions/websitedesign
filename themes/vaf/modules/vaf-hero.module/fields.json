@@ -560,14 +560,7 @@
     "group_occurrence_meta": null,
     "type": "group",
     "display_width": null,
-    "default": [
-      {
-        "ribbon_text": "SOC 2 certified"
-      },
-      {
-        "ribbon_text": "NPS 95.6, audited by CEO Juice. World Class since 2019"
-      }
-    ]
+    "default": []
   },
   {
     "id": "stats",
@@ -610,19 +603,6 @@
     "group_occurrence_meta": null,
     "type": "group",
     "display_width": null,
-    "default": [
-      {
-        "stat_figure": "1914",
-        "stat_caption": "Serving Indiana since"
-      },
-      {
-        "stat_figure": "95.6",
-        "stat_caption": "Net Promoter Score, audited"
-      },
-      {
-        "stat_figure": "SOC 2",
-        "stat_caption": "Certified service organization"
-      }
-    ]
+    "default": []
   }
 ]

@@ -53,10 +53,10 @@ def hero(s):
     if s.get("badge"):
         out["badge_value"] = s["badge"]["value"]
         out["badge_label"] = s["badge"]["label"]
-    if "stats" in s:                # an empty list is a choice: the page shows no stats bar
-        out["stats"] = [{"stat_figure": v, "stat_caption": c} for v, c in s["stats"]]
-    if "ribbon" in s:
-        out["ribbon"] = [{"ribbon_text": r} for r in s["ribbon"]]
+    # Brian (9 Dec): no stats bar and no trust line under the hero unless a page supplies its own (the home page does). An empty list is sent
+    # explicitly because HubSpot keeps rendering the module's old defaults for pages that send nothing.
+    out["stats"] = [{"stat_figure": v, "stat_caption": c} for v, c in s.get("stats", [])]
+    out["ribbon"] = [{"ribbon_text": r} for r in s.get("ribbon", [])]
     a = s.get("card_a")
     if a:
         out.update(card_a_eyebrow=a.get("eyebrow", ""), card_a_title=a.get("title", ""), card_a_body=a.get("body", ""),

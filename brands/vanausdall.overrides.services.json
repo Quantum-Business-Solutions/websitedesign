@@ -5798,6 +5798,50 @@
     "bullets": []
    },
    {
+    "type": "video",
+    "id": "vsv-customer",
+    "alt": true,
+    "eyebrow": "A customer's quick tour",
+    "heading": "A customer gives you a quick tour",
+    "intro": "",
+    "youtube": "-uSpPFjVJs0",
+    "title": "Tim Hornung Testimonial",
+    "caption": "VAF's own video, from vanausdall.com"
+   },
+   {
+    "type": "video",
+    "id": "vsv-capabilities",
+    "alt": false,
+    "eyebrow": "Our technical capabilities",
+    "heading": "Smart people, certified in four disciplines",
+    "intro": "Our company is full of smart people certified in our four major disciplines: print, information, communication and process.",
+    "youtube": "niFVn-yapBk",
+    "title": "Van Ausdall & Farrar - Cybersecurity Solutions",
+    "caption": "VAF's own video, from vanausdall.com"
+   },
+   {
+    "type": "video",
+    "id": "vsv-assessment",
+    "alt": true,
+    "eyebrow": "Your business needs",
+    "heading": "How we assess your business needs",
+    "intro": "A technology consultant explains how we can help assess your business needs.",
+    "youtube": "XrueLsFUbeE",
+    "title": "Van Ausdall & Farrar - Technology Strength Assessment",
+    "caption": "VAF's own video, from vanausdall.com"
+   },
+   {
+    "type": "video",
+    "id": "vsv-people",
+    "alt": false,
+    "eyebrow": "Our people",
+    "heading": "A quick story about our people",
+    "intro": "The important people who take care of your investments every day stay with us for a long time.",
+    "youtube": "v9Nn__N-kQA",
+    "title": "Working at Van Ausdall & Farrar",
+    "caption": "VAF's own video, from vanausdall.com"
+   },
+   {
     "type": "detail",
     "alt": true,
     "eyebrow": "What you will see",
