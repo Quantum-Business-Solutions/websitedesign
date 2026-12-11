@@ -135,3 +135,8 @@ WARN and FAIL. They upload with the site, so the person who opens the build in C
 rewards connected references, so changing the code changes the score. Decide which rule wins before changing either.
 
 Layout rules that were fixed by hand on earlier builds are listed in `process/layout-rules.md`, each with the check that now enforces it (`balance`, `overlap`, `overflow`, `alignment`).
+
+Two more rules, added after DeskAlerts round 1 was rejected and Spectrum's site set the bar:
+
+- **Three layouts, not one layout in three fonts.** The gate (`distinct`) compares the home page of the three directions: hero type, the order of the sections and the modules used. Any pair that shares 70% of its order, 75% of its module types, or the same hero with 60% of its order FAILS. Change the hero, reorder the first five sections and use at least two modules the other directions do not.
+- **Real imagery first.** `scripts/fetch_assets.py` runs during scaffold and saves the client's own logo, photographs, partner marks and share image to `brands/<slug>.assets/` with a manifest. The hero is their best wide photograph. Stand-ins from `library/` are for the pages where the manifest has nothing, and are labelled generated.

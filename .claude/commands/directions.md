@@ -48,8 +48,10 @@ the heading and body `font-family`, the header background); then the logo file i
 `brands/<slug>.md` under "Brand", and into the content file's `brand` block as `accent`, `bg_alt`, `navy`, `chrome`/`chrome_bg`,
 `fonts` (`{"heading": ..., "body": ...}`), `radius` (cards and inputs), `button_radius` (buttons) and `logo`.
 
-- Download **their** logo into `../out-<slug>/assets/` (`curl -sL -A "Mozilla/5.0"`; static asset URLs usually work even when the pages sit
-  behind a bot challenge). Look at it: white type means `chrome = "dark"` with a `chrome_bg`. Never type a wordmark in CSS while a real file exists.
+- **Their** logo, photographs and partner marks are already fetched: `scripts/fetch_assets.py` ran during scaffold and wrote
+  `brands/<slug>.assets/` and the manifest `brands/<slug>.assets.json` (role, size, alt text, source page for every file; `build.py` copies the
+  folder into `../out-<slug>/assets/`). Read the manifest and look at the logo; if it is missing or wrong, rerun
+  `python3 scripts/fetch_assets.py <slug>` or `curl -sL -A "Mozilla/5.0"` the one file. Look at it: white type means `chrome = "dark"` with a `chrome_bg`. Never type a wordmark in CSS while a real file exists.
 - If the site is behind a bot challenge, **do not try to get past it.** Use the sitemap, `robots.txt`, static assets, `brief.branding` and
   `brief.seo`, and write "not read" for the rest. Never invent a placeholder colour: a red or gold accent that is nobody's brand ships as
   the client's brand.
@@ -101,9 +103,10 @@ turn each service, industry, city and post into a page. Rules, all of them from 
   asset exists. Every service page: a `flow` process chart, a `beforeafter`, an FAQ and related pages. Leave a module out rather than invent its data.
 - **Page set.** Cover every service line, industry and office their site names, in their order, and merge near-duplicates (the gate compares
   pages). Every navigation item has a page. No placeholder blog.
-- **Images.** Download the client's own images (hero, team, premises, products, awards badge) from their site into `../out-<slug>/assets/` with
-  `curl -sL -A "Mozilla/5.0"`, keeping sensible names, and reference them as `assets/<name>`. **Use their own photograph as the hero when
-  their site has one.** Where they have no usable image, copy a stand-in from `library/<vertical>/scenes` or `devices` into `assets/` and say
+- **Images.** Use the manifest (`brands/<slug>.assets.json`): the `hero` entry is the client's best wide photograph, `photo` entries are the
+  team, premises, products and projects, `partner` entries are the partner and customer logos (use them for the partners section), `og` is
+  their share image. Reference files as `assets/<name>`. **Use their own photograph as the hero when the manifest has one**, and spread the
+  `photo` entries over the home page, service pages and about page rather than reusing one. Where they have no usable image, copy a stand-in from `library/<vertical>/scenes` or `devices` into `assets/` and say
   "generated" in its alt text, per `library/README.md`. Write `assets/hero-og.jpg` at 1200 wide. No Higgsfield here; nothing is generated in this run.
 - **The pitch block**: `heard` from the brief (promise, likes, dislikes, notes, in their words), `found` from
   the audit and `brief.seo.findings`, `pick_reasons` tied to what they said, `pick_change` (the one thing we

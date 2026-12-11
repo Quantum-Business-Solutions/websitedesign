@@ -215,6 +215,41 @@ def main(argv=None):
         g.ok("home-richness", f"{len(types)} sections, {distinct} module types")
     alltypes = Counter(s.get("type") for p in plist for s in p.get("sections", []))
     g.add("WARN", "module-variety", f"only {len(alltypes)} module types across the whole site (Van Ausdall uses 36)") if len(alltypes) < 14 else g.ok("module-variety", f"{len(alltypes)} module types")
+    # ---- distinct: the three directions are three layouts, not one layout with font swaps (DeskAlerts round 1 was rejected for exactly that)
+    home = next((p for p in plist if p.get("file") == "index.html"), None)
+    comp = (home or {}).get("compose") or {}
+    if home and len(comp) >= 3:
+        by_type = {s.get("id"): s.get("type") for s in home.get("sections", []) if s.get("id")}
+        seqs = {d: [by_type.get(i, i) for i in ids] for d, ids in comp.items()}
+
+        def _lcs(a, b):
+            m = [[0] * (len(b) + 1) for _ in range(len(a) + 1)]
+            for i in range(len(a)):
+                for j in range(len(b)):
+                    m[i + 1][j + 1] = m[i][j] + 1 if a[i] == b[j] else max(m[i][j + 1], m[i + 1][j])
+            return m[len(a)][len(b)]
+        worst = []
+        names = list(seqs)
+        for i in range(len(names)):
+            for j in range(i + 1, len(names)):
+                a, b = seqs[names[i]], seqs[names[j]]
+                order = _lcs(a, b) / max(len(a), len(b))
+                overlap = len(set(a) & set(b)) / len(set(a) | set(b))
+                same_hero = bool(a and b and a[0] == b[0])
+                first5 = len(set(a[:5]) & set(b[:5]))
+                if order >= 0.7 or overlap >= 0.75 or (same_hero and order >= 0.6):
+                    worst.append(("FAIL", f"{names[i]} and {names[j]} share {order:.0%} of their section order and {overlap:.0%} of their module types" + (", with the same hero" if same_hero else "")))
+                elif same_hero and order >= 0.5 or first5 >= 4:
+                    worst.append(("WARN", f"{names[i]} and {names[j]} open the same way (same hero, {first5} of the first 5 sections shared)"))
+        fails = [m for l, m in worst if l == "FAIL"]
+        if fails:
+            g.add("FAIL", "distinct", "; ".join(fails[:2]) + ". Change the hero type, the order of the first five sections and at least two modules so each direction tells the story differently")
+        elif worst:
+            g.add("WARN", "distinct", "; ".join(m for _, m in worst[:2]))
+        else:
+            g.ok("distinct", "the three directions differ in hero, order and modules")
+    elif home:
+        g.add("WARN", "distinct", "the home page has no compose list per direction, so the three directions share one section order")
     g.add("WARN", "page-count", f"{len(plist)} pages; the build should cover every service line, industry and office the client's site names") if len(plist) < 18 else g.ok("page-count", f"{len(plist)} pages")
 
     # ---- 6. imagery: one picture on many pages is how the Revolution scorecard read "stock"
@@ -237,7 +272,7 @@ def main(argv=None):
             g.ok("brand-accent", have)
         fonts = {f.get("role"): f.get("family") for f in branding.get("fonts", [])}
         if fonts and not brand.get("fonts"):
-            g.add("WARN", "brand-fonts", f"the live site sets {fonts}; brand.fonts is not set, so the house type (Open Sans) is used")
+            g.add("WARN", "brand-fonts", f"the live site sets {fonts}; brand.fonts is not set, so the house type is used")
         elif fonts:
             g.ok("brand-fonts", json.dumps(brand.get("fonts")))
         if (branding.get("radius") is not None or branding.get("button_radius") is not None) and brand.get("radius") is None and brand.get("button_radius") is None:
@@ -261,7 +296,7 @@ def main(argv=None):
     # ---- 8. the pitch has an opinion and an honest to-confirm list
     pitch = content.get("pitch") or {}
     g.add("FAIL", "pitch-confirm", "pitch.confirm is empty; every unsourced fact belongs there") if not pitch.get("confirm") else g.ok("pitch-confirm", f"{len(pitch['confirm'])} items")
-    g.add("WARN", "pitch-recommend", "no recommended direction") if not cfg.get("recommend") else g.ok("pitch-recommend", cfg["recommend"])
+    g.add("FAIL", "pitch-recommend", f"the build names a recommended direction ({cfg['recommend']}); the house rule is that no direction is recommended") if cfg.get("recommend") else g.ok("pitch-recommend", "none, as the house rule says")
 
     # ---- 9. rendered checks (a real browser): the typeface, the hero's legibility, overflow, the logo
     if render and os.path.isdir(out):

@@ -91,6 +91,9 @@ def cmd_scaffold(build_id: str) -> None:
             "--city-tag", b.get("city_tag") or (cities[0] if cities else ""), "--cities", ",".join(cities)]
     print("$", " ".join(args), file=sys.stderr)
     subprocess.run(args, cwd=ROOT, check=True)
+    # The client's own logo, photographs and partner marks, fetched deterministically so the authoring step does not spend turns on curl.
+    # A failure here never stops the build: the build falls back to labelled stand-ins.
+    subprocess.run([sys.executable, os.path.join(HERE, "fetch_assets.py"), b["slug"], "--domain", b["domain"]], cwd=ROOT, check=False)
     # A client built before has a build.json pointing at a Vercel project. This build serves from Client Command.
     bj = os.path.join(ROOT, "brands", f"{b['slug']}.build.json")
     cfg = json.load(open(bj, encoding="utf-8"))
