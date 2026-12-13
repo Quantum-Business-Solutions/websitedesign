@@ -19,3 +19,13 @@ Add a rule here the second time you fix the same thing by hand, and add its chec
 - A stat number in the wrong colour for the ground (DeskAlerts asked for alert yellow on dark; the build used the blue accent).
 - Client images missing from a fresh build because they live in the client repo (`brands/<slug>.assets/` is the convention that fixes it).
 - A section that is correct but dull. That is a judgment call, not a rule.
+
+## Signature kit
+
+| Rule | Applied by | Checked by |
+|---|---|---|
+| A gradient hairline sits where one section meets the next | `preview_signature.css` | seen in `qa/contact-sheet.jpg`; `overlap` fails if it ever prints over text |
+| Showcase and the dark directions get a curved, softly glowing divider; Clean gets the hairline only; Press and Journal get neither | `preview_signature.DEFAULTS` | contact sheet |
+| One italic accent word per key headline, written `{{like this}}`, drawn in the house face's italic and corrected to 3:1 on its ground | `convert_markers`, `script()` | `signature-accent`, `signature-markup`, `contrast-floor` |
+| A colour the brief names for the numbers is used for the numbers | `apply_brief`, `css()` | `stat-colour` |
+| A generator change cannot make a shipped client worse | `scripts/regress.py` | its baseline, `qa/regression-baseline.json` |

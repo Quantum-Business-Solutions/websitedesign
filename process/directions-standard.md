@@ -140,3 +140,16 @@ Two more rules, added after DeskAlerts round 1 was rejected and Spectrum's site 
 
 - **Three layouts, not one layout in three fonts.** The gate (`distinct`) compares the home page of the three directions: hero type, the order of the sections and the modules used. Any pair that shares 70% of its order, 75% of its module types, or the same hero with 60% of its order FAILS. Change the hero, reorder the first five sections and use at least two modules the other directions do not.
 - **Real imagery first.** `scripts/fetch_assets.py` runs during scaffold and saves the client's own logo, photographs, partner marks and share image to `brands/<slug>.assets/` with a manifest. The hero is their best wide photograph. Stand-ins from `library/` are for the pages where the manifest has nothing, and are labelled generated.
+
+Three more, added when the signature kit, blueprints and regression runs went in:
+
+- **Start from the blueprint.** `scripts/blueprint.py <slug>` gives each direction's home page as ordered slots taken from the best builds
+  (`scripts/blueprints.json`). A required slot missing is a gate WARN (`blueprint`).
+- **The signature kit is part of the look.** Hairline, curved divider and the italic accent word are applied by the renderer. The author
+  marks one `{{accent word}}` per hero and key headline; the gate warns when none is marked (`signature-accent`) and fails when a marker
+  leaks into the page (`signature-markup`).
+- **Colours the brief names are applied, then checked.** A colour the brief asks for on the numbers becomes `brand.stat_color`; the gate
+  fails if the stylesheet does not carry it (`stat-colour`).
+- **Every generator change is regression tested.** `python3 scripts/regress.py` rebuilds the shipped clients and fails if a layout, type,
+  overlap, overflow, distinctness or signature check got worse. Run it before merging any change to `scripts/preview*.py`.
+- **A scored look before the link goes.** `process/visual-rubric.md`: ten lines, 0 to 2 each, under 16 is not ready.

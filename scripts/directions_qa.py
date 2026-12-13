@@ -16,6 +16,7 @@ FAIL means do not hand the link to a client; WARN means a person looks before it
 from __future__ import annotations
 
 import csv
+import glob
 import json
 import os
 import re
@@ -218,6 +219,15 @@ def main(argv=None):
     # ---- distinct: the three directions are three layouts, not one layout with font swaps (DeskAlerts round 1 was rejected for exactly that)
     home = next((p for p in plist if p.get("file") == "index.html"), None)
     comp = (home or {}).get("compose") or {}
+    _auto = False
+    if home and len(comp) < 3 and len(home.get("sections", [])) >= 8:
+        # the author wrote one flat list: the renderer orders it by the blueprint, so measure that
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import blueprint as _bpa  # noqa: E402
+        _ds = [t.lower().replace("quantum", "").strip().replace(" ", "-") for t in (cfg.get("themes") or [])]
+        if len(_ds) >= 3:
+            comp = {d: [x.get("type") for x in _bpa.auto_order(home["sections"], d)] for d in _ds}
+            _auto = True
     if home and len(comp) >= 3:
         by_type = {s.get("id"): s.get("type") for s in home.get("sections", []) if s.get("id")}
         seqs = {d: [by_type.get(i, i) for i in ids] for d, ids in comp.items()}
@@ -250,6 +260,30 @@ def main(argv=None):
             g.ok("distinct", "the three directions differ in hero, order and modules")
     elif home:
         g.add("WARN", "distinct", "the home page has no compose list per direction, so the three directions share one section order")
+    # ---- blueprint: the required slots of the best builds, and the signature kit
+    if home:
+        sys.path.insert(0, os.path.join(ROOT, "scripts"))
+        import blueprint as _bp  # noqa: E402
+        _dirs = list(comp) or [t.lower().replace("quantum", "").strip().replace(" ", "-") for t in (cfg.get("themes") or [])]
+        _bw = _bp.check({"pages": plist}, _dirs)
+        if _bw:
+            g.add("WARN", "blueprint", "; ".join(m for _, _, m in _bw[:3]))
+        else:
+            g.ok("blueprint", "every direction's home has the blueprint's required slots and enough signature modules")
+        _marked = sum(json.dumps(home).count("{{") for _ in [0])
+        g.add("WARN", "signature-accent", "no headline on the home page carries an italic accent word; mark one word per hero and key section {{like this}}") if not _marked else g.ok("signature-accent", f"{_marked} accent words on the home page")
+        _left = [f for f in glob.glob(os.path.join(out, "*", "*.html")) if os.path.basename(os.path.dirname(f)) != "qa" and "{{" in open(f, encoding="utf-8", errors="ignore").read()][:3]
+        g.add("FAIL", "signature-markup", f"{{{{ }}}} markers left in the page text: {', '.join(os.path.relpath(x, out) for x in _left)}") if _left else g.ok("signature-markup")
+        _sc = _bp_stat = None
+        try:
+            import preview_signature as _ps  # noqa: E402
+            _sc = _ps.stat_colour_from_brief(brief)
+        except Exception:
+            pass
+        if _sc:
+            _files = glob.glob(os.path.join(out, "*", "index.html")) + glob.glob(os.path.join(out, "*", "_shared", "*.css"))
+            _hit = any("color:" + _sc.lower() in open(f, encoding="utf-8", errors="ignore").read().lower().replace(" ", "") for f in _files)
+            g.add("FAIL", "stat-colour", f"the brief asks for {_sc} on the numbers and no direction's stylesheet sets it") if not _hit else g.ok("stat-colour", f"numbers use {_sc}, as the brief asks")
     g.add("WARN", "page-count", f"{len(plist)} pages; the build should cover every service line, industry and office the client's site names") if len(plist) < 18 else g.ok("page-count", f"{len(plist)} pages")
 
     # ---- 6. imagery: one picture on many pages is how the Revolution scorecard read "stock"

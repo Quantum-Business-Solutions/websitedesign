@@ -1,0 +1,144 @@
+#!/usr/bin/env python3
+"""Blueprint: the home page of each direction, composed from the best parts of the builds we have shipped.
+
+    python3 scripts/blueprint.py <slug>            print the plan and write brands/<slug>.blueprint.json
+    python3 scripts/blueprint.py <slug> --check    compare the built home pages to it (the gate calls check())
+
+The plan is scripts/blueprints.json (ordered slots per direction) resolved against what this client actually has:
+partner logos, photographs, service lines, offices (from the assets manifest and the brief). A slot whose data does not
+exist is left out, never invented. The author then writes one section per slot, gives it an id, and lists the ids in the
+page's `compose` for that direction.
+"""
+import json
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BP = json.load(open(os.path.join(ROOT, "scripts", "blueprints.json"), encoding="utf-8"))
+ALIAS = {"flagship": "showcase", "void": "signal", "converter": "showcase"}
+
+
+def archetype(dslug: str) -> dict:
+    return BP["directions"].get(dslug) or BP["directions"].get(ALIAS.get(dslug, "clean"))
+
+
+def _load(path):
+    return json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+
+
+def facts(slug: str) -> dict:
+    brief = _load(os.path.join(ROOT, "brands", f"{slug}.brief.json"))
+    man = _load(os.path.join(ROOT, "brands", f"{slug}.assets.json"))
+    files = man.get("files") if isinstance(man, dict) else man
+    files = files or []
+    role = lambda r: [f for f in files if isinstance(f, dict) and f.get("role") == r]  # noqa: E731
+    return {
+        "partners": len(role("partner")) >= 4,
+        "photos": len(role("photo")) + len(role("hero")) >= 3,
+        "service_lines": len(brief.get("service_lines") or []) >= 3 or not brief,
+        "offices": len(brief.get("cities") or []) >= 2 or not brief,
+        # quotes and cases are only known once the site is read; the author decides from what the client publishes
+        "published_quotes": None,
+        "published_cases": None,
+    }
+
+
+def resolve(dslug: str, f: dict) -> list:
+    plan = []
+    for s in archetype(dslug)["slots"]:
+        need = s.get("needs")
+        ok = True if not need else f.get(need)
+        plan.append({
+            "slot": s["slot"], "required": bool(s.get("required")), "types": s["types"], "from": s.get("from", ""),
+            "status": "use" if ok else ("ask" if ok is None else "skip"),
+            "needs": need or "",
+        })
+    return plan
+
+
+HEROES = ("hero", "hero-layered", "hero-press", "hero-video", "rxhero", "hero-grid")
+TAIL = ("faq", "contact", "leadform")
+
+
+def auto_order(secs: list, dslug: str) -> list:
+    """No compose list for this direction: order the home page's sections by the blueprint. A section the blueprint has no
+    slot for keeps a place just before the FAQ and contact, so no authored section is lost; a spare hero (the other
+    directions' heroes on one flat list) is left out. The hero preference per direction (layered on Showcase, light on Clean,
+    press on Press) is what makes three directions differ when the author wrote one flat list."""
+    pool = list(secs)
+    matched = []
+    for slot in archetype(dslug)["slots"]:
+        for t in slot["types"]:
+            hit = next((x for x in pool if x.get("type") == t), None)
+            if hit is not None:
+                matched.append(hit)
+                pool.remove(hit)
+                break
+    tail = [x for x in matched if x.get("type") in TAIL]
+    head = [x for x in matched if x not in tail]
+    spare = [x for x in pool if x.get("type") not in HEROES and x.get("type") not in TAIL]
+    tail_extra = [x for x in pool if x.get("type") in TAIL]
+    return head + spare + tail + tail_extra
+
+
+def home_types(content: dict, dslug: str) -> list:
+    home = next((p for p in content.get("pages", []) if p.get("file") == "index.html"), None)
+    if not home:
+        return []
+    secs = home.get("sections") or []
+    comp = (home.get("compose") or {}).get(dslug)
+    by_id = {x.get("id"): x for x in secs if x.get("id")}
+    if comp:
+        secs = [by_id[i] for i in comp if i in by_id]
+    return [s.get("type") for s in secs]
+
+
+def check(content: dict, dslugs: list) -> list:
+    """Return [(level, direction, message)] for the gate."""
+    out = []
+    sig = set(BP["signature_modules"])
+    for d in dslugs:
+        types = home_types(content, d)
+        if not types:
+            continue
+        miss = []
+        for s in archetype(d)["slots"]:
+            if s.get("required") and not (set(s["types"]) & set(types)):
+                miss.append(f"{s['slot']} ({' or '.join(s['types'][:3])})")
+        if miss:
+            out.append(("WARN", d, f"{d} home has no {', '.join(miss)}; the blueprint's required slots come from the best builds"))
+        n = len(set(types) & sig)
+        if n < BP["min_signature_modules"]:
+            out.append(("WARN", d, f"{d} home uses only {n} signature modules (the blueprint expects {BP['min_signature_modules']} or more)"))
+    return out
+
+
+def main(argv=None):
+    a = list(argv or sys.argv[1:])
+    if not a:
+        raise SystemExit(__doc__)
+    slug = a[0]
+    cfgp = os.path.join(ROOT, "brands", f"{slug}.build.json")
+    themes = _load(cfgp).get("themes") or ["Quantum Showcase", "Quantum Clean", "Quantum Press"]
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    dirs = [t.lower().replace("quantum", "").strip().replace(" ", "-") for t in themes]
+    if "--check" in a:
+        content = _load(os.path.join(ROOT, "brands", f"{slug}.content.json"))
+        for lvl, d, m in check(content, dirs) or [("PASS", "", "every required slot is present")]:
+            print(f"{lvl:5} {m}")
+        return
+    f = facts(slug)
+    plan = {d: resolve(d, f) for d in dirs}
+    json.dump({"facts": f, "directions": plan, "add_when": BP["add_when"]}, open(os.path.join(ROOT, "brands", f"{slug}.blueprint.json"), "w"), indent=1)
+    print(f"blueprint for {slug}  (facts: " + ", ".join(f"{k}={v}" for k, v in f.items()) + ")\n")
+    for d in dirs:
+        print(f"== {d}: {archetype(d)['feel']}")
+        for i, s in enumerate(plan[d], 1):
+            print(f"  {i:2}. {s['slot']:12} {'/'.join(s['types'][:4]):46} {s['status']:5} {'REQUIRED' if s['required'] else ''}")
+    print("\nAdd when the client has it:")
+    for w in BP["add_when"]:
+        print(f"  - {w['when']}: {', '.join(w['types'])}  ({w['from']})")
+
+
+if __name__ == "__main__":
+    main()

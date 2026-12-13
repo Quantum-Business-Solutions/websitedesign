@@ -648,7 +648,7 @@
      "type": "seal",
      "id": "seal",
      "eyebrow": "What every DeskAlerts customer gets",
-     "heading": "Not a slogan. A list you can check.",
+     "heading": "Not a slogan. A list you {{can check}}.",
      "intro": "Each line is published on alert-software.com.",
      "items": [
       [
@@ -688,7 +688,7 @@
      "type": "tabs",
      "id": "walk",
      "eyebrow": "The walk-through",
-     "heading": "Compose, deliver, acknowledge, report",
+     "heading": "Compose, deliver, {{acknowledge}}, report",
      "items": [
       {
        "label": "Compose",
@@ -1195,7 +1195,7 @@
      "type": "seal",
      "id": "seal",
      "eyebrow": "What every DeskAlerts customer gets",
-     "heading": "Not a slogan. A list you can check.",
+     "heading": "Not a slogan. A list you {{can check}}.",
      "intro": "Each line is published on alert-software.com.",
      "items": [
       [
@@ -4925,7 +4925,7 @@
      "type": "tabs",
      "id": "walk",
      "eyebrow": "The walk-through",
-     "heading": "Compose, deliver, acknowledge, report",
+     "heading": "Compose, deliver, {{acknowledge}}, report",
      "items": [
       {
        "label": "Compose",

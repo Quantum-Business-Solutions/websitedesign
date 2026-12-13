@@ -258,6 +258,8 @@ HOUSE_LAYOUT_CSS = r"""
 /* the footer never forces the phone wider than the screen (a long address or link would otherwise set the column's minimum) */
 .q-footer-grid>*,.q-footer *{min-width:0;overflow-wrap:anywhere}
 .pv-hero-stats b,.pv-stat b,.rx-stats b{white-space:normal!important;overflow-wrap:break-word;hyphens:manual;line-height:1.05}
+/* a wide client logo (Image 2000's is 213px) shrinks to leave room for the search and menu buttons instead of pushing the phone sideways */
+@media(max-width:767px){.q-header-logo{min-width:0;flex:0 1 auto;max-width:calc(100vw - 132px)}.q-header-logo img,.q-header-logo svg{max-width:100%;height:auto;max-height:40px;object-fit:contain;object-position:left center}}
 """
 
 BALANCE_JS = r"""

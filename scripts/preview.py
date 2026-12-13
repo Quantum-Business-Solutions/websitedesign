@@ -48,7 +48,9 @@ import preview_pop3  # noqa: E402
 import preview_dw1  # noqa: E402
 import preview_dw2  # noqa: E402
 import preview_vis  # noqa: E402
-import preview_house  # noqa: E402
+import preview_house
+import preview_signature  # noqa: E402
+import blueprint  # noqa: E402
 import preview_wow  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1368,10 +1370,13 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
         if missing:
             raise SystemExit(f"{page['file']} [{dslug}]: compose names sections that do not exist: {', '.join(missing)}")
         secs = [by_id[i] for i in comp]
+    elif page["file"] == "index.html" and b.get("auto_compose", True) and len(secs) >= 8:
+        secs = blueprint.auto_order(secs, dslug)   # the author wrote one flat list: order it by the blueprint
     if any(x["type"] in ("leadform", "contact") for x in secs) and secs and secs[-1]["type"] == "cta":
         secs = secs[:-1]   # two "start with the assessment" blocks in a row read as a template bug
     body = "".join(RENDER[s["type"]](s, ctx) for s in secs)
     body = re.sub(r'<h1 class="q-h1"([^>]*)>(.*?)</h1>', _h1_fit, body, flags=re.S)
+    body = preview_signature.convert_markers(body)
     wow = preview_wow.uses(secs)   # the opt-in sections bring their own CSS and JS, and only to pages that use them
     if not b.get("email"):
         body = re.sub(r'<a href="mailto:"[^>]*></a>', "", body)
@@ -1403,6 +1408,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 <meta name="twitter:image" content="{E(og_img)}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+{preview_signature.font_link(b, dslug)}
 <style>
 /* ===== {E(theme)}: css/quantum.css from themes/source, as patched by themefix.py ===== */
 {css}
@@ -1429,6 +1435,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 {(lambda h: f".q-h1,.q-h2{{font-weight:{h.get('weight', 800)};letter-spacing:{h.get('tracking', '-.03em')};font-style:normal}}" if h else "")(b.get("heading"))}
 {preview_house.HOUSE_FINISH_CSS}
 {preview_house.HOUSE_LAYOUT_CSS}
+{preview_signature.css(b, dslug)}
 /* ===== the client's corner shape, after the direction system so square stays square ===== */
 {brand_shape_css(content["brand"])}
 /* ===== mobile, after the direction system so it wins ===== */
@@ -1461,6 +1468,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 <script>{preview_notice.NOTICE_JS}</script>
 <script>{preview_polish.POLISH_JS}</script>
 <script>{preview_house.BALANCE_JS}</script>
+<script>{preview_signature.script(b)}</script>
 <script>{preview_pop3.POP3_JS}</script>
 <script>{preview_pop2.POP2_JS}</script>
 <script>{preview_dw1.DW1_JS}</script>
@@ -1484,6 +1492,9 @@ def main(argv=None):
 
     content = json.load(open(a.content, encoding="utf-8"))
     preview_pop2.augment(content)
+    _bp = os.path.join(os.path.dirname(os.path.abspath(a.content)), os.path.basename(a.content).split(".content.")[0] + ".brief.json")
+    if os.path.exists(_bp):
+        preview_signature.apply_brief(content, json.load(open(_bp, encoding="utf-8")))
     # optional sidecar brands/<slug>.video.json: {"src","webm","poster"} plus {"pages": {"index.html": {...}}}
     _slug = os.path.basename(a.content).split(".content.")[0]
     _vp = os.path.join(os.path.dirname(os.path.abspath(a.content)), f"{_slug}.video.json")

@@ -80,6 +80,23 @@ Press uses Playfair Display (the house type; Bricolage Grotesque is not used in 
   equals and they choose (`design/guardrails.md`). Do not write `pick_reasons`, `pick_change` or an "our pick" anywhere.
 - `base_url` stays what `cc.py scaffold` set (Client Command's address), `out` stays `../out-<slug>`.
 
+## 4a — The blueprint: start from the best parts, not a blank page
+
+Run `python3 scripts/blueprint.py <slug>`. It resolves `scripts/blueprints.json`, the ordered home-page slots of the best builds
+(Kelly's proof stage and fleet rail, Van Ausdall's process chart, Nexus's floor plan and "is this you", Image 2000's case studies,
+IMS's work and awards, Ramtech's explorer and tracks, DMP's doors, portal and stats, DeskAlerts' walk-through and uses), against
+what this client actually has, and writes `brands/<slug>.blueprint.json`. **Build one section per slot marked `use`, in that order,
+for each direction; decide the slots marked `ask` from what the client publishes; leave `skip` slots out.** The "add when" list
+at the bottom names the extra modules to bring in for this kind of client. Departures are fine when you can say why in a code comment;
+a required slot missing is a WARN in the gate.
+
+**Signature kit (on by default, nothing to switch on).** The renderer adds a gradient hairline between sections, a curved glowing
+divider on Showcase and the dark directions, and an italic accent word. **You supply the accent words**: in the hero headline and in
+each key section headline write one word or short phrase as `{{like this}}` (for example `"Alerts people {{cannot ignore}}"`). One per
+headline, never in the page `title`, `description` or schema. The renderer turns it into italic type in the brand accent, corrected to
+read on its ground. A brief that names a colour for the numbers ("the numbers in alert yellow") is applied automatically (`brand.stat_color`
+overrides it). `brand.signature = "off"` turns the kit off for a client who dislikes it.
+
 ## 4 — The content file
 
 Fill `brands/<slug>.content.py`. The CAPITALISED constants are the facts; the builders below them already
@@ -150,6 +167,9 @@ what a machine cannot, against the beauty bar:
 
 Two honest passes and a FAIL remains: stop, leave it as it is, and write what is wrong into `pitch["confirm"]` so a person sees it on the hub.
 Do not spend the run polishing one page.
+
+- **The scored review.** Open `process/visual-rubric.md` and score each direction against its ten lines. Fix every 0 in the content file and
+  rebuild, at most twice. Write the three scores into `pitch["confirm"]`'s sibling note: `pitch["review"] = {"showcase": 17, "clean": 18, "press": 16}`.
 
 ## 6 — Hand back
 
