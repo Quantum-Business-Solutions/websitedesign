@@ -60,7 +60,7 @@ async function facesUsed(page) {
 
 // A full-page picture with every scroll reveal played, for the contact sheet.
 async function fullShot(page, file) {
-  await page.addStyleTag({ content: '.pv-switch,.pv-switch-m,.pv-sticky,.pv-sl{display:none!important}.q-header{position:static!important}' });
+  await page.addStyleTag({ content: '.pv-switch,.pv-switch-m,.pv-sticky,.pv-sl,.pp3-cc{display:none!important}.q-header{position:static!important}' });
   const h = await page.evaluate(() => document.documentElement.scrollHeight);
   for (let y = 0; y < h; y += 600) { await page.evaluate(v => scrollTo(0, v), y); await page.waitForTimeout(50); }
   await page.evaluate(() => scrollTo(0, 0)); await page.waitForTimeout(350);
