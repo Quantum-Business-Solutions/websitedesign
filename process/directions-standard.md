@@ -163,3 +163,10 @@ Added with the automatic imagery, review loop and sourced copy:
   (under 16 warns, under 14 fails).
 - **Claims are sourced as they are written.** `scripts/claim_sources.py` links each flagged sentence to the client's own page when that page says it;
   `verticals/copy-bank.json` (from `scripts/mine_copy.py`) gives the shape of copy that shipped.
+
+## Checks added after the Spectrum cold-start review
+- Client-leak scan: the gate fails a build whose shipped files carry another client's name, phone, email or domain. Template text and CSS comments never name a client.
+- Text inside drawings (wheel, map, charts) is checked for collisions, as well as page text.
+- Every section is on screen after a visitor scrolls past it, with motion on. A stuck reveal is a FAIL.
+- Home page length budget of 11,000px at 1280; over that is a WARN to trim.
+- A type-only first screen is a WARN when the client has a photograph or product picture to use.

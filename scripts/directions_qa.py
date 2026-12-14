@@ -277,6 +277,64 @@ def main(argv=None):
         g.add("WARN", "signature-accent", "no headline on the home page carries an italic accent word; mark one word per hero and key section {{like this}}") if not _marked else g.ok("signature-accent", f"{_marked} accent words on the home page")
         _left = [f for f in glob.glob(os.path.join(out, "*", "*.html")) if os.path.basename(os.path.dirname(f)) != "qa" and "{{" in open(f, encoding="utf-8", errors="ignore").read()][:3]
         g.add("FAIL", "signature-markup", f"{{{{ }}}} markers left in the page text: {', '.join(os.path.relpath(x, out) for x in _left)}") if _left else g.ok("signature-markup")
+        # ---- another client's name, phone, email or domain left in the shipped files (a template written for one build must never carry into the next)
+        try:
+            _own = json.dumps(content, ensure_ascii=False).lower() if "content" in dir() and content else ""
+        except Exception:
+            _own = ""
+        _hard, _soft = {}, {}
+        for _bf in glob.glob(os.path.join(ROOT, "brands", "*.content.json")):
+            _os = os.path.basename(_bf)[:-len(".content.json")]
+            if _os == slug:
+                continue
+            try:
+                _oc = json.load(open(_bf, encoding="utf-8"))
+            except Exception:
+                continue
+            _ob = _oc.get("brand", {}) or {}
+            for _v in (_oc.get("client"), _ob.get("name")):
+                if _v and len(str(_v)) >= 6:
+                    _hard[str(_v).lower()] = _os
+            for _v in (_ob.get("phone"),):
+                _d = re.sub(r"\D", "", str(_v or ""))
+                if len(_d) >= 10:
+                    _hard[_d[-10:]] = _os
+            for _v in (_ob.get("email"),):
+                if _v and "@" in str(_v) and "thequantumleap" not in str(_v):
+                    _hard[str(_v).lower()] = _os
+            _dom = (_oc.get("domain_hint") or "").lower().replace("https://", "").replace("http://", "").strip("/")
+            if "." in _dom:
+                _hard[_dom] = _os
+            if _oc.get("short") and len(str(_oc["short"])) >= 3:
+                _soft[str(_oc["short"])] = _os
+        _refd = set()
+        for _hf in glob.glob(os.path.join(out, "*", "*.html")) + glob.glob(os.path.join(out, "*", "*", "*.html")):
+            if os.sep + "qa" + os.sep in _hf:
+                continue
+            _refd.update(re.findall(r"_shared/([A-Za-z0-9]+\.(?:js|css))", open(_hf, encoding="utf-8", errors="ignore").read()))
+        _leaks = []
+        for _ff in glob.glob(os.path.join(out, "*", "**", "*"), recursive=True):
+            if not os.path.isfile(_ff) or os.sep + "qa" + os.sep in _ff or not _ff.endswith((".html", ".js", ".css")):
+                continue
+            if os.sep + "_shared" + os.sep in _ff and os.path.basename(_ff) not in _refd:
+                continue
+            _t = open(_ff, encoding="utf-8", errors="ignore").read()
+            _tl = _t.lower()
+            for _k, _o in _hard.items():
+                if _k in _own:
+                    continue
+                if _k.isdigit():
+                    _hit = re.search(r"(?<!\d)" + _k[:3] + r"\D{0,3}" + _k[3:6] + r"\D{0,3}" + _k[6:] + r"(?!\d)", _t)
+                else:
+                    _hit = _k in _tl
+                if _hit:
+                    _leaks.append(f"{_k} (from {_o}) in {os.path.relpath(_ff, out)}")
+            for _k, _o in _soft.items():
+                if _k.lower() in _own:
+                    continue
+                if re.search(r"(?<![A-Za-z])" + re.escape(_k) + r"(?![A-Za-z])", _t):
+                    _leaks.append(f"{_k} (from {_o}) in {os.path.relpath(_ff, out)}")
+        g.add("FAIL", "client-leak", "another client's details are in this build: " + "; ".join(_leaks[:4])) if _leaks else g.ok("client-leak", "no other client's name, phone, email or domain in the shipped files")
         _sc = _bp_stat = None
         try:
             import preview_signature as _ps  # noqa: E402

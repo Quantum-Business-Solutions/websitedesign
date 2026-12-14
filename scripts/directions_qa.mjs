@@ -145,12 +145,41 @@ try {
           const w = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left), h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top);
           if (w > 6 && h > 6 && (w * h) / Math.min(a.r.width * a.r.height, b.r.width * b.r.height) > .25) { overlaps.push(`"${a.e.textContent.trim().slice(0, 24)}" over "${b.e.textContent.trim().slice(0, 24)}"`); break; }
         }
+        // text inside drawings (the wheel, the map, charts) is absolutely placed, so check it on its own
+        const tx = [...document.querySelectorAll('svg text')].filter(e => e.textContent.trim() && !e.querySelector('textPath') && !e.closest('textPath') && getComputedStyle(e).visibility !== 'hidden' && !e.closest('[aria-hidden="true"]')).map(e => ({ e, r: e.getBoundingClientRect() })).filter(x => x.r.width > 4 && x.r.height > 4);
+        for (let i = 0; i < tx.length && overlaps.length < 4; i++) for (let j = i + 1; j < tx.length; j++) {
+          const a = tx[i], b = tx[j]; if (a.e.closest('svg') !== b.e.closest('svg') || a.e.contains(b.e) || b.e.contains(a.e)) continue;
+          const w = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left), h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top);
+          if (w > 3 && h > 3 && (w * h) / Math.min(a.r.width * a.r.height, b.r.width * b.r.height) > .1) { overlaps.push(`drawing text "${a.e.textContent.trim().slice(0, 20)}" over "${b.e.textContent.trim().slice(0, 20)}"`); break; }
+        }
         return { orphans, overlaps };
       });
       if (lay.orphans.length) add('FAIL', `balance-${d}`, `card grid ends in an uncentred short row: ${lay.orphans.slice(0, 3).join('; ')}`, `${d}/index.html`);
       else add('PASS', `balance-${d}`, '');
       if (lay.overlaps.length) add('FAIL', `overlap-${d}`, `text prints over other text: ${lay.overlaps.join('; ')}`, `${d}/index.html`);
       else add('PASS', `overlap-${d}`, '');
+
+      // every section is on screen once a visitor has scrolled past it (a stuck reveal leaves a blank band), and the home page stays within a length budget
+      const mp = await browser.newPage({ viewport: { width: 1280, height: 900 } });  // motion on, as a visitor sees it
+      await mp.goto(url, { waitUntil: 'domcontentloaded', timeout: 30000 }); await mp.waitForTimeout(800);
+      const rv = await mp.evaluate(async () => {
+        const h = document.documentElement.scrollHeight;
+        for (let y = 0; y < h; y += 400) { scrollTo(0, y); await new Promise(r => setTimeout(r, 60)); }
+        await new Promise(r => setTimeout(r, 500));
+        const blank = [...document.querySelectorAll('main > .q-section, main > section')].filter(sec => { const r = sec.getBoundingClientRect(); if (r.height < 160) return false; const els = [...sec.querySelectorAll('h2,h3,p,li,img')].filter(e => e.getBoundingClientRect().height > 8); return els.length > 2 && els.filter(e => parseFloat(getComputedStyle(e).opacity) < .1).length > els.length * .6; }).map(sec => (sec.id || sec.className || 'section').toString().slice(0, 30));
+        scrollTo(0, 0);
+        return { blank, height: h };
+      });
+      await mp.close();
+      if (rv.blank.length) add('FAIL', `reveal-${d}`, `sections stay blank after scrolling: ${rv.blank.slice(0, 3).join(', ')}`, `${d}/index.html`);
+      else add('PASS', `reveal-${d}`, '');
+      if (rv.height > 11000) add('WARN', `length-${d}`, `the home page is ${rv.height}px tall at this width (budget 11,000px); trim the text-led runs`, `${d}/index.html`);
+      else add('PASS', `length-${d}`, `${rv.height}px`);
+
+      // the first screen carries a photograph or product picture when the client has one (a type-only hero is the weakest opening)
+      const hp = await page.evaluate(() => { const sec = document.querySelector('main > .q-section, main > section'); if (!sec) return true; const big = [...sec.querySelectorAll('img,svg,video,picture')].some(e => { const r = e.getBoundingClientRect(); return r.width > 220 && r.height > 160; }); const bg = [sec, ...sec.querySelectorAll('*')].some(e => { const b = getComputedStyle(e).backgroundImage; return b && b.includes('url('); }); return big || bg; });
+      if (!hp) add('WARN', `hero-photo-${d}`, 'the first screen is type only; if the client has a photograph or product picture, open on a split or layered hero', `${d}/index.html`);
+      else add('PASS', `hero-photo-${d}`, '');
 
       const tf = (opt.typeFrom || {})[d];  // a brand that borrows another direction's type is judged against that direction's face
       const want = (d === 'press' && !tf) ? HOUSE.press : (opt.heading ? null : HOUSE[tf || d]);

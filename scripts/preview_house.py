@@ -261,7 +261,7 @@ HOUSE_LAYOUT_CSS = r"""
 .pv-hero-stats{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))!important}
 .pv-hero-stats b,.pv-stat b,.rx-stats b{white-space:normal!important;overflow-wrap:normal;word-break:normal;hyphens:manual;line-height:1.05}
 .pv-hero-stats b{font-size:clamp(18px,1.8vw,28px)}.pv-hero-stats>div{padding-left:18px;padding-right:12px}
-/* a wide client logo (Image 2000's is 213px) shrinks to leave room for the search and menu buttons instead of pushing the phone sideways */
+/* a wide client logo (over 200px) shrinks to leave room for the search and menu buttons instead of pushing the phone sideways */
 @media(max-width:767px){.q-header-logo{min-width:0;flex:0 1 auto;max-width:calc(100vw - 132px)}.q-header-logo img,.q-header-logo svg{max-width:100%;height:auto;max-height:40px;object-fit:contain;object-position:left center}}
 """
 
