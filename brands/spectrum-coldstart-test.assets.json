@@ -1,0 +1,323 @@
+{
+ "domain": "spectrumistechnology.com",
+ "pages_read": [
+  "https://spectrumistechnology.com/",
+  "https://spectrumistechnology.com/about",
+  "https://spectrumistechnology.com/solutions/managed-print-services",
+  "https://spectrumistechnology.com/solutions",
+  "https://spectrumistechnology.com/contact",
+  "https://spectrumistechnology.com/learning-center/is-my-website-working"
+ ],
+ "count": 24,
+ "has_logo": true,
+ "has_photography": true,
+ "assets": [
+  {
+   "file": "assets/og-1.jpg",
+   "role": "og",
+   "width": 1200,
+   "height": 630,
+   "bytes": 142008,
+   "alt": "",
+   "source": "https://spectrumistechnology.com/og-default.jpg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/logo-1.png",
+   "role": "logo",
+   "width": 480,
+   "height": 179,
+   "bytes": 21868,
+   "alt": "Spectrum Technologies",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/c9540d30-ae64-42d4-8ca6-a9993b1c83a4/spectrum-logo-white.png",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-1.webp",
+   "role": "hero",
+   "width": 2560,
+   "height": 1441,
+   "bytes": 276032,
+   "alt": "",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/1df6e139-c926-47dc-ab4c-04ea7268c74d/hero-desktop-2560.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-2.webp",
+   "role": "photo",
+   "width": 1920,
+   "height": 1081,
+   "bytes": 176070,
+   "alt": "",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/ae5c59ad-b270-4dea-a90a-3855565088fe/hero-desktop-1920.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-1.svg",
+   "role": "partner",
+   "width": 1000,
+   "height": 209,
+   "bytes": 4311,
+   "alt": "Canon logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/230c2f03-9b59-4de2-b4fc-b731a8ef8806/partner-canon.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-2.svg",
+   "role": "partner",
+   "width": 72,
+   "height": 72,
+   "bytes": 2203,
+   "alt": "Dell logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/67667bd9-cf2b-4565-b8c1-7d7fbc8d6497/partner-dell.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-3.svg",
+   "role": "partner",
+   "width": 337,
+   "height": 72,
+   "bytes": 3163,
+   "alt": "Microsoft logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/645ffab3-37e6-4d61-a082-a695e2bf73d4/partner-microsoft.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-4.svg",
+   "role": "partner",
+   "width": 100,
+   "height": 100,
+   "bytes": 3072,
+   "alt": "HP logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/c063d698-405e-4c49-afdd-185b03e9e963/partner-hp.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-5.svg",
+   "role": "partner",
+   "width": 1024,
+   "height": 145,
+   "bytes": 4657,
+   "alt": "Sharp logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/fa71f21f-11bd-41b9-ba37-46005ce27f22/partner-sharp.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-6.svg",
+   "role": "partner",
+   "width": 1374,
+   "height": 283,
+   "bytes": 2950,
+   "alt": "Lexmark logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/f4a3a6f8-88b7-4eb8-8d79-07490ddd9f1e/partner-lexmark.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-7.svg",
+   "role": "partner",
+   "width": 160,
+   "height": 29,
+   "bytes": 5384,
+   "alt": "Cisco Meraki logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/9bcad761-b856-4af9-b1e1-e6f06b76344d/partner-cisco-meraki.svg",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/badge-1.png",
+   "role": "badge",
+   "width": 600,
+   "height": 171,
+   "bytes": 19308,
+   "alt": "Scale Computing logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/ad4c4d9d-1a8d-44cf-ab42-e06fbf39c9cf/partner-scale-computing-light.png",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/badge-2.png",
+   "role": "badge",
+   "width": 1000,
+   "height": 192,
+   "bytes": 17475,
+   "alt": "SentinelOne logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/258a166e-b5ed-41e2-b219-b2f699732f90/partner-sentinelone-light.png",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/partner-8.png",
+   "role": "partner",
+   "width": 300,
+   "height": 94,
+   "bytes": 23066,
+   "alt": "SMART logo",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/721d9f11-300a-4625-a1af-3ba482277f65/partner-smart-light.png",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-3.webp",
+   "role": "photo",
+   "width": 1616,
+   "height": 1080,
+   "bytes": 109272,
+   "alt": "Two Spectrum Technologies technicians working together at a help desk",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/4559e22d-0ac7-471f-8626-07a3bbff74a2/home-managed-it-team-b.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-4.webp",
+   "role": "photo",
+   "width": 1280,
+   "height": 721,
+   "bytes": 82072,
+   "alt": "Security analyst reviewing threat alerts on two monitors",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/6b79e960-7b9e-4bfd-bc01-6fbb66083860/sol-cybersecurity.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-5.webp",
+   "role": "photo",
+   "width": 640,
+   "height": 360,
+   "bytes": 28570,
+   "alt": "Security analyst reviewing threat alerts on two monitors",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/fc6eec0d-f8fb-429e-870c-8329ba8eb964/sol-cybersecurity-640.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-6.webp",
+   "role": "photo",
+   "width": 1280,
+   "height": 714,
+   "bytes": 39988,
+   "alt": "Canon multifunction copier in an office",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/96ae7c53-ee75-46e7-a1be-fdf687f8df21/sol-print.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-7.webp",
+   "role": "photo",
+   "width": 640,
+   "height": 357,
+   "bytes": 15048,
+   "alt": "Canon multifunction copier in an office",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/fe54e6d5-f309-45c4-a691-fc072a27fd3f/sol-print-640.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-8.webp",
+   "role": "photo",
+   "width": 1280,
+   "height": 714,
+   "bytes": 42084,
+   "alt": "Developer working on a website",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/31981b44-2268-41ba-9950-3fa1f92a77de/sol-web.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-9.webp",
+   "role": "photo",
+   "width": 640,
+   "height": 357,
+   "bytes": 15328,
+   "alt": "Developer working on a website",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/cb01d3b8-6bcd-4ba6-b4e8-84bced558a39/sol-web-640.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-10.webp",
+   "role": "photo",
+   "width": 600,
+   "height": 660,
+   "bytes": 28654,
+   "alt": "A Spectrum team member laughing as he holds up a stick-figure drawing at a company event",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/35402e81-3211-4719-99a0-b84f4525c81d/culture-01.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-11.webp",
+   "role": "photo",
+   "width": 600,
+   "height": 660,
+   "bytes": 30318,
+   "alt": "Three Spectrum colleagues sharing a hug",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/6d31c034-58f6-42d4-b4ed-405837687ed8/culture-04.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/photo-12.webp",
+   "role": "photo",
+   "width": 660,
+   "height": 460,
+   "bytes": 34640,
+   "alt": "Team members laughing together",
+   "source": "https://spectrumistechnology.com/__l5e/assets-v1/3193635e-a466-4e24-94cc-464b5a5c37f3/culture-02.webp",
+   "page": "https://spectrumistechnology.com/"
+  },
+  {
+   "file": "assets/shots/home-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 738258,
+   "alt": "Managed IT, Cybersecurity & Print | Spectrum Technologies on spectrumistechnology.com, on a laptop (screenshot of the live page)",
+   "source": "https://spectrumistechnology.com/",
+   "page": "https://spectrumistechnology.com/",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/home-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 290300,
+   "alt": "Managed IT, Cybersecurity & Print | Spectrum Technologies on spectrumistechnology.com, on a phone (screenshot of the live page)",
+   "source": "https://spectrumistechnology.com/",
+   "page": "https://spectrumistechnology.com/",
+   "kind": "phone"
+  },
+  {
+   "file": "assets/shots/page2-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 614258,
+   "alt": "Industries We Serve in El Paso | Spectrum Technologies on spectrumistechnology.com, on a laptop (screenshot of the live page)",
+   "source": "https://spectrumistechnology.com/industries",
+   "page": "https://spectrumistechnology.com/industries",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/page2-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 206459,
+   "alt": "Industries We Serve in El Paso | Spectrum Technologies on spectrumistechnology.com, on a phone (screenshot of the live page)",
+   "source": "https://spectrumistechnology.com/industries",
+   "page": "https://spectrumistechnology.com/industries",
+   "kind": "phone"
+  },
+  {
+   "file": "assets/shots/page3-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 597511,
+   "alt": "IT, Print & Technology Solutions | Spectrum Technologies on spectrumistechnology.com, on a laptop (screenshot of the live page)",
+   "source": "https://spectrumistechnology.com/solutions",
+   "page": "https://spectrumistechnology.com/solutions",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/page3-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 191322,
+   "alt": "IT, Print & Technology Solutions | Spectrum Technologies on spectrumistechnology.com, on a phone (screenshot of the live page)",
+   "source": "https://spectrumistechnology.com/solutions",
+   "page": "https://spectrumistechnology.com/solutions",
+   "kind": "phone"
+  }
+ ],
+ "has_screenshots": true
+}

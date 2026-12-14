@@ -1,0 +1,7 @@
+{"scores": {"showcase": 17, "clean": 17, "press": 16},
+ "fixed": [],
+ "left": ["Press hero is centred type only, no photograph or product frame (first screen scored 1); the client's mission photo appears in the next section. A person should decide whether to give it a split or image hero.",
+ "Gate WARN: 9 small eyebrow labels (12.5px, e.g. 'Since 1903') in Press at 390px come from template CSS, not the content file.",
+ "Showcase and Clean map labels, and the wheel and timeline modules, were only checked at contact-sheet scale; look at them at full size.",
+ "Press home is long (about 10,000px tall at 1280) with several text-led sections in a row in the middle; consider trimming.",
+ "Customer reviews and the 3,000+ claim are taken from the client's own pages; confirm the sourcing before sending."]}

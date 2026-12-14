@@ -1,0 +1,5785 @@
+{
+ "client": "Spectrum Technologies",
+ "short": "Spectrum",
+ "slug": "spectrum-coldstart-test",
+ "domain_hint": "spectrumistechnology.com",
+ "brand": {
+  "accent": "#005dac",
+  "ink_secondary": "#061a47",
+  "navy": "#061a47",
+  "bg_alt": "#f1f4fa",
+  "chrome": "dark",
+  "chrome_bg": "#06122e",
+  "fonts": {
+   "heading": "Montserrat",
+   "body": "Montserrat"
+  },
+  "radius": 12,
+  "button_radius": 999,
+  "logo": "assets/logo-1.png",
+  "logo_alt": "Spectrum Technologies",
+  "logo_w": 172,
+  "logo_h": 64,
+  "logo_note": "Their own white logo file from spectrumistechnology.com, on the dark header.",
+  "phone": "(915) 781-2000",
+  "phone_href": "tel:+19157812000",
+  "email": "",
+  "utility": [
+   {
+    "label": "Customer Portal",
+    "href": "https://spectrumtechnologies.myportallogin.com/"
+   },
+   {
+    "label": "Support",
+    "href": "support.html"
+   },
+   {
+    "label": "Las Cruces (575) 522-6776",
+    "href": "tel:+15755226776"
+   }
+  ],
+  "cta": {
+   "label": "Talk to an Expert",
+   "href": "contact.html"
+  },
+  "sticky": {
+   "primary": "Talk to an Expert",
+   "primary_href": "contact.html",
+   "secondary": "Call Spectrum",
+   "secondary_href": "tel:+19157812000"
+  },
+  "launcher": {
+   "label": "Already a customer?",
+   "eyebrow": "The fast lane",
+   "title": "What do you need today?",
+   "links": [
+    [
+     "Customer Portal",
+     "https://spectrumtechnologies.myportallogin.com/"
+    ],
+    [
+     "Support and help desk",
+     "support.html"
+    ],
+    [
+     "Call El Paso (915) 781-2000",
+     "tel:+19157812000"
+    ],
+    [
+     "Call Las Cruces (575) 522-6776",
+     "tel:+15755226776"
+    ]
+   ],
+   "note": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+   "phone": "(915) 781-2000",
+   "phone_href": "tel:+19157812000"
+  },
+  "social": {},
+  "tagline": "Helping businesses thrive since 1903.",
+  "footer_columns": [
+   {
+    "title": "Solutions",
+    "links": [
+     [
+      "Managed IT",
+      "services/managed-it.html"
+     ],
+     [
+      "Cybersecurity",
+      "services/cybersecurity.html"
+     ],
+     [
+      "Copiers & Printers",
+      "services/copiers-printers.html"
+     ],
+     [
+      "Managed Print Services",
+      "services/managed-print.html"
+     ],
+     [
+      "Imaging & Asset Tagging",
+      "services/imaging-asset-tagging.html"
+     ],
+     [
+      "Web & Automation",
+      "services/web-automation.html"
+     ]
+    ]
+   },
+   {
+    "title": "Industries",
+    "links": [
+     [
+      "Healthcare",
+      "industries/healthcare.html"
+     ],
+     [
+      "Legal",
+      "industries/legal.html"
+     ],
+     [
+      "Finance",
+      "industries/finance.html"
+     ],
+     [
+      "Education",
+      "industries/education.html"
+     ],
+     [
+      "Government",
+      "industries/government.html"
+     ],
+     [
+      "Manufacturing",
+      "industries/manufacturing.html"
+     ],
+     [
+      "All industries",
+      "industries.html"
+     ]
+    ]
+   },
+   {
+    "title": "Company",
+    "links": [
+     [
+      "About",
+      "about.html"
+     ],
+     [
+      "Locations",
+      "locations.html"
+     ],
+     [
+      "Contact",
+      "contact.html"
+     ]
+    ]
+   },
+   {
+    "title": "Support",
+    "links": [
+     [
+      "Help desk and portals",
+      "support.html"
+     ],
+     [
+      "Customer Portal",
+      "https://spectrumtechnologies.myportallogin.com/"
+     ],
+     [
+      "El Paso (915) 781-2000",
+      "tel:+19157812000"
+     ],
+     [
+      "Las Cruces (575) 522-6776",
+      "tel:+15755226776"
+     ]
+    ]
+   }
+  ],
+  "legal": [
+   [
+    "Privacy Policy",
+    "https://spectrumistechnology.com/privacy"
+   ],
+   [
+    "Terms of Use",
+    "https://spectrumistechnology.com/terms"
+   ],
+   [
+    "Cookie and Tracking Notice",
+    "https://spectrumistechnology.com/cookies"
+   ]
+  ]
+ },
+ "schema": {
+  "org_name": "Spectrum Technologies",
+  "org_url": "https://spectrumistechnology.com",
+  "org_logo": "https://spectrumistechnology.com/__l5e/assets-v1/c9540d30-ae64-42d4-8ca6-a9993b1c83a4/spectrum-logo-white.png",
+  "org_description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, Texas and Las Cruces, New Mexico, serving the region since 1903.",
+  "sameAs": [],
+  "telephone": "+1-915-781-2000",
+  "short_name": "Spectrum",
+  "title_city": "El Paso",
+  "cities": [
+   "El Paso",
+   "Las Cruces",
+   "Texas",
+   "New Mexico",
+   "TX",
+   "NM",
+   "Borderplex"
+  ],
+  "area_served": [
+   {
+    "@type": "City",
+    "name": "El Paso"
+   },
+   {
+    "@type": "City",
+    "name": "Las Cruces"
+   },
+   {
+    "@type": "State",
+    "name": "Texas"
+   },
+   {
+    "@type": "State",
+    "name": "New Mexico"
+   }
+  ],
+  "meta_tail": "Spectrum Technologies, managed IT, cybersecurity and print in El Paso and Las Cruces.",
+  "local": [
+   {
+    "slug": "el-paso",
+    "name": "Spectrum Technologies East El Paso",
+    "street": "11550 Pellicano Dr.",
+    "city": "El Paso",
+    "region": "TX",
+    "postal": "",
+    "telephone": "+1-915-781-2000",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "lat": 31.77,
+    "lon": -106.3
+   },
+   {
+    "slug": "el-paso",
+    "name": "Spectrum Technologies West El Paso",
+    "street": "4500 Doniphan Dr.",
+    "city": "El Paso",
+    "region": "TX",
+    "postal": "",
+    "telephone": "+1-915-781-2000",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "lat": 31.83,
+    "lon": -106.57
+   },
+   {
+    "slug": "las-cruces",
+    "name": "Spectrum Technologies Las Cruces",
+    "street": "1135 Commerce Dr.",
+    "city": "Las Cruces",
+    "region": "NM",
+    "postal": "",
+    "telephone": "+1-575-522-6776",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "lat": 32.32,
+    "lon": -106.76
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "Solutions",
+   "href": "services.html",
+   "children": [
+    [
+     "Managed IT",
+     "services/managed-it.html"
+    ],
+    [
+     "Cybersecurity",
+     "services/cybersecurity.html"
+    ],
+    [
+     "Copiers & Printers",
+     "services/copiers-printers.html"
+    ],
+    [
+     "Managed Print Services",
+     "services/managed-print.html"
+    ],
+    [
+     "Imaging & Asset Tagging",
+     "services/imaging-asset-tagging.html"
+    ],
+    [
+     "Web & Automation",
+     "services/web-automation.html"
+    ],
+    [
+     "All solutions",
+     "services.html"
+    ]
+   ]
+  },
+  {
+   "label": "Industries",
+   "href": "industries.html",
+   "children": [
+    [
+     "Healthcare",
+     "industries/healthcare.html"
+    ],
+    [
+     "Legal",
+     "industries/legal.html"
+    ],
+    [
+     "Finance",
+     "industries/finance.html"
+    ],
+    [
+     "Education",
+     "industries/education.html"
+    ],
+    [
+     "Government",
+     "industries/government.html"
+    ],
+    [
+     "Manufacturing",
+     "industries/manufacturing.html"
+    ],
+    [
+     "Construction",
+     "industries/construction.html"
+    ],
+    [
+     "Engineering",
+     "industries/engineering.html"
+    ],
+    [
+     "Real Estate",
+     "industries/real-estate.html"
+    ],
+    [
+     "Hospitality",
+     "industries/hospitality.html"
+    ],
+    [
+     "Non-Profit",
+     "industries/non-profit.html"
+    ],
+    [
+     "All industries",
+     "industries.html"
+    ]
+   ]
+  },
+  {
+   "label": "About",
+   "href": "about.html",
+   "children": [
+    [
+     "About",
+     "about.html"
+    ],
+    [
+     "Locations",
+     "locations.html"
+    ],
+    [
+     "Support",
+     "support.html"
+    ],
+    [
+     "Contact",
+     "contact.html"
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "file": "index.html",
+   "title": "Managed IT, Cybersecurity and Print in El Paso | Spectrum Technologies",
+   "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",
+   "compose": {
+    "showcase": [
+     "hero",
+     "partners",
+     "wheel",
+     "flow",
+     "ba",
+     "proof",
+     "map",
+     "voices",
+     "faq",
+     "contact"
+    ],
+    "clean": [
+     "hero-light",
+     "partners",
+     "stats",
+     "seal",
+     "is-this-you",
+     "flow-sec",
+     "markets",
+     "services",
+     "voices",
+     "faq",
+     "contact"
+    ],
+    "press": [
+     "hero-press",
+     "mission",
+     "story",
+     "services",
+     "industries",
+     "proof",
+     "flow-desk",
+     "leaders",
+     "partners",
+     "voices",
+     "map",
+     "faq",
+     "contact"
+    ]
+   },
+   "sections": [
+    {
+     "type": "hero-layered",
+     "id": "hero",
+     "eyebrow": "El Paso and Las Cruces, since 1903",
+     "heading": "One partner for the technology your {{office runs on}}.",
+     "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "See all solutions",
+      "href": "services.html"
+     },
+     "image": "assets/photo-1.webp",
+     "image_w": 2560,
+     "image_h": 1441,
+     "alt": "Historic El Paso street fading into the city skyline at night",
+     "stats": [
+      [
+       "1903",
+       "Founded in El Paso"
+      ],
+      [
+       "3,000+",
+       "Customers"
+      ],
+      [
+       "3",
+       "Local offices"
+      ]
+     ],
+     "card_a": {
+      "eyebrow": "Free",
+      "title": "Technology assessment",
+      "body": "A no-pressure review of your IT, security and print environment.",
+      "items": [
+       "IT",
+       "Security",
+       "Print"
+      ],
+      "href": "contact.html",
+      "label": "Schedule a Consultation"
+     },
+     "card_b": {
+      "eyebrow": "Already a customer?",
+      "title": "The fast lane",
+      "body": "Your portal and the help desk.",
+      "links": [
+       [
+        "Customer Portal",
+        "https://spectrumtechnologies.myportallogin.com/"
+       ],
+       [
+        "El Paso (915) 781-2000",
+        "tel:+19157812000"
+       ],
+       [
+        "Las Cruces (575) 522-6776",
+        "tel:+15755226776"
+       ]
+      ]
+     },
+     "note": ""
+    },
+    {
+     "type": "hero",
+     "id": "hero-light",
+     "layout": "split",
+     "eyebrow": "El Paso and Las Cruces, since 1903",
+     "heading": "Business technology that {{keeps you moving}}.",
+     "subhead": "Managed IT, cybersecurity, cloud and print solutions built for today's business demands, by one local team.",
+     "stats": [
+      [
+       "1903",
+       "Founded in El Paso"
+      ],
+      [
+       "3,000+",
+       "Customers"
+      ],
+      [
+       "3",
+       "Local offices"
+      ]
+     ],
+     "ribbon": [
+      "Managed IT",
+      "Cybersecurity",
+      "Print and document",
+      "Web and automation"
+     ],
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "View all solutions",
+      "href": "services.html"
+     },
+     "image": "assets/photo-3.webp",
+     "image_alt": "Two Spectrum Technologies technicians working together at a help desk",
+     "image_w": 1616,
+     "image_h": 1080
+    },
+    {
+     "type": "hero",
+     "id": "hero-press",
+     "layout": "centered",
+     "eyebrow": "Since 1903",
+     "heading": "A lot has changed. Our {{commitment hasn't}}.",
+     "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "Read our story",
+      "href": "about.html"
+     }
+    },
+    {
+     "type": "partners",
+     "id": "partners",
+     "caption": "Trusted technology partners",
+     "items": [
+      "Canon",
+      "Dell",
+      "Microsoft",
+      "HP",
+      "Sharp",
+      "Lexmark",
+      "Cisco Meraki",
+      "SMART",
+      "Scale Computing",
+      "SentinelOne"
+     ]
+    },
+    {
+     "type": "wheel",
+     "id": "wheel",
+     "eyebrow": "Our solutions",
+     "heading": "One partner for the technology your {{office runs on}}",
+     "intro": "Hover a segment. Six solutions, one local team.",
+     "items": [
+      [
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "services/managed-it.html",
+       "Managed IT"
+      ],
+      [
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "services/cybersecurity.html",
+       "Cybersecurity"
+      ],
+      [
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "services/copiers-printers.html",
+       "Copiers & Printers"
+      ],
+      [
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
+       "services/managed-print.html",
+       "Managed Print Services"
+      ],
+      [
+       "Imaging & Asset Tagging",
+       "We procure, image, tag, store and deliver your computers so people open a device that simply works.",
+       "services/imaging-asset-tagging.html",
+       "Imaging & Asset Tagging"
+      ],
+      [
+       "Web & Automation",
+       "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch.",
+       "services/web-automation.html",
+       "Web & Automation"
+      ]
+     ],
+     "panel_eyebrow": "Hover a segment",
+     "link_label": "See the solution"
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": false,
+     "eyebrow": "The SPARK process",
+     "heading": "Scan, Plan, Adapt, Refine, {{Keep improving}}",
+     "intro": "How our managed print program runs. Click a step.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Scan",
+       "when": "S",
+       "summary": "Evaluate the devices you have.",
+       "title": "Scan",
+       "body": "We evaluate your existing print devices and how they are being used today.",
+       "receive": [
+        "A count of every device and what each page costs"
+       ]
+      },
+      {
+       "label": "Plan",
+       "when": "P",
+       "summary": "Build a plan around your office.",
+       "title": "Plan",
+       "body": "We analyze what we find and build a print plan around your office.",
+       "receive": [
+        "A print plan"
+       ]
+      },
+      {
+       "label": "Adapt",
+       "when": "A",
+       "summary": "Streamline document workflows.",
+       "title": "Adapt",
+       "body": "We automate and streamline document workflows so printing stops landing on your IT team.",
+       "receive": [
+        "Workflows that take work off IT"
+       ]
+      },
+      {
+       "label": "Refine",
+       "when": "R",
+       "summary": "Review costs on an ongoing basis.",
+       "title": "Refine",
+       "body": "We review costs on an ongoing basis and apply savings where they show up.",
+       "receive": [
+        "Cost reviews"
+       ]
+      },
+      {
+       "label": "Keep improving",
+       "when": "K",
+       "summary": "Keep monitoring performance and supplies.",
+       "title": "Keep improving",
+       "body": "We keep monitoring device performance, maintenance and supply levels.",
+       "receive": [
+        "Ongoing monitoring"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "flow-sec",
+     "alt": false,
+     "eyebrow": "How it works",
+     "heading": "Assess, prioritize, protect, {{keep watch}}",
+     "intro": "Four stages, from the first look to the habit.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Assess",
+       "when": "Stage 1",
+       "summary": "Find the gaps and rank them.",
+       "title": "Assess",
+       "body": "We look at your business the way an attacker would.",
+       "receive": [
+        "Findings ranked by risk"
+       ]
+      },
+      {
+       "label": "Prioritize",
+       "when": "Stage 2",
+       "summary": "Fix what matters most first.",
+       "title": "Prioritize",
+       "body": "A practical plan that fits your budget.",
+       "receive": [
+        "A plan in order of risk"
+       ]
+      },
+      {
+       "label": "Protect",
+       "when": "Stage 3",
+       "summary": "Put the right tools and settings in place.",
+       "title": "Protect",
+       "body": "Multi-factor sign-in, endpoint protection, email security and protected backups.",
+       "receive": [
+        "Tools and settings in place"
+       ]
+      },
+      {
+       "label": "Monitor and train",
+       "when": "Stage 4",
+       "summary": "Keep watch, and keep your people sharp.",
+       "title": "Monitor and train",
+       "body": "Alerts watched by people, short lessons and phishing tests for employees, and a call-back habit for payment changes.",
+       "receive": [
+        "Monitoring with a plan for what happens next",
+        "Staff training"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "flow-desk",
+     "alt": false,
+     "eyebrow": "Your help desk",
+     "heading": "Level 1 to Level 3, so the {{right person}} has the problem",
+     "intro": "The right expertise at every level, from quick fixes to complex projects.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Level 1",
+       "when": "Everyday fixes",
+       "summary": "Passwords, email, printers and software questions.",
+       "title": "Everyday fixes",
+       "body": "Passwords, email, printers and software questions, answered by a person who knows your office.",
+       "receive": [
+        "Fast answers to common questions"
+       ]
+      },
+      {
+       "label": "Level 2",
+       "when": "Advanced support",
+       "summary": "Servers, networks and Microsoft 365.",
+       "title": "Advanced support",
+       "body": "Stubborn problems with servers, networks and Microsoft 365.",
+       "receive": [
+        "A specialist on the harder problem"
+       ]
+      },
+      {
+       "label": "Level 3",
+       "when": "Senior systems engineers",
+       "summary": "The people who stand behind the hard projects.",
+       "title": "Senior systems engineers",
+       "body": "The people who design, rebuild and stand behind the hard projects.",
+       "receive": [
+        "Design and rebuild work from senior engineers"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "id": "mission",
+     "eyebrow": "Our mission",
+     "heading": "Technology that makes customers {{more productive}}",
+     "body": "Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.",
+     "bullets": [
+      "Document imaging devices",
+      "Network and IT infrastructure and software",
+      "Website development and optimization",
+      "Print reproduction services and related support programs"
+     ],
+     "image": "assets/photo-11.webp"
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "Five printers, five cartridges, {{one invoice}}",
+     "before": {
+      "eyebrow": "Today",
+      "title": "Nobody tracking any of it",
+      "body": "Five printers, five different cartridges and nobody tracking any of it.",
+      "items": [
+       "Cartridges on a credit card",
+       "A service call here, an hour of IT time there",
+       "Your IT person fixing printers"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "One predictable cost per page",
+      "body": "SPARK managed print: we monitor, deliver toner before you run out and fix what breaks.",
+      "items": [
+       "Toner delivered before the cartridge is empty",
+       "Page counts reported automatically",
+       "Our own technicians, parts stocked locally"
+      ]
+     }
+    },
+    {
+     "type": "proof",
+     "id": "proof",
+     "alt": true,
+     "eyebrow": "Customers served",
+     "value": "3,000+",
+     "text": "Customers across El Paso and Las Cruces, from three local offices.",
+     "source": "Source: spectrumistechnology.com"
+    },
+    {
+     "type": "stats",
+     "id": "stats",
+     "alt": true,
+     "items": [
+      [
+       "1903",
+       "Founded in El Paso"
+      ],
+      [
+       "3,000+",
+       "Customers"
+      ],
+      [
+       "3",
+       "Local offices"
+      ],
+      [
+       "25,000 sq ft",
+       "Operations center"
+      ]
+     ]
+    },
+    {
+     "type": "seal",
+     "id": "seal",
+     "eyebrow": "What every Spectrum customer gets",
+     "heading": "Not a slogan. {{A list}} you can check.",
+     "intro": "Each line is on the Spectrum website.",
+     "items": [
+      [
+       "1903",
+       "Founded in El Paso",
+       "Serving the region since 1903, from three local offices."
+      ],
+      [
+       "Local",
+       "Local technicians",
+       "Local technicians, not a call center three states away."
+      ],
+      [
+       "Stock",
+       "Toner and parts stocked locally",
+       "Fixes do not wait on shipping."
+      ],
+      [
+       "Print",
+       "Our own print shop",
+       "Jobs bigger than your office copier are done locally by our own team."
+      ],
+      [
+       "DIR",
+       "Public sector contracts",
+       "Buy through Texas DIR, Region 19, New Mexico and GSA."
+      ],
+      [
+       "Google",
+       "A Google Partner",
+       "For search, ads and analytics on the websites we build."
+      ]
+     ],
+     "source": "Source: spectrumistechnology.com"
+    },
+    {
+     "type": "checklist",
+     "id": "is-this-you",
+     "alt": true,
+     "eyebrow": "Is this you?",
+     "heading": "Six signs your technology is {{costing you more}} than it should",
+     "intro": "Check what sounds familiar.",
+     "items": [
+      "Cartridges go on a credit card and nobody sees the whole print bill",
+      "Your IT person is fixing printers",
+      "Nobody has tested a restore of your backups",
+      "You cannot answer the cyber insurance questionnaire with confidence",
+      "A reused password would open your email",
+      "New computers pile up in the hallway before anyone can set them up"
+     ],
+     "messages": [
+      "Check what sounds familiar.",
+      "One is normal.",
+      "Two is worth a conversation.",
+      "Three or more, and it is time to talk."
+     ],
+     "cta_label": "Talk to an Expert",
+     "cta_href": "contact.html"
+    },
+    {
+     "type": "tabs",
+     "id": "markets",
+     "eyebrow": "Industries",
+     "heading": "We know how your {{kind of office}} works",
+     "items": [
+      {
+       "label": "Healthcare",
+       "title": "Healthcare",
+       "body": "Forms, labels and charts leave the tray every day. Secure release and scan-to-chart keep them out of the wrong hands.",
+       "bullets": [
+        "Texas now limits where records can live.",
+        "Tighter HIPAA security rules are proposed.",
+        "Texas requires AI disclosure in care."
+       ],
+       "image": "assets/photo-12.webp",
+       "image_alt": "Healthcare",
+       "href": "industries/healthcare.html",
+       "link_label": "Healthcare solutions"
+      },
+      {
+       "label": "Legal",
+       "title": "Legal",
+       "body": "Filings, exhibits and discovery still get printed and scanned. Secure release and searchable scans keep them controlled.",
+       "bullets": [
+        "Cloud files carry the same duty.",
+        "Confidentiality is a technology question now.",
+        "The Texas Bar has spoken on AI."
+       ],
+       "image": "assets/photo-11.webp",
+       "image_alt": "Legal",
+       "href": "industries/legal.html",
+       "link_label": "Legal solutions"
+      },
+      {
+       "label": "Finance",
+       "title": "Finance",
+       "body": "Tax documents sitting in an output tray are client data. Secure release and scan-to-folder keep them accounted for.",
+       "bullets": [
+        "Tax season leaves no room for downtime.",
+        "The FTC Safeguards Rule covers tax preparers.",
+        "AI tools are another place client data can go."
+       ],
+       "image": "assets/photo-4.webp",
+       "image_alt": "Finance",
+       "href": "industries/finance.html",
+       "link_label": "Finance solutions"
+      },
+      {
+       "label": "Education",
+       "title": "Education",
+       "body": "Worksheets, packets and notices add up. Managed print keeps devices working and costs predictable.",
+       "bullets": [
+        "Buying through contracts you already use.",
+        "Texas districts must have a cybersecurity plan.",
+        "AI training is now on the calendar."
+       ],
+       "image": "assets/photo-11.webp",
+       "image_alt": "Education",
+       "href": "industries/education.html",
+       "link_label": "Education solutions"
+      },
+      {
+       "label": "Government",
+       "title": "Government",
+       "body": "Scanning paper records into searchable files makes retention and open-records work faster.",
+       "bullets": [
+        "Buy through the contracts you already use.",
+        "Texas created a Cyber Command.",
+        "AI training now reaches local government."
+       ],
+       "image": "assets/photo-10.webp",
+       "image_alt": "Government",
+       "href": "industries/government.html",
+       "link_label": "Government solutions"
+      }
+     ]
+    },
+    {
+     "type": "services",
+     "id": "services",
+     "heading": "Six solutions, one team",
+     "intro": "Managed IT, cybersecurity, print and web.",
+     "items": [
+      [
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
+       "services/managed-print.html"
+      ],
+      [
+       "Imaging & Asset Tagging",
+       "We procure, image, tag, store and deliver your computers so people open a device that simply works.",
+       "services/imaging-asset-tagging.html"
+      ],
+      [
+       "Web & Automation",
+       "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch.",
+       "services/web-automation.html"
+      ]
+     ]
+    },
+    {
+     "type": "timeline",
+     "id": "story",
+     "eyebrow": "Our story",
+     "heading": "A legacy of {{innovation}} in El Paso",
+     "intro": "Milestones from the Spectrum story.",
+     "items": [
+      [
+       "1903",
+       "Our beginning",
+       "The company is founded in El Paso."
+      ],
+      [
+       "1911",
+       "The mimeograph",
+       "Fred Norton, Sr. signs on as the local authorized distributor for the A.B. Dick mimeograph machine."
+      ],
+      [
+       "1958",
+       "A.B. Dick Products of El Paso",
+       "The business takes the name A.B. Dick Products of El Paso."
+      ],
+      [
+       "1970",
+       "The first office copiers",
+       "Office copiers join the line."
+      ],
+      [
+       "1986",
+       "A new vision",
+       "The story marks 1986 as a new vision for the company."
+      ],
+      [
+       "2013",
+       "Kyle Elliott named President and CEO",
+       "Kyle Elliott becomes President and CEO."
+      ],
+      [
+       "2017",
+       "Web Services division",
+       "The Web Services division is established."
+      ],
+      [
+       "2019",
+       "Cybersecurity division",
+       "The Cybersecurity division is established."
+      ],
+      [
+       "2026",
+       "AI services introduced",
+       "AI services join the line."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "id": "industries",
+     "alt": true,
+     "heading": "Industries we serve",
+     "intro": "Technology shaped around the way each industry operates.",
+     "items": [
+      [
+       "Healthcare",
+       "Healthcare",
+       "Print, IT, cybersecurity and AI for clinics and practices.",
+       "Healthcare solutions",
+       "industries/healthcare.html"
+      ],
+      [
+       "Legal",
+       "Legal",
+       "Print, IT, cybersecurity and AI for law firms.",
+       "Legal solutions",
+       "industries/legal.html"
+      ],
+      [
+       "Finance",
+       "Finance",
+       "Print, IT, cybersecurity and AI for accounting, tax and financial offices.",
+       "Finance solutions",
+       "industries/finance.html"
+      ],
+      [
+       "Education",
+       "Education",
+       "Print, IT, cybersecurity and AI for schools and districts.",
+       "Education solutions",
+       "industries/education.html"
+      ],
+      [
+       "Government",
+       "Government",
+       "Print, IT, cybersecurity and AI for cities, counties and agencies.",
+       "Government solutions",
+       "industries/government.html"
+      ],
+      [
+       "Manufacturing",
+       "Manufacturing",
+       "Print, IT, cybersecurity and AI for plants, warehouses and front offices.",
+       "Manufacturing solutions",
+       "industries/manufacturing.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadership",
+     "id": "leaders",
+     "heading": "The people behind {{the promise}}",
+     "intro": "Leadership, in the order Spectrum lists them.",
+     "people": [
+      [
+       "Kyle Elliott",
+       "President & CEO"
+      ],
+      [
+       "Jake Elliott",
+       "VP & Chief Revenue Officer"
+      ],
+      [
+       "John Buraczyk",
+       "VP & Chief Technology Officer"
+      ],
+      [
+       "Matt Elliott",
+       "VP of Operations"
+      ],
+      [
+       "Chris Plesant",
+       "VP & Chief Culture Officer"
+      ],
+      [
+       "Ruth Godfrey",
+       "VP of Administration"
+      ]
+     ]
+    },
+    {
+     "type": "map",
+     "id": "map",
+     "heading": "Three offices, {{one local team}}",
+     "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.",
+     "region": "borderplex",
+     "ring": 18,
+     "items": [
+      {
+       "name": "El Paso, Pellicano Dr.",
+       "lon": -106.3,
+       "lat": 31.77,
+       "href": "locations/el-paso.html",
+       "sub": "11550 Pellicano Dr., El Paso, TX",
+       "hq": true,
+       "link": "Office page",
+       "label_dy": 22,
+       "ring": false
+      },
+      {
+       "name": "El Paso, Doniphan Dr.",
+       "lon": -106.57,
+       "lat": 31.83,
+       "href": "locations/el-paso.html",
+       "sub": "4500 Doniphan Dr., El Paso, TX",
+       "hq": false,
+       "link": "Office page",
+       "label_dy": -12,
+       "ring": false
+      },
+      {
+       "name": "Las Cruces, Commerce Dr.",
+       "lon": -106.76,
+       "lat": 32.32,
+       "href": "locations/las-cruces.html",
+       "sub": "1135 Commerce Dr., Las Cruces, NM",
+       "hq": false,
+       "link": "Office page",
+       "label_dy": 4,
+       "ring": false
+      }
+     ]
+    },
+    {
+     "type": "testimonials",
+     "id": "voices",
+     "alt": true,
+     "layout": "feature",
+     "eyebrow": "What our customers say",
+     "heading": "In customers' own words",
+     "items": [
+      [
+       "If you are looking for a trusted IT partner that provides timely and competent IT support in the El Paso area, these guys are the real deal.",
+       "Cesar Echavarria",
+       "Google review"
+      ],
+      [
+       "From day one I felt comfortable with this company. Everything was very well explained and until this day I haven't had any issues on my services.",
+       "Rosa Reyes",
+       "Google review"
+      ],
+      [
+       "Definitely recommend this place! Amazing company and amazing customer service.",
+       "Janessa Garcia",
+       "Google review"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "id": "faq",
+     "alt": true,
+     "heading": "Questions we get on the first call",
+     "items": [
+      [
+       "What does Spectrum do?",
+       "Managed IT, cybersecurity, print and document solutions, and web and automation, delivered by one local team."
+      ],
+      [
+       "Where are you?",
+       "Two offices in El Paso and one in Las Cruces, New Mexico."
+      ],
+      [
+       "Can we buy through a public contract?",
+       "Yes. Spectrum sells through Texas DIR, Region 19, New Mexico and GSA contracts."
+      ],
+      [
+       "Is there a quick way to check our exposure?",
+       "The free outside-in security check on spectrumistechnology.com takes under a minute and needs no sign-up."
+      ]
+     ]
+    },
+    {
+     "type": "contact",
+     "id": "contact",
+     "heading": "Ready to keep your business moving?",
+     "body": "Tell us about your office and an account executive will call you first thing next business day.",
+     "options": [
+      "Copiers & Printers",
+      "Managed Print",
+      "Managed IT",
+      "Cybersecurity",
+      "Web & Automation",
+      "Document Management",
+      "AI",
+      "Imaging & Asset Tagging",
+      "Business Process Optimization",
+      "Not sure yet"
+     ],
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services.html",
+   "title": "Solutions: Managed IT, Security, Print and Web | Spectrum Technologies",
+   "description": "Managed IT, cybersecurity, copiers and managed print, imaging and asset tagging, and web and automation. One local team in El Paso and Las Cruces.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Solutions",
+     "heading": "One partner for the technology your {{office runs on}}.",
+     "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "wheel",
+     "id": "wheel",
+     "eyebrow": "Our solutions",
+     "heading": "Hover a segment",
+     "intro": "Each solution has its own page.",
+     "items": [
+      [
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "services/managed-it.html",
+       "Managed IT"
+      ],
+      [
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "services/cybersecurity.html",
+       "Cybersecurity"
+      ],
+      [
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "services/copiers-printers.html",
+       "Copiers & Printers"
+      ],
+      [
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
+       "services/managed-print.html",
+       "Managed Print Services"
+      ],
+      [
+       "Imaging & Asset Tagging",
+       "We procure, image, tag, store and deliver your computers so people open a device that simply works.",
+       "services/imaging-asset-tagging.html",
+       "Imaging & Asset Tagging"
+      ],
+      [
+       "Web & Automation",
+       "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch.",
+       "services/web-automation.html",
+       "Web & Automation"
+      ]
+     ],
+     "panel_eyebrow": "Hover a segment",
+     "link_label": "See the solution"
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "The six solutions",
+     "intro": "What changes, what is included, and the questions people ask.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ],
+      [
+       "Imaging & Asset Tagging",
+       "Imaging & Asset Tagging",
+       "We procure, image, tag, store and deliver your computers so people open a device that simply works.",
+       "See Imaging & Asset Tagging",
+       "services/imaging-asset-tagging.html"
+      ],
+      [
+       "Web & Automation",
+       "Web & Automation",
+       "Websites, online stores and automated processes, designed and run by a local team that sticks around after.",
+       "See Web & Automation",
+       "services/web-automation.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about our solutions",
+     "items": [
+      [
+       "Can we start with one solution?",
+       "Yes. Spectrum is one partner for IT, security, print and web, and you can begin with the line that matters most."
+      ],
+      [
+       "Is there a free place to start?",
+       "Yes. The free technology assessment is a no-pressure review of your IT, security and print environment."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/managed-it.html",
+   "title": "Managed IT in El Paso | Spectrum Technologies",
+   "description": "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team. Help desk, monitoring, Microsoft 365, security and senior.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Managed IT",
+     "services/managed-it.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Managed IT",
+     "heading": "IT that drives business forward, from a team {{down the road}}.",
+     "subhead": "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team in El Paso and Las Cruces.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All solutions",
+      "href": "services.html"
+     },
+     "image": "assets/photo-3.webp",
+     "image_alt": "Managed IT",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What changes",
+     "heading": "What changes with Spectrum managed IT",
+     "items": [
+      [
+       "Monitoring that does not clock out",
+       "Workstations and servers report in around the clock, so trouble shows up before you feel it."
+      ],
+      [
+       "Backups that get tested",
+       "Backups are monitored daily and restores are tested, with a written plan for getting you running again."
+      ],
+      [
+       "Patching after hours",
+       "Security and system updates are tested and installed on a schedule, after hours."
+      ],
+      [
+       "Security built in",
+       "Multi-factor sign-in, endpoint protection, email filtering and staff awareness training come standard."
+      ],
+      [
+       "Microsoft 365, kept right",
+       "Mailboxes, Teams, SharePoint, OneDrive, licences and security settings set up properly and kept that way."
+      ],
+      [
+       "A roadmap and a budget",
+       "A senior advisor reviews what has happened, plans what is next and explains the costs."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From the help desk you hold for to the one you know",
+     "before": {
+      "eyebrow": "Today",
+      "title": "Hold music and strangers",
+      "body": "IT is a person who left, a vendor who answers when they can, or nobody.",
+      "items": [
+       "Passwords, email and printers wait in a queue",
+       "Backups nobody has tested",
+       "Updates that land mid-morning"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "A local team that knows your office",
+      "body": "One partner for IT, security and print, with a named escalation path.",
+      "items": [
+       "Level 1 fixes answered by a person who knows your office",
+       "Restores tested, with a written recovery plan",
+       "Patches installed after hours"
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "Your help desk",
+     "heading": "Level 1 to Level 3, so the right person has the problem",
+     "intro": "The right expertise at every level, from quick fixes to complex projects.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Level 1",
+       "when": "Everyday fixes",
+       "summary": "Passwords, email, printers and software questions.",
+       "title": "Everyday fixes",
+       "body": "Passwords, email, printers and software questions, answered by a person who knows your office.",
+       "receive": [
+        "Fast answers to common questions"
+       ]
+      },
+      {
+       "label": "Level 2",
+       "when": "Advanced support",
+       "summary": "Servers, networks and Microsoft 365.",
+       "title": "Advanced support",
+       "body": "Stubborn problems with servers, networks and Microsoft 365.",
+       "receive": [
+        "A specialist on the harder problem"
+       ]
+      },
+      {
+       "label": "Level 3",
+       "when": "Senior systems engineers",
+       "summary": "The people who stand behind the hard projects.",
+       "title": "Senior systems engineers",
+       "body": "The people who design, rebuild and stand behind the hard projects.",
+       "receive": [
+        "Design and rebuild work from senior engineers"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team. The list is what the Spectrum team does under this line.",
+     "bullets": [
+      "Help desk support",
+      "Monitoring and maintenance",
+      "Security tools and updates",
+      "Backup monitoring and test restores",
+      "Microsoft 365 administration",
+      "Strategy reviews and roadmap",
+      "Hardware procurement and lifecycle: Dell and HP computers, Cisco Meraki networking and Scale Computing servers"
+     ],
+     "image": "assets/photo-3.webp",
+     "flip": true
+    },
+    {
+     "type": "testimonials",
+     "alt": true,
+     "heading": "What customers say",
+     "items": [
+      [
+       "They are responsive and provide a dedicated support person to your account. Overall it was a great experience.",
+       "Tabitha Burke",
+       "Google review"
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "heading": "Related solutions",
+     "intro": "One partner for the technology your office runs on.",
+     "items": [
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about managed it",
+     "items": [
+      [
+       "What does managed IT include?",
+       "Help desk support, monitoring and maintenance, security tools and updates, backup monitoring with test restores, Microsoft 365 administration, and strategy reviews with a roadmap, at one predictable monthly cost."
+      ],
+      [
+       "Do you work with our own IT staff?",
+       "Yes. Spectrum offers co-managed IT and staff augmentation for offices that have their own IT people and want a team beside them."
+      ],
+      [
+       "What hardware do you supply?",
+       "Dell and HP computers, Cisco Meraki networking and Scale Computing servers, sourced, set up, delivered and retired on a plan."
+      ],
+      [
+       "Who answers the phone?",
+       "A local help desk. Level 1 handles everyday fixes, Level 2 takes advanced problems, and Level 3 senior systems engineers stand behind the hard projects."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/cybersecurity.html",
+   "title": "Cybersecurity in El Paso | Spectrum Technologies",
+   "description": "Consulting, protection, monitoring and training for organizations across the Borderplex. Consulting, protection, monitoring and training for organizations.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Cybersecurity",
+     "services/cybersecurity.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Cybersecurity",
+     "heading": "Security watched over by people you can {{actually meet}}.",
+     "subhead": "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All solutions",
+      "href": "services.html"
+     },
+     "image": "assets/photo-4.webp",
+     "image_alt": "Cybersecurity",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What changes",
+     "heading": "What changes with Spectrum cybersecurity",
+     "items": [
+      [
+       "A real-looking invoice",
+       "Criminals take over an email account and send payment changes that look routine. A call-back habit stops it."
+      ],
+      [
+       "One reused password",
+       "Without multi-factor sign-in, a single stolen password opens email, files and everything connected to them."
+      ],
+      [
+       "Ransomware on a Friday",
+       "Whether you recover in hours or weeks depends on backups nobody has tested. We test them."
+      ],
+      [
+       "The questionnaire you cannot answer",
+       "Cyber insurers and larger customers ask detailed security questions. We help you answer them accurately."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From not knowing to a plan you can show",
+     "before": {
+      "eyebrow": "Today",
+      "title": "The questionnaire you cannot answer",
+      "body": "Insurers and larger customers ask detailed questions, and guessing is its own risk.",
+      "items": [
+       "A reused password opens everything",
+       "Backups nobody has tested",
+       "No written plan"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "Findings ranked by risk",
+      "body": "An honest assessment, then a practical plan that fits your budget.",
+      "items": [
+       "Findings in plain language, not a hundred-page scare",
+       "Multi-factor sign-in on email and key systems",
+       "Training that takes minutes, with phishing tests that teach"
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "How it works",
+     "heading": "Assess, prioritize, protect, then keep watch",
+     "intro": "Four stages, from the first look to the habit.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Assess",
+       "when": "Stage 1",
+       "summary": "Find the gaps and rank them.",
+       "title": "Assess",
+       "body": "We look at your business the way an attacker would.",
+       "receive": [
+        "Findings ranked by risk"
+       ]
+      },
+      {
+       "label": "Prioritize",
+       "when": "Stage 2",
+       "summary": "Fix what matters most first.",
+       "title": "Prioritize",
+       "body": "A practical plan that fits your budget.",
+       "receive": [
+        "A plan in order of risk"
+       ]
+      },
+      {
+       "label": "Protect",
+       "when": "Stage 3",
+       "summary": "Put the right tools and settings in place.",
+       "title": "Protect",
+       "body": "Multi-factor sign-in, endpoint protection, email security and protected backups.",
+       "receive": [
+        "Tools and settings in place"
+       ]
+      },
+      {
+       "label": "Monitor and train",
+       "when": "Stage 4",
+       "summary": "Keep watch, and keep your people sharp.",
+       "title": "Monitor and train",
+       "body": "Alerts watched by people, short lessons and phishing tests for employees, and a call-back habit for payment changes.",
+       "receive": [
+        "Monitoring with a plan for what happens next",
+        "Staff training"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Consulting, protection, monitoring and training for organizations across the Borderplex. The list is what the Spectrum team does under this line.",
+     "bullets": [
+      "Security assessment",
+      "Multi-factor sign-in",
+      "Endpoint protection",
+      "Email security",
+      "Monitoring and response",
+      "Backup and recovery",
+      "Security awareness training",
+      "Policies and questionnaires"
+     ],
+     "image": "assets/photo-4.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "heading": "Related solutions",
+     "intro": "One partner for the technology your office runs on.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about cybersecurity",
+     "items": [
+      [
+       "What does a security assessment give me?",
+       "Findings ranked by risk, in plain language, then a practical plan that fits your budget."
+      ],
+      [
+       "Does Texas law affect small businesses?",
+       "Since September 1, 2025, a Texas law (SB 2610) limits certain damages after a data breach for businesses with fewer than 250 employees that maintain a cybersecurity program based on a recognized framework. This is general information, not legal advice; ask your attorney how it applies to you."
+      ],
+      [
+       "Can you help with insurance forms?",
+       "Yes. We help with security policies, insurance forms and customer requirements, and with the technical program behind the answers."
+      ],
+      [
+       "Is there a quick way to see where we stand?",
+       "Run the free outside-in security check on spectrumistechnology.com. It takes under a minute."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/copiers-printers.html",
+   "title": "Copiers & Printers in El Paso | Spectrum Technologies",
+   "description": "Canon, Sharp and HP devices, installed and serviced by a local team. Canon, Sharp and HP devices, installed and serviced by a local team with parts and.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Copiers & Printers",
+     "services/copiers-printers.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Copiers and printers",
+     "heading": "Copiers and printers, {{handled}}.",
+     "subhead": "Canon, Sharp and HP devices, installed and serviced by a local team with parts and toner already in stock.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All solutions",
+      "href": "services.html"
+     },
+     "image": "assets/photo-6.webp",
+     "image_alt": "Copiers & Printers",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What changes",
+     "heading": "What changes with Spectrum copiers and printers",
+     "items": [
+      [
+       "Desktop printers",
+       "Reliable, compact printing for small teams."
+      ],
+      [
+       "Office multifunction",
+       "Print, scan and copy for busy workplaces."
+      ],
+      [
+       "Production print",
+       "High-volume, professional output."
+      ],
+      [
+       "Wide format",
+       "Plans, posters and large-format prints."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From whatever was cheapest to the right class of device",
+     "before": {
+      "eyebrow": "Today",
+      "title": "A mix of desktop printers",
+      "body": "Small printers cost little to buy and a lot to run.",
+      "items": [
+       "Several cartridge types to stock",
+       "Nobody owns the service call",
+       "Wrong class of device for the volume"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "A device class matched to how you print",
+      "body": "Canon, Sharp or HP, installed and serviced locally.",
+      "items": [
+       "Desktop, office multifunction, production or wide format as needed",
+       "Parts and toner already in stock",
+       "One local team to call"
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "Choosing a device",
+     "heading": "Four steps from a question to a device that is installed",
+     "intro": "The print planner on this page asks five questions and points you to a device class.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Tell us",
+       "when": "Step 1",
+       "summary": "A new device, a lease to replace, or managed print.",
+       "title": "Tell us what you need",
+       "body": "Tell us what you need and how much you print.",
+       "receive": [
+        "Your answers to five short questions"
+       ]
+      },
+      {
+       "label": "Match",
+       "when": "Step 2",
+       "summary": "We point you to a device class.",
+       "title": "We match a device class",
+       "body": "A starting point. We confirm the right model after a quick walkthrough.",
+       "receive": [
+        "A device class and a walkthrough"
+       ]
+      },
+      {
+       "label": "Install",
+       "when": "Step 3",
+       "summary": "Installed by a local team.",
+       "title": "Installed locally",
+       "body": "Canon, Sharp and HP devices installed by a local team.",
+       "receive": [
+        "A device that is installed"
+       ]
+      },
+      {
+       "label": "Service",
+       "when": "Step 4",
+       "summary": "Serviced with parts and toner in stock.",
+       "title": "Serviced locally",
+       "body": "Parts and toner already in stock.",
+       "receive": [
+        "A local team to call"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Canon, Sharp and HP devices, installed and serviced by a local team. The list is what the Spectrum team does under this line.",
+     "bullets": [
+      "Canon imageFORCE, imageRUNNER ADVANCE DX, imageCLASS, imagePRESS and imagePROGRAF",
+      "Sharp BP Advanced, BP Essentials and BP High-Speed Color Office series",
+      "HP LaserJet, Color LaserJet Enterprise, OfficeJet Pro and DesignJet",
+      "On-Demand Print Shop for jobs bigger than your office copier"
+     ],
+     "image": "assets/photo-6.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "heading": "Related solutions",
+     "intro": "One partner for the technology your office runs on.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about copiers & printers",
+     "items": [
+      [
+       "Which brands do you install and service?",
+       "Canon, Sharp and HP. The list of product families on the page is not exhaustive: if you run it or want it, ask us."
+      ],
+      [
+       "Can you replace a lease?",
+       "Yes. The print planner on the page starts with three choices: a new device, replacing a lease, or managed print."
+      ],
+      [
+       "Do you do commercial printing?",
+       "Yes. The On-Demand Print Shop handles commercial printing for everyday business documents, booklets, promotional products and wide-format output, with graphic design help to get files print-ready."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/managed-print.html",
+   "title": "Managed Print Services in El Paso | Spectrum Technologies",
+   "description": "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page. We monitor printers, deliver toner.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Managed Print Services",
+     "services/managed-print.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "SPARK managed print",
+     "heading": "Printing you {{never have to think about}}.",
+     "subhead": "We monitor printers, deliver toner before you run out, and fix what breaks, for one predictable cost per page.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All solutions",
+      "href": "services.html"
+     },
+     "image": "assets/mps-1-1200.jpg",
+     "image_alt": "Generated illustration: Managed Print Services",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What changes",
+     "heading": "What changes with Spectrum managed print",
+     "items": [
+      [
+       "The cheaper the printer, the more each page costs",
+       "Small desktop printers cost little to buy and a lot to run. Their cartridges are small and expensive."
+      ],
+      [
+       "Nobody sees the whole bill",
+       "Cartridges on a credit card, a service call here, an hour of IT time there. The real cost of printing is invisible."
+      ],
+      [
+       "You run out at the worst moment",
+       "Then comes the rush order, or the closet full of cartridges for printers you no longer own."
+      ],
+      [
+       "Your IT person is fixing printers",
+       "Jams, drivers and scan-to-email problems eat hours that should go to real IT work."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From five printers and five cartridges to one invoice",
+     "before": {
+      "eyebrow": "Today",
+      "title": "Nobody tracking any of it",
+      "body": "Five printers, five different cartridges and nobody tracking any of it.",
+      "items": [
+       "Cartridges on a credit card",
+       "A service call here, an hour of IT time there",
+       "Running out at the worst moment"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "One predictable cost per page",
+      "body": "Devices, toner, parts and service on a single bill.",
+      "items": [
+       "Toner shipped before the cartridge is empty",
+       "Page counts reported automatically",
+       "Our own technicians, with parts stocked locally"
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "The SPARK process",
+     "heading": "Scan, Plan, Adapt, Refine, Keep improving",
+     "intro": "How a managed print program runs.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Scan",
+       "when": "S",
+       "summary": "Evaluate the devices you have.",
+       "title": "Scan",
+       "body": "We evaluate your existing print devices and how they are being used today.",
+       "receive": [
+        "A count of every device and what each page costs"
+       ]
+      },
+      {
+       "label": "Plan",
+       "when": "P",
+       "summary": "Build a plan around your office.",
+       "title": "Plan",
+       "body": "We analyze what we find and build a print plan around your office.",
+       "receive": [
+        "A print plan"
+       ]
+      },
+      {
+       "label": "Adapt",
+       "when": "A",
+       "summary": "Streamline document workflows.",
+       "title": "Adapt",
+       "body": "We automate and streamline document workflows so printing stops landing on your IT team.",
+       "receive": [
+        "Workflows that take work off IT"
+       ]
+      },
+      {
+       "label": "Refine",
+       "when": "R",
+       "summary": "Review costs on an ongoing basis.",
+       "title": "Refine",
+       "body": "We review costs on an ongoing basis and apply savings where they show up.",
+       "receive": [
+        "Cost reviews"
+       ]
+      },
+      {
+       "label": "Keep improving",
+       "when": "K",
+       "summary": "Keep monitoring performance and supplies.",
+       "title": "Keep improving",
+       "body": "We keep monitoring device performance, maintenance and supply levels.",
+       "receive": [
+        "Ongoing monitoring"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page. The list is what the Spectrum team does under this line.",
+     "bullets": [
+      "Fleet assessment",
+      "Remote monitoring of page counts and toner levels",
+      "Just-in-time toner",
+      "Service and parts from our own technicians",
+      "Right-sizing",
+      "Print rules and secure release at the device",
+      "Reporting by device and department",
+      "One invoice for devices, toner, parts and service"
+     ],
+     "image": "assets/mps-1-1200.jpg",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "heading": "Related solutions",
+     "intro": "One partner for the technology your office runs on.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about managed print services",
+     "items": [
+      [
+       "What is SPARK?",
+       "Spectrum's managed print process: Scan, Plan, Adapt, Refine, and Keep improving."
+      ],
+      [
+       "How does toner arrive?",
+       "We see a cartridge running low and ship the next one before it is empty. Page counts and toner levels are reported automatically, so there are no meter reads."
+      ],
+      [
+       "Can you help with scanning and document workflows?",
+       "Yes. Scan to email, folders or the systems you already use, searchable digital files, secure print release, and print management software such as uniFLOW and PaperCut."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/imaging-asset-tagging.html",
+   "title": "Imaging & Asset Tagging in El Paso | Spectrum Technologies",
+   "description": "We procure, image, tag, store and deliver your computers so people open a device that simply works. We procure, image, tag, store and deliver your.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Imaging & Asset Tagging",
+     "services/imaging-asset-tagging.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Imaging and asset tagging",
+     "heading": "New devices, ready to work the {{moment they arrive}}.",
+     "subhead": "We procure, image, tag, store and deliver your computers, so your people open a device that simply works.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All solutions",
+      "href": "services.html"
+     },
+     "image": "assets/it-1200.jpg",
+     "image_alt": "Generated illustration: Imaging & Asset Tagging",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What changes",
+     "heading": "What changes with Spectrum imaging and asset tagging",
+     "items": [
+      [
+       "Pallets in the hallway",
+       "Hundreds of boxes arrive at once and there is nowhere to put them. We stage them in our warehouse."
+      ],
+      [
+       "Your IT team is not an assembly line",
+       "Weeks of imaging and labelling pull technicians away from the people they support. We do it instead."
+      ],
+      [
+       "Know where everything is",
+       "Tags recorded against serial numbers and a live inventory view, from our dock to your desk."
+      ],
+      [
+       "The calendar does not move",
+       "The school year starts or the fiscal year ends whether the devices are ready or not. We release stock in waves."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From pallets in the hallway to devices at the desk",
+     "before": {
+      "eyebrow": "Today",
+      "title": "Buying the devices is the easy part",
+      "body": "Hundreds of boxes arrive at once and nobody is free to unbox them.",
+      "items": [
+       "Technicians imaging for weeks",
+       "Nobody knows where anything is",
+       "Deadlines that do not move"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "Devices that arrive ready",
+      "body": "Imaged, tagged and ready to hand out.",
+      "items": [
+       "Tags matched to serial numbers",
+       "A live view from our dock to your desk",
+       "Stock released in the waves you choose"
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "How it works",
+     "heading": "Procure, stage, tag, deliver",
+     "intro": "Four stages from purchase order to the desk.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Procure",
+       "when": "01",
+       "summary": "We source your standard hardware.",
+       "title": "Procure",
+       "body": "Dell, HP and Lenovo devices sourced to your standard.",
+       "receive": [
+        "Devices to your standard"
+       ]
+      },
+      {
+       "label": "Stage and image",
+       "when": "02",
+       "summary": "Every device configured the same way.",
+       "title": "Stage and image",
+       "body": "To your image or Autopilot profile.",
+       "receive": [
+        "Configured devices"
+       ]
+      },
+      {
+       "label": "Tag and stock",
+       "when": "03",
+       "summary": "Tagged, recorded and held in our warehouse.",
+       "title": "Tag and stock",
+       "body": "Asset tags applied to your scheme and matched to serial numbers.",
+       "receive": [
+        "Records ready to load into your inventory system"
+       ]
+      },
+      {
+       "label": "Deliver and set up",
+       "when": "04",
+       "summary": "Released on your schedule, installed if you want.",
+       "title": "Deliver and set up",
+       "body": "On-site setup and profile migration available.",
+       "receive": [
+        "Devices at the desk"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "We procure, image, tag, store and deliver your computers so people open a device that simply works. The list is what the Spectrum team does under this line.",
+     "bullets": [
+      "Procurement of Dell, HP and Lenovo devices",
+      "Gold image: yours, or help building one",
+      "Autopilot and Intune enrollment",
+      "Asset tagging to your numbering",
+      "Warehousing in our 25,000 sq ft local operations center",
+      "Inventory dashboard",
+      "Scheduled delivery in waves",
+      "On-site setup and profile migration"
+     ],
+     "image": "assets/it-1200.jpg",
+     "flip": true
+    },
+    {
+     "type": "testimonials",
+     "alt": true,
+     "heading": "What customers say",
+     "items": [
+      [
+       "The professionalism, attention to detail, on-time delivery and overall support throughout the project was outstanding!",
+       "Bill Skov",
+       "Google review"
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "heading": "Related solutions",
+     "intro": "One partner for the technology your office runs on.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about imaging & asset tagging",
+     "items": [
+      [
+       "Which devices do you handle?",
+       "Dell, HP and Lenovo."
+      ],
+      [
+       "Where is stock held?",
+       "In our 25,000 sq ft local operations center, until you need it."
+      ],
+      [
+       "Can you deliver in stages?",
+       "Yes. Devices are released in waves, by campus, department or floor."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/web-automation.html",
+   "title": "Web & Automation in El Paso | Spectrum Technologies",
+   "description": "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch. Websites, online stores and automated.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Web & Automation",
+     "services/web-automation.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Web and automation",
+     "heading": "Websites and workflows that {{earn their keep}}.",
+     "subhead": "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All solutions",
+      "href": "services.html"
+     },
+     "image": "assets/photo-8.webp",
+     "image_alt": "Web & Automation",
+     "image_w": 1200,
+     "image_h": 800
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What changes",
+     "heading": "What changes with Spectrum web and automation",
+     "items": [
+      [
+       "Informational sites for professional firms",
+       "Law, medical, financial and other service firms get clean, fast pages that make it easy to call, book or ask."
+      ],
+      [
+       "E-commerce",
+       "Stores with fast product pages, a short checkout and monitoring, so problems are caught before customers find them."
+      ],
+      [
+       "Web applications and customer portals",
+       "Quoting tools, order tracking, customer logins and internal dashboards, connected to the systems you already use."
+      ],
+      [
+       "Built to be found",
+       "Technical SEO and Google Search Console set up properly, by a Google Partner."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From a brochure nobody finds to a site that is built to be found",
+     "before": {
+      "eyebrow": "Today",
+      "title": "A site that was built and left",
+      "body": "More buyers ask Google or an AI assistant before they call anyone.",
+      "items": [
+       "Pages that load slowly on a phone",
+       "Forms nobody tracks",
+       "Updates wait on a developer"
+      ]
+     },
+     "after": {
+      "eyebrow": "With Spectrum",
+      "title": "A site that works for you",
+      "body": "Built so search engines and AI assistants can read it.",
+      "items": [
+       "Technical SEO and Search Console set up properly",
+       "Forms and calls tracked to the page and ad that produced them",
+       "Hosting, SSL, backups and monitoring handled"
+      ]
+     }
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "How a site gets built",
+     "heading": "Design, build, launch and improve",
+     "intro": "You see real pages in days.",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Design",
+       "when": "Step 1",
+       "summary": "Real page designs to react to.",
+       "title": "Design",
+       "body": "Real page designs to react to, not wireframes.",
+       "receive": [
+        "Page designs to react to"
+       ]
+      },
+      {
+       "label": "Build",
+       "when": "Step 2",
+       "summary": "Built fast and tested on phones first.",
+       "title": "Build",
+       "body": "Built fast and tested on phones first.",
+       "receive": [
+        "A working site"
+       ]
+      },
+      {
+       "label": "Launch and improve",
+       "when": "Step 3",
+       "summary": "Tracking from day one.",
+       "title": "Launch and improve",
+       "body": "Tracking from day one, steady improvements after.",
+       "receive": [
+        "Tracking and steady improvements"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch. The list is what the Spectrum team does under this line.",
+     "bullets": [
+      "Search: technical SEO and Google Search Console",
+      "Leads: forms and calls tracked to the page and ad that produced them",
+      "Speed: pages tuned to load fast on a phone",
+      "Uptime: hosting, SSL, backups and monitoring handled",
+      "Business process automation and AI for business"
+     ],
+     "image": "assets/photo-8.webp",
+     "flip": true
+    },
+    {
+     "type": "testimonials",
+     "alt": true,
+     "heading": "What customers say",
+     "items": [
+      [
+       "We are extremely pleased with our new website. The process was seamless and the outcome is phenomenal.",
+       "Henry Brutus",
+       "Google review"
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "heading": "Related solutions",
+     "intro": "One partner for the technology your office runs on.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about web & automation",
+     "items": [
+      [
+       "How is a site built?",
+       "Design, build, then launch and improve: real page designs to react to, built and tested on phones first, with tracking from day one."
+      ],
+      [
+       "Can my team update the site?",
+       "Yes. Sites are built so your team can update them without waiting on a developer."
+      ],
+      [
+       "Will AI assistants be able to read it?",
+       "Sites are built so both search engines and AI assistants can read them."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries.html",
+   "title": "Industries We Serve in El Paso | Spectrum Technologies",
+   "description": "Healthcare, legal, finance, education, government, manufacturing, construction and more. Technology shaped around how each industry operates, from a local team.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries",
+     "heading": "We know how your {{kind of office}} works.",
+     "subhead": "Technology shaped around the way each industry operates, with a regional briefing on what is changing in Texas and New Mexico.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "tabs",
+     "id": "markets",
+     "eyebrow": "Eleven industries",
+     "heading": "Pick yours",
+     "items": [
+      {
+       "label": "Healthcare",
+       "title": "Healthcare",
+       "body": "Print, IT, cybersecurity and AI for clinics and practices.",
+       "bullets": [
+        "Paper still carries patient data.",
+        "Texas now limits where records can live.",
+        "Tighter HIPAA security rules are proposed."
+       ],
+       "image": "assets/photo-12.webp",
+       "image_alt": "Healthcare",
+       "href": "industries/healthcare.html",
+       "link_label": "Healthcare solutions"
+      },
+      {
+       "label": "Legal",
+       "title": "Legal",
+       "body": "Print, IT, cybersecurity and AI for law firms.",
+       "bullets": [
+        "Paper still carries the case.",
+        "Cloud files carry the same duty.",
+        "Confidentiality is a technology question now."
+       ],
+       "image": "assets/photo-11.webp",
+       "image_alt": "Legal",
+       "href": "industries/legal.html",
+       "link_label": "Legal solutions"
+      },
+      {
+       "label": "Finance",
+       "title": "Finance",
+       "body": "Print, IT, cybersecurity and AI for accounting, tax and financial offices.",
+       "bullets": [
+        "Returns and statements still get printed.",
+        "Tax season leaves no room for downtime.",
+        "The FTC Safeguards Rule covers tax preparers."
+       ],
+       "image": "assets/photo-4.webp",
+       "image_alt": "Finance",
+       "href": "industries/finance.html",
+       "link_label": "Finance solutions"
+      },
+      {
+       "label": "Education",
+       "title": "Education",
+       "body": "Print, IT, cybersecurity and AI for schools and districts.",
+       "bullets": [
+        "Schools still run on copies.",
+        "Buying through contracts you already use.",
+        "Texas districts must have a cybersecurity plan."
+       ],
+       "image": "assets/photo-11.webp",
+       "image_alt": "Education",
+       "href": "industries/education.html",
+       "link_label": "Education solutions"
+      },
+      {
+       "label": "Government",
+       "title": "Government",
+       "body": "Print, IT, cybersecurity and AI for cities, counties and agencies.",
+       "bullets": [
+        "Records requests start at the scanner.",
+        "Buy through the contracts you already use.",
+        "Texas created a Cyber Command."
+       ],
+       "image": "assets/photo-10.webp",
+       "image_alt": "Government",
+       "href": "industries/government.html",
+       "link_label": "Government solutions"
+      },
+      {
+       "label": "Manufacturing",
+       "title": "Manufacturing",
+       "body": "Print, IT, cybersecurity and AI for plants, warehouses and front offices.",
+       "bullets": [
+        "A label that will not print stops a shipment.",
+        "The office and the floor share a network.",
+        "Defense work now comes with CMMC."
+       ],
+       "image": "assets/photo-6.webp",
+       "image_alt": "Manufacturing",
+       "href": "industries/manufacturing.html",
+       "link_label": "Manufacturing solutions"
+      },
+      {
+       "label": "Construction",
+       "title": "Construction",
+       "body": "Print, IT, cybersecurity and AI for contractors and builders.",
+       "bullets": [
+        "Plans still get printed big.",
+        "The trailer is an office now.",
+        "Invoice fraud targets builders."
+       ],
+       "image": "assets/photo-8.webp",
+       "image_alt": "Construction",
+       "href": "industries/construction.html",
+       "link_label": "Construction solutions"
+      },
+      {
+       "label": "Engineering",
+       "title": "Engineering",
+       "body": "Print, IT, cybersecurity and AI for engineering and design firms.",
+       "bullets": [
+        "The plotter is still mission-critical.",
+        "Design files are huge and irreplaceable.",
+        "Your seal is a security responsibility."
+       ],
+       "image": "assets/photo-4.webp",
+       "image_alt": "Engineering",
+       "href": "industries/engineering.html",
+       "link_label": "Engineering solutions"
+      },
+      {
+       "label": "Real Estate",
+       "title": "Real Estate",
+       "body": "Print, IT, cybersecurity and compliance for brokerages, title and property offices.",
+       "bullets": [
+        "Closings still mean paper.",
+        "Agents work from everywhere.",
+        "Wire fraud follows the closing."
+       ],
+       "image": "assets/photo-12.webp",
+       "image_alt": "Real Estate",
+       "href": "industries/real-estate.html",
+       "link_label": "Real Estate solutions"
+      },
+      {
+       "label": "Hospitality",
+       "title": "Hospitality",
+       "body": "Print, IT, cybersecurity and AI for hotels, restaurants and venues.",
+       "bullets": [
+        "Folios, tickets and menus still print.",
+        "Guests expect the Wi-Fi to work.",
+        "Card security rules got stricter."
+       ],
+       "image": "assets/photo-11.webp",
+       "image_alt": "Hospitality",
+       "href": "industries/hospitality.html",
+       "link_label": "Hospitality solutions"
+      },
+      {
+       "label": "Non-Profit",
+       "title": "Non-Profit",
+       "body": "Print, IT, cybersecurity and AI for nonprofits and community organizations.",
+       "bullets": [
+        "Mailers and reports are still part of fundraising.",
+        "Microsoft changed its nonprofit grants.",
+        "Donor data is a target."
+       ],
+       "image": "assets/photo-10.webp",
+       "image_alt": "Non-Profit",
+       "href": "industries/non-profit.html",
+       "link_label": "Non-Profit solutions"
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "Public sector",
+     "heading": "Purchasing contracts",
+     "items": [
+      [
+       "Texas DIR",
+       "Buy through Texas DIR."
+      ],
+      [
+       "Region 19",
+       "Allied States Cooperative, ESC Region 19."
+      ],
+      [
+       "New Mexico",
+       "New Mexico contracts."
+      ],
+      [
+       "GSA",
+       "Federal purchasing through GSA."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/healthcare.html",
+   "title": "IT, Print and Security for Healthcare in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for clinics and practices. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Healthcare",
+     "industries/healthcare.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Healthcare",
+     "heading": "Every room in your practice runs on {{technology}}.",
+     "subhead": "Print, IT, cybersecurity and AI for clinics and practices. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for healthcare in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: Texas SB 1188, Texas HB 149 (TRAIGA), HHS Office for Civil Rights.",
+     "items": [
+      [
+       "Paper still carries patient data.",
+       "Forms, labels and charts leave the tray every day. Secure release and scan-to-chart keep them out of the wrong hands."
+      ],
+      [
+       "Texas now limits where records can live.",
+       "Since September 2025, Texas law bars storing electronic medical records outside the United States, including through cloud vendors."
+      ],
+      [
+       "Tighter HIPAA security rules are proposed.",
+       "Federal regulators have proposed requiring multi-factor sign-in, encryption and regular testing. A final rule is projected for 2027."
+      ],
+      [
+       "Texas requires AI disclosure in care.",
+       "Since January 2026, Texas providers must tell patients when AI is used in their diagnosis or treatment."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in healthcare",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Front desk",
+       "when": "Stop 1",
+       "summary": "Check-in runs on paper and scans.",
+       "title": "Front desk",
+       "body": "Check-in runs on paper and scans.",
+       "receive": [
+        "Secure print release at the device",
+        "Scan straight to the patient record"
+       ]
+      },
+      {
+       "label": "Exam room",
+       "when": "Stop 2",
+       "summary": "When a workstation is down, the room is down.",
+       "title": "Exam room",
+       "body": "When a workstation is down, the room is down.",
+       "receive": [
+        "Workstations and sign-in that just work",
+        "A local help desk that knows your office"
+       ]
+      },
+      {
+       "label": "Back office",
+       "when": "Stop 3",
+       "summary": "The closet nobody thinks about protects everything.",
+       "title": "Back office",
+       "body": "The closet nobody thinks about protects everything.",
+       "receive": [
+        "Backups you can actually restore",
+        "Staff trained to spot phishing"
+       ]
+      },
+      {
+       "label": "Charting",
+       "when": "Stop 4",
+       "summary": "AI can save time on notes, if it is set up responsibly.",
+       "title": "Charting",
+       "body": "AI can save time on notes, if it is set up responsibly.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Disclosure and review built into the workflow"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when healthcare offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for healthcare: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-12.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for healthcare",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from healthcare offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for healthcare?",
+       "Paper still carries patient data. Texas now limits where records can live. Tighter HIPAA security rules are proposed. Texas requires AI disclosure in care."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/legal.html",
+   "title": "IT, Print and Security for Legal in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for law firms. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Legal",
+     "industries/legal.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Legal",
+     "heading": "Client confidence runs on your {{technology}}.",
+     "subhead": "Print, IT, cybersecurity and AI for law firms. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for legal in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: State Bar of Texas Professional Ethics Committee Opinions 680 and 705; ABA Formal Opinion 512.",
+     "items": [
+      [
+       "Paper still carries the case.",
+       "Filings, exhibits and discovery still get printed and scanned. Secure release and searchable scans keep them controlled."
+      ],
+      [
+       "Cloud files carry the same duty.",
+       "Texas ethics guidance treats cloud storage as acceptable when a firm takes reasonable care to protect client information."
+      ],
+      [
+       "Confidentiality is a technology question now.",
+       "Email, remote access and shared drives are where client information actually leaks."
+      ],
+      [
+       "The Texas Bar has spoken on AI.",
+       "Ethics Opinion 705 (February 2025) says lawyers may use generative AI, but must protect confidential information and verify what it produces."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in legal",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Front office",
+       "when": "Stop 1",
+       "summary": "Every matter starts as paper somewhere.",
+       "title": "Front office",
+       "body": "Every matter starts as paper somewhere.",
+       "receive": [
+        "Scan to the matter file, searchable",
+        "Secure print release for sensitive documents"
+       ]
+      },
+      {
+       "label": "Attorney's desk",
+       "when": "Stop 2",
+       "summary": "Billable hours stop when the computer does.",
+       "title": "Attorney's desk",
+       "body": "Billable hours stop when the computer does.",
+       "receive": [
+        "Workstations and Microsoft 365 kept running",
+        "A local help desk that knows your firm"
+       ]
+      },
+      {
+       "label": "File room",
+       "when": "Stop 3",
+       "summary": "Decades of client files deserve real protection.",
+       "title": "File room",
+       "body": "Decades of client files deserve real protection.",
+       "receive": [
+        "Backups you can actually restore",
+        "Sign-in security and staff phishing training"
+       ]
+      },
+      {
+       "label": "Drafting",
+       "when": "Stop 4",
+       "summary": "AI can speed up a draft, if client data stays protected.",
+       "title": "Drafting",
+       "body": "AI can speed up a draft, if client data stays protected.",
+       "receive": [
+        "Clear rules for which tools can see client information",
+        "Review steps built into the workflow"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when legal offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for legal: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-11.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for legal",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from legal offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for legal?",
+       "Paper still carries the case. Cloud files carry the same duty. Confidentiality is a technology question now. The Texas Bar has spoken on AI."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/finance.html",
+   "title": "IT, Print and Security for Finance in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for accounting, tax and financial offices. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Finance",
+     "industries/finance.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Finance",
+     "heading": "Your clients' numbers deserve better {{protection}}.",
+     "subhead": "Print, IT, cybersecurity and AI for accounting, tax and financial offices. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for finance in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: FTC Safeguards Rule (16 CFR Part 314); IRS Publication 4557.",
+     "items": [
+      [
+       "Returns and statements still get printed.",
+       "Tax documents sitting in an output tray are client data. Secure release and scan-to-folder keep them accounted for."
+      ],
+      [
+       "Tax season leaves no room for downtime.",
+       "When the tax or accounting software is down in March, nothing else matters."
+      ],
+      [
+       "The FTC Safeguards Rule covers tax preparers.",
+       "It requires a written security program, multi-factor sign-in and encryption, at firms of any size, and FTC notice of breaches affecting 500 or more people."
+      ],
+      [
+       "AI tools are another place client data can go.",
+       "Decide which tools may see client financial information before staff start pasting it in."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in finance",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Front desk",
+       "when": "Stop 1",
+       "summary": "Client paperwork arrives in every format.",
+       "title": "Front desk",
+       "body": "Client paperwork arrives in every format.",
+       "receive": [
+        "Scan straight to the client folder",
+        "Secure print release for returns and statements"
+       ]
+      },
+      {
+       "label": "Advisor's desk",
+       "when": "Stop 2",
+       "summary": "The meeting goes better when everything just opens.",
+       "title": "Advisor's desk",
+       "body": "The meeting goes better when everything just opens.",
+       "receive": [
+        "Workstations and software kept current",
+        "A local help desk that answers"
+       ]
+      },
+      {
+       "label": "Back office",
+       "when": "Stop 3",
+       "summary": "The Safeguards Rule lives in this closet.",
+       "title": "Back office",
+       "body": "The Safeguards Rule lives in this closet.",
+       "receive": [
+        "Multi-factor sign-in and encryption set up properly",
+        "Backups you can actually restore"
+       ]
+      },
+      {
+       "label": "After hours",
+       "when": "Stop 4",
+       "summary": "AI can help with the busywork, with guardrails.",
+       "title": "After hours",
+       "body": "AI can help with the busywork, with guardrails.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Client data kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when finance offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for finance: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-4.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for finance",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from finance offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for finance?",
+       "Returns and statements still get printed. Tax season leaves no room for downtime. The FTC Safeguards Rule covers tax preparers. AI tools are another place client data can go."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/education.html",
+   "title": "IT, Print and Security for Education in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for schools and districts. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Education",
+     "industries/education.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Education",
+     "heading": "Every classroom runs on {{technology}} now.",
+     "subhead": "Print, IT, cybersecurity and AI for schools and districts. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for education in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: Texas Education Code 11.175 (SB 820); Texas HB 3512; Texas Education Agency K-12 Cybersecurity Initiative.",
+     "items": [
+      [
+       "Schools still run on copies.",
+       "Worksheets, packets and notices add up. Managed print keeps devices working and costs predictable."
+      ],
+      [
+       "Buying through contracts you already use.",
+       "We sell through Texas DIR and Allied States Cooperative (ESC Region 19), so purchasing stays simple."
+      ],
+      [
+       "Texas districts must have a cybersecurity plan.",
+       "State law requires each district to adopt a cybersecurity policy, name a cybersecurity coordinator and report qualifying incidents to TEA."
+      ],
+      [
+       "AI training is now on the calendar.",
+       "Texas added annual AI awareness training for district cybersecurity coordinators in 2025."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in education",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Workroom",
+       "when": "Stop 1",
+       "summary": "The copier is the busiest machine on campus.",
+       "title": "Workroom",
+       "body": "The copier is the busiest machine on campus.",
+       "receive": [
+        "Devices sized for real classroom volume",
+        "Toner and service from a local team"
+       ]
+      },
+      {
+       "label": "Classroom",
+       "when": "Stop 2",
+       "summary": "A lesson stalls when the display will not connect.",
+       "title": "Classroom",
+       "body": "A lesson stalls when the display will not connect.",
+       "receive": [
+        "Interactive displays and devices that work together",
+        "Help that understands a bell schedule"
+       ]
+      },
+      {
+       "label": "Network closet",
+       "when": "Stop 3",
+       "summary": "Student data sits behind this door.",
+       "title": "Network closet",
+       "body": "Student data sits behind this door.",
+       "receive": [
+        "Backups you can actually restore",
+        "Staff trained to spot phishing"
+       ]
+      },
+      {
+       "label": "Planning period",
+       "when": "Stop 4",
+       "summary": "AI is already in the building. A policy should be too.",
+       "title": "Planning period",
+       "body": "AI is already in the building. A policy should be too.",
+       "receive": [
+        "Clear rules for staff use of AI tools",
+        "Student information kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when education offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for education: Managed Print Services, Imaging & Asset Tagging, Cybersecurity"
+     ],
+     "image": "assets/photo-11.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for education",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ],
+      [
+       "Imaging & Asset Tagging",
+       "Imaging & Asset Tagging",
+       "We procure, image, tag, store and deliver your computers so people open a device that simply works.",
+       "See Imaging & Asset Tagging",
+       "services/imaging-asset-tagging.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from education offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for education?",
+       "Schools still run on copies. Buying through contracts you already use. Texas districts must have a cybersecurity plan. AI training is now on the calendar."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/government.html",
+   "title": "IT, Print and Security for Government in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for cities, counties and agencies. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Government",
+     "industries/government.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Government",
+     "heading": "Public service runs on reliable {{systems}}.",
+     "subhead": "Print, IT, cybersecurity and AI for cities, counties and agencies. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for government in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: Texas HB 150 (Texas Cyber Command); Texas HB 3512; Texas Government Code Chapter 2054.",
+     "items": [
+      [
+       "Records requests start at the scanner.",
+       "Scanning paper records into searchable files makes retention and open-records work faster."
+      ],
+      [
+       "Buy through the contracts you already use.",
+       "We sell through Texas DIR, Allied States Cooperative (ESC Region 19) and GSA."
+      ],
+      [
+       "Texas created a Cyber Command.",
+       "A 2025 law set up the Texas Cyber Command to lead cybersecurity for state and local government. Local governments report security incidents to the state."
+      ],
+      [
+       "AI training now reaches local government.",
+       "Texas law added AI awareness training requirements for certain local government employees and officials in 2025."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in government",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Records",
+       "when": "Stop 1",
+       "summary": "Every ledger is a records request waiting to happen.",
+       "title": "Records",
+       "body": "Every ledger is a records request waiting to happen.",
+       "receive": [
+        "Scan paper records into searchable files",
+        "Devices that handle large and bound originals"
+       ]
+      },
+      {
+       "label": "The counter",
+       "when": "Stop 2",
+       "summary": "Residents notice when the system is down.",
+       "title": "The counter",
+       "body": "Residents notice when the system is down.",
+       "receive": [
+        "Workstations and Microsoft 365 kept running",
+        "A local help desk that knows your offices"
+       ]
+      },
+      {
+       "label": "Server room",
+       "when": "Stop 3",
+       "summary": "Small governments are targets too.",
+       "title": "Server room",
+       "body": "Small governments are targets too.",
+       "receive": [
+        "Backups you can actually restore",
+        "Staff trained to spot phishing"
+       ]
+      },
+      {
+       "label": "Agenda prep",
+       "when": "Stop 4",
+       "summary": "AI can draft the summary. A person still signs it.",
+       "title": "Agenda prep",
+       "body": "AI can draft the summary. A person still signs it.",
+       "receive": [
+        "Clear rules for staff use of AI tools",
+        "Sensitive information kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when government offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for government: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-10.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for government",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from government offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for government?",
+       "Records requests start at the scanner. Buy through the contracts you already use. Texas created a Cyber Command. AI training now reaches local government."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/manufacturing.html",
+   "title": "IT, Print and Security for Manufacturing in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for plants, warehouses and front offices. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Manufacturing",
+     "industries/manufacturing.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Manufacturing",
+     "heading": "The line runs on more than {{machines}}.",
+     "subhead": "Print, IT, cybersecurity and AI for plants, warehouses and front offices. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for manufacturing in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: U.S. Department of Defense CMMC program announcements (November 2025, July 2026); NIST SP 800-171.",
+     "items": [
+      [
+       "A label that will not print stops a shipment.",
+       "Packing lists, labels and work orders are part of production. Local toner and parts keep them moving."
+      ],
+      [
+       "The office and the floor share a network.",
+       "Scheduling, inventory and shipping systems all depend on it staying up."
+      ],
+      [
+       "Defense work now comes with CMMC.",
+       "CMMC self-assessments have been showing up in defense contracts since November 2025. The third-party certification phase was suspended in July 2026, so the timeline is still moving."
+      ],
+      [
+       "AI is arriving through the tools you already use.",
+       "Decide what drawings, pricing and customer data those tools are allowed to see."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in manufacturing",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Shipping",
+       "when": "Stop 1",
+       "summary": "Nothing ships without the paperwork.",
+       "title": "Shipping",
+       "body": "Nothing ships without the paperwork.",
+       "receive": [
+        "Label and document printers kept running",
+        "Toner and parts stocked locally"
+       ]
+      },
+      {
+       "label": "The floor",
+       "when": "Stop 2",
+       "summary": "A frozen workstation idles a whole cell.",
+       "title": "The floor",
+       "body": "A frozen workstation idles a whole cell.",
+       "receive": [
+        "Floor and office computers kept current",
+        "A local help desk that picks up"
+       ]
+      },
+      {
+       "label": "The cabinet",
+       "when": "Stop 3",
+       "summary": "The network on the wall runs the plant.",
+       "title": "The cabinet",
+       "body": "The network on the wall runs the plant.",
+       "receive": [
+        "Backups you can actually restore",
+        "Office and floor networks kept separate"
+       ]
+      },
+      {
+       "label": "Quality office",
+       "when": "Stop 4",
+       "summary": "AI can find patterns in your data, on your terms.",
+       "title": "Quality office",
+       "body": "AI can find patterns in your data, on your terms.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Drawings and pricing kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when manufacturing offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for manufacturing: Managed Print Services, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-6.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for manufacturing",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from manufacturing offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for manufacturing?",
+       "A label that will not print stops a shipment. The office and the floor share a network. Defense work now comes with CMMC. AI is arriving through the tools you already use."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/construction.html",
+   "title": "IT, Print and Security for Construction in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for contractors and builders. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Construction",
+     "industries/construction.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Construction",
+     "heading": "Every job site runs on good {{information}}.",
+     "subhead": "Print, IT, cybersecurity and AI for contractors and builders. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for construction in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: 2026 Travelers Risk Index as reported by Construction Dive.",
+     "items": [
+      [
+       "Plans still get printed big.",
+       "Current sets on site prevent expensive mistakes. Wide-format devices and local supplies keep them coming."
+      ],
+      [
+       "The trailer is an office now.",
+       "Job sites need the same connectivity, file access and support as headquarters."
+      ],
+      [
+       "Invoice fraud targets builders.",
+       "Criminals take over an email account and send real-looking invoices with new bank details. In a 2026 Travelers survey, 48% of construction firms said they did not see themselves as big or complex enough to be a target."
+      ],
+      [
+       "AI is showing up in estimating and scheduling.",
+       "Decide what bids, pricing and client data those tools are allowed to see."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in construction",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Plan room",
+       "when": "Stop 1",
+       "summary": "The crew builds what is on the sheet.",
+       "title": "Plan room",
+       "body": "The crew builds what is on the sheet.",
+       "receive": [
+        "Wide-format printing for full plan sets",
+        "Supplies and service from a local team"
+       ]
+      },
+      {
+       "label": "The trailer",
+       "when": "Stop 2",
+       "summary": "A job site with no connection is flying blind.",
+       "title": "The trailer",
+       "body": "A job site with no connection is flying blind.",
+       "receive": [
+        "Laptops and file access that work in the field",
+        "A local help desk that picks up"
+       ]
+      },
+      {
+       "label": "Accounts payable",
+       "when": "Stop 3",
+       "summary": "One fake invoice can cost a whole job's margin.",
+       "title": "Accounts payable",
+       "body": "One fake invoice can cost a whole job's margin.",
+       "receive": [
+        "Email protection and sign-in security",
+        "Staff trained to verify payment changes"
+       ]
+      },
+      {
+       "label": "Estimating",
+       "when": "Stop 4",
+       "summary": "AI can speed up a takeoff, with a person checking it.",
+       "title": "Estimating",
+       "body": "AI can speed up a takeoff, with a person checking it.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Bids and pricing kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when construction offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for construction: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-8.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for construction",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from construction offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for construction?",
+       "Plans still get printed big. The trailer is an office now. Invoice fraud targets builders. AI is showing up in estimating and scheduling."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/engineering.html",
+   "title": "IT, Print and Security for Engineering in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for engineering and design firms. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Engineering",
+     "industries/engineering.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Engineering",
+     "heading": "Every drawing depends on the systems {{behind it}}.",
+     "subhead": "Print, IT, cybersecurity and AI for engineering and design firms. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for engineering in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: Texas Board of Professional Engineers and Land Surveyors Policy Advisory Opinion 71; 22 Texas Administrative Code Chapter 137.",
+     "items": [
+      [
+       "The plotter is still mission-critical.",
+       "Review sets, submittals and record drawings need accurate large-format output."
+      ],
+      [
+       "Design files are huge and irreplaceable.",
+       "CAD and model files need fast storage, version control and backups that actually restore."
+      ],
+      [
+       "Your seal is a security responsibility.",
+       "Texas rules require licensed engineers to keep their electronic seals and signatures secure."
+      ],
+      [
+       "The Texas board treats AI as a tool.",
+       "A November 2024 policy advisory says licensees may use AI software, and remain responsible for the work they seal."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in engineering",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Plotter",
+       "when": "Stop 1",
+       "summary": "A drawing is not real until it is on the table.",
+       "title": "Plotter",
+       "body": "A drawing is not real until it is on the table.",
+       "receive": [
+        "Wide-format printing and scanning",
+        "Supplies and service from a local team"
+       ]
+      },
+      {
+       "label": "Workstation",
+       "when": "Stop 2",
+       "summary": "Slow machines cost engineering hours.",
+       "title": "Workstation",
+       "body": "Slow machines cost engineering hours.",
+       "receive": [
+        "Workstations sized for CAD and modeling",
+        "A local help desk that knows your software stack"
+       ]
+      },
+      {
+       "label": "Server closet",
+       "when": "Stop 3",
+       "summary": "Years of project files live here.",
+       "title": "Server closet",
+       "body": "Years of project files live here.",
+       "receive": [
+        "Backups you can actually restore",
+        "Access limited to the people who need it"
+       ]
+      },
+      {
+       "label": "Review",
+       "when": "Stop 4",
+       "summary": "AI can check a spec. An engineer still seals it.",
+       "title": "Review",
+       "body": "AI can check a spec. An engineer still seals it.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Client designs kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when engineering offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for engineering: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-4.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for engineering",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from engineering offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for engineering?",
+       "The plotter is still mission-critical. Design files are huge and irreplaceable. Your seal is a security responsibility. The Texas board treats AI as a tool."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/real-estate.html",
+   "title": "IT, Print and Security for Real Estate in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and compliance for brokerages, title and property offices. Managed IT, cybersecurity, print and AI from a local team in El Paso.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Real Estate",
+     "industries/real-estate.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Real Estate",
+     "heading": "Every closing depends on technology that {{works}}.",
+     "subhead": "Print, IT, cybersecurity and compliance for brokerages, title and property offices. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for real estate in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: FinCEN Residential Real Estate Rule notices (2026); American Land Title Association.",
+     "items": [
+      [
+       "Closings still mean paper.",
+       "Contracts, disclosures and flyers need fast colour printing and scanning to the transaction file."
+      ],
+      [
+       "Agents work from everywhere.",
+       "Email, documents and e-signatures need to work from the car as well as the desk."
+      ],
+      [
+       "Wire fraud follows the closing.",
+       "Criminals watch email for closing dates and send changed wiring instructions. Email security and a call-back habit stop most of it."
+      ],
+      [
+       "Federal reporting rules are in flux.",
+       "FinCEN's residential real estate reporting rule took effect in March 2026 and was vacated by a federal court in Texas the same month. Ask your attorney where it stands."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in real estate",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Front office",
+       "when": "Stop 1",
+       "summary": "A listing packet has to look the part.",
+       "title": "Front office",
+       "body": "A listing packet has to look the part.",
+       "receive": [
+        "Fast colour printing for flyers and packets",
+        "Scan to the transaction file"
+       ]
+      },
+      {
+       "label": "In the field",
+       "when": "Stop 2",
+       "summary": "The deal moves at the speed of your phone.",
+       "title": "In the field",
+       "body": "The deal moves at the speed of your phone.",
+       "receive": [
+        "Email and documents that work anywhere",
+        "A local help desk that picks up"
+       ]
+      },
+      {
+       "label": "Closing table",
+       "when": "Stop 3",
+       "summary": "The biggest wire of someone's life goes through here.",
+       "title": "Closing table",
+       "body": "The biggest wire of someone's life goes through here.",
+       "receive": [
+        "Email protection and sign-in security",
+        "Staff trained to verify wiring changes"
+       ]
+      },
+      {
+       "label": "Marketing",
+       "when": "Stop 4",
+       "summary": "AI can write the first draft of a listing.",
+       "title": "Marketing",
+       "body": "AI can write the first draft of a listing.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Client information kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when real estate offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for real estate: Copiers & Printers, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-12.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for real estate",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Copiers & Printers",
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team.",
+       "See Copiers & Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from real estate offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for real estate?",
+       "Closings still mean paper. Agents work from everywhere. Wire fraud follows the closing. Federal reporting rules are in flux."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/hospitality.html",
+   "title": "IT, Print and Security for Hospitality in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for hotels, restaurants and venues. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las Cruces.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Hospitality",
+     "industries/hospitality.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Hospitality",
+     "heading": "Good service runs on systems that stay {{up}}.",
+     "subhead": "Print, IT, cybersecurity and AI for hotels, restaurants and venues. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for hospitality in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: PCI Security Standards Council, PCI DSS v4.0.1.",
+     "items": [
+      [
+       "Folios, tickets and menus still print.",
+       "When the front desk or kitchen printer stops, the line backs up."
+      ],
+      [
+       "Guests expect the Wi-Fi to work.",
+       "Guest and back-office networks should be separate, fast and watched."
+      ],
+      [
+       "Card security rules got stricter.",
+       "The newer PCI DSS requirements became mandatory on March 31, 2025, including longer passwords and wider use of multi-factor sign-in."
+      ],
+      [
+       "AI is arriving in reservations and reviews.",
+       "Decide what guest information those tools are allowed to see."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in hospitality",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Front desk",
+       "when": "Stop 1",
+       "summary": "Check-in should not wait on a printer.",
+       "title": "Front desk",
+       "body": "Check-in should not wait on a printer.",
+       "receive": [
+        "Front desk and back-office printers kept running",
+        "Toner and parts stocked locally"
+       ]
+      },
+      {
+       "label": "Back office",
+       "when": "Stop 2",
+       "summary": "Schedules, payroll and ordering all live here.",
+       "title": "Back office",
+       "body": "Schedules, payroll and ordering all live here.",
+       "receive": [
+        "Workstations and Microsoft 365 kept running",
+        "A local help desk that picks up"
+       ]
+      },
+      {
+       "label": "Point of sale",
+       "when": "Stop 3",
+       "summary": "Every card swipe is a responsibility.",
+       "title": "Point of sale",
+       "body": "Every card swipe is a responsibility.",
+       "receive": [
+        "Payment and guest networks kept separate",
+        "Sign-in security and staff training"
+       ]
+      },
+      {
+       "label": "After close",
+       "when": "Stop 4",
+       "summary": "AI can help with the paperwork, with guardrails.",
+       "title": "After close",
+       "body": "AI can help with the paperwork, with guardrails.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Guest information kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when hospitality offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for hospitality: Managed Print Services, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-11.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for hospitality",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from hospitality offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for hospitality?",
+       "Folios, tickets and menus still print. Guests expect the Wi-Fi to work. Card security rules got stricter. AI is arriving in reservations and reviews."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries/non-profit.html",
+   "title": "IT, Print and Security for Non-Profit in El Paso | Spectrum Technologies",
+   "description": "Print, IT, cybersecurity and AI for nonprofits and community organizations. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Industries",
+     "industries.html"
+    ],
+    [
+     "Non-Profit",
+     "industries/non-profit.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries: Non-Profit",
+     "heading": "Your mission deserves technology that {{works}}.",
+     "subhead": "Print, IT, cybersecurity and AI for nonprofits and community organizations. From a local team that has served this region since 1903.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "secondary": {
+      "label": "All industries",
+      "href": "industries.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What is changing for non-profit in Texas and New Mexico",
+     "heading": "The regional briefing",
+     "intro": "Updated November 2026. General information, not legal advice. Sources: Microsoft nonprofit program announcement (May 2025).",
+     "items": [
+      [
+       "Mailers and reports are still part of fundraising.",
+       "The right device and a managed plan keep per-page costs predictable."
+      ],
+      [
+       "Microsoft changed its nonprofit grants.",
+       "Microsoft ended the free Microsoft 365 Business Premium grant at renewals after July 1, 2025. Business Basic grants and nonprofit discounts remain."
+      ],
+      [
+       "Donor data is a target.",
+       "Small organizations hold names, addresses and giving history. Basic protections go a long way."
+      ],
+      [
+       "AI can stretch a small staff.",
+       "Decide what donor and client information those tools are allowed to see."
+      ]
+     ]
+    },
+    {
+     "type": "flow",
+     "id": "day",
+     "alt": true,
+     "eyebrow": "A day in non-profit",
+     "heading": "Four stops, and what changes at each",
+     "intro": "Click a stop.",
+     "receive_label": "What helps",
+     "steps": [
+      {
+       "label": "Mailing day",
+       "when": "Stop 1",
+       "summary": "The appeal letter goes out on your printer.",
+       "title": "Mailing day",
+       "body": "The appeal letter goes out on your printer.",
+       "receive": [
+        "Devices sized for campaign volume",
+        "Predictable costs with managed print"
+       ]
+      },
+      {
+       "label": "Shared desk",
+       "when": "Stop 2",
+       "summary": "Donated laptops still need to work.",
+       "title": "Shared desk",
+       "body": "Donated laptops still need to work.",
+       "receive": [
+        "Older equipment kept secure and usable",
+        "A local help desk for a small staff"
+       ]
+      },
+      {
+       "label": "Supply closet",
+       "when": "Stop 3",
+       "summary": "The router on the shelf guards your donor list.",
+       "title": "Supply closet",
+       "body": "The router on the shelf guards your donor list.",
+       "receive": [
+        "Backups you can actually restore",
+        "Sign-in security and staff training"
+       ]
+      },
+      {
+       "label": "Grant season",
+       "when": "Stop 4",
+       "summary": "AI can help draft the grant. Your story stays yours.",
+       "title": "Grant season",
+       "body": "AI can help draft the grant. Your story stays yours.",
+       "receive": [
+        "Clear rules for what AI can touch",
+        "Donor and client information kept out of public tools"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Local matters",
+     "heading": "Close by when non-profit offices need it",
+     "body": "Local technicians, not a call center three states away.",
+     "bullets": [
+      "Toner and parts stocked locally",
+      "Serving this region since 1903, from three local offices",
+      "Core services for non-profit: Managed Print Services, Managed IT, Cybersecurity"
+     ],
+     "image": "assets/photo-10.webp",
+     "flip": true
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Core services for non-profit",
+     "intro": "Each has its own page.",
+     "items": [
+      [
+       "Managed Print Services",
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "See Managed Print Services",
+       "services/managed-print.html"
+      ],
+      [
+       "Managed IT",
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions from non-profit offices",
+     "items": [
+      [
+       "Where are your offices?",
+       "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."
+      ],
+      [
+       "What is Spectrum watching for non-profit?",
+       "Mailers and reports are still part of fundraising. Microsoft changed its nonprofit grants. Donor data is a target. AI can stretch a small staff."
+      ],
+      [
+       "How do I start?",
+       "Talk to an Expert. An account executive will call you first thing next business day."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "about.html",
+   "title": "About Spectrum Technologies: Helping Businesses Thrive Since 1903",
+   "description": "A business technology solutions provider in El Paso and Las Cruces, founded in 1903. Our mission, values, story and leadership.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "About Spectrum",
+     "heading": "We are family at Spectrum. {{We serve humbly.}}",
+     "subhead": "We serve humbly, look out for one another, and treat every customer the way we would treat our own.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     },
+     "image": "assets/photo-10.webp",
+     "image_alt": "A Spectrum team member laughing as he holds up a shirt",
+     "image_w": 600,
+     "image_h": 660
+    },
+    {
+     "type": "stats",
+     "alt": true,
+     "items": [
+      [
+       "3,000+",
+       "Customers served"
+      ],
+      [
+       "3",
+       "Local offices"
+      ],
+      [
+       "25,000 sq ft",
+       "Operations center"
+      ],
+      [
+       "1903",
+       "Founded in El Paso"
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Mission",
+     "heading": "Technology that makes customers more productive",
+     "body": "We are a business technology solutions provider specializing in document imaging devices, network and IT infrastructure and software, website development and optimization, print reproduction services and related management and support programs. Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.",
+     "bullets": [
+      "Customer values: high-quality, competitively priced solutions supported by a caring and courteous team",
+      "Employee values: the opportunity to maximize their potential",
+      "Country and community values: giving back to our community as we are led and able to do"
+     ],
+     "image": "assets/photo-11.webp"
+    },
+    {
+     "type": "timeline",
+     "id": "story",
+     "eyebrow": "Our story",
+     "heading": "A legacy of innovation in El Paso",
+     "items": [
+      [
+       "1903",
+       "Our beginning",
+       "The company is founded in El Paso."
+      ],
+      [
+       "1911",
+       "The mimeograph",
+       "Fred Norton, Sr. signs on as the local authorized distributor for the A.B. Dick mimeograph machine."
+      ],
+      [
+       "1958",
+       "A.B. Dick Products of El Paso",
+       "The business takes the name A.B. Dick Products of El Paso."
+      ],
+      [
+       "1970",
+       "The first office copiers",
+       "Office copiers join the line."
+      ],
+      [
+       "1986",
+       "A new vision",
+       "The story marks 1986 as a new vision for the company."
+      ],
+      [
+       "2013",
+       "Kyle Elliott named President and CEO",
+       "Kyle Elliott becomes President and CEO."
+      ],
+      [
+       "2017",
+       "Web Services division",
+       "The Web Services division is established."
+      ],
+      [
+       "2019",
+       "Cybersecurity division",
+       "The Cybersecurity division is established."
+      ],
+      [
+       "2026",
+       "AI services introduced",
+       "AI services join the line."
+      ]
+     ]
+    },
+    {
+     "type": "leadership",
+     "id": "team",
+     "heading": "The people behind the promise",
+     "intro": "Leadership, in the order Spectrum lists them.",
+     "people": [
+      [
+       "Kyle Elliott",
+       "President & CEO"
+      ],
+      [
+       "Jake Elliott",
+       "VP & Chief Revenue Officer"
+      ],
+      [
+       "John Buraczyk",
+       "VP & Chief Technology Officer"
+      ],
+      [
+       "Matt Elliott",
+       "VP of Operations"
+      ],
+      [
+       "Chris Plesant",
+       "VP & Chief Culture Officer"
+      ],
+      [
+       "Ruth Godfrey",
+       "VP of Administration"
+      ]
+     ],
+     "orgs_intro": "Technology partners",
+     "orgs": [
+      "Canon",
+      "Dell",
+      "Microsoft",
+      "HP",
+      "Sharp",
+      "Lexmark",
+      "Cisco Meraki",
+      "SMART"
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "About Spectrum",
+     "items": [
+      [
+       "How long has Spectrum been in El Paso?",
+       "Since 1903."
+      ],
+      [
+       "Who leads the company?",
+       "Kyle Elliott is President and CEO, named in 2013."
+      ],
+      [
+       "Where are the offices?",
+       "Two in El Paso and one in Las Cruces."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "locations.html",
+   "title": "Locations in El Paso and Las Cruces | Spectrum Technologies",
+   "description": "Two Spectrum offices in El Paso and one in Las Cruces, New Mexico. Addresses, phone numbers and hours.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Locations",
+     "heading": "Three offices, {{one local team}}.",
+     "subhead": "Two in El Paso, one in Las Cruces. Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "primary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "map",
+     "heading": "Where we are",
+     "intro": "Pin positions are approximate.",
+     "region": "borderplex",
+     "ring": 18,
+     "items": [
+      {
+       "name": "El Paso, Pellicano Dr.",
+       "lon": -106.3,
+       "lat": 31.77,
+       "href": "locations/el-paso.html",
+       "sub": "11550 Pellicano Dr., El Paso, TX",
+       "hq": true,
+       "link": "Office page",
+       "label_dy": 22,
+       "ring": false
+      },
+      {
+       "name": "El Paso, Doniphan Dr.",
+       "lon": -106.57,
+       "lat": 31.83,
+       "href": "locations/el-paso.html",
+       "sub": "4500 Doniphan Dr., El Paso, TX",
+       "hq": false,
+       "link": "Office page",
+       "label_dy": -12,
+       "ring": false
+      },
+      {
+       "name": "Las Cruces, Commerce Dr.",
+       "lon": -106.76,
+       "lat": 32.32,
+       "href": "locations/las-cruces.html",
+       "sub": "1135 Commerce Dr., Las Cruces, NM",
+       "hq": false,
+       "link": "Office page",
+       "label_dy": 4,
+       "ring": false
+      }
+     ]
+    },
+    {
+     "type": "locations",
+     "alt": true,
+     "detailed": true,
+     "heading": "Addresses and phone",
+     "intro": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "items": [
+      [
+       "El Paso",
+       "11550 Pellicano Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "El Paso",
+       "4500 Doniphan Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "Las Cruces",
+       "1135 Commerce Dr.",
+       "Las Cruces, NM",
+       "(575) 522-6776",
+       "tel:+15755226776"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "eyebrow": "Reaching us",
+     "heading": "Which office, which number",
+     "items": [
+      [
+       "El Paso",
+       "Two offices, on Pellicano Dr. and Doniphan Dr. Call (915) 781-2000."
+      ],
+      [
+       "Las Cruces",
+       "One office, on Commerce Dr. Call (575) 522-6776."
+      ],
+      [
+       "Hours",
+       "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain."
+      ],
+      [
+       "Existing customers",
+       "Use the Customer Portal, or call the office nearest you."
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Before you visit",
+     "items": [
+      [
+       "What are the hours?",
+       "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain."
+      ],
+      [
+       "Which number do I call?",
+       "El Paso is (915) 781-2000. Las Cruces is (575) 522-6776."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "locations/el-paso.html",
+   "title": "Spectrum in El Paso, TX: 11550 Pellicano Dr. and 4500 Doniphan Dr. | Spectrum Technologies",
+   "description": "Spectrum Technologies at 11550 Pellicano Dr. and 4500 Doniphan Dr., El Paso, TX. Managed IT, cybersecurity, print and web from a local team. Call (915).",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Locations",
+     "locations.html"
+    ],
+    [
+     "El Paso, 11550 Pellicano Dr. and 4500 Doniphan Dr.",
+     "locations/el-paso.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "El Paso",
+     "heading": "El Paso {{technology}}, serviced by people who live here.",
+     "subhead": "Two offices serve El Paso. 11550 Pellicano Dr. and 4500 Doniphan Dr., El Paso, TX. Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "primary": {
+      "label": "Call (915) 781-2000",
+      "href": "tel:+19157812000"
+     },
+     "secondary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "locations",
+     "heading": "Visit or call the El Paso office",
+     "intro": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "items": [
+      [
+       "El Paso",
+       "11550 Pellicano Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "El Paso",
+       "4500 Doniphan Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "From El Paso",
+     "heading": "What the team here does",
+     "items": [
+      [
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team."
+      ],
+      [
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex."
+      ],
+      [
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team."
+      ],
+      [
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "locations/las-cruces.html",
+   "title": "Spectrum in Las Cruces, NM: 1135 Commerce Dr. | Spectrum Technologies",
+   "description": "Spectrum Technologies at 1135 Commerce Dr., Las Cruces, NM. Managed IT, cybersecurity, print and web from a local team. Call (575) 522-6776. Monday to.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Locations",
+     "locations.html"
+    ],
+    [
+     "Las Cruces, 1135 Commerce Dr.",
+     "locations/las-cruces.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Las Cruces",
+     "heading": "Las Cruces {{technology}}, serviced by people who live here.",
+     "subhead": "The New Mexico office. 1135 Commerce Dr., Las Cruces, NM. Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "primary": {
+      "label": "Call (575) 522-6776",
+      "href": "tel:+15755226776"
+     },
+     "secondary": {
+      "label": "Talk to an Expert",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "locations",
+     "heading": "Visit or call the Las Cruces office",
+     "intro": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "items": [
+      [
+       "Las Cruces",
+       "1135 Commerce Dr.",
+       "Las Cruces, NM",
+       "(575) 522-6776",
+       "tel:+15755226776"
+      ]
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "From Las Cruces",
+     "heading": "What the team here does",
+     "items": [
+      [
+       "Managed IT",
+       "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team."
+      ],
+      [
+       "Cybersecurity",
+       "Consulting, protection, monitoring and training for organizations across the Borderplex."
+      ],
+      [
+       "Copiers & Printers",
+       "Canon, Sharp and HP devices, installed and serviced by a local team."
+      ],
+      [
+       "Managed Print Services",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Tell us about your office. We will call you.",
+     "body": "An account executive will call you first thing next business day.",
+     "submit": "Talk to an Expert",
+     "note": "A person calls back, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "contact.html",
+   "title": "Contact Spectrum Technologies in El Paso and Las Cruces",
+   "description": "Talk to a local team. Tell us what you need and an account executive will call you. El Paso (915) 781-2000, Las Cruces (575) 522-6776.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Contact",
+     "heading": "Talk to a {{local team}}.",
+     "subhead": "Tell us what you need and an account executive will call you."
+    },
+    {
+     "type": "contact",
+     "id": "form",
+     "heading": "Let's get you a quote",
+     "body": "An account executive will call you first thing next business day.",
+     "options": [
+      "Copiers & Printers",
+      "Managed Print",
+      "Managed IT",
+      "Cybersecurity",
+      "Web & Automation",
+      "Document Management",
+      "AI",
+      "Imaging & Asset Tagging",
+      "Business Process Optimization",
+      "Not sure yet"
+     ],
+     "submit": "Have Sales Call Me",
+     "note": "A person calls back, not an autoresponder."
+    },
+    {
+     "type": "locations",
+     "alt": true,
+     "heading": "Or call an office",
+     "intro": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "items": [
+      [
+       "El Paso",
+       "11550 Pellicano Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "El Paso",
+       "4500 Doniphan Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "Las Cruces",
+       "1135 Commerce Dr.",
+       "Las Cruces, NM",
+       "(575) 522-6776",
+       "tel:+15755226776"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Before you write",
+     "items": [
+      [
+       "When will someone call?",
+       "An account executive will call you first thing next business day."
+      ],
+      [
+       "I am already a customer.",
+       "Use the Customer Portal or the IT Support Portal, or call your office."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "support.html",
+   "title": "Customer Support: Portals and Help Desk | Spectrum Technologies",
+   "description": "Existing Spectrum customers: the Customer Portal, the IT Support Portal and the help desk numbers for El Paso and Las Cruces.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Support",
+     "heading": "Existing customers, {{the fast lane}}.",
+     "subhead": "Portals and phone numbers. Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "primary": {
+      "label": "Open the Customer Portal",
+      "href": "https://spectrumtechnologies.myportallogin.com/"
+     },
+     "secondary": {
+      "label": "Call (915) 781-2000",
+      "href": "tel:+19157812000"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "Help desk",
+     "heading": "Level 1 to Level 3",
+     "items": [
+      [
+       "Level 1: everyday fixes",
+       "Passwords, email, printers and software questions, answered by a person who knows your office."
+      ],
+      [
+       "Level 2: advanced support",
+       "Stubborn problems with servers, networks and Microsoft 365."
+      ],
+      [
+       "Level 3: senior systems engineers",
+       "The people who design, rebuild and stand behind the hard projects."
+      ]
+     ]
+    },
+    {
+     "type": "locations",
+     "heading": "Call your office",
+     "intro": "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
+     "items": [
+      [
+       "El Paso",
+       "11550 Pellicano Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "El Paso",
+       "4500 Doniphan Dr.",
+       "El Paso, TX",
+       "(915) 781-2000",
+       "tel:+19157812000"
+      ],
+      [
+       "Las Cruces",
+       "1135 Commerce Dr.",
+       "Las Cruces, NM",
+       "(575) 522-6776",
+       "tel:+15755226776"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Support questions",
+     "items": [
+      [
+       "Where do I sign in?",
+       "The Customer Portal and the IT Support Portal are linked from the top of every page."
+      ],
+      [
+       "Who answers the phone?",
+       "A local help desk, in El Paso or Las Cruces."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pitch": {
+  "qbs_contact": {
+   "name": "Shawn",
+   "email": "shawn@thequantumleap.business",
+   "phone": ""
+  },
+  "prepared_for": "Spectrum Technologies",
+  "heard_intro": "Everything here comes from your site, the form our team filled in and the search measurement run on 14 September 2026. Tell us where it is wrong; your words outrank ours.",
+  "heard": [
+   "No single sentence was supplied as the promise, so the first screen uses your own line from the solutions menu: one partner for the technology your office runs on.",
+   "No colour, ground, likes or dislikes were given. The brand shown is measured from your live site: its blue, its navy header, Montserrat and 12px corners.",
+   "Internal cold-start test of the new pipeline. Not prepared for the client; their real site is the reference for brand and photography."
+  ],
+  "found": [
+   "The live site now carries a new title and headline (A Lot Has Changed.) and a 1903 story, three offices and 3,000+ customers; the search baseline below was measured on 14 September 2026, before that rebuild.",
+   "On 14 September 2026 the site held no top-10 result for managed IT services in El Paso (590 searches a month, difficulty 5) and appeared in 2 of 9 local searches; cmmc certification el paso held position 1.",
+   "Asked six El Paso buyer questions, Claude with web search answered two and named Spectrum in neither; four failed on timeout or error.",
+   "Every service line, eleven industries and three offices are already described in your own words, so this build gives each its own page with a title that names the place.",
+   "The live pages carry no FAQ markup or review markup in the sitemap crawl; the build adds both."
+  ],
+  "pick_reasons": [],
+  "pick_change": "",
+  "alternatives": [
+   [
+    "Quantum Showcase",
+    "Dark, layered and image-led. Your night skyline photograph stays the hero, with the SPARK process, a before and after, and the three-office map."
+   ],
+   [
+    "Quantum Clean",
+    "White ground and hairline cards, the proof doing the talking: stats, the checklist and an industry explorer."
+   ],
+   [
+    "Quantum Press",
+    "Editorial and serif, built around the 1903 story, the leadership and the industries you serve."
+   ]
+  ],
+  "choice_intro": "All three are the whole site with the same words and the same proof. The difference is temperament. Open each one and tell us which feels like you.",
+  "plan": [
+   [
+    "Days 1 to 10",
+    "Choose a direction and confirm the items under To confirm. Fix the home page title and headline, write usable meta descriptions."
+   ],
+   [
+    "Days 10 to 45",
+    "Build the El Paso service pages from the search plan, each with FAQ and service markup."
+   ],
+   [
+    "Days 45 to 60",
+    "Add review markup from named reviews, retire duplicate pages and claim the directory profiles the answer engines read."
+   ],
+   [
+    "Days 60 to 90",
+    "Publish the first posts against measured question demand and connect the forms to HubSpot with a source field."
+   ],
+   [
+    "Day 90",
+    "Re-run the nine live searches and the six answer-engine questions and compare with the baseline."
+   ],
+   [
+    "Launch",
+    "QA on the same gate this preview passed, then redirects tested one by one."
+   ]
+  ],
+  "search": {
+   "heading": "Where you stand in search today, and what changes",
+   "intro": "Measured before we touched anything.",
+   "as_of": "14 September 2026",
+   "today_stats": [],
+   "today": [],
+   "after": [],
+   "keep": [],
+   "note": ""
+  },
+  "confirm": [
+   "The promise. None was supplied; the hero uses a line from your solutions menu. Tell us the one sentence a visitor must believe.",
+   "Colour and type are measured, not supplied: accent #005dac, navy #061a47, Montserrat. Your site also uses Instrument Serif and Figtree in places; Instrument Serif is not shipped in these previews. Confirm what the new site should carry.",
+   "Corner shape: your buttons are pills (999px) and cards use a 12px radius, read from your stylesheet. Client Command's branding measure was empty.",
+   "Photography: the hero is your own skyline artwork. Team, copier, security and web photographs are yours from the live site; two service pages use generated stand-in images labelled generated. Confirm permission to reuse every photograph and logo.",
+   "Logo and partner marks were fetched from your site (white logo, partner SVGs). Confirm permission to show Canon, Dell, Microsoft, HP, Sharp, Lexmark, Cisco Meraki, SMART, Scale Computing and SentinelOne.",
+   "Testimonials are six Google reviews published on your home page. Confirm each reviewer is happy to be quoted. Each quote appears on one page only.",
+   "Map pins are approximate (no coordinates on your site), and the map outline is a schematic clip of far west Texas and southern New Mexico. Postal codes are not on your pages and are left out of the schema.",
+   "Timeline: the story lists nine dates with a title only, except 1911. The bodies are plain restatements of the titles. Supply real text and photographs.",
+   "Leadership: only the six executives with full names are shown. The later list gives first names only (Pat, Felix, Michelle and others); say who may be named in full. The bios behind Read bio were not read.",
+   "Our Heavenly Values, one of four values on your About page, is not on this preview. Decide how the new site should handle it.",
+   "Social profiles: none were found in the footer, so sameAs is empty. Send the profiles to list.",
+   "Customer Portal link is the one on your home page. The IT Support Portal address was not read; the support page points to the help desk numbers.",
+   "Learning Center: 24 articles exist on your live site. This preview does not rebuild them and has no blog index. Decide whether they carry over as they are.",
+   "Regulatory notes on the industry pages (Texas SB 2610, SB 1188, TRAIGA, CMMC dates, FinCEN) are copied from your pages dated November 2026. Counsel should confirm each before launch.",
+   "Claims taken from your own pages: around-the-clock monitoring, toner shipped before it runs out, parts stocked locally. They are listed in the claims register with sources.",
+   "The search baseline predates your rebuilt live site (new title and headline). Re-measure before using it with the client.",
+   "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
+  ],
+  "review": {
+   "showcase": 17,
+   "clean": 17,
+   "press": 16
+  },
+  "footer": "Prepared for Spectrum Technologies as an internal test. Nothing here is live or indexed. Every fact comes from spectrumistechnology.com or the brief; what we could not source is listed under To confirm."
+ },
+ "claims_ok": [
+  {
+   "text": "We serve humbly, look out for one another, and treat every customer the way we would treat our own.",
+   "source": "https://spectrumistechnology.com/about"
+  },
+  {
+   "text": "Workstations and servers report in around the clock, so trouble shows up before you feel it.",
+   "source": "https://spectrumistechnology.com/solutions/managed-it"
+  },
+  {
+   "text": "Toner shipped before the cartridge is empty",
+   "source": "https://spectrumistechnology.com/solutions/managed-print-services"
+  },
+  {
+   "text": "Toner delivered before the cartridge is empty",
+   "source": "https://spectrumistechnology.com/solutions/managed-print-services"
+  },
+  {
+   "text": "We see a cartridge running low and ship the next one before it is empty.",
+   "source": "https://spectrumistechnology.com/solutions/managed-print-services"
+  },
+  {
+   "text": "Parts and toner already in stock",
+   "source": "https://spectrumistechnology.com/solutions/copiers-printers"
+  },
+  {
+   "text": "Parts and toner already in stock.",
+   "source": "https://spectrumistechnology.com/solutions/copiers-printers"
+  },
+  {
+   "text": "Toner and parts stocked locally",
+   "source": "https://spectrumistechnology.com/solutions/managed-print-services"
+  },
+  {
+   "text": "Backups you can actually restore",
+   "source": "https://spectrumistechnology.com/industries/healthcare"
+  },
+  {
+   "text": "Every classroom runs on technology now.",
+   "source": "https://spectrumistechnology.com/industries/education"
+  },
+  {
+   "text": "Every room in your practice runs on technology.",
+   "source": "https://spectrumistechnology.com/industries/healthcare"
+  },
+  {
+   "text": "Every job site runs on good information.",
+   "source": "https://spectrumistechnology.com/industries/construction"
+  },
+  {
+   "text": "Every drawing depends on the systems behind it.",
+   "source": "https://spectrumistechnology.com/industries/engineering"
+  },
+  {
+   "text": "Every closing depends on technology that works.",
+   "source": "https://spectrumistechnology.com/industries/real-estate"
+  },
+  {
+   "text": "Printing you never have to think about.",
+   "source": "https://spectrumistechnology.com/solutions/managed-print-services"
+  },
+  {
+   "text": "Every device configured the same way",
+   "source": "https://spectrumistechnology.com/solutions/imaging-asset-tagging"
+  }
+ ]
+}

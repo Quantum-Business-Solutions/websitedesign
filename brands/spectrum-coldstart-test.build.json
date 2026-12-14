@@ -1,0 +1,16 @@
+{
+ "content": "brands/spectrum-coldstart-test.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "the whole business made visible, image-led, layered, the most sales-forward of the three",
+  "Clean": "the disciplined, fast, easy-to-read site that lets the proof do the talking",
+  "Press": "editorial, serif, the one that reads like an established company"
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/40f7f80fc6f3057d1cd0c00dbd863c5f",
+ "out": "../out-spectrum-coldstart-test"
+}
