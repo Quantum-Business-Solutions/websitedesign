@@ -423,7 +423,7 @@ var cb=$('[data-copy]',cc),cm=$('[data-copied]',cc);
 cb.addEventListener('click',function(){if(!last)return;var v=last.v;
  var t=['Service-call savings estimate (my own numbers)','Service calls per month: '+v.calls,'Average cost per call: '+usd(v.cost||0),'Share handled remotely: '+v.share+'%','Technician hourly cost: '+usd(v.rate||0),'Technician hours per call: '+(v.hrs||0),'',
  'Calls handled remotely per month: '+(Math.round(last.rc*10)/10),'Estimated monthly savings: '+usd(last.m),'Estimated yearly savings: '+usd(last.m*12),'',
- 'Formula: calls x share x (cost per call + hours per call x hourly cost); yearly = monthly x 12.','Your numbers, your math. Not a DMP guarantee.'].join('\n');
+ 'Formula: calls x share x (cost per call + hours per call x hourly cost); yearly = monthly x 12.','Your numbers, your math. Not a guarantee.'].join('\n');
  function ok(){cm.textContent='Copied to your clipboard.'}
  function fb(){var ta=d.createElement('textarea');ta.value=t;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;left:-9999px';d.body.appendChild(ta);ta.select();try{d.execCommand('copy')?ok():cm.textContent='Select and copy the numbers above.'}catch(e){cm.textContent='Select and copy the numbers above.'}ta.remove()}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();

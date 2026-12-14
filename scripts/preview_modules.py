@@ -366,8 +366,12 @@ def _wheel(s, ctx):
         large = 1 if (a1 - a0) > math.pi else 0
         d = f"M{pt(r_out, a0)} A{r_out},{r_out} 0 {large} 1 {pt(r_out, a1)} L{pt(r_in, a1)} A{r_in},{r_in} 0 {large} 0 {pt(r_in, a0)} Z"
         am = (a0 + a1) / 2
-        lx, ly = cx + (r_in + r_out) / 2 * math.cos(am) , cy + (r_in + r_out) / 2 * math.sin(am)
-        nx, ny = cx + (r_out - 18) * math.cos(am), cy + (r_out - 18) * math.sin(am)
+        # on the left and right segments the label runs along the same line as the number, so the label sits nearer the hub and the number nearer the rim
+        _h = abs(math.cos(am))
+        _lr = (r_in + r_out) / 2 - 16 * _h
+        lx, ly = cx + _lr * math.cos(am), cy + _lr * math.sin(am)
+        _nr = r_out - 18 + 7 * _h
+        nx, ny = cx + _nr * math.cos(am), cy + _nr * math.sin(am)
         dx, dy = 9 * math.cos(am), 9 * math.sin(am)
         short = it[3] if len(it) > 3 else it[0]
         words = short.split()
