@@ -1451,7 +1451,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 </head>
 <body>
 <a class="q-skip" href="#main">Skip to content</a>
-<script>{preview_notice.NOTICE_BAR_JS}</script>
+<script>{preview_notice.fill(preview_notice.NOTICE_BAR_JS, content)}</script>
 {header(content, ctx)}
 {crumbs(page, ctx, (content.get("schema") or {}).get("org_url") or base)}<main id="main" tabindex="-1">
 {body}
@@ -1465,7 +1465,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
 <script>{preview_modules.DEPTH_JS}</script>
 <script>{preview_motion.MOTION_JS}</script>
 <script>{preview_pop1.POP1_JS}</script>
-<script>{preview_notice.NOTICE_JS}</script>
+<script>{preview_notice.fill(preview_notice.NOTICE_JS, content)}</script>
 <script>{preview_polish.POLISH_JS}</script>
 <script>{preview_house.BALANCE_JS}</script>
 <script>{preview_signature.script(b)}</script>

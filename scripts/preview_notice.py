@@ -23,7 +23,7 @@ var up=m?new Array((m[2].match(/\//g)||[]).length+2).join('../'):'';
 var hub=(m?up:'')+'index.html';
 try{if(sessionStorage.getItem('pv-notice')==='0'){}else if(!d.querySelector('.pv-notice')&&m){
 var n=d.createElement('div');n.className='pv-notice';n.setAttribute('role','region');n.setAttribute('aria-label','Design preview notice');
-n.innerHTML='<span><b>Design preview.</b> Forms, the dealer portal and sign-in are mock-ups and do not send anything yet.</span> <a href="'+hub+'#confirm">What is real and what DMP confirms</a><button type="button" aria-label="Dismiss this notice">&times;</button>';
+n.innerHTML='<span><b>Design preview.</b> Forms, the dealer portal and sign-in are mock-ups and do not send anything yet.</span> <a href="'+hub+'#confirm">What is real and what __WHO__ confirms</a><button type="button" aria-label="Dismiss this notice">&times;</button>';
 var sk=d.querySelector('.q-skip');d.body.insertBefore(n,sk&&sk.parentNode===d.body?sk.nextSibling:d.body.firstChild);
 n.querySelector('button').addEventListener('click',function(){n.remove();var lg=d.querySelector('.q-header-logo');if(lg)lg.focus();try{sessionStorage.setItem('pv-notice','0')}catch(e){}});}}catch(e){}
 [].forEach.call(d.querySelectorAll('form.q-form'),function(f){
@@ -41,7 +41,7 @@ if(i.required||isEmail||/name|first|last/i.test(i.id+i.name)){if(!ok){i.setAttri
 var sub=f.querySelector('[type=submit]');
 if(bad){var er=d.createElement('p');er.className='pv-fe';er.setAttribute('role','alert');er.id='pv-fe-'+(f.id||Math.floor(Math.random()*1e6));bads.forEach(function(x){x.setAttribute('aria-describedby',((x.getAttribute('aria-describedby')||'')+' '+er.id).trim())});er.textContent='Please fill in the highlighted fields (a name and a valid email).';(sub&&sub.parentNode===f?f:f).appendChild(er);bad.focus();return;}
 var ok=d.createElement('div');ok.className='pv-fn';ok.setAttribute('role','status');
-f.appendChild(ok);setTimeout(function(){ok.innerHTML='<b>Preview only. This form did not send.</b>On the live site this goes to DMP’s team. For now, call 877-757-4367 (8 a.m. to 5 p.m. Central) or email InsideSales@DMP.com.'},60);
+f.appendChild(ok);setTimeout(function(){ok.innerHTML='<b>Preview only. This form did not send.</b>On the live site this goes to __WHO__’s team.__CONTACT__'},60);
 });
 });
 })();
@@ -54,3 +54,16 @@ import re as _re
 _cut = _re.search(r"\[\]\.forEach\.call\(d\.querySelectorAll\(['\"]form\.q-form['\"]\)", NOTICE_JS)
 assert _cut, "preview_notice: the form handler marker moved; NOTICE_BAR_JS needs a new cut point"
 NOTICE_BAR_JS = NOTICE_JS[:_cut.start()].rstrip() + "\n})();"
+
+
+def fill(js, content):
+    """Name the client in the preview notice (the bar and the form message were written for DMP and must never carry another client's name or contact details)."""
+    b = (content or {}).get("brand", {}) or {}
+    who = ((content or {}).get("short") or b.get("short") or b.get("name") or (content or {}).get("client") or "the client").replace("\\", "").replace("'", "")
+    bits = []
+    if b.get("phone"):
+        bits.append("call " + str(b["phone"]).replace("'", ""))
+    if b.get("email"):
+        bits.append("email " + str(b["email"]).replace("'", ""))
+    contact = (" For now, " + " or ".join(bits) + ".") if bits else ""
+    return js.replace("__WHO__", who).replace("__CONTACT__", contact)
