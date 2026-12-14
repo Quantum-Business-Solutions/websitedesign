@@ -1,0 +1,989 @@
+{
+ "about": "Shape, not facts. {SHORT} is the client's short name. See scripts/mine_copy.py.",
+ "by_type": {
+  "hero": [
+   {
+    "heading": "Fully connected office systems, serviced by people who answer the phone.",
+    "eyebrow": "Moving business forward since 1947",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Seven things an office runs on. One partner who answers the phone.",
+    "eyebrow": "What we do",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "The right copier is the one you stop thinking about.",
+    "eyebrow": "Office products",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Stop counting toner. Start seeing the number.",
+    "eyebrow": "Managed print",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Take the paper out of approvals, invoices and files, and keep the audit trail.",
+    "eyebrow": "Document management",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Print rooms that hit the deadline outsourcing cannot.",
+    "eyebrow": "Production print",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Managed IT from the team that already knows your network.",
+    "eyebrow": "IT services",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "The mailroom nobody thinks about, until it stops.",
+    "eyebrow": "Mailing solutions",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Water, ice and coffee, serviced on the same visit as your copier.",
+    "eyebrow": "Pure Technology",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Every product {SHORT} sells, serviced by {SHORT}.",
+    "eyebrow": "Products",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Printers that earn their desk space.",
+    "eyebrow": "Print and imaging",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Copiers that do more than copy.",
+    "eyebrow": "Print and imaging",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "One device. Print, scan, copy, fax.",
+    "eyebrow": "Print and imaging",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Big print, printed in-house.",
+    "eyebrow": "Print and imaging",
+    "from": "kelly-office-solutions"
+   }
+  ],
+  "hero-layered": [
+   {
+    "heading": "Fully connected office systems, serviced by people who answer the phone.",
+    "eyebrow": "Moving business forward since 1947",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Secure, reliable, performant networks, from people you are actually connected to.",
+    "eyebrow": "Raleigh-Durham. Founder-owned. Not another MSP.",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Office technology from the dealer recognized for service year after year.",
+    "eyebrow": "Valencia, California. Founder-owned since 1992.",
+    "from": "image-2000"
+   },
+   {
+    "heading": "The room. The run. The show.",
+    "eyebrow": "Systems Integration. Managed Services. Event Staging.",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Critical alerts your employees see, acknowledge and act on.",
+    "eyebrow": "Employee notification software",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "Intrusion, access, fire and video, on one platform.",
+    "eyebrow": "Springfield, Missouri, since 1975",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Every part of the system. One manufacturer.",
+    "eyebrow": "Products",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Intrusion panels that grow with the site.",
+    "eyebrow": "Intrusion",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Your doors and your alarm, on one system.",
+    "eyebrow": "Access control",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Fire signals that take the same path as the alarm.",
+    "eyebrow": "Fire",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Cameras that trigger the alarm, not just record it.",
+    "eyebrow": "Video",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "The alarm signal gets more than one way out.",
+    "eyebrow": "Communicators",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Encrypted two-way wireless that upgrades what is already installed.",
+    "eyebrow": "Wireless",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Pick the panel. The keypad and the app already match.",
+    "eyebrow": "Hardware",
+    "from": "digital-monitoring-products"
+   }
+  ],
+  "wheel": [
+   {
+    "heading": "Everything an office runs on, from one partner",
+    "eyebrow": "One partner",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Everything a business runs on, from one accountable team",
+    "eyebrow": "One core, every system attached",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Hover a segment",
+    "eyebrow": "The brand house",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Three business units, eight ways to work with {SHORT}",
+    "eyebrow": "One {SHORT}",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Everything from the install to the event",
+    "eyebrow": "Eight services",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Four markets, two ways to build",
+    "eyebrow": "What {SHORT} builds",
+    "from": "ramtech-building-systems"
+   },
+   {
+    "heading": "Eight ways to reach a person, one place to send from",
+    "eyebrow": "One console",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "Pick a system. See every part we make for it.",
+    "eyebrow": "One range",
+    "from": "digital-monitoring-products"
+   }
+  ],
+  "flow": [
+   {
+    "heading": "Five stages, and every one of them hands you something",
+    "eyebrow": "How an engagement runs",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Five steps between the call and the first page",
+    "eyebrow": "From first call to first page",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Four steps, and you keep the report either way",
+    "eyebrow": "The assessment, step by step",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Four stages, and the first one is a conversation",
+    "eyebrow": "How a DocuWare rollout runs",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Four steps to a network someone is watching",
+    "eyebrow": "How managed IT starts",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "It starts as a conversation, and every stage hands you something",
+    "eyebrow": "How {SHORT} works with you",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Four steps from the first conversation to a quiet network",
+    "eyebrow": "How managed IT starts",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Survey, design, deploy, support",
+    "eyebrow": "How a network is delivered",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Assess, harden, monitor, respond",
+    "eyebrow": "How security is raised",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Assess, install, monitor, support",
+    "eyebrow": "How a room becomes meeting-ready",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Assess, install, train, support",
+    "eyebrow": "How the platform goes in",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Audit, budget, present, execute",
+    "eyebrow": "How a virtual CIO engagement runs",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Plan, install, publish, manage",
+    "eyebrow": "How signage rolls out",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Survey, design, install, document",
+    "eyebrow": "How the systems in the walls are delivered",
+    "from": "nexus-network-technologies"
+   }
+  ],
+  "seal": [
+   {
+    "heading": "Not a slogan. A list you can check.",
+    "eyebrow": "What every {SHORT} customer gets",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Not adjectives. Commitments you can check.",
+    "eyebrow": "What every {SHORT} client gets",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Not a slogan. A list you {{can check}}.",
+    "eyebrow": "What every {SHORT} customer gets",
+    "from": "deskalerts-round2"
+   }
+  ],
+  "beforeafter": [
+   {
+    "heading": "Drag to see what changes when the office has one number to call",
+    "eyebrow": "One partner",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to compare buying a copier with having {SHORT} place one",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to compare a fleet that is managed with one that is not",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to see what changes when documents live in DocuWare",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to compare outsourcing with printing it in-house",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to compare break-fix IT with managed IT",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to compare stamps with an FP postage meter",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to compare jugs and a coffee service with Pure Technology",
+    "eyebrow": "Before and after",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Drag to see the difference between an MSP and a partner",
+    "eyebrow": "Not another MSP",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Drag to compare a typical MSP with {SHORT} managed IT",
+    "eyebrow": "Before and after",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Drag to compare owning a network with Network as a Service",
+    "eyebrow": "Before and after",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Drag to compare castle-and-moat security with edge-to-endpoint",
+    "eyebrow": "Before and after",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Drag to compare the usual conference room with a {SHORT} Collab room",
+    "eyebrow": "Before and after",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Drag to compare keys and a DVR with the Site Intelligence Platform",
+    "eyebrow": "Before and after",
+    "from": "nexus-network-technologies"
+   }
+  ],
+  "checklist": [
+   {
+    "heading": "Six signs your office spends more on print than it knows",
+    "eyebrow": "Is this you?",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Four things that make the hour count",
+    "eyebrow": "Before we visit",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Six signs you have an MSP, not a partner",
+    "eyebrow": "Is this you?",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Six signs your office spends more on print and technology than it knows",
+    "eyebrow": "Is this you?",
+    "from": "image-2000"
+   },
+   {
+    "heading": "We should talk if any of these is true in your workplace",
+    "eyebrow": "What's in your water?",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Six signs modular is worth pricing",
+    "eyebrow": "Is this you?",
+    "from": "ramtech-building-systems"
+   }
+  ],
+  "services": [
+   {
+    "heading": "Everything an office runs on, from one partner",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Print and imaging",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Mail and shipping",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Water, ice and coffee",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Technology and software",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Everything a business runs on, from one accountable team",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "The lines that matter most here",
+    "eyebrow": "",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Everything from the install to the event",
+    "eyebrow": "",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "The services that matter most here",
+    "eyebrow": "",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "What {SHORT} builds",
+    "eyebrow": "",
+    "from": "ramtech-building-systems"
+   },
+   {
+    "heading": "Seventeen modules and channels",
+    "eyebrow": "",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "Pick the job",
+    "eyebrow": "",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "The channels this uses",
+    "eyebrow": "",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "Seven sectors",
+    "eyebrow": "",
+    "from": "deskalerts-round2"
+   }
+  ],
+  "process": [
+   {
+    "heading": "Five stages, and every one of them hands you something",
+    "eyebrow": "How we would stage an engagement",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Three stages you can see on your invoice",
+    "eyebrow": "How managed print works at {SHORT}",
+    "from": "kelly-office-solutions"
+   }
+  ],
+  "testimonials": [
+   {
+    "heading": "Customers, in their own words",
+    "eyebrow": "What customers say",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "What customers say",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Across North Carolina",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "What customers in North Carolina say",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "What customers say about service",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "What North Carolina customers say",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Survey answers from people who use {SHORT} every day",
+    "eyebrow": "What clients say",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "In clients' words",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "From clients across these industries",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "From clients in this space",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "More from clients",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "In their words",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "In customers' words",
+    "eyebrow": "",
+    "from": "image-2000"
+   },
+   {
+    "heading": "In their own words",
+    "eyebrow": "",
+    "from": "deskalerts-round2"
+   }
+  ],
+  "map": [
+   {
+    "heading": "Five offices, one number, most of North Carolina",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "One office in Morrisville, one team across the Triangle and the Carolinas",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Where {SHORT} works",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Seven branches, one number, most of California and Las Vegas",
+    "eyebrow": "",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Five offices, one number, support nationwide",
+    "eyebrow": "",
+    "from": "ims-technology-services"
+   }
+  ],
+  "timeline": [
+   {
+    "heading": "Seventy-nine years in North Carolina, one office at a time",
+    "eyebrow": "Since 1947",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "From the network company to the one partner who connects it all",
+    "eyebrow": "The story",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "From one shared philosophy to seven branches",
+    "eyebrow": "The story",
+    "from": "image-2000"
+   },
+   {
+    "heading": "From {SHORT}, Inc. to One {SHORT}",
+    "eyebrow": "Since 1994",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "From a central station receiver to a cloud platform",
+    "eyebrow": "Fifty years of firsts",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Fifty years of firsts",
+    "eyebrow": "Our history",
+    "from": "digital-monitoring-products"
+   }
+  ],
+  "tabs": [
+   {
+    "heading": "Built around how your industry uses paper",
+    "eyebrow": "Key markets",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Capture, manage, form, route",
+    "eyebrow": "Four capabilities",
+    "from": "image-2000"
+   },
+   {
+    "heading": "What changes from one industry to the next",
+    "eyebrow": "Side by side",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Compose, deliver, {{acknowledge}}, report",
+    "eyebrow": "The walk-through",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "What teams use {SHORT} for",
+    "eyebrow": "Three jobs",
+    "from": "deskalerts-round2"
+   }
+  ],
+  "faq": [
+   {
+    "heading": "Questions we get on the first call",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "How the service lines fit",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about copiers and printers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about managed print",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about document management",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about production print",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about IT services",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about mailing solutions",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions we get about Pure Technology",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Product questions",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Asked on most first calls",
+    "eyebrow": "Questions",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions from specific industries",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions from legal",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Questions from healthcare",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   }
+  ],
+  "contact": [
+   {
+    "heading": "Start with the assessment",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Request an assessment",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Start the conversation",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Request a quote",
+    "eyebrow": "",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Ready to look and sound your best?",
+    "eyebrow": "",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Start here",
+    "eyebrow": "",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Request a demo",
+    "eyebrow": "",
+    "from": "deskalerts-round2"
+   },
+   {
+    "heading": "Talk to a person at {SHORT}",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Prefer to write? Tell us what you need.",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Request your quote",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Start your dealer application",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Sign up for Marketing Central",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Start a private label order",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Apply to become a technology partner",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   }
+  ],
+  "leadform": [
+   {
+    "heading": "Not sure where to start? Start with the assessment.",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Start with the assessment",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Not sure which product?",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on printers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on copiers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on multifunction printers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on wide format printers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on production printers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on postage meters",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on folder inserters",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on mailroom printers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on parcel lockers",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on mailing software",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Get a quote on mailroom accessories",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   }
+  ],
+  "casestudy": [
+   {
+    "heading": "A repair the same day, in a customer's words",
+    "eyebrow": "What customers say",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "A regulated facility, launched audit-ready",
+    "eyebrow": "One in full",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Proactive, so problems do not happen in the first place",
+    "eyebrow": "In the founder's words",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Exceptionally core-competent, so clients can rely on our expertise",
+    "eyebrow": "In the founders' words",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Flexible, responsive and personal",
+    "eyebrow": "Our mission",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Longwood Reimagined, Longwood Gardens",
+    "eyebrow": "By the numbers",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Whitney Athletic Center",
+    "eyebrow": "By the numbers",
+    "from": "ims-technology-services"
+   }
+  ],
+  "cta": [
+   {
+    "heading": "Work here",
+    "eyebrow": "",
+    "from": "kelly-office-solutions"
+   },
+   {
+    "heading": "Talk to an engineer, not a salesperson",
+    "eyebrow": "",
+    "from": "nexus-network-technologies"
+   },
+   {
+    "heading": "Talk to the nearest branch",
+    "eyebrow": "",
+    "from": "image-2000"
+   },
+   {
+    "heading": "Want to join the {SHORT} team?",
+    "eyebrow": "",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Giving is one of our company values",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Want to work somewhere that gives back?",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Not a dealer yet?",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   },
+   {
+    "heading": "Tell us what you were looking for.",
+    "eyebrow": "",
+    "from": "digital-monitoring-products"
+   }
+  ],
+  "work": [
+   {
+    "heading": "Rooms and stages that won the industry's attention",
+    "eyebrow": "The work",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Award-winning, and on the record",
+    "eyebrow": "The work",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Staged by {SHORT}",
+    "eyebrow": "The work",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Four more award projects, and the events",
+    "eyebrow": "More of the work",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "Across every market",
+    "eyebrow": "The work",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "On campus, on the record",
+    "eyebrow": "The work",
+    "from": "ims-technology-services"
+   },
+   {
+    "heading": "The projects behind the awards",
+    "eyebrow": "The work",
+    "from": "ims-technology-services"
+   }
+  ],
+  "awards": [
+   {
+    "heading": "Recognized by the industry, judged by the room",
+    "eyebrow": "On the record",
+    "from": "ims-technology-services"
+   }
+  ],
+  "explorer": [
+   {
+    "heading": "Four markets. Choose yours.",
+    "eyebrow": "What {SHORT} builds",
+    "from": "ramtech-building-systems"
+   },
+   {
+    "heading": "Four systems on one platform, run from one app.",
+    "eyebrow": "One manufacturer",
+    "from": "digital-monitoring-products"
+   }
+  ],
+  "tracks": [
+   {
+    "heading": "Made in our plant while your site is prepared",
+    "eyebrow": "Two tracks at once",
+    "from": "ramtech-building-systems"
+   },
+   {
+    "heading": "Made in the plant while your site is prepared",
+    "eyebrow": "Two tracks at once",
+    "from": "ramtech-building-systems"
+   }
+  ]
+ }
+}

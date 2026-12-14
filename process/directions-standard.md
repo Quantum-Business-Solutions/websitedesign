@@ -153,3 +153,13 @@ Three more, added when the signature kit, blueprints and regression runs went in
 - **Every generator change is regression tested.** `python3 scripts/regress.py` rebuilds the shipped clients and fails if a layout, type,
   overlap, overflow, distinctness or signature check got worse. Run it before merging any change to `scripts/preview*.py`.
 - **A scored look before the link goes.** `process/visual-rubric.md`: ten lines, 0 to 2 each, under 16 is not ready.
+
+Added with the automatic imagery, review loop and sourced copy:
+
+- **Imagery is never empty.** The manifest gives the client's own photographs and, from `scripts/capture_shots.mjs`, framed screenshots of their real
+  pages. An empty frame or a placeholder box is a failed build.
+- **A second pass looks at the pictures.** After the first render a separate step (`.claude/commands/review.md`) scores each direction on
+  `process/visual-rubric.md`, fixes what is low and rebuilds, twice at most. The scores land in `brands/<slug>.review.json` and the gate's `rubric` check
+  (under 16 warns, under 14 fails).
+- **Claims are sourced as they are written.** `scripts/claim_sources.py` links each flagged sentence to the client's own page when that page says it;
+  `verticals/copy-bank.json` (from `scripts/mine_copy.py`) gives the shape of copy that shipped.

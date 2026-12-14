@@ -133,11 +133,51 @@ jobs:
 
       # The same gate the /directions command runs. It does not stop the upload: a preview with a FAIL is still worth
       # opening, and Client Command shows the FAIL beside the build so a person knows it needs work before it is sent.
+      # Claims the client's own pages already make are sourced from those pages, so the gate only flags what they do not say.
+      - name: Source the claims the client already makes
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: python3 scripts/claim_sources.py "$SLUG" || true
+
       - name: Quality gate
         env:
           SLUG: ${{ steps.brief.outputs.slug }}
         run: |
           python3 scripts/cc.py progress "$CC_BUILD_ID" gate "Checking the build against the quality standard"
+          python3 scripts/directions_qa.py "$SLUG" || echo "The gate found FAILs; they are listed on the build in Client Command"
+
+      # The second pair of eyes: Claude looks at the pictures, scores each direction against process/visual-rubric.md, fixes the
+      # content file for anything low and rebuilds, twice at most. It never blocks the upload; the score is written to
+      # brands/<slug>.review.json and the gate shows it beside the build.
+      - name: Visual review (Claude subscription)
+        id: rsub
+        if: steps.auth.outputs.oauth == 'true' && steps.hold.outputs.handtuned != 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: "/review ${{ steps.brief.outputs.slug }}"
+          claude_args: "--max-turns 120 --allowedTools Bash,Read,Write,Edit,MultiEdit,Glob,Grep"
+
+      - name: Visual review (API key)
+        id: rapi
+        if: steps.rsub.outcome != 'success' && steps.auth.outputs.api == 'true' && steps.hold.outputs.handtuned != 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: "/review ${{ steps.brief.outputs.slug }}"
+          claude_args: "--max-turns 120 --allowedTools Bash,Read,Write,Edit,MultiEdit,Glob,Grep"
+
+      - name: Render and check once more after the review
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: |
+          python3 scripts/cc.py progress "$CC_BUILD_ID" gate "Final render and check"
+          python3 scripts/build.py "$SLUG" --shots
+          python3 scripts/claim_sources.py "$SLUG" || true
           python3 scripts/directions_qa.py "$SLUG" || echo "The gate found FAILs; they are listed on the build in Client Command"
 
       - name: Upload into Client Command

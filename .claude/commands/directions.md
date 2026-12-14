@@ -125,6 +125,13 @@ turn each service, industry, city and post into a page. Rules, all of them from 
   their share image. Reference files as `assets/<name>`. **Use their own photograph as the hero when the manifest has one**, and spread the
   `photo` entries over the home page, service pages and about page rather than reusing one. Where they have no usable image, copy a stand-in from `library/<vertical>/scenes` or `devices` into `assets/` and say
   "generated" in its alt text, per `library/README.md`. Write `assets/hero-og.jpg` at 1200 wide. No Higgsfield here; nothing is generated in this run.
+- **Framed screenshots.** `scripts/capture_shots.mjs` ran during scaffold and added `screenshot` entries to the manifest: laptop and phone frames of
+  the client's real home page and up to two product or service pages. They are real, so they are not labelled "generated". Use them wherever a
+  module wants "the product" (hero card, portal, device, walk-through) and the client has no product imagery; an empty frame or a "placeholder"
+  box on a first build is a failed build. Skip them where the page is a challenge or empty (the script already does).
+- **Copy.** Read `verticals/copy-bank.json` for the shape of headings, eyebrows and labels that shipped (short claim, a verb on the button, one
+  accent phrase). It is a pattern, never a source of facts: write this client's own detail. Source every claim from their pages as you write; the
+  build runs `scripts/claim_sources.py` afterwards to link the ones their pages already make, and the gate flags the rest.
 - **The pitch block**: `heard` from the brief (promise, likes, dislikes, notes, in their words), `found` from
   the audit and `brief.seo.findings`, `pick_reasons` tied to what they said, `pick_change` (the one thing we
   would change), `alternatives` (the other two, one line each), `plan` (the six phases, 90 days), `confirm`

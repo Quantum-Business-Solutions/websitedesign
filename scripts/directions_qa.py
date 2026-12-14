@@ -164,6 +164,9 @@ def main(argv=None):
 
     # ---- 2. claims: absolutes, commitments and savings need the client's own page as a source
     allowed = [c["text"].lower() for c in content.get("claims_ok", []) if c.get("text") and c.get("source")]
+    _cl = os.path.join(ROOT, "brands", f"{slug}.claims.json")   # written by scripts/claim_sources.py: claims the client's own pages make
+    if os.path.exists(_cl):
+        allowed += [c["text"].lower() for c in json.load(open(_cl, encoding="utf-8")).get("claims_ok", []) if c.get("text") and c.get("source")]
     unsourced = []
     for w, t in visible:
         for rx, kind in ((ABSOLUTES, "absolute"), (COMMITMENTS, "commitment"), (SAVINGS, "savings figure")):
@@ -284,6 +287,17 @@ def main(argv=None):
             _files = glob.glob(os.path.join(out, "*", "index.html")) + glob.glob(os.path.join(out, "*", "_shared", "*.css"))
             _hit = any("color:" + _sc.lower() in open(f, encoding="utf-8", errors="ignore").read().lower().replace(" ", "") for f in _files)
             g.add("FAIL", "stat-colour", f"the brief asks for {_sc} on the numbers and no direction's stylesheet sets it") if not _hit else g.ok("stat-colour", f"numbers use {_sc}, as the brief asks")
+    # ---- the scored visual review (.claude/commands/review.md writes brands/<slug>.review.json)
+    _rv = os.path.join(ROOT, "brands", f"{slug}.review.json")
+    if os.path.exists(_rv):
+        _sc = (json.load(open(_rv, encoding="utf-8")).get("scores") or {})
+        _low = {k: v for k, v in _sc.items() if isinstance(v, (int, float)) and v < 16}
+        if _low:
+            g.add("FAIL" if min(_low.values()) < 14 else "WARN", "rubric", f"the visual review scored {', '.join(f'{k} {v}/20' for k, v in _low.items())}; under 16 is not ready (process/visual-rubric.md)")
+        else:
+            g.ok("rubric", "the visual review scored " + ", ".join(f"{k} {v}/20" for k, v in _sc.items()))
+    else:
+        g.add("WARN", "rubric", "no visual review was recorded for this build (brands/<slug>.review.json)")
     g.add("WARN", "page-count", f"{len(plist)} pages; the build should cover every service line, industry and office the client's site names") if len(plist) < 18 else g.ok("page-count", f"{len(plist)} pages")
 
     # ---- 6. imagery: one picture on many pages is how the Revolution scorecard read "stock"

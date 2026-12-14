@@ -94,6 +94,12 @@ def cmd_scaffold(build_id: str) -> None:
     # The client's own logo, photographs and partner marks, fetched deterministically so the authoring step does not spend turns on curl.
     # A failure here never stops the build: the build falls back to labelled stand-ins.
     subprocess.run([sys.executable, os.path.join(HERE, "fetch_assets.py"), b["slug"], "--domain", b["domain"]], cwd=ROOT, check=False)
+    # Real screenshots of the client's own pages, framed as laptop and phone, for every module that wants "the product".
+    # Needs node and Playwright (the workflow installs both); a failure never stops the build.
+    try:
+        subprocess.run(["node", os.path.join(HERE, "capture_shots.mjs"), b["slug"], b["domain"]], cwd=ROOT, check=False, timeout=240)
+    except Exception as e:  # noqa: BLE001
+        print("screenshots skipped:", e, file=sys.stderr)
     # A client built before has a build.json pointing at a Vercel project. This build serves from Client Command.
     bj = os.path.join(ROOT, "brands", f"{b['slug']}.build.json")
     cfg = json.load(open(bj, encoding="utf-8"))
