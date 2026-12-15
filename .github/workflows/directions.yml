@@ -96,6 +96,7 @@ jobs:
           SLUG: ${{ steps.brief.outputs.slug }}
         run: |
           python3 scripts/cc.py progress "$CC_BUILD_ID" art "Making the generated hero and product art" || true
+          pip install -q pillow || true
           python3 scripts/genart.py "$SLUG" || true
 
       - name: Write the content and render the three directions (Claude subscription)
