@@ -1,0 +1,12 @@
+{"scores": {"showcase": 17, "clean": 16, "press": 15},
+ "fixed": [
+  "Clean home had no process section: added the flow (From the room, to the run, to the event) after the checklist.",
+  "Clean and press opened with the same sections: reordered clean (partners, checklist, flow, case study first) and press (story, work, voices, flow first).",
+  "Trimmed the map from clean and showcase and the seal and awards repeats from press, so home pages are under the 11,000px budget (clean, showcase, press length warns cleared)."],
+ "left": [
+  "Scores come from the contact sheet at low resolution, not a close read of each 1280 and 390 picture; a person should look at all six.",
+  "Distinct check still warns: clean and press share a split-hero layout (different photo and type, same layout family). Press needs a different hero type.",
+  "Press home has no detail or story3d slot; it uses the timeline for the story. Check it reads as a story.",
+  "Press at 390: three pieces of timeline text are 12px (the years, e.g. 1994). Needs a template change, not a content change.",
+  "Showcase and clean lean on the same award badges and work photos; 11 images are reused across more than 6 pages, and location pages overlap by over half.",
+  "Press home still has long text-led runs (testimonials, services list) on phone; check the rhythm."]}

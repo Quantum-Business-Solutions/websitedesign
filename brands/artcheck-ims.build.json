@@ -1,0 +1,16 @@
+{
+ "content": "brands/artcheck-ims.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "IMS's rooms and stages at full width, with the one-company story told in a wheel, a before and after and a process chart: the most sales-forward of the three.",
+  "Clean": "For the IT and facilities buyer: the same award record and services in a plainer layout that is fastest to scan.",
+  "Press": "For the heritage story: thirty-two years and the award record, told in an editorial serif."
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/fe8a6248cca2ef6a83c8546dc191a0fd",
+ "out": "../out-artcheck-ims"
+}
