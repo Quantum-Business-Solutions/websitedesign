@@ -405,11 +405,11 @@
      "hero",
      "partners",
      "proofband",
+     "range",
      "work",
      "wheel",
      "ba-one",
      "flow",
-     "awards",
      "voices",
      "faq",
      "contact"
@@ -481,7 +481,7 @@
       "href": "#work"
      },
      "image": "assets/hero-general-session.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS, with IMS on the LED walls",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image of a conference room, not an IMS project photograph",
      "image_w": 1920,
      "image_h": 1080,
      "badge": {
@@ -490,12 +490,10 @@
      }
     },
     {
-     "type": "hero",
+     "type": "hero-press",
      "id": "hero-press",
-     "layout": "split",
-     "eyebrow": "Since 1994",
-     "ribbon": [
-      "Founded in 1994",
+     "masthead": [
+      "Since 1994",
       "Garnet Valley, Pennsylvania",
       "2025 Integrator of the Year"
      ],
@@ -509,14 +507,50 @@
       "label": "Our story",
       "href": "#story"
      },
-     "image": "assets/work-wcu-video-wall.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the Learning Stair LED wall at West Chester University, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 633,
-     "badge": {
-      "value": "5",
-      "label": "Commercial Integrator awards since 2021"
-     }
+     "lead": {
+      "kicker": "Best Large Venue Project, 2025",
+      "title": "Longwood Reimagined, a $250M project",
+      "body": "17 acres, more than 4,800 hours on site and in the shop, and commissioning compressed from ten weeks to four.",
+      "image": "assets/work-longwood.jpg",
+      "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+      "href": "work/longwood-reimagined.html",
+      "label": "Read the project"
+     },
+     "side": [
+      [
+       "Integration",
+       "The Learning Stair LED wall at West Chester University",
+       "work/west-chester-learning-stair.html"
+      ],
+      [
+       "Event Staging",
+       "A national association congress, staged end to end",
+       "services/event-staging.html"
+      ],
+      [
+       "Managed Services",
+       "Rooms monitored and supported after the install",
+       "services/managed-services.html"
+      ]
+     ],
+     "stats": [
+      [
+       "1994",
+       "Founded"
+      ],
+      [
+       "2025",
+       "Integrator of the Year"
+      ],
+      [
+       "8x",
+       "Inc. 5000"
+      ],
+      [
+       "5",
+       "Offices, four states"
+      ]
+     ]
     },
     {
      "type": "hero-layered",
@@ -532,22 +566,12 @@
       "label": "See the work",
       "href": "#work"
      },
-     "slides": [
-      "assets/hero-general-session.jpg",
-      "assets/hero-us-squash.jpg",
-      "assets/hero-video-wall.jpg",
-      "assets/hero-delegate-assembly.jpg",
-      "assets/hero-commencement.jpg"
-     ],
-     "captions": [
-      "Generated stand-in image. Intended: corporate general session, staged by IMS",
-      "Generated stand-in image. Intended: u.S. Squash national center, Philadelphia",
-      "Generated stand-in image. Intended: direct-view LED video wall, integrated by IMS",
-      "Generated stand-in image. Intended: national association congress, staged by IMS",
-      "Generated stand-in image. Intended: university commencement, staged by IMS"
-     ],
-     "image_w": 1920,
-     "image_h": 1080,
+     "art": true,
+     "image": "assets/gen-hero.webp",
+     "image_w": 1536,
+     "image_h": 1024,
+     "alt": "Generated illustration: a wide panoramic view of the Philadelphia skyline at dusk, with the illuminated towers reflected in the Schuylkill River and a single ribbon of electric blue light sweeping between the buildings.",
+     "note": "",
      "network": false,
      "stats": [
       [
@@ -599,6 +623,34 @@
      ]
     },
     {
+     "type": "showcase3d",
+     "id": "range",
+     "dark": true,
+     "eyebrow": "What goes in the room",
+     "heading": "The hardware behind the {{well-run room}}",
+     "intro": "Drag, swipe or click one to open it. Illustrations are generated, without brand marks.",
+     "items": [
+      [
+       "Conference Camera",
+       "assets/gen-cutout-1.webp",
+       "services/systems-integration.html",
+       "A motorized pan-tilt-zoom camera that follows the conversation in a meeting room."
+      ],
+      [
+       "Meeting Room Touch Panel",
+       "assets/gen-cutout-2.webp",
+       "services/systems-integration.html",
+       "A tabletop controller that starts the meeting and runs the room's displays and audio."
+      ],
+      [
+       "Wireless Presentation Hub",
+       "assets/gen-cutout-3.webp",
+       "services/systems-integration.html",
+       "A compact hub that lets anyone share a screen without finding a cable."
+      ]
+     ]
+    },
+    {
      "type": "work",
      "id": "work",
      "eyebrow": "The work",
@@ -611,7 +663,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -619,7 +671,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -627,7 +679,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -635,7 +687,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -643,7 +695,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -651,7 +703,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "On the field, after dark",
@@ -659,7 +711,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: hundreds of dinner tables set on a stadium field"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -1332,7 +1384,7 @@
       "href": "why-ims.html"
      },
      "image": "assets/event-general-session.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS-staged general session",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1600,
      "image_h": 900
     },
@@ -1503,7 +1555,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -1511,7 +1563,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -1519,7 +1571,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -1527,7 +1579,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -1535,7 +1587,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -1543,7 +1595,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "On the field, after dark",
@@ -1551,7 +1603,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: hundreds of dinner tables set on a stadium field"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -1740,7 +1792,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -1748,7 +1800,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -1756,7 +1808,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -1764,7 +1816,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -1772,7 +1824,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -1952,7 +2004,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -1960,7 +2012,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -1968,7 +2020,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -1976,7 +2028,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -1984,7 +2036,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -2191,7 +2243,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -2199,7 +2251,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -2207,7 +2259,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -2215,7 +2267,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -2223,7 +2275,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -2422,7 +2474,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -2430,7 +2482,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -2438,7 +2490,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -2446,7 +2498,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -2454,7 +2506,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -2601,7 +2653,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -2609,7 +2661,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -2617,7 +2669,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -2625,7 +2677,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -2633,7 +2685,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -2781,7 +2833,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -2789,7 +2841,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -2797,7 +2849,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -2805,7 +2857,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -2813,7 +2865,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -2955,7 +3007,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -2963,7 +3015,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -2971,7 +3023,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -2979,7 +3031,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -2987,7 +3039,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -3134,7 +3186,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -3142,7 +3194,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -3150,7 +3202,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -3158,7 +3210,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -3166,7 +3218,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -3314,7 +3366,7 @@
       "Redundant DSP networks and Crestron control, every rack built and tested at IMS, all programming in house"
      ],
      "image": "assets/work-longwood.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
      "image_w": 1600,
      "image_h": 900,
      "flip": true,
@@ -3377,7 +3429,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -3385,7 +3437,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -3393,7 +3445,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -3401,7 +3453,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -3409,7 +3461,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -3511,7 +3563,7 @@
       "Q-SYS touch panels and iPads, so staff run the building from anywhere in it"
      ],
      "image": "assets/room-us-squash.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
      "image_w": 1600,
      "image_h": 900,
      "flip": true,
@@ -3572,7 +3624,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -3580,7 +3632,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -3588,7 +3640,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -3596,7 +3648,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -3604,7 +3656,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -3706,7 +3758,7 @@
       "A control room on a 48-port AV-over-IP network with Dante"
      ],
      "image": "assets/work-five-below.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
      "image_w": 1600,
      "image_h": 900,
      "flip": true,
@@ -3747,7 +3799,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -3755,7 +3807,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -3763,7 +3815,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -3771,7 +3823,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -3779,7 +3831,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -3880,7 +3932,7 @@
       "Wireless presentation, ADA assisted listening and three Crestron touch panels"
      ],
      "image": "assets/hero-video-wall.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
      "image_w": 1600,
      "image_h": 900,
      "flip": true,
@@ -3941,7 +3993,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -3949,7 +4001,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -3957,7 +4009,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -3965,7 +4017,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -3973,7 +4025,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -4080,7 +4132,7 @@
       "Dante audio, Clear-Com intercom, laser projection and wireless presentation"
      ],
      "image": "assets/work-whitney.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
      "image_w": 1600,
      "image_h": 900,
      "flip": true,
@@ -4138,7 +4190,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -4146,7 +4198,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -4154,7 +4206,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -4162,7 +4214,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -4170,7 +4222,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -4215,7 +4267,7 @@
       "href": "services.html"
      },
      "image": "assets/ind-higher-education.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement staged by IMS",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1600,
      "image_h": 656
     },
@@ -4282,7 +4334,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -4290,7 +4342,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -4298,7 +4350,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -4306,7 +4358,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -4314,7 +4366,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -4322,7 +4374,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "On the field, after dark",
@@ -4330,7 +4382,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: hundreds of dinner tables set on a stadium field"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -4489,7 +4541,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -4497,7 +4549,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -4505,7 +4557,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -4513,7 +4565,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -4521,7 +4573,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -4666,7 +4718,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -4674,7 +4726,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -4682,7 +4734,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -4690,7 +4742,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -4698,7 +4750,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -4843,7 +4895,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -4851,7 +4903,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -4859,7 +4911,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -4867,7 +4919,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -4875,7 +4927,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -5020,7 +5072,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -5028,7 +5080,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -5036,7 +5088,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -5044,7 +5096,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -5052,7 +5104,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -5197,7 +5249,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -5205,7 +5257,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -5213,7 +5265,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -5221,7 +5273,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -5229,7 +5281,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -5374,7 +5426,7 @@
        "image": "assets/event-general-session.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a corporate general session staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "University commencements",
@@ -5382,7 +5434,7 @@
        "image": "assets/hero-commencement.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a university commencement in an arena, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Awards galas",
@@ -5390,7 +5442,7 @@
        "image": "assets/event-awards-gala.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: an awards gala in a historic hall, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medical and scientific meetings",
@@ -5398,7 +5450,7 @@
        "image": "assets/ind-pharma-medical.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a medical conference stage set by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Outdoor events",
@@ -5406,7 +5458,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: dinner tables on a stadium field, staged by IMS"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -5487,7 +5539,7 @@
       "href": "#work"
      },
      "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the IMS team with the 2025 Integrator of the Year award",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1920,
      "image_h": 781,
      "badge": {
@@ -5625,7 +5677,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -5633,7 +5685,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -5641,7 +5693,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -5649,7 +5701,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -5657,7 +5709,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "A national association congress",
@@ -5665,7 +5717,7 @@
        "image": "assets/hero-delegate-assembly.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a delegate assembly hall under IMS LED screens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "On the field, after dark",
@@ -5673,7 +5725,7 @@
        "image": "assets/work-outdoor-event.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: hundreds of dinner tables set on a stadium field"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -5768,7 +5820,7 @@
       "href": "careers.html"
      },
      "image": "assets/team-kickoff-2024.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the IMS team at the 2024 company kickoff",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1600,
      "image_h": 900
     },
@@ -6082,7 +6134,7 @@
       "href": "contact.html"
      },
      "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the IMS team",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1920,
      "image_h": 781
     },
@@ -6216,7 +6268,7 @@
       "href": "contact.html"
      },
      "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the IMS team",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1920,
      "image_h": 781
     },
@@ -6409,7 +6461,7 @@
       "href": "contact.html"
      },
      "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the IMS team",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1600,
      "image_h": 900
     },
@@ -6460,7 +6512,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -6468,7 +6520,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -6476,7 +6528,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -6484,7 +6536,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -6492,7 +6544,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -6636,7 +6688,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -6644,7 +6696,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -6652,7 +6704,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -6660,7 +6712,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -6668,7 +6720,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -6812,7 +6864,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -6820,7 +6872,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -6828,7 +6880,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -6836,7 +6888,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -6844,7 +6896,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -6988,7 +7040,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -6996,7 +7048,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -7004,7 +7056,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -7012,7 +7064,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -7020,7 +7072,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -7164,7 +7216,7 @@
        "image": "assets/work-longwood.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the new glass conservatory at Longwood Gardens"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
@@ -7172,7 +7224,7 @@
        "image": "assets/work-us-squash.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: glass squash courts inside the 33rd Street Armory"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
@@ -7180,7 +7232,7 @@
        "image": "assets/work-five-below.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: tiered colored seating facing three displays in Medallion Hall"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
@@ -7188,7 +7240,7 @@
        "image": "assets/work-wcu-video-wall.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: a two-story LED wall above the dining hall at West Chester University"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       },
       {
        "title": "Whitney Athletic Center",
@@ -7196,7 +7248,7 @@
        "image": "assets/work-whitney.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: the West Stadium stands at the Whitney Athletic Center"
+       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
       }
      ]
     },
@@ -7338,7 +7390,7 @@
       "href": "#form"
      },
      "image": "assets/team-kickoff-2024.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: the IMS team",
+     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
      "image_w": 1600,
      "image_h": 900
     },
@@ -7544,7 +7596,8 @@
    "Typeface: imsts.com's own faces were not measured. Showcase and Clean use Open Sans and Inter, Press uses Playfair Display (the house type). Send the faces from your brand guide if they differ.",
    "Corners: not measured on the live site. The house corners are used.",
    "Open items from the gate, left as WARN: ten office and city pages overlap more than half in wording; eleven stand-in images repeat on more than six pages; the Showcase and Press home pages run a little over the 11,000px length budget; the preview notice bar is flagged off-centre by the alignment script on all three directions.",
-   "Visual review: the build was looked at on the contact sheet, but not scored against process/visual-rubric.md, so no review scores are recorded. A person should score it.",
+   "Generated art: the Showcase hero (a Philadelphia skyline at dusk) and the three hardware cutouts are generated illustrations, labelled as such, with no brand marks. They are not IMS products or premises; replace them with IMS photography.",
+   "Visual review: the scores in review.json (17, 16, 15) come from the earlier build, before the generated hero and hardware section were added, and were not redone. Showcase now runs about 11,750px, over the 11,000px budget. A person should rescore all three.",
    "Facts in this build come from an earlier crawl of imsts.com (9 and 10 November 2026) and were not re-read. Spot check the five case studies, the team list, the testimonials and the claims listed in the claims register.",
    "The hero captions name what is on screen in general terms (a corporate general session, a national association congress, a university commencement). Tell us the client and venue names you are happy to publish.",
    "Partner names come from your certification and project text, not from partner logos. Confirm which marks you are authorized to show.",

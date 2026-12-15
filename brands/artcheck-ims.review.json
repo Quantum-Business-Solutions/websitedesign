@@ -1,12 +1,13 @@
-{"scores": {"showcase": 17, "clean": 16, "press": 15},
+{"scores": {"showcase": 15, "clean": 14, "press": 15},
  "fixed": [
-  "Clean home had no process section: added the flow (From the room, to the run, to the event) after the checklist.",
-  "Clean and press opened with the same sections: reordered clean (partners, checklist, flow, case study first) and press (story, work, voices, flow first).",
-  "Trimmed the map from clean and showcase and the seal and awards repeats from press, so home pages are under the 11,000px budget (clean, showcase, press length warns cleared)."],
+  "Press now opens with the newspaper-style front page hero (masthead, lead story, three side stories, stats) instead of the split hero Clean uses, clearing the 'open the same way' warning.",
+  "Showcase home trimmed by dropping the awards repeat (the proof band carries the proof), clearing the 11,000px length warning.",
+  "Copy no longer says the project and event pictures are IMS photographs: those images are generic stand-ins, so the 'every photograph here is an IMS project' lines and the alt texts naming Longwood, U.S. Squash, West Chester and others now say placeholder."],
  "left": [
-  "Scores come from the contact sheet at low resolution, not a close read of each 1280 and 390 picture; a person should look at all six.",
-  "Distinct check still warns: clean and press share a split-hero layout (different photo and type, same layout family). Press needs a different hero type.",
-  "Press home has no detail or story3d slot; it uses the timeline for the story. Check it reads as a story.",
-  "Press at 390: three pieces of timeline text are 12px (the years, e.g. 1994). Needs a template change, not a content change.",
-  "Showcase and clean lean on the same award badges and work photos; 11 images are reused across more than 6 pages, and location pages overlap by over half.",
-  "Press home still has long text-led runs (testimonials, services list) on phone; check the rhythm."]}
+  "Imagery is the weak line on all three: most work, event, room and hero JPGs are generic stand-ins (a warehouse labelled as Longwood, a lab bench, repeated isometric office renders), and the asset manifest holds no real IMS photography. Replace with IMS project photographs before anyone sees this; scores are capped by it.",
+  "The stand-ins are only labelled in alt text and intro copy, not on the image itself. Check whether a visible 'placeholder' label is wanted.",
+  "Showcase hero skyline and the three hardware cutouts are generated and labelled as such.",
+  "Press: three to five pieces of text are under 13px at 390 (timeline years, masthead). Needs a template change.",
+  "Press home has no detail or story3d slot; the timeline carries the story. Check it reads as one.",
+  "Location pages overlap by over half and 11 images are reused on more than 6 pages, both from the lack of real photography.",
+  "Second pass not run: new Press hero and trimmed Showcase were checked by the gate and one Press screenshot only; Showcase and Clean 390 pictures were not re-read."]}
