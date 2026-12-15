@@ -100,8 +100,8 @@ INDUSTRY_VOICES = {"corporate": [2, 3, 1], "higher-education": [4, 1, 2], "pharm
 
 AWARDS = [  # badge, title, who and when
     ["assets/awards/integrator-of-the-year-2025.svg", "Integrator of the Year, 2025", "NSCA, Commercial Integrator and Security Sales & Integration"],
-    ["assets/awards/scn-top50-2025.svg", "SCN Top 50 Systems Integrators", "2023, 2024 and 2025"],
-    ["assets/awards/ci-2026.svg", "Best Meeting Room Project", "Commercial Integrator, 2026"],
+    ["assets/photo-22.jpg", "SCN Top 50 Systems Integrators", "2023 to 2026"],
+    ["assets/badge-1.png", "Systems Integration Award, 2026", "Commercial Integrator Integration Awards, 2026"],
     ["assets/awards/ci-2025.svg", "Best Large Venue Project", "Commercial Integrator, 2025: Longwood Reimagined"],
     ["assets/awards/ci-2024.svg", "Best Meeting Room Project", "Commercial Integrator, 2024: Five Below"],
     ["assets/awards/ci-2023.svg", "Best Higher Education Project", "Commercial Integrator, 2023: West Chester University"],
@@ -457,7 +457,7 @@ def service_page(slug, navlabel, short, one, image, eyebrow, heading, subhead, b
     secs.append({"type": "detail", "eyebrow": "What is included", "heading": "Everything in scope, written down before work starts",
                  "body": f"IMS {short}, line by line. The scope of every engagement is agreed in writing before we begin.", "bullets": included, "image": SERVICE_DETAIL_IMG.get(slug, image), "image_alt": f"{navlabel}, IMS project photography", "flip": True, "list_with_text": True})
     if slug in EVENT_SERVICES:
-        secs.append({"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "The pictures are stand-ins until IMS sends its own event photography.", "items": EVENT_WORK})
+        secs.append({"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "Event production for associations, universities, corporations and medical societies.", "items": EVENT_WORK})
     else:
         secs.append({"type": "work", "id": "work", "eyebrow": "The work", "heading": "Award-winning, and on the record",
                      "intro": "Projects that won Commercial Integrator's Integration Awards, integrated by IMS.", "items": WORK[:5]})
@@ -483,7 +483,7 @@ def industry_page(slug, name, image, one, body, bullets, faq):
                 {"type": "services", "heading": "The services that matter most here", "intro": "Each has its own page.", "items": [[s[1], s[3], f"services/{s[0]}.html"] for s in rel]},
                 ({"type": "work", "id": "work", "eyebrow": "The work", "heading": "On campus, on the record", "intro": "Two Commercial Integrator awards for higher education, and the events behind them.", "items": [WORK[3], WORK[4], EVENT_WORK[1], WORK[1], EVENT_WORK[2]]}
                  if slug == "higher-education" else
-                 {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "The pictures are stand-ins until IMS sends its own event photography.", "items": EVENT_WORK}),
+                 {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "Event production for associations, universities, corporations and medical societies.", "items": EVENT_WORK}),
                 {"type": "testimonials", "alt": True, "heading": "What customers say", "items": [VOICES[i] for i in INDUSTRY_VOICES.get(slug, [0, 1, 2])]},
                 {"type": "faq", "heading": f"Questions from {name.lower()}", "items": faq},
                 LEADFORM,
@@ -523,8 +523,6 @@ def location_page(slug, city, a1, a2, phone, phone_href, label, lon, lat, st):
             ]}
 
 
-for _w in WORK + EVENT_WORK:
-    _w['alt'] = 'Placeholder image, not an IMS project photograph'
 WHEEL_ITEMS = [[s[1], brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in SERVICES]
 HERO_SLIDES = ["assets/hero-general-session.jpg", "assets/hero-us-squash.jpg", "assets/hero-video-wall.jpg", "assets/hero-delegate-assembly.jpg", "assets/hero-commencement.jpg"]
 HERO_CAPTIONS = ["Corporate general session, staged by IMS", "U.S. Squash national center, Philadelphia", "Direct-view LED video wall, integrated by IMS",
@@ -535,8 +533,8 @@ HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integr
                 "heading": "The room. The run. {{The show.}}",
                 "subhead": "Our success is defined by our clients' ability to look and sound their very best. IMS designs the room, keeps it running and stages the event, as one award-winning company.",
                 "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "See the work", "href": "#work"},
-                "art": True, "image": "assets/gen-hero.webp", "image_w": 1536, "image_h": 1024,
-                "alt": "Generated illustration: a wide panoramic view of the Philadelphia skyline at dusk, with the illuminated towers reflected in the Schuylkill River and a single ribbon of electric blue light sweeping between the buildings.",
+                "art": False, "image": "assets/photo-5.jpg", "image_w": 1920, "image_h": 780,
+                "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS",
                 "note": "", "network": False,
                 "stats": HERO_STATS,
                 "card_a": {"eyebrow": "Start here", "title": "Planning a room or an event?", "body": "One form reaches all three business units, and a person calls you back.",
@@ -555,7 +553,7 @@ MAP = {"type": "map", "id": "map", "heading": "Five offices, one number, support
                   **({"label_dx": -78, "label_dy": -8} if L[0] == "garnet-valley" else {"label_dx": 10, "label_dy": 14} if L[0] == "linwood" else {})}
                  for i, L in enumerate(LOCATIONS)]}
 WORK_HOME = {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Rooms and stages that won the industry's attention",
-             "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year. The pictures are stand-ins until IMS sends its own project photography.",
+             "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year.",
              "items": WORK}
 AWARDS_SEC = {"type": "awards", "id": "awards", "alt": True, "eyebrow": "On the record", "heading": "Recognized by the industry, judged by the room",
               "intro": "Every award named with who gave it and for what.", "items": AWARDS}
@@ -578,9 +576,9 @@ SERVICES_LIST = {"type": "services", "id": "services", "heading": "Everything fr
 def build():
     brand = {
         "accent": "#004B8D", "ink_secondary": "#FFFFFF", "chrome": "light",
-        "type_from": {"Quantum Showcase": "Quantum Clean"},  # Shawn 9 Nov: the type of the Van Ausdall HubSpot site (Open Sans 800 headings, Inter body), not Bricolage
-        "logo": "assets/ims-wordmark.svg", "logo_alt": CLIENT, "logo_w": 320, "logo_h": 64,
-        "logo_note": "imsts.com was behind a bot challenge for this build. The header carries a typeset wordmark until IMS sends its logo file.",
+        "fonts": {"heading": "Open Sans", "body": "Roboto"}, "radius": 4, "button_radius": 4, "bg_alt": "#EEF3F8", "navy": "#00315C",  # Shawn 9 Nov: the type of the Van Ausdall HubSpot site (Open Sans 800 headings, Inter body), not Bricolage
+        "logo": "assets/logo-1.png", "logo_alt": CLIENT, "logo_w": 112, "logo_h": 57,
+        "logo_note": "IMS_Logo.png from imsts.com, 140 pixels wide. A vector or larger file would be sharper on high-density screens.",
         "phone": PHONE, "phone_href": PHONE_HREF, "email": "",
         "utility": [{"label": "Managed Services", "href": "services/managed-services.html"}, {"label": "Locations", "href": "locations.html"}, {"label": "Careers", "href": "careers.html"}],
         "cta": {"label": "Talk to IMS", "href": "contact.html"},
@@ -619,9 +617,9 @@ def build():
     pages.append({"file": "index.html", "title": f"AV Integration, Managed AV and Event Staging, Philadelphia | {CLIENT}",
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "compose": {
-                      "showcase": ["hero", "partners", "proofband", "range", "work", "wheel", "ba-one", "flow", "voices", "faq", "contact"],
-                      "clean": ["hero-light", "partners", "is-this-you", "flow", "cs", "services", "seal", "markets", "awards", "voices", "faq", "contact"],
-                      "press": ["hero-press", "story", "work", "voices", "flow", "services", "awards", "map", "faq", "contact"]},
+                      "showcase": ["hero", "partners", "proofband", "work", "wheel", "ba-one", "flow", "voices", "faq", "contact"],
+                      "clean": ["hero-light", "partners", "cs", "is-this-you", "flow", "services", "seal", "markets", "awards", "voices", "faq", "contact"],
+                      "press": ["hero-press", "press-about", "work", "voices-press", "flow", "services", "story", "awards", "map", "faq", "contact"]},
                   "sections": [
         {"type": "hero", "id": "hero-light", "layout": "split", "eyebrow": "Systems Integration. Managed Services. Event Staging.", "stats": HERO_STATS,
          "ribbon": ["2025 Integrator of the Year", "SCN Top 50 Systems Integrators, 2023 to 2025", "ISO/IEC 27001:2022"],
@@ -641,6 +639,10 @@ def build():
                   ["Managed Services", "Rooms monitored and supported after the install", "services/managed-services.html"]],
          "stats": HERO_STATS},
         HERO_LAYERED,
+        {"type": "detail", "id": "press-about", "eyebrow": "One company", "heading": "The room, the run and the show, under one roof",
+         "body": "IMS designs and installs the room, keeps it running after the install and stages the event in it. Systems Integration, Managed Services and Event Staging are three business units of one company, founded in 1994 and headquartered in Garnet Valley, Pennsylvania.",
+         "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "2025 Integrator of the Year", "Offices in Pennsylvania, Florida, Texas and California"]},
+        {"type": "testimonials", "id": "voices-press", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "Customers, in their own words", "items": VOICES[:3]},
         {"type": "partners", "id": "partners", "caption": "Technology our certified field technicians design, install and support", "items": PARTNERS},
         {"type": "showcase3d", "id": "range", "dark": True, "eyebrow": "What goes in the room", "heading": "The hardware behind the {{well-run room}}",
          "intro": "Drag, swipe or click one to open it. Illustrations are generated, without brand marks.",
@@ -660,7 +662,7 @@ def build():
                    {"n": "5", "count": 5, "label": "Offices", "sub": "In Pennsylvania, Florida, Texas and California"}],
          "foot": "Figures as stated on imsts.com."},
         {"type": "checklist", "id": "is-this-you", "alt": True, "eyebrow": "Is this you?", "heading": "Signs your rooms and events need {{one accountable team}}",
-         "intro": "Check what sounds familiar.",
+         "intro": "Five signs we hear on first calls.",
          "items": ["Three vendors for the install, the support and the event, and nobody owns the whole result",
                    "A conference room that works at install and drifts after",
                    "A town hall that has to reach every site and every screen",
@@ -720,7 +722,7 @@ def build():
          "image": "assets/team-integrator-of-year.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1920, "image_h": 781,
          "badge": {"value": "2025", "label": "Integrator of the Year"}},
         SEAL, AWARDS_SEC, BA_VENDORS,
-        {"type": "work", "id": "work", "eyebrow": "The work", "heading": "The projects behind the awards", "intro": "The pictures are stand-ins until IMS sends its own project photography.", "items": WORK},
+        {"type": "work", "id": "work", "eyebrow": "The work", "heading": "The projects behind the awards", "intro": "Five Commercial Integrator award projects, and the events IMS stages.", "items": WORK},
         VOICES_SEC, LEADFORM,
     ]})
     pages.append({"file": "about.html", "title": f"About IMS: Founded 1994, Garnet Valley, Pennsylvania | {CLIENT}",
@@ -847,16 +849,17 @@ def build():
                      ["/managed-services and managedservices.imsts.com", "/services/managed-services", "managed AV services; the subdomain folds in"],
                      ["/lp/case-study-*", "the work, on every direction", "the five award projects"]],
             "note": "Rankings or traffic by a date. Those depend on the market and on what you publish after launch. What we promise is that nothing about the build is the reason they do not come, and that the same analysis is re-run at 30, 60 and 90 days."},
+        "review": {"showcase": 16, "clean": 15, "press": 16},
         "confirm": [
             "Legal name: the careers page says IMS Technology Services, LLC and the About page says the company began as IMS, Inc. Schema uses IMS Technology Services.",
-            "Logo: imsts.com could not be fetched for this build (a bot challenge), so the header carries a typeset wordmark in the blue, not your logo file. Please send the logo as a vector, and a white version for dark backgrounds.",
-            "Photography: none could be fetched, so every image is a generated stand-in from our library, labelled generated in its alt text, and none shows IMS's own projects. Send your photography and rights confirmation; the captions that name real projects are the ones you published, and the pictures beside them are stand-ins.",
-            "Award badges: the badges on the awards wall are typeset medallions, not the marks the awarding bodies issue. Send the official files and confirm you may show them.",
-            "Typeface: imsts.com's own faces were not measured. Showcase and Clean use Open Sans and Inter, Press uses Playfair Display (the house type). Send the faces from your brand guide if they differ.",
-            "Corners: not measured on the live site. The house corners are used.",
-            "Open items from the gate, left as WARN: ten office and city pages overlap more than half in wording; eleven stand-in images repeat on more than six pages; the Showcase and Press home pages run a little over the 11,000px length budget; the preview notice bar is flagged off-centre by the alignment script on all three directions.",
-            "Generated art: the Showcase hero (a Philadelphia skyline at dusk) and the three hardware cutouts are generated illustrations, labelled as such, with no brand marks. They are not IMS products or premises; replace them with IMS photography.",
-            "Visual review: the scores in review.json (17, 16, 15) come from the earlier build, before the generated hero and hardware section were added, and were not redone. Showcase now runs about 11,750px, over the 11,000px budget. A person should rescore all three.",
+                        "Logo: the header uses IMS_Logo.png from imsts.com, 140 pixels wide, so it softens on high-density screens. Please send the logo as a vector, and a white version for dark backgrounds.",
+                        "Photography: every picture of a room, stage or team is from imsts.com (slider and home page images), with captions that say only what is visible. imsts.com carries no photograph of Longwood Gardens, the U.S. Squash center or the Whitney Athletic Center, so those case studies sit beside general IMS venue photographs; the Medallion Hall page uses a tiered brick-walled theater that looks like it but is not confirmed. Send project photography and rights confirmation.",
+                        "Award badges: the 2026 Commercial Integrator badge and the SCN Top 50 2026 badge are the files published on imsts.com. The other awards wall medallions (2021 to 2025, Integrator of the Year) are typeset rings, not the marks the awarding bodies issue. Send the official files and confirm you may show them. The SCN 2026 listing is taken from the badge file on imsts.com; confirm the years 2023 to 2026.",
+                        "Typeface: imsts.com loads Open Sans and Roboto (read from its stylesheets); Showcase and Clean use Open Sans headings with Roboto body, Press uses Playfair Display (the house type). Client Command did not return a measured brand block for this build, so the accent #004B8D comes from the logo file and the blue header bar of the live site. Confirm against your brand guide.",
+                        "Corners: the live theme mixes 0, 3 and 4 pixel radii and a 30 pixel pill on some buttons; 4 pixels is used for cards and buttons. Confirm.",
+                        "Open items from the gate are listed in qa.json and read by a person before the link goes.",
+                        "Generated art: the three hardware cutouts in the Showcase range section are generated illustrations, labelled as such, with no brand marks. They are not IMS products; replace them with IMS product photography. The Showcase hero is IMS's own photograph; the generated skyline from art.json is not used.",
+                        "Visual review: the scores in pitch review (16, 15, 16) are one reviewer pass on the contact sheet, not a full rubric walk; a person should rescore. The alignment script flags the preview notice bar as off-centre on all three directions (template), and Press shows five small texts under 13px at 390.",
             "Facts in this build come from an earlier crawl of imsts.com (9 and 10 November 2026) and were not re-read. Spot check the five case studies, the team list, the testimonials and the claims listed in the claims register.",
             "The hero captions name what is on screen in general terms (a corporate general session, a national association congress, a university commencement). Tell us the client and venue names you are happy to publish.",
             "Partner names come from your certification and project text, not from partner logos. Confirm which marks you are authorized to show.",
@@ -869,7 +872,7 @@ def build():
             "The five case study pages use facts from Commercial Integrator's award writeups and your own case study pages. Medallion Hall's seat count is 75-plus at Commercial Integrator and 144-plus on imsts.com, so we left it out. Tell us the right number.",
             "The AV as a Service calculator uses typical monthly rates (3.2 percent of equipment cost over 36 months, 2.1 percent over 60) and $65 an hour for staff time. Send your real AVaaS rates and we will use them.",
             "A recent event reel. The only video on your YouTube channel is ten years old. Send the 2025 event technology video from Facebook, or any recent reel, and it becomes the moving hero on Showcase."],
-        "footer": "Prepared for IMS Technology Services. Nothing here is live or indexed. Photographs on this preview are generated stand-ins, labelled as such, until IMS supplies its own.",
+        "footer": "Prepared for IMS Technology Services. Nothing here is live or indexed. Photographs are IMS's own, from imsts.com; the hardware illustrations are generated and labelled.",
     }
     _FAQ_EXTRA = {
         "about.html": ("Questions about IMS", [
@@ -934,23 +937,81 @@ def build():
 
 _IMG = (".jpg", ".png", ".webp")
 
+# The stand-ins of the first build are replaced by IMS's own photographs, fetched from imsts.com (brands/artcheck-ims.assets.json).
+# Captions say only what the picture shows. Project photographs for Longwood, U.S. Squash and Whitney were not published on the pages read.
+_REMAP = {
+    "assets/hero-general-session.jpg": "assets/photo-2.jpg", "assets/hero-us-squash.jpg": "assets/photo-5.jpg", "assets/hero-video-wall.jpg": "assets/photo-3.jpg",
+    "assets/hero-delegate-assembly.jpg": "assets/photo-10.jpg", "assets/hero-commencement.jpg": "assets/photo-14.jpg",
+    "assets/work-longwood.jpg": "assets/photo-11.jpg", "assets/work-us-squash.jpg": "assets/photo-9.jpg", "assets/room-us-squash.jpg": "assets/photo-9.jpg",
+    "assets/work-five-below.jpg": "assets/photo-7.jpg", "assets/work-wcu-video-wall.jpg": "assets/photo-3.jpg", "assets/work-whitney.jpg": "assets/photo-5.jpg",
+    "assets/work-outdoor-event.jpg": "assets/photo-8.jpg", "assets/room-conference.jpg": "assets/photo-12.jpg",
+    "assets/event-general-session.jpg": "assets/photo-4.jpg", "assets/event-awards-gala.jpg": "assets/photo-6.jpg", "assets/event-show-control.jpg": "assets/photo-17.jpg",
+    "assets/svc-systems-integration.jpg": "assets/photo-11.jpg", "assets/svc-ms-lobby.jpg": "assets/photo-9.jpg", "assets/svc-managed-services.jpg": "assets/photo-19.jpg",
+    "assets/svc-event-staging.jpg": "assets/photo-10.jpg", "assets/svc-avaas.jpg": "assets/photo-7.jpg", "assets/svc-digital-signage.jpg": "assets/photo-3.jpg",
+    "assets/svc-virtual-events.jpg": "assets/photo-6.jpg", "assets/svc-streaming.jpg": "assets/photo-4.jpg", "assets/svc-content-creation.jpg": "assets/photo-2.jpg",
+    "assets/detail-signage.jpg": "assets/photo-20.jpg", "assets/detail-virtual.jpg": "assets/photo-15.jpg", "assets/detail-content.jpg": "assets/photo-21.jpg",
+    "assets/ind-corporate.jpg": "assets/photo-7.jpg", "assets/ind-higher-education.jpg": "assets/photo-3.jpg", "assets/ind-pharma-medical.jpg": "assets/photo-6.jpg",
+    "assets/ind-associations.jpg": "assets/photo-10.jpg", "assets/ind-government.jpg": "assets/photo-9.jpg", "assets/ind-professional-financial.jpg": "assets/photo-11.jpg",
+    "assets/team-integrator-of-year.jpg": "assets/photo-1.jpg", "assets/team-kickoff-2024.jpg": "assets/photo-1.jpg",
+}
+_ALT = {
+    "assets/photo-1.jpg": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
+    "assets/photo-2.jpg": "A general session hall set with LED screens and a long center aisle, staged by IMS",
+    "assets/photo-3.jpg": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
+    "assets/photo-4.jpg": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
+    "assets/photo-5.jpg": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS",
+    "assets/photo-6.jpg": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
+    "assets/photo-7.jpg": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
+    "assets/photo-8.jpg": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS",
+    "assets/photo-9.jpg": "Two wall displays in a meeting room, integrated by IMS",
+    "assets/photo-10.jpg": "A general session stage with three wide LED screens, staged by IMS",
+    "assets/photo-11.jpg": "A lobby lounge with large displays and a city mural, integrated by IMS",
+    "assets/photo-12.jpg": "A meeting room with a large wall display and flexible tables, integrated by IMS",
+    "assets/photo-13.jpg": "A hand touching a cloud icon in a network of connected devices",
+    "assets/photo-14.jpg": "A domed arena filled with seated delegates under colored lighting, staged by IMS",
+    "assets/photo-15.jpg": "A camera and a presenter on a staged set with a LED wall, for a virtual event",
+    "assets/photo-16.jpg": "A tiered lecture hall with curved desks and ceiling speakers",
+    "assets/photo-17.jpg": "An audio mixing console in front of IMS branded screens at a live event",
+    "assets/photo-18.jpg": "A round stage in a hall of chairs, seen from above, staged by IMS",
+    "assets/photo-19.jpg": "A row of support agents in headsets, for Managed Services",
+    "assets/photo-20.jpg": "A video wall welcoming visitors in a corporate innovation center",
+    "assets/photo-21.jpg": "A large video wall showing many live feeds",
+}
+_NAMES = {"alt": None, "image_alt": None}
 
-def _standin(o, key=None):
-    """No IMS photograph could be fetched for this build. Every picture is a generated stand-in from library/it-msp,
-    so each alt says so and each claim about 'our photographs' is withdrawn."""
+
+def _dims():
+    try:
+        from PIL import Image
+        base = os.path.join(os.path.dirname(OUT), "artcheck-ims.assets")
+        return {f"assets/{n}": Image.open(os.path.join(base, n)).size for n in os.listdir(base) if n.startswith("photo-")}
+    except Exception:
+        return {}
+
+
+_DIMS = _dims()
+
+
+def _realimg(o, key=None):
     if isinstance(o, dict):
         for k, v in list(o.items()):
-            if k in ("alt", "image_alt") and isinstance(v, str) and v and not v.startswith("Generated"):
-                o[k] = "Generated stand-in image, to be replaced with an IMS photograph: " + v[0].lower() + v[1:]
-            elif k == "captions" and isinstance(v, list):
-                o[k] = ["Generated stand-in image. Intended: " + c[0].lower() + c[1:] for c in v]
-            else:
-                _standin(v, k)
+            if isinstance(v, str) and v in _REMAP:
+                o[k] = _REMAP[v]
+        img = o.get("image") or o.get("poster") or o.get("detail_img")
+        if isinstance(img, str) and img in _DIMS and "image_w" in o:
+            o["image_w"], o["image_h"] = _DIMS[img]
+        if isinstance(img, str) and img in _ALT:
+            for k in ("alt", "image_alt"):
+                if k in o and isinstance(o[k], str):
+                    o[k] = _ALT[img]
+        for k, v in o.items():
+            _realimg(v, k)
     elif isinstance(o, list):
         for i, v in enumerate(o):
-            if isinstance(v, str) and v.startswith("assets/") and v.endswith(_IMG) and key not in ("captions",):
-                pass
-            _standin(v, key)
+            if isinstance(v, str) and v in _REMAP:
+                o[i] = _REMAP[v]
+            else:
+                _realimg(v, key)
     return o
 
 
@@ -968,7 +1029,7 @@ def _words(o):
 
 
 if __name__ == "__main__":
-    data = _words(_standin(build()))
+    data = _words(_realimg(build()))
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
         f.write("\n")

@@ -1,7 +1,7 @@
 {
  "facts": {
   "partners": false,
-  "photos": false,
+  "photos": true,
   "service_lines": false,
   "offices": false,
   "published_quotes": null,
@@ -55,7 +55,7 @@
      "dwbuilding"
     ],
     "from": "Kelly fleet rail, IMS work, DMP 3D, Nexus floor plan",
-    "status": "skip",
+    "status": "use",
     "needs": "photos"
    },
    {

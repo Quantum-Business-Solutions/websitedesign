@@ -1,7 +1,120 @@
 {
- "hero": null,
- "split": [],
- "small": [],
- "count": 0,
- "advice": "no photograph is wide enough; use a product frame, a drawing or a generated stand-in, labelled"
+ "hero": {
+  "file": "assets/photo-5.jpg",
+  "w": 1920,
+  "h": 780,
+  "score": 85.0,
+  "alt": "Systems design and integration - large sporting venues"
+ },
+ "split": [
+  {
+   "file": "assets/photo-5.jpg",
+   "w": 1920,
+   "h": 780,
+   "score": 85.0,
+   "alt": "Systems design and integration - large sporting venues"
+  },
+  {
+   "file": "assets/photo-9.jpg",
+   "w": 1920,
+   "h": 781,
+   "score": 85.0,
+   "alt": "AV and systems integration - lobby and common areas"
+  },
+  {
+   "file": "assets/photo-10.jpg",
+   "w": 1920,
+   "h": 780,
+   "score": 85.0,
+   "alt": "Philadelphia area event staging and production"
+  },
+  {
+   "file": "assets/photo-11.jpg",
+   "w": 1920,
+   "h": 790,
+   "score": 85.0,
+   "alt": "AV and systems integration - lobby and common areas"
+  },
+  {
+   "file": "assets/photo-2.jpg",
+   "w": 1903,
+   "h": 780,
+   "score": 84.3,
+   "alt": "event staging and production"
+  },
+  {
+   "file": "assets/photo-3.jpg",
+   "w": 1903,
+   "h": 784,
+   "score": 84.3,
+   "alt": "IMS Systems Integration - 2-story video wall | West Chester PA"
+  }
+ ],
+ "small": [
+  {
+   "file": "assets/photo-21.jpg",
+   "w": 614,
+   "h": 344,
+   "score": 55.6,
+   "alt": "digital signage"
+  },
+  {
+   "file": "assets/photo-17.jpg",
+   "w": 600,
+   "h": 450,
+   "score": 55.0,
+   "alt": "event staging and production"
+  },
+  {
+   "file": "assets/photo-20.jpg",
+   "w": 644,
+   "h": 403,
+   "score": 53.7,
+   "alt": "digital signage"
+  },
+  {
+   "file": "assets/photo-16.jpg",
+   "w": 500,
+   "h": 333,
+   "score": 50.8,
+   "alt": ""
+  },
+  {
+   "file": "assets/photo-18.jpg",
+   "w": 500,
+   "h": 375,
+   "score": 50.8,
+   "alt": "event staging and production"
+  },
+  {
+   "file": "assets/photo-15.jpg",
+   "w": 703,
+   "h": 700,
+   "score": 49.3,
+   "alt": "event production and staging"
+  },
+  {
+   "file": "assets/photo-14.jpg",
+   "w": 702,
+   "h": 700,
+   "score": 49.2,
+   "alt": "event production and staging"
+  },
+  {
+   "file": "assets/photo-13.jpg",
+   "w": 701,
+   "h": 700,
+   "score": 47.0,
+   "alt": "printeri"
+  },
+  {
+   "file": "assets/photo-19.jpg",
+   "w": 555,
+   "h": 415,
+   "score": 45.0,
+   "alt": "Managed Services"
+  }
+ ],
+ "count": 22,
+ "advice": "open on a layered or full-width photo hero"
 }

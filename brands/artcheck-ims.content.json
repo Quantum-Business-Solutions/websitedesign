@@ -6,14 +6,19 @@
   "accent": "#004B8D",
   "ink_secondary": "#FFFFFF",
   "chrome": "light",
-  "type_from": {
-   "Quantum Showcase": "Quantum Clean"
+  "fonts": {
+   "heading": "Open Sans",
+   "body": "Roboto"
   },
-  "logo": "assets/ims-wordmark.svg",
+  "radius": 4,
+  "button_radius": 4,
+  "bg_alt": "#EEF3F8",
+  "navy": "#00315C",
+  "logo": "assets/logo-1.png",
   "logo_alt": "IMS Technology Services",
-  "logo_w": 320,
-  "logo_h": 64,
-  "logo_note": "imsts.com was behind a bot challenge for this build. The header carries a typeset wordmark until IMS sends its logo file.",
+  "logo_w": 112,
+  "logo_h": 57,
+  "logo_note": "IMS_Logo.png from imsts.com, 140 pixels wide. A vector or larger file would be sharper on high-density screens.",
   "phone": "610-361-1870",
   "phone_href": "tel:+16103611870",
   "email": "",
@@ -405,7 +410,6 @@
      "hero",
      "partners",
      "proofband",
-     "range",
      "work",
      "wheel",
      "ba-one",
@@ -417,9 +421,9 @@
     "clean": [
      "hero-light",
      "partners",
+     "cs",
      "is-this-you",
      "flow",
-     "cs",
      "services",
      "seal",
      "markets",
@@ -430,11 +434,12 @@
     ],
     "press": [
      "hero-press",
-     "story",
+     "press-about",
      "work",
-     "voices",
+     "voices-press",
      "flow",
      "services",
+     "story",
      "awards",
      "map",
      "faq",
@@ -480,10 +485,10 @@
       "label": "See the work",
       "href": "#work"
      },
-     "image": "assets/hero-general-session.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image of a conference room, not an IMS project photograph",
-     "image_w": 1920,
-     "image_h": 1080,
+     "image": "assets/photo-2.jpg",
+     "image_alt": "A general session hall set with LED screens and a long center aisle, staged by IMS",
+     "image_w": 1600,
+     "image_h": 656,
      "badge": {
       "value": "2025",
       "label": "Integrator of the Year"
@@ -511,8 +516,8 @@
       "kicker": "Best Large Venue Project, 2025",
       "title": "Longwood Reimagined, a $250M project",
       "body": "17 acres, more than 4,800 hours on site and in the shop, and commissioning compressed from ten weeks to four.",
-      "image": "assets/work-longwood.jpg",
-      "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+      "image": "assets/photo-11.jpg",
+      "alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
       "href": "work/longwood-reimagined.html",
       "label": "Read the project"
      },
@@ -566,11 +571,11 @@
       "label": "See the work",
       "href": "#work"
      },
-     "art": true,
-     "image": "assets/gen-hero.webp",
-     "image_w": 1536,
-     "image_h": 1024,
-     "alt": "Generated illustration: a wide panoramic view of the Philadelphia skyline at dusk, with the illuminated towers reflected in the Schuylkill River and a single ribbon of electric blue light sweeping between the buildings.",
+     "art": false,
+     "image": "assets/photo-5.jpg",
+     "image_w": 1600,
+     "image_h": 650,
+     "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS",
      "note": "",
      "network": false,
      "stats": [
@@ -603,6 +608,43 @@
       "href": "contact.html",
       "label": "Talk to IMS"
      }
+    },
+    {
+     "type": "detail",
+     "id": "press-about",
+     "eyebrow": "One company",
+     "heading": "The room, the run and the show, under one roof",
+     "body": "IMS designs and installs the room, keeps it running after the install and stages the event in it. Systems Integration, Managed Services and Event Staging are three business units of one company, founded in 1994 and headquartered in Garnet Valley, Pennsylvania.",
+     "bullets": [
+      "Five Commercial Integrator award projects, 2021 to 2025",
+      "2025 Integrator of the Year",
+      "Offices in Pennsylvania, Florida, Texas and California"
+     ]
+    },
+    {
+     "type": "testimonials",
+     "id": "voices-press",
+     "alt": true,
+     "layout": "feature",
+     "eyebrow": "What customers say",
+     "heading": "Customers, in their own words",
+     "items": [
+      [
+       "Your calm, get-it-done demeanor was much appreciated during the organized chaos that is a group meeting. So what if another organization needs to get an electric car delivered and rolled through the ballroom that you're setting up? No problem. You and your entire team were always ready to pitch in and help out.",
+       "ECOG-ACRIN Cancer Research Group",
+       "Event staging customer"
+      ],
+      [
+       "I reviewed quite a few proposals, including the on-site AV vendor, and no other company came close to offering the service, expertise and pricing of IMS.",
+       "Saint Joseph's University",
+       "Event staging customer"
+      ],
+      [
+       "Your team really exceeded my expectations (and I came into this with high expectations based on your supplier presentation). Not only did you deliver a really tight and well-produced video, you did so in a way that made the featured platform look really dynamic.",
+       "ETS",
+       "Content creation customer"
+      ]
+     ]
     },
     {
      "type": "partners",
@@ -655,63 +697,63 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Rooms and stages that won the industry's attention",
-     "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year. Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year.",
      "items": [
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       },
       {
        "title": "On the field, after dark",
        "chip": "Event Staging",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -961,14 +1003,14 @@
        "NSCA, Commercial Integrator and Security Sales & Integration"
       ],
       [
-       "assets/awards/scn-top50-2025.svg",
+       "assets/photo-22.jpg",
        "SCN Top 50 Systems Integrators",
-       "2023, 2024 and 2025"
+       "2023 to 2026"
       ],
       [
-       "assets/awards/ci-2026.svg",
-       "Best Meeting Room Project",
-       "Commercial Integrator, 2026"
+       "assets/badge-1.png",
+       "Systems Integration Award, 2026",
+       "Commercial Integrator Integration Awards, 2026"
       ],
       [
        "assets/awards/ci-2025.svg",
@@ -1008,31 +1050,31 @@
        "1994",
        "Founded as IMS, Inc.",
        "Jill and John Renninger start the company in the Philadelphia area. It has grown and been profitable every year since.",
-       "assets/event-show-control.jpg"
+       "assets/photo-17.jpg"
       ],
       [
        "2012",
        "The first of eight Inc. 5000 listings",
        "Among America's fastest growing private companies: 2012 to 2017, 2019 and 2024.",
-       "assets/event-general-session.jpg"
+       "assets/photo-4.jpg"
       ],
       [
        "2021",
        "Best Large Venue: U.S. Squash",
        "The first Commercial Integrator award of the current run. Awards follow in 2022, 2023, 2024, 2025 and 2026.",
-       "assets/work-us-squash.jpg"
+       "assets/photo-9.jpg"
       ],
       [
        "2025",
        "Integrator of the Year",
        "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.",
-       "assets/team-integrator-of-year.jpg"
+       "assets/photo-1.jpg"
       ],
       [
        "2026",
        "ISO/IEC 27001:2022, and One IMS",
        "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.",
-       "assets/svc-managed-services.jpg"
+       "assets/photo-19.jpg"
       ]
      ]
     },
@@ -1043,7 +1085,7 @@
      "intro": "Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village. One number reaches IMS: 610-361-1870.",
      "region": "us",
      "ring": 22,
-     "alt": "Generated stand-in image, to be replaced with an IMS photograph: map of the United States with the five IMS offices",
+     "alt": "Map of the United States with the five IMS offices",
      "items": [
       {
        "name": "Garnet Valley",
@@ -1213,7 +1255,7 @@
      "alt": true,
      "eyebrow": "Is this you?",
      "heading": "Signs your rooms and events need {{one accountable team}}",
-     "intro": "Check what sounds familiar.",
+     "intro": "Five signs we hear on first calls.",
      "items": [
       "Three vendors for the install, the support and the event, and nobody owns the whole result",
       "A conference room that works at install and drifts after",
@@ -1275,8 +1317,8 @@
         "Hybrid meetings supported at every site nationally",
         "Sets, lighting, video and audio at the host site"
        ],
-       "image": "assets/ind-corporate.jpg",
-       "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: corporate",
+       "image": "assets/photo-7.jpg",
+       "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
        "href": "industries/corporate.html",
        "link_label": "Corporate page"
       },
@@ -1289,8 +1331,8 @@
         "Outdoor sound systems and live camera feeds",
         "Digital event recording and commencement video"
        ],
-       "image": "assets/ind-higher-education.jpg",
-       "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: higher education",
+       "image": "assets/photo-3.jpg",
+       "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
        "href": "industries/higher-education.html",
        "link_label": "Higher education page"
       },
@@ -1303,8 +1345,8 @@
         "Audience response systems and video switching",
         "Digital event recording and live camera feeds"
        ],
-       "image": "assets/ind-pharma-medical.jpg",
-       "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: pharmaceutical and medical",
+       "image": "assets/photo-6.jpg",
+       "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
        "href": "industries/pharmaceutical-medical.html",
        "link_label": "Pharmaceutical and medical page"
       },
@@ -1317,8 +1359,8 @@
         "Delegate assemblies and national congresses",
         "Technology and decor that support attendance and sponsorship"
        ],
-       "image": "assets/ind-associations.jpg",
-       "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: associations and nonprofits",
+       "image": "assets/photo-10.jpg",
+       "image_alt": "A general session stage with three wide LED screens, staged by IMS",
        "href": "industries/associations-nonprofits.html",
        "link_label": "Associations and nonprofits page"
       },
@@ -1331,8 +1373,8 @@
         "Teleprompters, video recording and projection",
         "Set design and lighting for any number of attendees"
        ],
-       "image": "assets/ind-government.jpg",
-       "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: government and politics",
+       "image": "assets/photo-9.jpg",
+       "image_alt": "Two wall displays in a meeting room, integrated by IMS",
        "href": "industries/government-politics.html",
        "link_label": "Government and politics page"
       },
@@ -1345,8 +1387,8 @@
         "Webcasting and audio visual conferencing",
         "Lighting and scenic design for the main stage"
        ],
-       "image": "assets/ind-professional-financial.jpg",
-       "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: professional and financial services",
+       "image": "assets/photo-11.jpg",
+       "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
        "href": "industries/professional-financial.html",
        "link_label": "Professional and financial services page"
       }
@@ -1383,10 +1425,10 @@
       "label": "Why IMS",
       "href": "why-ims.html"
      },
-     "image": "assets/event-general-session.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
+     "image": "assets/photo-4.jpg",
+     "image_alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 651
     },
     {
      "type": "wheel",
@@ -1552,58 +1594,58 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       },
       {
        "title": "On the field, after dark",
        "chip": "Event Staging",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -1666,10 +1708,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-systems-integration.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: systems Integration by IMS",
+     "image": "assets/photo-11.jpg",
+     "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 658
     },
     {
      "type": "cards",
@@ -1774,8 +1816,8 @@
       "Remote system management, capture systems and content management",
       "Digital signage and content creation"
      ],
-     "image": "assets/room-us-squash.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: systems Integration, IMS project photography",
+     "image": "assets/photo-9.jpg",
+     "image_alt": "Two wall displays in a meeting room, integrated by IMS",
      "flip": true,
      "list_with_text": true
     },
@@ -1789,42 +1831,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -1916,10 +1958,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-ms-lobby.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: managed Services by IMS",
+     "image": "assets/photo-9.jpg",
+     "image_alt": "Two wall displays in a meeting room, integrated by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 651
     },
     {
      "type": "cards",
@@ -1986,8 +2028,8 @@
       "4Sight with Automatic Issue (AI) Resolution",
       "CapEx, hybrid AVaaS, full AV as a Service or embedded staff"
      ],
-     "image": "assets/svc-managed-services.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: managed Services, IMS project photography",
+     "image": "assets/photo-19.jpg",
+     "image_alt": "A row of support agents in headsets, for Managed Services",
      "flip": true,
      "list_with_text": true
     },
@@ -2001,42 +2043,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -2128,10 +2170,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-event-staging.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: event Staging by IMS",
+     "image": "assets/photo-10.jpg",
+     "image_alt": "A general session stage with three wide LED screens, staged by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 650
     },
     {
      "type": "cards",
@@ -2225,8 +2267,8 @@
       "Streaming services: overflow sessions, webcasting and video conferencing",
       "Exhibit services, and the IMS Scenic and Design Portal"
      ],
-     "image": "assets/event-awards-gala.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: event Staging, IMS project photography",
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
      "flip": true,
      "list_with_text": true
     },
@@ -2235,47 +2277,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -2367,10 +2409,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-avaas.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: aV as a Service by IMS",
+     "image": "assets/photo-7.jpg",
+     "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 650
     },
     {
      "type": "cards",
@@ -2456,8 +2498,8 @@
       "All AV and IT technology for one monthly cost",
       "Planned upgrades, so you never own obsolete technology"
      ],
-     "image": "assets/room-conference.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: aV as a Service, IMS project photography",
+     "image": "assets/photo-12.jpg",
+     "image_alt": "A meeting room with a large wall display and flexible tables, integrated by IMS",
      "flip": true,
      "list_with_text": true
     },
@@ -2471,42 +2513,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -2594,10 +2636,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-digital-signage.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: digital Signage and Video Walls by IMS",
+     "image": "assets/photo-3.jpg",
+     "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 659
     },
     {
      "type": "cards",
@@ -2635,8 +2677,8 @@
       "Corporate and event digital signage",
       "Widgets and APIs that deliver fresh content without manual work"
      ],
-     "image": "assets/detail-signage.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: digital Signage and Video Walls, IMS project photography",
+     "image": "assets/photo-20.jpg",
+     "image_alt": "A video wall welcoming visitors in a corporate innovation center",
      "flip": true,
      "list_with_text": true
     },
@@ -2650,42 +2692,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -2773,10 +2815,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-virtual-events.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: virtual and Hybrid Events by IMS",
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 650
     },
     {
      "type": "cards",
@@ -2815,8 +2857,8 @@
       "Post-event editing for on-demand or packaged content",
       "A broadcast studio for recording or streaming a message"
      ],
-     "image": "assets/detail-virtual.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: virtual and Hybrid Events, IMS project photography",
+     "image": "assets/photo-15.jpg",
+     "image_alt": "A camera and a presenter on a staged set with a LED wall, for a virtual event",
      "flip": true,
      "list_with_text": true
     },
@@ -2825,47 +2867,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -2953,10 +2995,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-streaming.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: streaming Services by IMS",
+     "image": "assets/photo-4.jpg",
+     "image_alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 651
     },
     {
      "type": "cards",
@@ -2989,8 +3031,8 @@
       "Hosting, delivery to your platform or to your social channels",
       "Integration with existing video conference infrastructure"
      ],
-     "image": "assets/event-show-control.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: streaming Services, IMS project photography",
+     "image": "assets/photo-17.jpg",
+     "image_alt": "An audio mixing console in front of IMS branded screens at a live event",
      "flip": true,
      "list_with_text": true
     },
@@ -2999,47 +3041,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -3127,10 +3169,10 @@
       "label": "All services",
       "href": "services.html"
      },
-     "image": "assets/svc-content-creation.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: production and Content Creation by IMS",
+     "image": "assets/photo-2.jpg",
+     "image_alt": "A general session hall set with LED screens and a long center aisle, staged by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 656
     },
     {
      "type": "cards",
@@ -3168,8 +3210,8 @@
       "Digital scenic and event promotional videos",
       "Branded virtual meeting elements such as lower thirds"
      ],
-     "image": "assets/detail-content.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: production and Content Creation, IMS project photography",
+     "image": "assets/photo-21.jpg",
+     "image_alt": "A large video wall showing many live feeds",
      "flip": true,
      "list_with_text": true
     },
@@ -3178,47 +3220,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -3297,7 +3339,7 @@
      "eyebrow": "Commercial Integrator, Best Large Venue Project, 2025",
      "heading": "Longwood <em>Reimagined</em>",
      "subhead": "AV for about 30 rooms and spaces across a $250 million transformation of 17 acres, built to disappear into one of the world's great gardens.",
-     "poster": "assets/work-longwood.jpg",
+     "poster": "assets/photo-11.jpg",
      "note": "Longwood Gardens, Kennett Square, Pennsylvania",
      "primary": {
       "label": "Talk to IMS about your project",
@@ -3365,10 +3407,10 @@
       "Outdoor displays and menu boards in the Beer Garden, and an interactive touch display in the Peirce-du Pont House",
       "Redundant DSP networks and Crestron control, every rack built and tested at IMS, all programming in house"
      ],
-     "image": "assets/work-longwood.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+     "image": "assets/photo-11.jpg",
+     "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
      "image_w": 1600,
-     "image_h": 900,
+     "image_h": 658,
      "flip": true,
      "list_with_text": true
     },
@@ -3426,42 +3468,42 @@
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       }
      ]
     },
@@ -3500,7 +3542,7 @@
      "eyebrow": "Commercial Integrator, Best Large Venue Project, 2021",
      "heading": "The U.S. Squash national center, <em>live on every court</em>",
      "subhead": "A 1916 armory reborn as the home of U.S. Squash, with every one of its 20 courts captured and streamed.",
-     "poster": "assets/work-us-squash.jpg",
+     "poster": "assets/photo-9.jpg",
      "note": "The 33rd Street Armory, Philadelphia, with Drexel University",
      "primary": {
       "label": "Talk to IMS about your project",
@@ -3562,10 +3604,10 @@
       "Dante audio on Q-SYS processing, with 68 input channels",
       "Q-SYS touch panels and iPads, so staff run the building from anywhere in it"
      ],
-     "image": "assets/room-us-squash.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+     "image": "assets/photo-9.jpg",
+     "image_alt": "Two wall displays in a meeting room, integrated by IMS",
      "image_w": 1600,
-     "image_h": 900,
+     "image_h": 651,
      "flip": true,
      "list_with_text": true
     },
@@ -3621,42 +3663,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       }
      ]
     },
@@ -3695,7 +3737,7 @@
      "eyebrow": "Commercial Integrator, Best Meeting Room Project, 2024",
      "heading": "Medallion Hall, <em>the most booked room</em> at Five Below",
      "subhead": "A conference theater built to bring people back to the office, that engages every seat and broadcasts to every store.",
-     "poster": "assets/work-five-below.jpg",
+     "poster": "assets/photo-7.jpg",
      "note": "Five Below headquarters, the Lits Brothers Building, Philadelphia",
      "primary": {
       "label": "Talk to IMS about your project",
@@ -3757,10 +3799,10 @@
       "Wireless handheld, head-worn and lavalier microphones, a Teams cart and iPad control",
       "A control room on a 48-port AV-over-IP network with Dante"
      ],
-     "image": "assets/work-five-below.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+     "image": "assets/photo-7.jpg",
+     "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
      "image_w": 1600,
-     "image_h": 900,
+     "image_h": 650,
      "flip": true,
      "list_with_text": true
     },
@@ -3796,42 +3838,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       }
      ]
     },
@@ -3870,7 +3912,7 @@
      "eyebrow": "Commercial Integrator, Best Higher Education Project, 2023",
      "heading": "The Learning Stair, <em>two stories of LED</em>",
      "subhead": "A 23 by 24 foot direct-view LED wall for teaching, admissions tours, events, live streaming and recording.",
-     "poster": "assets/work-wcu-video-wall.jpg",
+     "poster": "assets/photo-3.jpg",
      "note": "Science and Engineering Commons Center, West Chester University",
      "primary": {
       "label": "Talk to IMS about your project",
@@ -3931,10 +3973,10 @@
       "PTZ cameras and streaming encoders, so lectures and events reach beyond the stair",
       "Wireless presentation, ADA assisted listening and three Crestron touch panels"
      ],
-     "image": "assets/hero-video-wall.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+     "image": "assets/photo-3.jpg",
+     "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
      "image_w": 1600,
-     "image_h": 900,
+     "image_h": 659,
      "flip": true,
      "list_with_text": true
     },
@@ -3990,42 +4032,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       }
      ]
     },
@@ -4064,7 +4106,7 @@
      "eyebrow": "Commercial Integrator, Best Higher Education Project, 2022",
      "heading": "The Whitney Athletic Center, <em>ready for ESPN</em>",
      "subhead": "90,000 square feet of athletic, academic and game-day space, with a press box built to broadcast standards.",
-     "poster": "assets/work-whitney.jpg",
+     "poster": "assets/photo-5.jpg",
      "note": "University of Delaware, Newark",
      "primary": {
       "label": "Talk to IMS about your project",
@@ -4131,10 +4173,10 @@
       "The club and bar, the President's suite, press and media suites and radio rooms",
       "Dante audio, Clear-Com intercom, laser projection and wireless presentation"
      ],
-     "image": "assets/work-whitney.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph",
+     "image": "assets/photo-5.jpg",
+     "image_alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS",
      "image_w": 1600,
-     "image_h": 900,
+     "image_h": 650,
      "flip": true,
      "list_with_text": true
     },
@@ -4187,42 +4229,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       }
      ]
     },
@@ -4266,10 +4308,10 @@
       "label": "Services",
       "href": "services.html"
      },
-     "image": "assets/ind-higher-education.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
+     "image": "assets/photo-3.jpg",
+     "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
      "image_w": 1600,
-     "image_h": 656
+     "image_h": 659
     },
     {
      "type": "resources",
@@ -4331,58 +4373,58 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       },
       {
        "title": "On the field, after dark",
        "chip": "Event Staging",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -4480,10 +4522,10 @@
       "label": "All industries",
       "href": "industries.html"
      },
-     "image": "assets/ind-corporate.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS event for corporate",
+     "image": "assets/photo-7.jpg",
+     "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 650
     },
     {
      "type": "detail",
@@ -4497,8 +4539,8 @@
       "Sets, lighting, video and audio at the host site",
       "Streaming to other locations and to employees' devices"
      ],
-     "image": "assets/ind-corporate.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: corporate",
+     "image": "assets/photo-7.jpg",
+     "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
      "list_with_text": true
     },
     {
@@ -4533,47 +4575,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -4657,10 +4699,10 @@
       "label": "All industries",
       "href": "industries.html"
      },
-     "image": "assets/ind-higher-education.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS event for higher education",
+     "image": "assets/photo-3.jpg",
+     "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 659
     },
     {
      "type": "detail",
@@ -4674,8 +4716,8 @@
       "Digital event recording and commencement video",
       "Video walls and athletic center AV design and integration"
      ],
-     "image": "assets/ind-higher-education.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: higher education",
+     "image": "assets/photo-3.jpg",
+     "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
      "list_with_text": true
     },
     {
@@ -4715,42 +4757,42 @@
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       }
      ]
     },
@@ -4834,10 +4876,10 @@
       "label": "All industries",
       "href": "industries.html"
      },
-     "image": "assets/ind-pharma-medical.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS event for pharmaceutical and medical",
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 650
     },
     {
      "type": "detail",
@@ -4851,8 +4893,8 @@
       "Digital event recording and live camera feeds",
       "Consistent equipment and labor pricing nationwide"
      ],
-     "image": "assets/ind-pharma-medical.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: pharmaceutical and medical",
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
      "list_with_text": true
     },
     {
@@ -4887,47 +4929,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -5011,10 +5053,10 @@
       "label": "All industries",
       "href": "industries.html"
      },
-     "image": "assets/ind-associations.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS event for associations and nonprofits",
+     "image": "assets/photo-10.jpg",
+     "image_alt": "A general session stage with three wide LED screens, staged by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 650
     },
     {
      "type": "detail",
@@ -5028,8 +5070,8 @@
       "Technology and decor that support attendance and sponsorship",
       "Exhibit services and exhibitor management"
      ],
-     "image": "assets/ind-associations.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: associations and nonprofits",
+     "image": "assets/photo-10.jpg",
+     "image_alt": "A general session stage with three wide LED screens, staged by IMS",
      "list_with_text": true
     },
     {
@@ -5064,47 +5106,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -5188,10 +5230,10 @@
       "label": "All industries",
       "href": "industries.html"
      },
-     "image": "assets/ind-government.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS event for government and politics",
+     "image": "assets/photo-9.jpg",
+     "image_alt": "Two wall displays in a meeting room, integrated by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 651
     },
     {
      "type": "detail",
@@ -5205,8 +5247,8 @@
       "Set design and lighting for any number of attendees",
       "Non-partisan, with both political parties"
      ],
-     "image": "assets/ind-government.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: government and politics",
+     "image": "assets/photo-9.jpg",
+     "image_alt": "Two wall displays in a meeting room, integrated by IMS",
      "list_with_text": true
     },
     {
@@ -5241,47 +5283,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -5365,10 +5407,10 @@
       "label": "All industries",
       "href": "industries.html"
      },
-     "image": "assets/ind-professional-financial.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: an IMS event for professional and financial services",
+     "image": "assets/photo-11.jpg",
+     "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
      "image_w": 1600,
-     "image_h": 1000
+     "image_h": 658
     },
     {
      "type": "detail",
@@ -5382,8 +5424,8 @@
       "Lighting and scenic design for the main stage",
       "Conference rooms and boardrooms integrated by the same company"
      ],
-     "image": "assets/ind-professional-financial.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: professional and financial services",
+     "image": "assets/photo-11.jpg",
+     "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
      "list_with_text": true
     },
     {
@@ -5418,47 +5460,47 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "Staged by IMS",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Event production for associations, universities, corporations and medical societies.",
      "items": [
       {
        "title": "Corporate general sessions",
        "chip": "Event Staging",
-       "image": "assets/event-general-session.jpg",
+       "image": "assets/photo-4.jpg",
        "href": "services/event-staging.html",
        "line": "LED walls, lighting, audio and scenic for the room the whole company watches.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS"
       },
       {
        "title": "University commencements",
        "chip": "Commencement",
-       "image": "assets/hero-commencement.jpg",
+       "image": "assets/photo-14.jpg",
        "href": "industries/higher-education.html",
        "line": "Arena commencements, with live camera feeds and streaming.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A domed arena filled with seated delegates under colored lighting, staged by IMS"
       },
       {
        "title": "Awards galas",
        "chip": "Gala",
-       "image": "assets/event-awards-gala.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "services/event-staging.html",
        "line": "Historic venues, lit and staged for the night.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Medical and scientific meetings",
        "chip": "Pharma and medical",
-       "image": "assets/ind-pharma-medical.jpg",
+       "image": "assets/photo-6.jpg",
        "href": "industries/pharmaceutical-medical.html",
        "line": "Symposia and congresses that run to the minute.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS"
       },
       {
        "title": "Outdoor events",
        "chip": "Outdoor",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Stadium fields and open-air venues, after dark.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -5538,10 +5580,10 @@
       "label": "See the work",
       "href": "#work"
      },
-     "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
-     "image_w": 1920,
-     "image_h": 781,
+     "image": "assets/photo-1.jpg",
+     "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
+     "image_w": 1600,
+     "image_h": 651,
      "badge": {
       "value": "2025",
       "label": "Integrator of the Year"
@@ -5600,14 +5642,14 @@
        "NSCA, Commercial Integrator and Security Sales & Integration"
       ],
       [
-       "assets/awards/scn-top50-2025.svg",
+       "assets/photo-22.jpg",
        "SCN Top 50 Systems Integrators",
-       "2023, 2024 and 2025"
+       "2023 to 2026"
       ],
       [
-       "assets/awards/ci-2026.svg",
-       "Best Meeting Room Project",
-       "Commercial Integrator, 2026"
+       "assets/badge-1.png",
+       "Systems Integration Award, 2026",
+       "Commercial Integrator Integration Awards, 2026"
       ],
       [
        "assets/awards/ci-2025.svg",
@@ -5669,63 +5711,63 @@
      "id": "work",
      "eyebrow": "The work",
      "heading": "The projects behind the awards",
-     "intro": "Pictures on this preview are generated stand-ins until IMS photography replaces them.",
+     "intro": "Five Commercial Integrator award projects, and the events IMS stages.",
      "items": [
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       },
       {
        "title": "A national association congress",
        "chip": "Event Staging",
-       "image": "assets/hero-delegate-assembly.jpg",
+       "image": "assets/photo-10.jpg",
        "href": "services/event-staging.html",
        "line": "General session staging for thousands of delegates.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A general session stage with three wide LED screens, staged by IMS"
       },
       {
        "title": "On the field, after dark",
        "chip": "Event Staging",
-       "image": "assets/work-outdoor-event.jpg",
+       "image": "assets/photo-8.jpg",
        "href": "services/event-staging.html",
        "line": "Outdoor event staging in a stadium bowl.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Dinner tables set on the field of a football stadium, an outdoor event staged by IMS"
       }
      ]
     },
@@ -5819,10 +5861,10 @@
       "label": "Careers",
       "href": "careers.html"
      },
-     "image": "assets/team-kickoff-2024.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
+     "image": "assets/photo-1.jpg",
+     "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 651
     },
     {
      "type": "stats",
@@ -5857,31 +5899,31 @@
        "1994",
        "Founded as IMS, Inc.",
        "Jill and John Renninger start the company in the Philadelphia area. It has grown and been profitable every year since.",
-       "assets/event-show-control.jpg"
+       "assets/photo-17.jpg"
       ],
       [
        "2012",
        "The first of eight Inc. 5000 listings",
        "Among America's fastest growing private companies: 2012 to 2017, 2019 and 2024.",
-       "assets/event-general-session.jpg"
+       "assets/photo-4.jpg"
       ],
       [
        "2021",
        "Best Large Venue: U.S. Squash",
        "The first Commercial Integrator award of the current run. Awards follow in 2022, 2023, 2024, 2025 and 2026.",
-       "assets/work-us-squash.jpg"
+       "assets/photo-9.jpg"
       ],
       [
        "2025",
        "Integrator of the Year",
        "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.",
-       "assets/team-integrator-of-year.jpg"
+       "assets/photo-1.jpg"
       ],
       [
        "2026",
        "ISO/IEC 27001:2022, and One IMS",
        "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.",
-       "assets/svc-managed-services.jpg"
+       "assets/photo-19.jpg"
       ]
      ]
     },
@@ -5943,14 +5985,14 @@
        "NSCA, Commercial Integrator and Security Sales & Integration"
       ],
       [
-       "assets/awards/scn-top50-2025.svg",
+       "assets/photo-22.jpg",
        "SCN Top 50 Systems Integrators",
-       "2023, 2024 and 2025"
+       "2023 to 2026"
       ],
       [
-       "assets/awards/ci-2026.svg",
-       "Best Meeting Room Project",
-       "Commercial Integrator, 2026"
+       "assets/badge-1.png",
+       "Systems Integration Award, 2026",
+       "Commercial Integrator Integration Awards, 2026"
       ],
       [
        "assets/awards/ci-2025.svg",
@@ -5986,7 +6028,7 @@
      "intro": "Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village. One number reaches IMS: 610-361-1870.",
      "region": "us",
      "ring": 22,
-     "alt": "Generated stand-in image, to be replaced with an IMS photograph: map of the United States with the five IMS offices",
+     "alt": "Map of the United States with the five IMS offices",
      "items": [
       {
        "name": "Garnet Valley",
@@ -6133,10 +6175,10 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
-     "image_w": 1920,
-     "image_h": 781
+     "image": "assets/photo-1.jpg",
+     "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
+     "image_w": 1600,
+     "image_h": 651
     },
     {
      "type": "values",
@@ -6267,10 +6309,10 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
-     "image_w": 1920,
-     "image_h": 781
+     "image": "assets/photo-1.jpg",
+     "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
+     "image_w": 1600,
+     "image_h": 651
     },
     {
      "type": "map",
@@ -6279,7 +6321,7 @@
      "intro": "Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village. One number reaches IMS: 610-361-1870.",
      "region": "us",
      "ring": 22,
-     "alt": "Generated stand-in image, to be replaced with an IMS photograph: map of the United States with the five IMS offices",
+     "alt": "Map of the United States with the five IMS offices",
      "items": [
       {
        "name": "Garnet Valley",
@@ -6460,10 +6502,10 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/team-integrator-of-year.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
+     "image": "assets/photo-1.jpg",
+     "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 651
     },
     {
      "type": "cards",
@@ -6509,42 +6551,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -6636,10 +6678,10 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/event-general-session.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: iMS work, Linwood",
+     "image": "assets/photo-4.jpg",
+     "image_alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 651
     },
     {
      "type": "cards",
@@ -6685,42 +6727,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -6812,10 +6854,10 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/event-awards-gala.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: iMS work, Orlando",
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 650
     },
     {
      "type": "cards",
@@ -6861,42 +6903,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -6988,9 +7030,9 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/room-conference.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: iMS work, Plano",
-     "image_w": 1600,
+     "image": "assets/photo-12.jpg",
+     "image_alt": "A meeting room with a large wall display and flexible tables, integrated by IMS",
+     "image_w": 900,
      "image_h": 900
     },
     {
@@ -7037,42 +7079,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -7164,10 +7206,10 @@
       "label": "Talk to IMS",
       "href": "contact.html"
      },
-     "image": "assets/svc-virtual-events.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: iMS work, Westlake Village",
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 650
     },
     {
      "type": "cards",
@@ -7213,42 +7255,42 @@
       {
        "title": "Longwood Reimagined, Longwood Gardens",
        "chip": "Best Large Venue, 2025",
-       "image": "assets/work-longwood.jpg",
+       "image": "assets/photo-11.jpg",
        "href": "work/longwood-reimagined.html",
        "line": "AV integration across a multiyear, $250 million transformation of one of the world's premier gardens, in Kennett Square, Pennsylvania.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A lobby lounge with large displays and a city mural, integrated by IMS"
       },
       {
        "title": "U.S. Squash national center, Philadelphia",
        "chip": "Best Large Venue, 2021",
-       "image": "assets/work-us-squash.jpg",
+       "image": "assets/photo-9.jpg",
        "href": "work/us-squash.html",
        "line": "The 1916 33rd Street Armory, reborn as the home of U.S. Squash with Drexel University.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "Two wall displays in a meeting room, integrated by IMS"
       },
       {
        "title": "Medallion Hall, Five Below headquarters",
        "chip": "Best Meeting Room, 2024",
-       "image": "assets/work-five-below.jpg",
+       "image": "assets/photo-7.jpg",
        "href": "work/five-below-medallion-hall.html",
        "line": "A corporate conference theater in the historic Lits Brothers Building.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays"
       },
       {
        "title": "Learning Stair video wall, West Chester University",
        "chip": "Best Higher Education, 2023",
-       "image": "assets/work-wcu-video-wall.jpg",
+       "image": "assets/photo-3.jpg",
        "href": "work/west-chester-learning-stair.html",
        "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania"
       },
       {
        "title": "Whitney Athletic Center",
        "chip": "Best Higher Education, 2022",
-       "image": "assets/work-whitney.jpg",
+       "image": "assets/photo-5.jpg",
        "href": "work/whitney-athletic-center.html",
        "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.",
-       "alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS project photograph"
+       "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS"
       }
      ]
     },
@@ -7389,10 +7431,10 @@
       "label": "Use the form",
       "href": "#form"
      },
-     "image": "assets/team-kickoff-2024.jpg",
-     "image_alt": "Generated stand-in image, to be replaced with an IMS photograph: placeholder image, not an IMS photograph",
+     "image": "assets/photo-1.jpg",
+     "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
      "image_w": 1600,
-     "image_h": 900
+     "image_h": 651
     },
     {
      "type": "contact",
@@ -7588,16 +7630,21 @@
    ],
    "note": "Rankings or traffic by a date. Those depend on the market and on what you publish after launch. What we promise is that nothing about the build is the reason they do not come, and that the same analysis is re-run at 30, 60 and 90 days."
   },
+  "review": {
+   "showcase": 16,
+   "clean": 15,
+   "press": 16
+  },
   "confirm": [
    "Legal name: the careers page says IMS Technology Services, LLC and the About page says the company began as IMS, Inc. Schema uses IMS Technology Services.",
-   "Logo: imsts.com could not be fetched for this build (a bot challenge), so the header carries a typeset wordmark in the blue, not your logo file. Please send the logo as a vector, and a white version for dark backgrounds.",
-   "Photography: none could be fetched, so every image is a generated stand-in from our library, labelled generated in its alt text, and none shows IMS's own projects. Send your photography and rights confirmation; the captions that name real projects are the ones you published, and the pictures beside them are stand-ins.",
-   "Award badges: the badges on the awards wall are typeset medallions, not the marks the awarding bodies issue. Send the official files and confirm you may show them.",
-   "Typeface: imsts.com's own faces were not measured. Showcase and Clean use Open Sans and Inter, Press uses Playfair Display (the house type). Send the faces from your brand guide if they differ.",
-   "Corners: not measured on the live site. The house corners are used.",
-   "Open items from the gate, left as WARN: ten office and city pages overlap more than half in wording; eleven stand-in images repeat on more than six pages; the Showcase and Press home pages run a little over the 11,000px length budget; the preview notice bar is flagged off-centre by the alignment script on all three directions.",
-   "Generated art: the Showcase hero (a Philadelphia skyline at dusk) and the three hardware cutouts are generated illustrations, labelled as such, with no brand marks. They are not IMS products or premises; replace them with IMS photography.",
-   "Visual review: the scores in review.json (17, 16, 15) come from the earlier build, before the generated hero and hardware section were added, and were not redone. Showcase now runs about 11,750px, over the 11,000px budget. A person should rescore all three.",
+   "Logo: the header uses IMS_Logo.png from imsts.com, 140 pixels wide, so it softens on high-density screens. Please send the logo as a vector, and a white version for dark backgrounds.",
+   "Photography: every picture of a room, stage or team is from imsts.com (slider and home page images), with captions that say only what is visible. imsts.com carries no photograph of Longwood Gardens, the U.S. Squash center or the Whitney Athletic Center, so those case studies sit beside general IMS venue photographs; the Medallion Hall page uses a tiered brick-walled theater that looks like it but is not confirmed. Send project photography and rights confirmation.",
+   "Award badges: the 2026 Commercial Integrator badge and the SCN Top 50 2026 badge are the files published on imsts.com. The other awards wall medallions (2021 to 2025, Integrator of the Year) are typeset rings, not the marks the awarding bodies issue. Send the official files and confirm you may show them. The SCN 2026 listing is taken from the badge file on imsts.com; confirm the years 2023 to 2026.",
+   "Typeface: imsts.com loads Open Sans and Roboto (read from its stylesheets); Showcase and Clean use Open Sans headings with Roboto body, Press uses Playfair Display (the house type). Client Command did not return a measured brand block for this build, so the accent #004B8D comes from the logo file and the blue header bar of the live site. Confirm against your brand guide.",
+   "Corners: the live theme mixes 0, 3 and 4 pixel radii and a 30 pixel pill on some buttons; 4 pixels is used for cards and buttons. Confirm.",
+   "Open items from the gate are listed in qa.json and read by a person before the link goes.",
+   "Generated art: the three hardware cutouts in the Showcase range section are generated illustrations, labelled as such, with no brand marks. They are not IMS products; replace them with IMS product photography. The Showcase hero is IMS's own photograph; the generated skyline from art.json is not used.",
+   "Visual review: the scores in pitch review (16, 15, 16) are one reviewer pass on the contact sheet, not a full rubric walk; a person should rescore. The alignment script flags the preview notice bar as off-centre on all three directions (template), and Press shows five small texts under 13px at 390.",
    "Facts in this build come from an earlier crawl of imsts.com (9 and 10 November 2026) and were not re-read. Spot check the five case studies, the team list, the testimonials and the claims listed in the claims register.",
    "The hero captions name what is on screen in general terms (a corporate general session, a national association congress, a university commencement). Tell us the client and venue names you are happy to publish.",
    "Partner names come from your certification and project text, not from partner logos. Confirm which marks you are authorized to show.",
@@ -7611,7 +7658,7 @@
    "The AV as a Service calculator uses typical monthly rates (3.2 percent of equipment cost over 36 months, 2.1 percent over 60) and $65 an hour for staff time. Send your real AVaaS rates and we will use them.",
    "A recent event reel. The only video on your YouTube channel is ten years old. Send the 2025 event technology video from Facebook, or any recent reel, and it becomes the moving hero on Showcase."
   ],
-  "footer": "Prepared for IMS Technology Services. Nothing here is live or indexed. Photographs on this preview are generated stand-ins, labelled as such, until IMS supplies its own."
+  "footer": "Prepared for IMS Technology Services. Nothing here is live or indexed. Photographs are IMS's own, from imsts.com; the hardware illustrations are generated and labelled."
  },
  "claims_ok": [
   {
