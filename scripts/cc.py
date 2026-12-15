@@ -100,6 +100,8 @@ def cmd_scaffold(build_id: str) -> None:
         subprocess.run(["node", os.path.join(HERE, "capture_shots.mjs"), b["slug"], b["domain"]], cwd=ROOT, check=False, timeout=240)
     except Exception as e:  # noqa: BLE001
         print("screenshots skipped:", e, file=sys.stderr)
+    # Rank the photographs so the author opens on the right hero (see brands/<slug>.photos.json).
+    subprocess.run([sys.executable, os.path.join(HERE, "rank_photos.py"), b["slug"]], cwd=ROOT, check=False)
     # A client built before has a build.json pointing at a Vercel project. This build serves from Client Command.
     bj = os.path.join(ROOT, "brands", f"{b['slug']}.build.json")
     cfg = json.load(open(bj, encoding="utf-8"))

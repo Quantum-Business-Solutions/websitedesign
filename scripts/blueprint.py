@@ -29,7 +29,7 @@ def _load(path):
 def facts(slug: str) -> dict:
     brief = _load(os.path.join(ROOT, "brands", f"{slug}.brief.json"))
     man = _load(os.path.join(ROOT, "brands", f"{slug}.assets.json"))
-    files = man.get("files") if isinstance(man, dict) else man
+    files = (man.get("assets") or man.get("files")) if isinstance(man, dict) else man
     files = files or []
     role = lambda r: [f for f in files if isinstance(f, dict) and f.get("role") == r]  # noqa: E731
     return {

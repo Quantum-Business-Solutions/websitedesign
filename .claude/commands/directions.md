@@ -129,6 +129,7 @@ turn each service, industry, city and post into a page. Rules, all of them from 
   the client's real home page and up to two product or service pages. They are real, so they are not labelled "generated". Use them wherever a
   module wants "the product" (hero card, portal, device, walk-through) and the client has no product imagery; an empty frame or a "placeholder"
   box on a first build is a failed build. Skip them where the page is a challenge or empty (the script already does).
+- **Photographs.** Read `brands/<slug>.photos.json` before choosing a hero. `hero` is the best photo wide enough for a full-width opening, `split` are the ones that hold up in a half-width frame, `small` are cards and avatars only. Never put a `small` photo in a hero or a half-width frame. A type-only hero is only right when `hero` and `split` are both empty; the gate warns when a direction opens on type alone.
 - **Copy.** Read `verticals/copy-bank.json` for the shape of headings, eyebrows and labels that shipped (short claim, a verb on the button, one
   accent phrase). It is a pattern, never a source of facts: write this client's own detail. Source every claim from their pages as you write; the
   build runs `scripts/claim_sources.py` afterwards to link the ones their pages already make, and the gate flags the rest.

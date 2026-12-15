@@ -537,7 +537,11 @@
     {
      "type": "hero",
      "id": "hero-press",
-     "layout": "centered",
+     "layout": "split",
+     "image": "assets/photo-2.webp",
+     "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night",
+     "image_w": 1920,
+     "image_h": 1081,
      "eyebrow": "Since 1903",
      "heading": "A lot has changed. Our {{commitment hasn't}}.",
      "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
