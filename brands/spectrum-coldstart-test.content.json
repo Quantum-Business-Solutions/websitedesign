@@ -404,12 +404,13 @@
     "clean": [
      "hero-light",
      "partners",
-     "stats",
-     "seal",
+     "proofband-l",
+     "services",
+     "doors-l",
      "is-this-you",
      "flow-sec",
      "markets",
-     "services",
+     "seal",
      "voices",
      "faq",
      "contact"
@@ -419,8 +420,8 @@
      "mission",
      "story",
      "services",
-     "industries",
-     "proof",
+     "range",
+     "proofband-l",
      "flow-desk",
      "leaders",
      "partners",
@@ -886,6 +887,89 @@
        "receive": [
         "Design and rebuild work from senior engineers"
        ]
+      }
+     ]
+    },
+    {
+     "type": "proofband",
+     "id": "proofband-l",
+     "dark": true,
+     "eyebrow": "Local since 1903",
+     "heading": "A company this old has earned the right to be boring about reliability.",
+     "items": [
+      {
+       "n": "1903",
+       "text": true,
+       "label": "Founded in El Paso",
+       "sub": "From the mimeograph to managed IT"
+      },
+      {
+       "n": "3,000+",
+       "text": true,
+       "label": "Customers",
+       "sub": "Across El Paso and Las Cruces"
+      },
+      {
+       "n": "3",
+       "count": 3,
+       "label": "Local offices",
+       "sub": "Two in El Paso, one in Las Cruces"
+      },
+      {
+       "n": "25,000",
+       "count": 25000,
+       "label": "Square feet of local operations",
+       "sub": "Where devices are staged and parts are stocked"
+      }
+     ],
+     "foot": "Figures as stated on the Spectrum website."
+    },
+    {
+     "type": "doors",
+     "id": "doors-l",
+     "dark": true,
+     "eyebrow": "Whoever you are",
+     "heading": "Three doors in. Pick the one you came for.",
+     "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
+     "items": [
+      {
+       "kicker": "New to Spectrum",
+       "title": "A no-pressure look at your technology.",
+       "image": "assets/gen-print.webp",
+       "alt": "Generated illustration: a technician checking printers in a bright office",
+       "bullets": [
+        "A free technology assessment",
+        "IT, security and print in one conversation"
+       ],
+       "href": "contact.html",
+       "cta": "Talk to an Expert",
+       "icon": "partner"
+      },
+      {
+       "kicker": "Already a customer",
+       "title": "Your portal and the help desk, one click away.",
+       "image": "assets/gen-laptop.webp",
+       "alt": "Generated illustration: a laptop showing a monitoring dashboard",
+       "bullets": [
+        "Customer portal sign-in",
+        "El Paso (915) 781-2000, Las Cruces (575) 522-6776"
+       ],
+       "href": "support.html",
+       "cta": "Get support",
+       "icon": "support"
+      },
+      {
+       "kicker": "Public sector",
+       "title": "Buy through a contract you already hold.",
+       "image": "assets/gen-security.webp",
+       "alt": "Generated illustration: a security operations corner with a shield on the wall display",
+       "bullets": [
+        "Texas DIR and Region 19 contracts",
+        "New Mexico and GSA contracts"
+       ],
+       "href": "industries/government.html",
+       "cta": "See public sector",
+       "icon": "lock"
       }
      ]
     },

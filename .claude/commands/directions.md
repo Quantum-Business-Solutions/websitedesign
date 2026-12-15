@@ -97,6 +97,17 @@ headline, never in the page `title`, `description` or schema. The renderer turns
 read on its ground. A brief that names a colour for the numbers ("the numbers in alert yellow") is applied automatically (`brand.stat_color`
 overrides it). `brand.signature = "off"` turns the kit off for a client who dislikes it.
 
+## 4b — The flagship starting point (Spectrum, December 2026)
+
+`brands/spectrum-coldstart-test.content.py` is the reference build. Start every new client from its shape, then swap in their facts.
+
+- **Showcase home:** `hero-layered` with `art: True` (one wide image, dark left third for the headline), `partners`, `proofband` (3 or 4 sourced figures), `showcase3d` (3 product cutouts), `wheel`, `journey`, `beforeafter`, `doors` (new buyer, current customer, one more audience), `map`, `voices`, `faq`, `contact`. No stats in the hero when a proof band follows.
+- **Clean home:** `hero-light`, `partners`, a dark `proofband`, `services`, a dark `doors`, `checklist`, `flow`, `tabs`, `seal`, `voices`, `faq`, `contact`.
+- **Press home:** `hero-press` split with a real photo, `mission`, `timeline`, `services`, `showcase3d`, a dark `proofband`, `flow`, `leaders`, `partners`, `voices`, `map`, `faq`, `contact`.
+- **Dark modules** take the client accent through `--stage-accent`. Never write a literal yellow into a module.
+- **Light ground:** `proofband` and `doors` are dark-ground modules. On a light page keep them `dark: True` as bands.
+- **Generated art** (hero, product cutouts, service scenes) is made once per client and saved to `brands/<slug>.assets/gen-*.webp`. Label it generated in the alt text and on the page. If none exists yet, use the ranked photo for the hero (`art` off) and skip `showcase3d`; never ship an empty slot.
+
 ## 4 — The content file
 
 Fill `brands/<slug>.content.py`. The CAPITALISED constants are the facts; the builders below them already
