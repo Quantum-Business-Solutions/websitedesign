@@ -610,6 +610,7 @@ def build():
             "Regulatory notes on the industry pages (Texas SB 2610, SB 1188, TRAIGA, CMMC dates, FinCEN) are copied from your pages dated November 2026. Counsel should confirm each before launch.",
             "Claims taken from your own pages: around-the-clock monitoring, toner shipped before it runs out, parts stocked locally. They are listed in the claims register with sources.",
             "The search baseline predates your rebuilt live site (new title and headline). Re-measure before using it with the client.",
+            "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions and the Replay and Pause bar in the Showcase journey is off the axis of its neighbours (qa_alignment); the Press timeline year labels render at 12px on a phone (type-floor warn).",
             "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap.",
         ],
         "review": {"showcase": 17, "clean": 17, "press": 16},

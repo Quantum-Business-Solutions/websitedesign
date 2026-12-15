@@ -1,7 +1,11 @@
-{"scores": {"showcase": 17, "clean": 17, "press": 16},
- "fixed": ["Showcase home page trimmed from 11010px to under the 11,000px budget by shortening the range and journey intros (length warning cleared)"],
- "left": ["Press at 390px: three timeline year labels (e.g. 1903) render at 12px, under the 13px floor. This comes from the shared timeline stylesheet, not the content file, so it needs a template change.",
-          "Showcase and Clean both carry a hero logo strip and a partners section, so the logos appear twice near the top; check it reads as intended.",
-          "Showcase and Clean phone pages are long; the 390px columns were judged from the contact sheet only, not zoomed in on every section.",
-          "Generated illustrations in Showcase (hero, copier, laptop, rack, doors) are labelled as generated; the real photographs are only in Clean and Press, so Showcase has the least of the client's own imagery.",
-          "Scores are my own read of the contact sheet and per-direction screenshots, not a measurement. Everything under To confirm in the pitch still needs a person."]}
+{"scores": {"showcase": 16, "clean": 15, "press": 16},
+ "fixed": [],
+ "left": [
+  "No content change made: the gate has 0 FAIL and 1 WARN, and the WARN is a template defect (Press timeline year labels are 12px at 390), already listed in the content file's confirm notes.",
+  "I could only read the pictures downscaled (the full-page 1280 images shrink to about 220px wide), so I could not judge small detail. Scores are rough, not line by line. A person should open each direction at full size.",
+  "Clean is the weakest on 'the three differ': its first five sections (hero, partners, stats, services list, three doors) overlap with Showcase. Reorder or swap the stat band and 'three doors' blocks if it looks too close.",
+  "Showcase and Clean both run a dark stat band and the dark 'hardware' block close to the top, so the light, calm feel of Clean is thin. Check the rhythm there.",
+  "The blueprint lists 'services' as skipped in all three directions, though a services list and wheel do appear. Check that this is intended.",
+  "Case studies and testimonials are marked 'ask' in the blueprint. Confirm the two quotes shown are the client's own published words.",
+  "The preview notice bar is off-centre and the Showcase Replay/Pause bar is off axis. Both are template fixes, not content fixes."
+ ]}
