@@ -2,7 +2,7 @@
  "facts": {
   "partners": true,
   "photos": true,
-  "service_lines": true,
+  "service_lines": false,
   "offices": true,
   "published_quotes": null,
   "published_cases": null
@@ -39,7 +39,7 @@
      "services"
     ],
     "from": "Kelly, Van Ausdall",
-    "status": "use",
+    "status": "skip",
     "needs": "service_lines"
    },
    {
@@ -193,7 +193,7 @@
      "tiles"
     ],
     "from": "Kelly",
-    "status": "use",
+    "status": "skip",
     "needs": "service_lines"
    },
    {
@@ -308,7 +308,7 @@
      "wheel"
     ],
     "from": "Kelly",
-    "status": "use",
+    "status": "skip",
     "needs": "service_lines"
    },
    {
