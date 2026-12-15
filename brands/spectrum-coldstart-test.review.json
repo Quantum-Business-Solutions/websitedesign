@@ -1,7 +1,7 @@
-{"scores": {"showcase": 17, "clean": 17, "press": 16},
- "fixed": [],
- "left": ["Press hero is centred type only, no photograph or product frame (first screen scored 1); the client's mission photo appears in the next section. A person should decide whether to give it a split or image hero.",
- "Gate WARN: 9 small eyebrow labels (12.5px, e.g. 'Since 1903') in Press at 390px come from template CSS, not the content file.",
- "Showcase and Clean map labels, and the wheel and timeline modules, were only checked at contact-sheet scale; look at them at full size.",
- "Press home is long (about 10,000px tall at 1280) with several text-led sections in a row in the middle; consider trimming.",
- "Customer reviews and the 3,000+ claim are taken from the client's own pages; confirm the sourcing before sending."]}
+{"scores": {"showcase": 16, "clean": 17, "press": 16},
+ "fixed": ["Clean: removed the hero stat row that repeated the stat band directly below it"],
+ "left": ["Press timeline year labels (e.g. 1903) render at 12px at 390 wide; this comes from the template, not the content file",
+  "Showcase hero is a dark banner with little photographic presence; a person should judge whether it reads as theirs",
+  "Showcase and Press office map is a schematic outline; check it looks intentional",
+  "Scores come from reading downscaled full-page images, so small text and spacing were not inspected closely",
+  "Only one fix pass was made; the pictures were not re-read after the rebuild, only the gate"]}

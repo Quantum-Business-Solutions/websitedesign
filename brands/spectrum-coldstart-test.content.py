@@ -452,7 +452,7 @@ def build():
          "note": ""},
         {"type": "hero", "id": "hero-light", "layout": "split", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "Business technology that {{keeps you moving}}.",
          "subhead": "Managed IT, cybersecurity, cloud and print solutions built for today's business demands, by one local team.",
-         "stats": [["1903", "Founded in El Paso"], ["3,000+", "Customers"], ["3", "Local offices"]], "ribbon": ["Managed IT", "Cybersecurity", "Print and document", "Web and automation"],
+         "ribbon": ["Managed IT", "Cybersecurity", "Print and document", "Web and automation"],
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}, "secondary": {"label": "View all solutions", "href": "services.html"},
          "image": "assets/photo-3.webp", "image_alt": "Two Spectrum Technologies technicians working together at a help desk", "image_w": 1616, "image_h": 1080},
         {"type": "hero", "id": "hero-press", "layout": "split", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "A lot has changed. Our {{commitment hasn't}}.",
