@@ -574,8 +574,8 @@ html{scroll-padding-bottom:72px}
 .pv-logos-track{display:flex;align-items:center;gap:64px;flex:none;animation:pv-marquee 46s linear infinite}.pv-logos:hover .pv-logos-track{animation-play-state:paused}
 @keyframes pv-marquee{to{transform:translateX(calc(-100% - 64px))}}
 @media(prefers-reduced-motion:reduce){.pv-logos{flex-wrap:wrap;justify-content:center;mask-image:none;-webkit-mask-image:none}.pv-logos-track{animation:none;flex-wrap:wrap;justify-content:center}.pv-logos-track[aria-hidden]{display:none}}
-.pv-logos img{width:auto;max-width:170px;height:56px;object-fit:contain;mix-blend-mode:multiply;filter:grayscale(1) opacity(.82);transition:filter .2s}
-.pv-logos img:hover{filter:none}
+.pv-logos img{width:auto;max-width:170px;height:56px;object-fit:contain;mix-blend-mode:multiply;filter:none;transition:transform .2s}
+.pv-logos img:hover{transform:scale(1.04)}
 @media(max-width:767px){.pv-logos,.pv-logos-track{gap:40px}.pv-logos img{height:44px;max-width:130px}@keyframes pv-marquee{to{transform:translateX(calc(-100% - 40px))}}}
 .pv-logos span{font-family:var(--q-serif);font-size:20px;color:var(--fg-muted)}
 /* stats */
@@ -1493,8 +1493,10 @@ def main(argv=None):
     content = json.load(open(a.content, encoding="utf-8"))
     preview_pop2.augment(content)
     _bp = os.path.join(os.path.dirname(os.path.abspath(a.content)), os.path.basename(a.content).split(".content.")[0] + ".brief.json")
-    if os.path.exists(_bp):
-        preview_signature.apply_brief(content, json.load(open(_bp, encoding="utf-8")))
+    _brief = json.load(open(_bp, encoding="utf-8")) if os.path.exists(_bp) else {}
+    if _brief:
+        preview_signature.apply_brief(content, _brief)
+    blueprint.set_vertical(blueprint.detect_vertical(_brief, content))
     # optional sidecar brands/<slug>.video.json: {"src","webm","poster"} plus {"pages": {"index.html": {...}}}
     _slug = os.path.basename(a.content).split(".content.")[0]
     _vp = os.path.join(os.path.dirname(os.path.abspath(a.content)), f"{_slug}.video.json")

@@ -18,8 +18,40 @@ BP = json.load(open(os.path.join(ROOT, "scripts", "blueprints.json"), encoding="
 ALIAS = {"flagship": "showcase", "void": "signal", "converter": "showcase"}
 
 
+VERTICAL = None
+
+
+def set_vertical(name):
+    """Layer two: the sections this kind of client needs on top of the house order (blueprints.json verticals)."""
+    global VERTICAL
+    VERTICAL = name if name in BP.get("verticals", {}) else None
+
+
+def detect_vertical(brief=None, content=None):
+    """The brief's vertical if it names one we know; else the best keyword match over the brief and the client's own text."""
+    brief = brief or {}
+    v = str(brief.get("vertical") or "").lower().replace(" ", "-")
+    if v in BP.get("verticals", {}):
+        return v
+    text = json.dumps([brief, (content or {}).get("pitch"), (content or {}).get("client")], ensure_ascii=False).lower()
+    best, n = None, 0
+    for name, spec in BP.get("verticals", {}).items():
+        k = sum(text.count(w) for w in spec["match"])
+        if k > n:
+            best, n = name, k
+    return best if n >= 2 else None
+
+
 def archetype(dslug: str) -> dict:
-    return BP["directions"].get(dslug) or BP["directions"].get(ALIAS.get(dslug, "clean"))
+    base = BP["directions"].get(dslug) or BP["directions"].get(ALIAS.get(dslug, "clean"))
+    spec = BP.get("verticals", {}).get(VERTICAL) if VERTICAL else None
+    if not spec:
+        return base
+    slots = list(base["slots"])
+    have = {s["slot"] for s in slots}
+    extra = [s for s in spec["slots"] if s["slot"] not in have]
+    at = next((i for i, s in enumerate(slots) if s["slot"] == "faq"), len(slots))
+    return {**base, "slots": slots[:at] + extra + slots[at:]}
 
 
 def _load(path):
@@ -124,10 +156,13 @@ def main(argv=None):
     dirs = [t.lower().replace("quantum", "").strip().replace(" ", "-") for t in themes]
     if "--check" in a:
         content = _load(os.path.join(ROOT, "brands", f"{slug}.content.json"))
+        set_vertical(detect_vertical(_load(os.path.join(ROOT, "brands", f"{slug}.brief.json")), content))
         for lvl, d, m in check(content, dirs) or [("PASS", "", "every required slot is present")]:
             print(f"{lvl:5} {m}")
         return
     f = facts(slug)
+    set_vertical(detect_vertical(_load(os.path.join(ROOT, "brands", f"{slug}.brief.json")), _load(os.path.join(ROOT, "brands", f"{slug}.content.json"))))
+    print(f"vertical layer: {VERTICAL or 'none (house order only)'}")
     plan = {d: resolve(d, f) for d in dirs}
     json.dump({"facts": f, "directions": plan, "add_when": BP["add_when"]}, open(os.path.join(ROOT, "brands", f"{slug}.blueprint.json"), "w"), indent=1)
     print(f"blueprint for {slug}  (facts: " + ", ".join(f"{k}={v}" for k, v in f.items()) + ")\n")

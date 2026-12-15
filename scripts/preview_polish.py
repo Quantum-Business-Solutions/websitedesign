@@ -165,7 +165,7 @@ POLISH_CSS = r"""
   .mo-win{animation:none!important}
 }
 /* G: partner logo strip */
-.pv-logos img{height:32px;max-width:132px;width:auto;object-fit:contain;filter:grayscale(1) opacity(.85);mix-blend-mode:multiply}
+.pv-logos img{height:32px;max-width:132px;width:auto;object-fit:contain;mix-blend-mode:multiply}
 .pv-logos-track{align-items:center;gap:56px}.pv-logos{gap:56px}
 .pv-logos span{font:600 15px/1.2 var(--q-sans);white-space:nowrap}
 @media(max-width:767px){

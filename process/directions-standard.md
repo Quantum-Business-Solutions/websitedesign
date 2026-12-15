@@ -170,3 +170,7 @@ Added with the automatic imagery, review loop and sourced copy:
 - Every section is on screen after a visitor scrolls past it, with motion on. A stuck reveal is a FAIL.
 - Home page length budget of 11,000px at 1280; over that is a WARN to trim.
 - A type-only first screen is a WARN when the client has a photograph or product picture to use.
+- Partner and logo bars show the logos in their own colours, never greyed. Greying them was undone by hand on every build.
+- Rank the photographs before choosing a hero (brands/<slug>.photos.json); a small photo never fills a hero or a half-width frame.
+- Home-page images are held to a speed budget: no single image over 400 KB, under 2.5 MB in all, and width and height on every image.
+- Clients in legal, healthcare, construction, manufacturing, home services and financial get their vertical's extra sections from the blueprint.

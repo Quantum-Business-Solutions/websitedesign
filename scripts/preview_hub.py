@@ -5,6 +5,7 @@ Kept in its own module so the markup can be edited without touching the page ren
 from __future__ import annotations
 
 import html
+import json
 import re
 
 import reskin
@@ -15,6 +16,24 @@ def _count_words(n):
     w = ["No things", "One thing", "Two things", "Three things", "Four things", "Five things", "Six things", "Seven things", "Eight things", "Nine things", "Ten things",
          "Eleven things", "Twelve things", "Thirteen things", "Fourteen things", "Fifteen things"]
     return w[n] if n < len(w) else f"{n} things"
+
+
+def auto_confirm(content: dict, existing: list) -> list:
+    """Things the build itself knows are stand-ins or guesses, collected so they are never missed in a long hand-written list.
+    A line is skipped when the authored list already says the same thing."""
+    flat = " ".join(existing).lower()
+    blob = json.dumps(content.get("pages", []), ensure_ascii=False)
+    out = []
+    gen = len(re.findall(r'"(?:image_alt|alt)": "Generated', blob))
+    if gen and "generated" not in flat:
+        out.append(f"{gen} images are generated stand-ins and are labelled as generated. Replace them with the client's own photography before launch.")
+    if re.search(r"pin positions are approximate|approximate", blob, re.I) and "pin" not in flat:
+        out.append("Map pins are approximate. Confirm each office address and pin position.")
+    if re.search(r"placeholder", blob, re.I) and "placeholder" not in flat:
+        out.append("Some sections still hold placeholder text. They are marked on the page and need the client's own content.")
+    if not (content.get("schema") or {}).get("sameAs") and "social" not in flat and "sameas" not in flat:
+        out.append("No social profile links were found, so the structured data lists none. Add them if the client has them.")
+    return out
 
 
 def _e(s) -> str:
@@ -115,7 +134,7 @@ def hub(content, themes, recommend, base, roles, standard, client_tokens, out_di
     if seo:
         search_html = seo["search"] + "\n" + seo["audit"]
     heard = "".join(f"<li>{_e(x)}</li>" for x in pitch.get("heard", []))
-    confirm = "".join(f"<li>{_e(x)}</li>" for x in pitch.get("confirm", []))
+    confirm = "".join(f"<li>{_e(x)}</li>" for x in list(pitch.get("confirm", [])) + auto_confirm(content, pitch.get("confirm", [])))
     heard_intro = pitch.get("heard_intro", "Tell us if any of this is wrong. It outranks our house defaults.")
     found = "".join(f"<li>{_e(x)}</li>" for x in pitch.get("found", []))
     plan = "".join(f'<div class="step"><div class="when">{_e(w)}</div><p>{_e(what)}</p></div>' for w, what in pitch.get("plan", []))

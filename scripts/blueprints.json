@@ -1,95 +1,940 @@
 {
-  "about": "The best home pages we have built, as ordered slots per direction. Each slot lists section types in order of preference; the first whose data exists is used. 'from' names the build that proved it. Read by scripts/blueprint.py and by the gate's blueprint check.",
-  "directions": {
-    "showcase": {
-      "feel": "motion, depth and proof. The one a prospect remembers",
-      "slots": [
-        {"slot": "hero", "required": true, "types": ["hero-layered", "hero"], "from": "Kelly, Nexus, Image 2000, DMP"},
-        {"slot": "partners", "required": true, "types": ["partners", "seal"], "needs": "partners", "from": "all"},
-        {"slot": "services", "required": true, "types": ["wheel", "services"], "needs": "service_lines", "from": "Kelly, Van Ausdall"},
-        {"slot": "object", "types": ["fleet", "work", "showcase3d", "story3d", "model3d", "hotspots", "dwbuilding"], "needs": "photos", "from": "Kelly fleet rail, IMS work, DMP 3D, Nexus floor plan"},
-        {"slot": "change", "types": ["beforeafter"], "from": "DeskAlerts, Kelly, IMS"},
-        {"slot": "process", "required": true, "types": ["flow", "process", "tracks", "journey"], "from": "Van Ausdall, Ramtech, DMP"},
-        {"slot": "proof", "required": true, "types": ["proof", "stats3d", "proofband", "stats"], "from": "Kelly proof stage, DMP stats"},
-        {"slot": "results", "types": ["casestudy", "p3stories", "work"], "needs": "published_cases", "from": "Image 2000, IMS"},
-        {"slot": "places", "types": ["map", "locations", "hqmap"], "needs": "offices", "from": "all"},
-        {"slot": "voices", "types": ["testimonials"], "needs": "published_quotes", "from": "Kelly, Revolution"},
-        {"slot": "faq", "required": true, "types": ["faq"], "from": "all"},
-        {"slot": "contact", "required": true, "types": ["contact", "leadform"], "from": "all"}
-      ]
+ "about": "The best home pages we have built, as ordered slots per direction. Each slot lists section types in order of preference; the first whose data exists is used. 'from' names the build that proved it. Read by scripts/blueprint.py and by the gate's blueprint check.",
+ "directions": {
+  "showcase": {
+   "feel": "motion, depth and proof. The one a prospect remembers",
+   "slots": [
+    {
+     "slot": "hero",
+     "required": true,
+     "types": [
+      "hero-layered",
+      "hero"
+     ],
+     "from": "Kelly, Nexus, Image 2000, DMP"
     },
-    "clean": {
-      "feel": "calm, scannable and credible. Light ground, one idea per section",
-      "slots": [
-        {"slot": "hero", "required": true, "types": ["hero", "hero-video"], "from": "Nexus clean, IMS clean"},
-        {"slot": "partners", "required": true, "types": ["partners", "seal"], "needs": "partners", "from": "all"},
-        {"slot": "commitments", "types": ["seal", "awards"], "from": "Kelly, IMS awards"},
-        {"slot": "services", "required": true, "types": ["wheel", "services", "tiles"], "needs": "service_lines", "from": "Kelly"},
-        {"slot": "fit", "types": ["checklist", "p3assess"], "from": "Nexus is-this-you, DMP assess"},
-        {"slot": "process", "required": true, "types": ["flow", "process", "routes", "plan"], "from": "Van Ausdall, Ramtech"},
-        {"slot": "results", "types": ["casestudy", "work", "p3stories"], "needs": "published_cases", "from": "Image 2000"},
-        {"slot": "places", "types": ["map", "locations"], "needs": "offices", "from": "all"},
-        {"slot": "voices", "types": ["testimonials"], "needs": "published_quotes", "from": "Kelly"},
-        {"slot": "faq", "required": true, "types": ["faq"], "from": "all"},
-        {"slot": "contact", "required": true, "types": ["contact", "leadform"], "from": "all"}
-      ]
+    {
+     "slot": "partners",
+     "required": true,
+     "types": [
+      "partners",
+      "seal"
+     ],
+     "needs": "partners",
+     "from": "all"
     },
-    "press": {
-      "feel": "editorial. The story, the people, the proof, in a serif",
-      "slots": [
-        {"slot": "hero", "required": true, "types": ["hero-press", "hero"], "from": "IMS press, Nexus press"},
-        {"slot": "story", "required": true, "types": ["detail", "story3d", "dw2-story", "p3story"], "from": "Nexus, IMS, DMP"},
-        {"slot": "services", "required": true, "types": ["services", "wheel"], "needs": "service_lines", "from": "Kelly"},
-        {"slot": "commitments", "types": ["seal", "awards"], "from": "Kelly, IMS"},
-        {"slot": "results", "types": ["work", "casestudy", "p3stories", "newsfeat"], "from": "IMS work, DMP news"},
-        {"slot": "voices", "types": ["testimonials"], "needs": "published_quotes", "from": "Kelly"},
-        {"slot": "process", "required": true, "types": ["flow", "process"], "from": "Van Ausdall"},
-        {"slot": "places", "types": ["map", "locations"], "needs": "offices", "from": "all"},
-        {"slot": "faq", "required": true, "types": ["faq"], "from": "all"},
-        {"slot": "contact", "required": true, "types": ["contact", "leadform"], "from": "all"}
-      ]
+    {
+     "slot": "services",
+     "required": true,
+     "types": [
+      "wheel",
+      "services"
+     ],
+     "needs": "service_lines",
+     "from": "Kelly, Van Ausdall"
     },
-    "signal": {
-      "feel": "dark, technical, precise. Product first",
-      "slots": [
-        {"slot": "hero", "required": true, "types": ["hero-layered", "hero"], "from": "DeskAlerts round 2"},
-        {"slot": "partners", "required": true, "types": ["partners"], "needs": "partners", "from": "DeskAlerts"},
-        {"slot": "walkthrough", "types": ["tabs", "portal", "dwanatomy"], "from": "DeskAlerts walk, DMP portal"},
-        {"slot": "process", "required": true, "types": ["flow", "process", "journey"], "from": "DeskAlerts"},
-        {"slot": "commitments", "types": ["seal"], "from": "DeskAlerts"},
-        {"slot": "proof", "required": true, "types": ["proof", "stats3d", "proofband", "stats"], "from": "DMP"},
-        {"slot": "uses", "types": ["tabs", "doors", "p2-chooser"], "from": "DeskAlerts uses, DMP doors"},
-        {"slot": "voices", "types": ["testimonials"], "needs": "published_quotes", "from": "DeskAlerts"},
-        {"slot": "faq", "required": true, "types": ["faq"], "from": "all"},
-        {"slot": "contact", "required": true, "types": ["contact", "leadform"], "from": "all"}
-      ]
+    {
+     "slot": "object",
+     "types": [
+      "fleet",
+      "work",
+      "showcase3d",
+      "story3d",
+      "model3d",
+      "hotspots",
+      "dwbuilding"
+     ],
+     "needs": "photos",
+     "from": "Kelly fleet rail, IMS work, DMP 3D, Nexus floor plan"
     },
-    "journal": {
-      "feel": "light editorial with proof early",
-      "slots": [
-        {"slot": "hero", "required": true, "types": ["hero", "hero-press"], "from": "DeskAlerts journal"},
-        {"slot": "proof", "required": true, "types": ["proof", "stats", "proofband"], "from": "DeskAlerts"},
-        {"slot": "commitments", "types": ["seal", "awards"], "from": "DeskAlerts"},
-        {"slot": "voices", "types": ["testimonials"], "needs": "published_quotes", "from": "DeskAlerts"},
-        {"slot": "results", "types": ["casestudy", "listing", "work"], "from": "DeskAlerts cases"},
-        {"slot": "change", "types": ["beforeafter"], "from": "DeskAlerts"},
-        {"slot": "process", "required": true, "types": ["flow", "process"], "from": "DeskAlerts"},
-        {"slot": "partners", "types": ["partners"], "needs": "partners", "from": "DeskAlerts"},
-        {"slot": "faq", "required": true, "types": ["faq"], "from": "all"},
-        {"slot": "contact", "required": true, "types": ["contact", "leadform"], "from": "all"}
-      ]
+    {
+     "slot": "change",
+     "types": [
+      "beforeafter"
+     ],
+     "from": "DeskAlerts, Kelly, IMS"
+    },
+    {
+     "slot": "process",
+     "required": true,
+     "types": [
+      "flow",
+      "process",
+      "tracks",
+      "journey"
+     ],
+     "from": "Van Ausdall, Ramtech, DMP"
+    },
+    {
+     "slot": "proof",
+     "required": true,
+     "types": [
+      "proof",
+      "stats3d",
+      "proofband",
+      "stats"
+     ],
+     "from": "Kelly proof stage, DMP stats"
+    },
+    {
+     "slot": "results",
+     "types": [
+      "casestudy",
+      "p3stories",
+      "work"
+     ],
+     "needs": "published_cases",
+     "from": "Image 2000, IMS"
+    },
+    {
+     "slot": "places",
+     "types": [
+      "map",
+      "locations",
+      "hqmap"
+     ],
+     "needs": "offices",
+     "from": "all"
+    },
+    {
+     "slot": "voices",
+     "types": [
+      "testimonials"
+     ],
+     "needs": "published_quotes",
+     "from": "Kelly, Revolution"
+    },
+    {
+     "slot": "faq",
+     "required": true,
+     "types": [
+      "faq"
+     ],
+     "from": "all"
+    },
+    {
+     "slot": "contact",
+     "required": true,
+     "types": [
+      "contact",
+      "leadform"
+     ],
+     "from": "all"
     }
+   ]
   },
-  "add_when": [
-    {"when": "the client sells several product families or regulated routes (building systems, codes, approvals)", "types": ["explorer", "tracks", "routes", "plan"], "from": "Ramtech"},
-    {"when": "the client has a hardware product line with photographs", "types": ["fleet", "specs", "prodstage"], "from": "Kelly, DMP"},
-    {"when": "the client has a customer portal, app or dashboard to show", "types": ["portal", "dwanatomy", "showcase3d"], "from": "DMP, DeskAlerts"},
-    {"when": "the client serves distinct audiences who each need a door", "types": ["doors", "p2-chooser", "panelpick"], "from": "DMP"},
-    {"when": "the client publishes awards, rankings or certifications", "types": ["awards", "seal", "badges"], "from": "IMS, Kelly"},
-    {"when": "the client publishes news or a blog worth featuring", "types": ["newsfeat", "resources"], "from": "DMP"},
-    {"when": "the client has a published history", "types": ["timeline"], "from": "Image 2000, Kelly, DMP"},
-    {"when": "the client publishes a film", "types": ["video", "hero-video"], "from": "Kelly, Image 2000"}
-  ],
-  "min_signature_modules": 3,
-  "signature_modules": ["hero-layered", "wheel", "flow", "beforeafter", "proof", "stats3d", "proofband", "fleet", "work", "showcase3d", "story3d", "model3d", "hotspots", "dwbuilding", "explorer", "tracks", "routes", "portal", "doors", "journey", "seal", "awards", "timeline", "map", "tabs", "checklist"]
+  "clean": {
+   "feel": "calm, scannable and credible. Light ground, one idea per section",
+   "slots": [
+    {
+     "slot": "hero",
+     "required": true,
+     "types": [
+      "hero",
+      "hero-video"
+     ],
+     "from": "Nexus clean, IMS clean"
+    },
+    {
+     "slot": "partners",
+     "required": true,
+     "types": [
+      "partners",
+      "seal"
+     ],
+     "needs": "partners",
+     "from": "all"
+    },
+    {
+     "slot": "commitments",
+     "types": [
+      "seal",
+      "awards"
+     ],
+     "from": "Kelly, IMS awards"
+    },
+    {
+     "slot": "services",
+     "required": true,
+     "types": [
+      "wheel",
+      "services",
+      "tiles"
+     ],
+     "needs": "service_lines",
+     "from": "Kelly"
+    },
+    {
+     "slot": "fit",
+     "types": [
+      "checklist",
+      "p3assess"
+     ],
+     "from": "Nexus is-this-you, DMP assess"
+    },
+    {
+     "slot": "process",
+     "required": true,
+     "types": [
+      "flow",
+      "process",
+      "routes",
+      "plan"
+     ],
+     "from": "Van Ausdall, Ramtech"
+    },
+    {
+     "slot": "results",
+     "types": [
+      "casestudy",
+      "work",
+      "p3stories"
+     ],
+     "needs": "published_cases",
+     "from": "Image 2000"
+    },
+    {
+     "slot": "places",
+     "types": [
+      "map",
+      "locations"
+     ],
+     "needs": "offices",
+     "from": "all"
+    },
+    {
+     "slot": "voices",
+     "types": [
+      "testimonials"
+     ],
+     "needs": "published_quotes",
+     "from": "Kelly"
+    },
+    {
+     "slot": "faq",
+     "required": true,
+     "types": [
+      "faq"
+     ],
+     "from": "all"
+    },
+    {
+     "slot": "contact",
+     "required": true,
+     "types": [
+      "contact",
+      "leadform"
+     ],
+     "from": "all"
+    }
+   ]
+  },
+  "press": {
+   "feel": "editorial. The story, the people, the proof, in a serif",
+   "slots": [
+    {
+     "slot": "hero",
+     "required": true,
+     "types": [
+      "hero-press",
+      "hero"
+     ],
+     "from": "IMS press, Nexus press"
+    },
+    {
+     "slot": "story",
+     "required": true,
+     "types": [
+      "detail",
+      "story3d",
+      "dw2-story",
+      "p3story"
+     ],
+     "from": "Nexus, IMS, DMP"
+    },
+    {
+     "slot": "services",
+     "required": true,
+     "types": [
+      "services",
+      "wheel"
+     ],
+     "needs": "service_lines",
+     "from": "Kelly"
+    },
+    {
+     "slot": "commitments",
+     "types": [
+      "seal",
+      "awards"
+     ],
+     "from": "Kelly, IMS"
+    },
+    {
+     "slot": "results",
+     "types": [
+      "work",
+      "casestudy",
+      "p3stories",
+      "newsfeat"
+     ],
+     "from": "IMS work, DMP news"
+    },
+    {
+     "slot": "voices",
+     "types": [
+      "testimonials"
+     ],
+     "needs": "published_quotes",
+     "from": "Kelly"
+    },
+    {
+     "slot": "process",
+     "required": true,
+     "types": [
+      "flow",
+      "process"
+     ],
+     "from": "Van Ausdall"
+    },
+    {
+     "slot": "places",
+     "types": [
+      "map",
+      "locations"
+     ],
+     "needs": "offices",
+     "from": "all"
+    },
+    {
+     "slot": "faq",
+     "required": true,
+     "types": [
+      "faq"
+     ],
+     "from": "all"
+    },
+    {
+     "slot": "contact",
+     "required": true,
+     "types": [
+      "contact",
+      "leadform"
+     ],
+     "from": "all"
+    }
+   ]
+  },
+  "signal": {
+   "feel": "dark, technical, precise. Product first",
+   "slots": [
+    {
+     "slot": "hero",
+     "required": true,
+     "types": [
+      "hero-layered",
+      "hero"
+     ],
+     "from": "DeskAlerts round 2"
+    },
+    {
+     "slot": "partners",
+     "required": true,
+     "types": [
+      "partners"
+     ],
+     "needs": "partners",
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "walkthrough",
+     "types": [
+      "tabs",
+      "portal",
+      "dwanatomy"
+     ],
+     "from": "DeskAlerts walk, DMP portal"
+    },
+    {
+     "slot": "process",
+     "required": true,
+     "types": [
+      "flow",
+      "process",
+      "journey"
+     ],
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "commitments",
+     "types": [
+      "seal"
+     ],
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "proof",
+     "required": true,
+     "types": [
+      "proof",
+      "stats3d",
+      "proofband",
+      "stats"
+     ],
+     "from": "DMP"
+    },
+    {
+     "slot": "uses",
+     "types": [
+      "tabs",
+      "doors",
+      "p2-chooser"
+     ],
+     "from": "DeskAlerts uses, DMP doors"
+    },
+    {
+     "slot": "voices",
+     "types": [
+      "testimonials"
+     ],
+     "needs": "published_quotes",
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "faq",
+     "required": true,
+     "types": [
+      "faq"
+     ],
+     "from": "all"
+    },
+    {
+     "slot": "contact",
+     "required": true,
+     "types": [
+      "contact",
+      "leadform"
+     ],
+     "from": "all"
+    }
+   ]
+  },
+  "journal": {
+   "feel": "light editorial with proof early",
+   "slots": [
+    {
+     "slot": "hero",
+     "required": true,
+     "types": [
+      "hero",
+      "hero-press"
+     ],
+     "from": "DeskAlerts journal"
+    },
+    {
+     "slot": "proof",
+     "required": true,
+     "types": [
+      "proof",
+      "stats",
+      "proofband"
+     ],
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "commitments",
+     "types": [
+      "seal",
+      "awards"
+     ],
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "voices",
+     "types": [
+      "testimonials"
+     ],
+     "needs": "published_quotes",
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "results",
+     "types": [
+      "casestudy",
+      "listing",
+      "work"
+     ],
+     "from": "DeskAlerts cases"
+    },
+    {
+     "slot": "change",
+     "types": [
+      "beforeafter"
+     ],
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "process",
+     "required": true,
+     "types": [
+      "flow",
+      "process"
+     ],
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "partners",
+     "types": [
+      "partners"
+     ],
+     "needs": "partners",
+     "from": "DeskAlerts"
+    },
+    {
+     "slot": "faq",
+     "required": true,
+     "types": [
+      "faq"
+     ],
+     "from": "all"
+    },
+    {
+     "slot": "contact",
+     "required": true,
+     "types": [
+      "contact",
+      "leadform"
+     ],
+     "from": "all"
+    }
+   ]
+  }
+ },
+ "add_when": [
+  {
+   "when": "the client sells several product families or regulated routes (building systems, codes, approvals)",
+   "types": [
+    "explorer",
+    "tracks",
+    "routes",
+    "plan"
+   ],
+   "from": "Ramtech"
+  },
+  {
+   "when": "the client has a hardware product line with photographs",
+   "types": [
+    "fleet",
+    "specs",
+    "prodstage"
+   ],
+   "from": "Kelly, DMP"
+  },
+  {
+   "when": "the client has a customer portal, app or dashboard to show",
+   "types": [
+    "portal",
+    "dwanatomy",
+    "showcase3d"
+   ],
+   "from": "DMP, DeskAlerts"
+  },
+  {
+   "when": "the client serves distinct audiences who each need a door",
+   "types": [
+    "doors",
+    "p2-chooser",
+    "panelpick"
+   ],
+   "from": "DMP"
+  },
+  {
+   "when": "the client publishes awards, rankings or certifications",
+   "types": [
+    "awards",
+    "seal",
+    "badges"
+   ],
+   "from": "IMS, Kelly"
+  },
+  {
+   "when": "the client publishes news or a blog worth featuring",
+   "types": [
+    "newsfeat",
+    "resources"
+   ],
+   "from": "DMP"
+  },
+  {
+   "when": "the client has a published history",
+   "types": [
+    "timeline"
+   ],
+   "from": "Image 2000, Kelly, DMP"
+  },
+  {
+   "when": "the client publishes a film",
+   "types": [
+    "video",
+    "hero-video"
+   ],
+   "from": "Kelly, Image 2000"
+  }
+ ],
+ "min_signature_modules": 3,
+ "signature_modules": [
+  "hero-layered",
+  "wheel",
+  "flow",
+  "beforeafter",
+  "proof",
+  "stats3d",
+  "proofband",
+  "fleet",
+  "work",
+  "showcase3d",
+  "story3d",
+  "model3d",
+  "hotspots",
+  "dwbuilding",
+  "explorer",
+  "tracks",
+  "routes",
+  "portal",
+  "doors",
+  "journey",
+  "seal",
+  "awards",
+  "timeline",
+  "map",
+  "tabs",
+  "checklist"
+ ],
+ "verticals": {
+  "office-technology": {
+   "match": [
+    "copier",
+    "managed print",
+    "office technology",
+    "msp",
+    "managed it",
+    "document"
+   ],
+   "note": "Spectrum, Kelly, IMS, Nexus, Revolution",
+   "slots": []
+  },
+  "legal": {
+   "match": [
+    "law firm",
+    "attorney",
+    "legal",
+    "lawyer",
+    "litigation",
+    "counsel"
+   ],
+   "note": "People and track record sell a firm. Practice areas, named lawyers, results, credentials.",
+   "slots": [
+    {
+     "slot": "practice-areas",
+     "types": [
+      "tiles",
+      "services",
+      "tabs"
+     ],
+     "from": "Kelly services, Nexus markets",
+     "needs": "service_lines"
+    },
+    {
+     "slot": "lawyers",
+     "types": [
+      "team",
+      "leadership",
+      "p2-leaders"
+     ],
+     "from": "DMP leaders, IMS team"
+    },
+    {
+     "slot": "results",
+     "types": [
+      "casestudy",
+      "proofband",
+      "p3stories"
+     ],
+     "from": "Image 2000 work",
+     "needs": "published_cases"
+    },
+    {
+     "slot": "credentials",
+     "types": [
+      "seal",
+      "awards",
+      "badges"
+     ],
+     "from": "IMS awards"
+    }
+   ]
+  },
+  "healthcare": {
+   "match": [
+    "clinic",
+    "medical",
+    "dental",
+    "patient",
+    "physician",
+    "health",
+    "therapy",
+    "hospital"
+   ],
+   "note": "Reassurance first: what happens at a visit, who you will see, insurance, where and when.",
+   "slots": [
+    {
+     "slot": "first-visit",
+     "types": [
+      "flow",
+      "process",
+      "checklist"
+     ],
+     "from": "Ramtech plan, Van Ausdall process"
+    },
+    {
+     "slot": "providers",
+     "types": [
+      "team",
+      "leadership",
+      "p2-leaders"
+     ],
+     "from": "DMP leaders"
+    },
+    {
+     "slot": "insurance",
+     "types": [
+      "checklist",
+      "partners",
+      "tabs"
+     ],
+     "from": "Kelly commitments"
+    },
+    {
+     "slot": "hours-locations",
+     "types": [
+      "map",
+      "locations",
+      "hqmap"
+     ],
+     "from": "all"
+    }
+   ]
+  },
+  "construction": {
+   "match": [
+    "construction",
+    "contractor",
+    "builder",
+    "roofing",
+    "hvac",
+    "plumbing",
+    "electrical",
+    "engineering",
+    "trades"
+   ],
+   "note": "Show the work and the licence: projects, how a job runs, service area, safety record.",
+   "slots": [
+    {
+     "slot": "projects",
+     "types": [
+      "work",
+      "works",
+      "casestudy",
+      "showcase3d"
+     ],
+     "from": "Image 2000 work, Ramtech",
+     "needs": "published_cases"
+    },
+    {
+     "slot": "how-a-job-runs",
+     "types": [
+      "flow",
+      "process",
+      "plan",
+      "routes"
+     ],
+     "from": "Ramtech routes"
+    },
+    {
+     "slot": "licences",
+     "types": [
+      "seal",
+      "awards",
+      "badges"
+     ],
+     "from": "IMS awards"
+    },
+    {
+     "slot": "service-area",
+     "types": [
+      "map",
+      "locations",
+      "hqmap"
+     ],
+     "from": "all",
+     "needs": "offices"
+    }
+   ]
+  },
+  "manufacturing": {
+   "match": [
+    "manufactur",
+    "industrial",
+    "fabricat",
+    "machining",
+    "product line",
+    "oem",
+    "distributor",
+    "wholesale"
+   ],
+   "note": "Capability and spec: products, tolerances, certifications, lead times that are sourced.",
+   "slots": [
+    {
+     "slot": "products",
+     "types": [
+      "fleet",
+      "specs",
+      "prodstage",
+      "explorer"
+     ],
+     "from": "Kelly fleet, DMP specs"
+    },
+    {
+     "slot": "capabilities",
+     "types": [
+      "tabs",
+      "hotspots",
+      "dwanatomy",
+      "p2-stack"
+     ],
+     "from": "DMP anatomy"
+    },
+    {
+     "slot": "certifications",
+     "types": [
+      "seal",
+      "awards",
+      "badges"
+     ],
+     "from": "DMP, IMS"
+    },
+    {
+     "slot": "sectors",
+     "types": [
+      "tracks",
+      "tiles",
+      "doors"
+     ],
+     "from": "DMP doors"
+    }
+   ]
+  },
+  "home-services": {
+   "match": [
+    "homeowner",
+    "residential",
+    "cleaning",
+    "landscap",
+    "pest",
+    "pool",
+    "garage",
+    "remodel"
+   ],
+   "note": "Local trust: reviews, a simple way to book, the area served, what a visit looks like.",
+   "slots": [
+    {
+     "slot": "reviews",
+     "types": [
+      "testimonials",
+      "p3stories"
+     ],
+     "from": "Kelly voices",
+     "needs": "published_quotes"
+    },
+    {
+     "slot": "how-it-works",
+     "types": [
+      "flow",
+      "process",
+      "checklist"
+     ],
+     "from": "Van Ausdall"
+    },
+    {
+     "slot": "service-area",
+     "types": [
+      "map",
+      "locations"
+     ],
+     "from": "all",
+     "needs": "offices"
+    },
+    {
+     "slot": "before-after",
+     "types": [
+      "beforeafter",
+      "work"
+     ],
+     "from": "Spectrum"
+    }
+   ]
+  },
+  "financial": {
+   "match": [
+    "wealth",
+    "advis",
+    "insurance",
+    "accounting",
+    "cpa",
+    "bank",
+    "credit union",
+    "lending",
+    "mortgage"
+   ],
+   "note": "Credibility and clarity: who you are, how an engagement runs, what it costs only if published, how to book.",
+   "slots": [
+    {
+     "slot": "approach",
+     "types": [
+      "flow",
+      "process",
+      "plan"
+     ],
+     "from": "Ramtech plan"
+    },
+    {
+     "slot": "advisers",
+     "types": [
+      "team",
+      "leadership",
+      "p2-leaders"
+     ],
+     "from": "DMP leaders"
+    },
+    {
+     "slot": "resources",
+     "types": [
+      "resources",
+      "article",
+      "doclist"
+     ],
+     "from": "DMP resources"
+    },
+    {
+     "slot": "credentials",
+     "types": [
+      "seal",
+      "awards",
+      "badges"
+     ],
+     "from": "IMS awards"
+    }
+   ]
+  }
+ }
 }

@@ -1,8 +1,8 @@
 {
  "facts": {
-  "partners": false,
-  "photos": false,
-  "service_lines": false,
+  "partners": true,
+  "photos": true,
+  "service_lines": true,
   "offices": true,
   "published_quotes": null,
   "published_cases": null
@@ -28,7 +28,7 @@
      "seal"
     ],
     "from": "all",
-    "status": "skip",
+    "status": "use",
     "needs": "partners"
    },
    {
@@ -39,7 +39,7 @@
      "services"
     ],
     "from": "Kelly, Van Ausdall",
-    "status": "skip",
+    "status": "use",
     "needs": "service_lines"
    },
    {
@@ -55,7 +55,7 @@
      "dwbuilding"
     ],
     "from": "Kelly fleet rail, IMS work, DMP 3D, Nexus floor plan",
-    "status": "skip",
+    "status": "use",
     "needs": "photos"
    },
    {
@@ -170,7 +170,7 @@
      "seal"
     ],
     "from": "all",
-    "status": "skip",
+    "status": "use",
     "needs": "partners"
    },
    {
@@ -193,7 +193,7 @@
      "tiles"
     ],
     "from": "Kelly",
-    "status": "skip",
+    "status": "use",
     "needs": "service_lines"
    },
    {
@@ -308,7 +308,7 @@
      "wheel"
     ],
     "from": "Kelly",
-    "status": "skip",
+    "status": "use",
     "needs": "service_lines"
    },
    {

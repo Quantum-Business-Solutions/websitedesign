@@ -335,6 +335,30 @@ def main(argv=None):
                 if re.search(r"(?<![A-Za-z])" + re.escape(_k) + r"(?![A-Za-z])", _t):
                     _leaks.append(f"{_k} (from {_o}) in {os.path.relpath(_ff, out)}")
         g.add("FAIL", "client-leak", "another client's details are in this build: " + "; ".join(_leaks[:4])) if _leaks else g.ok("client-leak", "no other client's name, phone, email or domain in the shipped files")
+        # ---- speed budget: what a phone has to download for the home page
+        for _dd in sorted(d for d in os.listdir(out) if os.path.isfile(os.path.join(out, d, "index.html")) and d != "qa"):
+            _hp = os.path.join(out, _dd, "index.html")
+            _ht = open(_hp, encoding="utf-8", errors="ignore").read()
+            _imgs = re.findall(r"<img\b[^>]*>", _ht)
+            _nosize = [i for i in _imgs if not (re.search(r"\bwidth=", i) and re.search(r"\bheight=", i))]
+            _srcs = set(re.findall(r'(?:src|href)="((?:\.\./)?assets/[^"?#]+\.(?:jpg|jpeg|png|webp|avif|gif))"', _ht))
+            _sz = []
+            for _sr in _srcs:
+                for _base in (os.path.join(out, _dd), out):
+                    _fp = os.path.normpath(os.path.join(_base, _sr))
+                    if os.path.isfile(_fp):
+                        _sz.append((os.path.getsize(_fp), _sr))
+                        break
+            _tot = sum(b for b, _ in _sz)
+            _big = [f"{n.split('/')[-1]} {b // 1024} KB" for b, n in sorted(_sz, reverse=True) if b > 400 * 1024][:3]
+            if _big or _tot > 2_500_000:
+                g.add("WARN", f"speed-images-{_dd}", f"home images weigh {_tot // 1024} KB; heavy ones: {', '.join(_big) or 'none singly, the total is over 2.5 MB'}; resize or recompress", f"{_dd}/index.html")
+            else:
+                g.ok(f"speed-images-{_dd}", f"{_tot // 1024} KB of images on the home page")
+            if len(_nosize) > 2:
+                g.add("WARN", f"speed-layout-{_dd}", f"{len(_nosize)} images have no width and height, so the page jumps as they load", f"{_dd}/index.html")
+            else:
+                g.ok(f"speed-layout-{_dd}")
         _sc = _bp_stat = None
         try:
             import preview_signature as _ps  # noqa: E402
