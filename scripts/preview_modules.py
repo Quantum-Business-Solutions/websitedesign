@@ -15,6 +15,9 @@ EXTRA_CSS2 = r"""
 
 /* layered hero, photo variant: the client's own work, crossfading (keyframes are emitted per slide count) */
 .pv-lh .bg.slides img{position:absolute;inset:0;opacity:0}
+.pv-lh-art .bg img,.pv-lh-art .bg video{opacity:1;object-position:70% center;animation:none;transform:none}
+.pv-lh-art .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--stage,#06122e) 92%,transparent) 0%,color-mix(in srgb,var(--stage,#06122e) 55%,transparent) 36%,transparent 68%),linear-gradient(180deg,transparent 70%,var(--stage,#06122e) 100%)}
+.pv-lh-art{min-height:min(74vh,660px)}
 .pv-lh-photo .bg::after{background:linear-gradient(90deg,color-mix(in srgb,var(--stage) 90%,transparent) 0%,color-mix(in srgb,var(--stage) 62%,transparent) 48%,color-mix(in srgb,var(--stage) 18%,transparent) 100%),linear-gradient(180deg,transparent 62%,var(--stage) 100%)}
 .pv-lh-cap{position:absolute;right:28px;bottom:22px;z-index:2;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);height:1.4em}
 .pv-lh-cap span{position:absolute;right:0;bottom:0;white-space:nowrap;opacity:0}
@@ -342,7 +345,7 @@ size();addEventListener('resize',size,{{passive:true}});
 if('IntersectionObserver' in window){{new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting&&!run){{run=true;tick()}}else if(!e.isIntersecting){{run=false;cancelAnimationFrame(raf)}}}})}}).observe(h)}}else{{run=true;tick()}}}}}})();</script>"""
     net = '<canvas class="net" aria-hidden="true"></canvas>' if s.get("network", True) else ""
     cap = f'<div class="pv-lh-cap" aria-hidden="true">{"".join(f"<span style=--k:{i}>{E(c)}</span>" for i, c in enumerate(s.get("captions", [])))}</div>' if s.get("captions") else ""
-    return f'''<section class="q-section pv-lh{" lf-tight" if s.get("float") else ""}{" pv-lh-photo" if s.get("slides") else ""}" id="{E(hid)}">{bg}{net}{cap}<div class="glow" aria-hidden="true"></div><div class="q-container"><div>{f'<div class="q-eyebrow">{E(s["eyebrow"])}</div>' if s.get("eyebrow") else ""}
+    return f'''<section class="q-section pv-lh{" lf-tight" if s.get("float") else ""}{" pv-lh-photo" if s.get("slides") else ""}{" pv-lh-art" if s.get("art") else ""}" id="{E(hid)}">{bg}{net}{cap}<div class="glow" aria-hidden="true"></div><div class="q-container"><div>{f'<div class="q-eyebrow">{E(s["eyebrow"])}</div>' if s.get("eyebrow") else ""}
 <h1 class="q-h1">{RAW(s["heading"])}</h1><div class="q-lead">{E(s.get("subhead", ""))}</div>{_btns(s, ctx)}{lane}{note}{stats}</div>
 <div class="stack{" has3d" if three else ""}">{three}{ca}{cb}</div></div>{js}</section>'''
 

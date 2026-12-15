@@ -13,15 +13,15 @@ import re
 
 EXTRA_CSS4 = r"""
 /* ===== stage sections: navy ground, accent glow, hairline top ===== */
-.lf-dark{--bg:#0b1220;--bg-alt:#121c30;--fg:#f4f6fb;--fg-muted:#b7c0d3;--border:rgba(255,255,255,.14);--card:rgba(255,255,255,.055);--accent-ink:#ffd23d;--q-gold:#ffd23d;--q-gold-bright:#ffe27a;--cta-fg:#111;
+.lf-dark{--bg:#0b1220;--bg-alt:#121c30;--fg:#f4f6fb;--fg-muted:#b7c0d3;--border:rgba(255,255,255,.14);--card:rgba(255,255,255,.055);--accent-ink:var(--stage-accent,#ffd23d);--q-gold:var(--stage-accent,#ffd23d);--q-gold-bright:color-mix(in srgb,var(--stage-accent,#ffd23d) 55%,#fff);--cta-fg:#111;
  position:relative;isolation:isolate;color:var(--fg);overflow:hidden;
- background:radial-gradient(900px 440px at 88% -8%,rgba(255,210,61,.16),transparent 62%),radial-gradient(700px 380px at 4% 108%,rgba(80,120,255,.14),transparent 60%),linear-gradient(165deg,#121c30,#0b1220 64%)}
-.lf-dark::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(255,210,61,.7),transparent);z-index:1}
+ background:radial-gradient(900px 440px at 88% -8%,color-mix(in srgb,var(--stage-accent,#ffd23d) 16%,transparent),transparent 62%),radial-gradient(700px 380px at 4% 108%,rgba(80,120,255,.14),transparent 60%),linear-gradient(165deg,#121c30,#0b1220 64%)}
+.lf-dark::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--stage-accent,#ffd23d) 70%,transparent),transparent);z-index:1}
 .lf-dark::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 50% 30%,#000,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000,transparent 75%)}
 .lf-dark .q-h2,.lf-dark .q-h1{color:#fff}
 .lf-dark .q-btn-ghost{color:#fff}
 .lf-dark .q-card{background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));border-color:rgba(255,255,255,.14);box-shadow:0 24px 50px -30px rgba(0,0,0,.7)}
-.lf-dark .q-card:hover{border-color:rgba(255,210,61,.55);box-shadow:0 30px 60px -28px rgba(0,0,0,.8),0 0 0 1px rgba(255,210,61,.25)}
+.lf-dark .q-card:hover{border-color:color-mix(in srgb,var(--stage-accent,#ffd23d) 55%,transparent);box-shadow:0 30px 60px -28px rgba(0,0,0,.8),0 0 0 1px color-mix(in srgb,var(--stage-accent,#ffd23d) 25%,transparent)}
 .lf-dark .pv-faq details{border-color:rgba(255,255,255,.14)}
 .lf-dark .q-form{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:calc(var(--radius) + 8px);padding:30px;box-shadow:0 30px 70px -40px rgba(0,0,0,.8)}
 .lf-dark .q-form input[type=text],.lf-dark .q-form input[type=email],.lf-dark .q-form input[type=tel],.lf-dark .q-form select{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.2);color:#fff}
@@ -60,15 +60,15 @@ EXTRA_CSS4 = r"""
 .lf-chip span{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--fg-muted);font-weight:600}
 .lf-chip b{font-size:18px;line-height:1.2;color:var(--q-gold);font-weight:700}
 .lf-ps-stage{position:relative;min-height:440px;display:grid;place-items:center;perspective:1100px}
-.lf-ps-halo{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,rgba(255,210,61,.26),rgba(255,210,61,0) 62%);filter:blur(4px)}
+.lf-ps-halo{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--stage-accent,#ffd23d) 26%,transparent),color-mix(in srgb,var(--stage-accent,#ffd23d) 0%,transparent) 62%);filter:blur(4px)}
 .lf-ps-ring{position:absolute;left:50%;top:50%;width:min(94%,520px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(255,255,255,.14)}
-.lf-ps-ring.r2{width:min(72%,400px);border:1px dashed rgba(255,210,61,.4);animation:lf-spin 60s linear infinite}
-.lf-ps-disc{position:absolute;left:14%;right:14%;bottom:8%;height:40px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,210,61,.6),transparent 70%);filter:blur(10px)}
+.lf-ps-ring.r2{width:min(72%,400px);border:1px dashed color-mix(in srgb,var(--stage-accent,#ffd23d) 40%,transparent);animation:lf-spin 60s linear infinite}
+.lf-ps-disc{position:absolute;left:14%;right:14%;bottom:8%;height:40px;border-radius:50%;background:radial-gradient(ellipse at center,color-mix(in srgb,var(--stage-accent,#ffd23d) 60%,transparent),transparent 70%);filter:blur(10px)}
 .lf-ps-tilt{position:relative;z-index:2;display:grid;place-items:center;width:100%;transform-style:preserve-3d;transition:transform .25s ease-out}
 .lf-ps-img{display:block;max-width:88%;max-height:420px;width:auto;height:auto;filter:drop-shadow(0 44px 44px rgba(0,0,0,.55));animation:lf-float 7s ease-in-out infinite}
 .lf-ps-stage.k-light .lf-ps-img,.lf-ps-stage.k-dark .lf-ps-img{border-radius:22px;filter:none;box-shadow:0 50px 90px -30px rgba(0,0,0,.75),0 0 0 1px rgba(255,255,255,.16)}
 .lf-ps-stage.k-light .lf-ps-img{background:#fff;padding:20px;box-sizing:border-box}
-.lf-ps-tag{position:absolute;z-index:3;right:2%;top:6%;padding:9px 16px;border-radius:999px;background:var(--q-gold);color:#111;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 14px 30px -12px rgba(255,210,61,.6)}
+.lf-ps-tag{position:absolute;z-index:3;right:2%;top:6%;padding:9px 16px;border-radius:999px;background:var(--q-gold);color:#111;font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;box-shadow:0 14px 30px -12px color-mix(in srgb,var(--stage-accent,#ffd23d) 60%,transparent)}
 @keyframes lf-float{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-14px) rotate(.8deg)}}
 @keyframes lf-spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
 @media(max-width:1024px){.lf-ps-wrap{grid-template-columns:1fr;gap:20px;padding-top:36px;padding-bottom:56px}.lf-ps-stage{min-height:320px;order:-1}.lf-ps-img{max-height:300px}}
@@ -92,7 +92,7 @@ EXTRA_CSS4 = r"""
 .lf-spec-c dd{margin:0;font-weight:700;color:var(--fg);font-size:18px;line-height:1.35}
 .lf-spec-c.num dd{font-family:var(--q-display,var(--q-sans));font-size:clamp(34px,3.4vw,50px);font-weight:800;letter-spacing:-.03em;line-height:1.05;color:var(--accent-ink)}
 .lf-dark .lf-spec-c{background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03))}
-.lf-dark .lf-spec-c:hover{box-shadow:0 0 0 1px rgba(255,210,61,.3),0 30px 60px -30px rgba(0,0,0,.8)}
+.lf-dark .lf-spec-c:hover{box-shadow:0 0 0 1px color-mix(in srgb,var(--stage-accent,#ffd23d) 30%,transparent),0 30px 60px -30px rgba(0,0,0,.8)}
 .lf-sec-head{text-align:center;margin-bottom:44px}
 .lf-sec-head .q-h2{margin:22px auto 0;max-width:760px}
 .lf-sec-head .q-lead{margin:16px auto 0;max-width:640px}
@@ -114,15 +114,15 @@ EXTRA_CSS4 = r"""
 .lf-wk-go::after{content:"\2192";margin-left:8px;display:inline-block;transition:transform .3s}
 .lf-wk a:hover .lf-wk-go::after{transform:translateX(6px)}
 .lf-dark .lf-wk a{background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03))}
-.lf-dark .lf-wk-img{background:radial-gradient(circle at 50% 38%,rgba(255,210,61,.22),rgba(255,255,255,.03) 72%)}
+.lf-dark .lf-wk-img{background:radial-gradient(circle at 50% 38%,color-mix(in srgb,var(--stage-accent,#ffd23d) 22%,transparent),rgba(255,255,255,.03) 72%)}
 @media(max-width:1024px){.lf-wk{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.lf-wk{grid-template-columns:minmax(0,1fr)}}
 
 /* ===== system page hero-layered: floating product ===== */
 .pv-lh .hero3d.lf-float{height:auto;min-height:420px;margin-left:0;display:grid;place-items:center;animation:none}
 .pv-lh .hero3d.lf-float img.fallback{position:relative;inset:auto;max-width:86%;max-height:430px;width:auto;height:auto;animation:lf-float 7s ease-in-out infinite;filter:drop-shadow(0 44px 44px rgba(0,0,0,.6))}
-.pv-lh .hero3d.lf-float::before{content:"";position:absolute;inset:6% 4%;border-radius:50%;background:radial-gradient(circle,rgba(255,210,61,.28),transparent 64%)}
-.pv-lh .hero3d.lf-float::after{content:"";position:absolute;left:50%;top:50%;width:min(92%,500px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px dashed rgba(255,210,61,.35);animation:lf-spin 70s linear infinite}
+.pv-lh .hero3d.lf-float::before{content:"";position:absolute;inset:6% 4%;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--stage-accent,#ffd23d) 28%,transparent),transparent 64%)}
+.pv-lh .hero3d.lf-float::after{content:"";position:absolute;left:50%;top:50%;width:min(92%,500px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px dashed color-mix(in srgb,var(--stage-accent,#ffd23d) 35%,transparent);animation:lf-spin 70s linear infinite}
 .pv-lh .stack.has3d{min-height:0}
 .pv-lh.lf-tight .q-container{gap:40px}
 .pv-lh.lf-tight .stack{min-height:0}
@@ -161,7 +161,7 @@ EXTRA_CSS4 = r"""
 .lf-tile .t{position:relative;padding:16px 18px 18px;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--card) 92%,transparent) 40%)}
 .lf-tile:first-child .t{background:linear-gradient(180deg,transparent,rgba(11,18,32,.92) 45%)}
 .lf-tile .k{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--accent-ink)}
-.lf-tile:first-child .k{color:#ffd23d}
+.lf-tile:first-child .k{color:var(--stage-accent,#ffd23d)}
 .lf-tile b{display:block;font-size:19px;line-height:1.2;margin-top:3px}
 @media(max-width:1024px){.lf-hg-wrap{grid-template-columns:1fr;gap:32px;padding-top:40px}.lf-tile:first-child{min-height:300px}}
 @media(max-width:640px){.lf-hg-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none}.lf-tile{min-height:190px}.lf-tile:first-child{grid-column:span 2;grid-row:auto;min-height:260px}}

@@ -390,10 +390,12 @@
     "showcase": [
      "hero",
      "partners",
+     "proofband",
+     "range",
      "wheel",
-     "flow",
+     "journey",
      "ba",
-     "proof",
+     "doors",
      "map",
      "voices",
      "faq",
@@ -443,55 +445,11 @@
       "label": "See all solutions",
       "href": "services.html"
      },
-     "image": "assets/photo-1.webp",
-     "image_w": 2560,
-     "image_h": 1441,
-     "alt": "Historic El Paso street fading into the city skyline at night",
-     "stats": [
-      [
-       "1903",
-       "Founded in El Paso"
-      ],
-      [
-       "3,000+",
-       "Customers"
-      ],
-      [
-       "3",
-       "Local offices"
-      ]
-     ],
-     "card_a": {
-      "eyebrow": "Free",
-      "title": "Technology assessment",
-      "body": "A no-pressure review of your IT, security and print environment.",
-      "items": [
-       "IT",
-       "Security",
-       "Print"
-      ],
-      "href": "contact.html",
-      "label": "Schedule a Consultation"
-     },
-     "card_b": {
-      "eyebrow": "Already a customer?",
-      "title": "The fast lane",
-      "body": "Your portal and the help desk.",
-      "links": [
-       [
-        "Customer Portal",
-        "https://spectrumtechnologies.myportallogin.com/"
-       ],
-       [
-        "El Paso (915) 781-2000",
-        "tel:+19157812000"
-       ],
-       [
-        "Las Cruces (575) 522-6776",
-        "tel:+15755226776"
-       ]
-      ]
-     },
+     "art": true,
+     "image": "assets/gen-hero.webp",
+     "image_w": 1536,
+     "image_h": 1024,
+     "alt": "Generated illustration: the El Paso skyline at dusk with a ribbon of light joining the office towers",
      "note": ""
     },
     {
@@ -501,20 +459,6 @@
      "eyebrow": "El Paso and Las Cruces, since 1903",
      "heading": "Business technology that {{keeps you moving}}.",
      "subhead": "Managed IT, cybersecurity, cloud and print solutions built for today's business demands, by one local team.",
-     "stats": [
-      [
-       "1903",
-       "Founded in El Paso"
-      ],
-      [
-       "3,000+",
-       "Customers"
-      ],
-      [
-       "3",
-       "Local offices"
-      ]
-     ],
      "ribbon": [
       "Managed IT",
       "Cybersecurity",
@@ -617,6 +561,179 @@
      ],
      "panel_eyebrow": "Hover a segment",
      "link_label": "See the solution"
+    },
+    {
+     "type": "proofband",
+     "id": "proofband",
+     "dark": true,
+     "eyebrow": "Local since 1903",
+     "heading": "A company this old has earned the right to be boring about reliability.",
+     "items": [
+      {
+       "n": "1903",
+       "text": true,
+       "label": "Founded in El Paso",
+       "sub": "From the mimeograph to managed IT"
+      },
+      {
+       "n": "3,000+",
+       "text": true,
+       "label": "Customers",
+       "sub": "Across El Paso and Las Cruces"
+      },
+      {
+       "n": "3",
+       "count": 3,
+       "label": "Local offices",
+       "sub": "Two in El Paso, one in Las Cruces"
+      },
+      {
+       "n": "25,000",
+       "count": 25000,
+       "label": "Square feet of local operations",
+       "sub": "Where devices are staged and parts are stocked"
+      }
+     ],
+     "foot": "Figures as stated on the Spectrum website."
+    },
+    {
+     "type": "showcase3d",
+     "id": "range",
+     "dark": true,
+     "eyebrow": "What we put in your office",
+     "heading": "The hardware and the help behind it.",
+     "intro": "Drag, swipe or use the arrow keys. Click one to open it. Illustrations are generated.",
+     "items": [
+      [
+       "Copiers and printers",
+       "assets/gen-copier.webp",
+       "services/copiers-printers.html",
+       "Canon, Sharp and HP devices, installed and serviced by a local team."
+      ],
+      [
+       "Managed IT",
+       "assets/gen-laptop.webp",
+       "services/managed-it.html",
+       "Help desk, monitoring and Microsoft 365, run from a local team you can meet."
+      ],
+      [
+       "Servers, networks and backup",
+       "assets/gen-rack.webp",
+       "services/managed-it.html",
+       "The unglamorous layer that keeps everything else on: set up, watched and tested."
+      ]
+     ]
+    },
+    {
+     "type": "journey",
+     "id": "journey",
+     "alt": true,
+     "eyebrow": "How managed print runs",
+     "heading": "Follow one office from the first scan to {{fewer calls}}",
+     "intro": "Five steps, one local team. Scroll to follow the program, or select a step to see what happens and what you receive.",
+     "detail_eyebrow": "What happens",
+     "receive_label": "What you receive",
+     "steps": [
+      {
+       "label": "Scan",
+       "when": "S",
+       "summary": "Evaluate the devices you have.",
+       "title": "Scan",
+       "body": "We evaluate your existing print devices and how they are being used today.",
+       "receive": [
+        "A count of every device and what each page costs"
+       ]
+      },
+      {
+       "label": "Plan",
+       "when": "P",
+       "summary": "Build a plan around your office.",
+       "title": "Plan",
+       "body": "We analyze what we find and build a print plan around your office.",
+       "receive": [
+        "A print plan"
+       ]
+      },
+      {
+       "label": "Adapt",
+       "when": "A",
+       "summary": "Streamline document workflows.",
+       "title": "Adapt",
+       "body": "We automate and streamline document workflows so printing stops landing on your IT team.",
+       "receive": [
+        "Workflows that take work off IT"
+       ]
+      },
+      {
+       "label": "Refine",
+       "when": "R",
+       "summary": "Review costs on an ongoing basis.",
+       "title": "Refine",
+       "body": "We review costs on an ongoing basis and apply savings where they show up.",
+       "receive": [
+        "Cost reviews"
+       ]
+      },
+      {
+       "label": "Keep improving",
+       "when": "K",
+       "summary": "Keep monitoring performance and supplies.",
+       "title": "Keep improving",
+       "body": "We keep monitoring device performance, maintenance and supply levels.",
+       "receive": [
+        "Ongoing monitoring"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "doors",
+     "id": "doors",
+     "dark": true,
+     "eyebrow": "Whoever you are",
+     "heading": "Three doors in. Pick the one you came for.",
+     "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
+     "items": [
+      {
+       "kicker": "New to Spectrum",
+       "title": "A no-pressure look at your technology.",
+       "image": "assets/gen-print.webp",
+       "alt": "Generated illustration: a technician checking printers in a bright office",
+       "bullets": [
+        "A free technology assessment",
+        "IT, security and print in one conversation"
+       ],
+       "href": "contact.html",
+       "cta": "Talk to an Expert",
+       "icon": "partner"
+      },
+      {
+       "kicker": "Already a customer",
+       "title": "Your portal and the help desk, one click away.",
+       "image": "assets/gen-laptop.webp",
+       "alt": "Generated illustration: a laptop showing a monitoring dashboard",
+       "bullets": [
+        "Customer portal sign-in",
+        "El Paso (915) 781-2000, Las Cruces (575) 522-6776"
+       ],
+       "href": "support.html",
+       "cta": "Get support",
+       "icon": "support"
+      },
+      {
+       "kicker": "Public sector",
+       "title": "Buy through a contract you already hold.",
+       "image": "assets/gen-security.webp",
+       "alt": "Generated illustration: a security operations corner with a shield on the wall display",
+       "bullets": [
+        "Texas DIR and Region 19 contracts",
+        "New Mexico and GSA contracts"
+       ],
+       "href": "industries/government.html",
+       "cta": "See public sector",
+       "icon": "lock"
+      }
+     ]
     },
     {
      "type": "flow",
