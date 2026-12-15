@@ -106,6 +106,7 @@ overrides it). `brand.signature = "off"` turns the kit off for a client who disl
 - **Press home:** `hero-press` split with a real photo, `mission`, `timeline`, `services`, `showcase3d`, a dark `proofband`, `flow`, `leaders`, `partners`, `voices`, `map`, `faq`, `contact`.
 - **Dark modules** take the client accent through `--stage-accent`. Never write a literal yellow into a module.
 - **Light ground:** `proofband` and `doors` are dark-ground modules. On a light page keep them `dark: True` as bands.
+- **If `brands/<slug>.art.json` exists** (the workflow makes it before you start), use it: the Showcase hero is `hero-layered` with `art: True` and its `hero` file, width, height and alt; the `showcase3d` section takes the `cutouts` as items `[title, image, "", text]`. Do not generate images yourself.
 - **Generated art** (hero, product cutouts, service scenes) is made once per client and saved to `brands/<slug>.assets/gen-*.webp`. Label it generated in the alt text and on the page. If none exists yet, use the ranked photo for the hero (`art` off) and skip `showcase3d`; never ship an empty slot.
 
 ## 4 — The content file

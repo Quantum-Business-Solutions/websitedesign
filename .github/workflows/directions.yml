@@ -90,6 +90,14 @@ jobs:
           python3 scripts/cc.py progress "$CC_BUILD_ID" read "Reading $DOMAIN: the sitemap, every page, the audit"
           python3 scripts/cc.py scaffold "$CC_BUILD_ID"
 
+      - name: Generated art (hero and product cutouts)
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: |
+          python3 scripts/cc.py progress "$CC_BUILD_ID" art "Making the generated hero and product art" || true
+          python3 scripts/genart.py "$SLUG" || true
+
       - name: Write the content and render the three directions (Claude subscription)
         id: sub
         if: steps.auth.outputs.oauth == 'true' && steps.hold.outputs.handtuned != 'true'
