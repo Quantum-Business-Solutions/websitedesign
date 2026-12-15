@@ -433,7 +433,7 @@ def build():
         {"label": "Industries", "href": "industries.html", "children": [[i[1], f"industries/{i[0]}.html"] for i in INDUSTRIES] + [["All industries", "industries.html"]]},
         {"label": "About", "href": "about.html", "children": [["About", "about.html"], ["Locations", "locations.html"], ["Support", "support.html"], ["Contact", "contact.html"]]},
     ]
-    services_list = [[s[1], s[3], f"services/{s[0]}.html"] for s in SERVICES]
+    services_list = [[s[1], s[3], f"services/{s[0]}.html", s[4]] for s in SERVICES]
     pages = []
     pages.append({"file": "index.html", "title": f"Managed IT, Cybersecurity and Print in El Paso | {CLIENT}",
         "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",

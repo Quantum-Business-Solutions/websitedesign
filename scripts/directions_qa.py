@@ -359,6 +359,12 @@ def main(argv=None):
                 g.add("WARN", f"speed-layout-{_dd}", f"{len(_nosize)} images have no width and height, so the page jumps as they load", f"{_dd}/index.html")
             else:
                 g.ok(f"speed-layout-{_dd}")
+        _hh = open(os.path.join(out, _dd, "index.html"), encoding="utf-8", errors="ignore").read() if os.path.isfile(os.path.join(out, _dd, "index.html")) else ""
+        _rows = len(re.findall(r'<div class="pv-svc">(.*?)</div></div></section>', _hh, re.S) and re.findall(r'class="more">Learn more', _hh))
+        if _rows >= 6:
+            g.add("WARN", f"service-catalogue-{_dd}", f"the service list is {_rows} text rows with no pictures; give each service a photograph (4th item) so it renders as photo tiles", f"{_dd}/index.html")
+        else:
+            g.ok(f"service-catalogue-{_dd}")
         _sc = _bp_stat = None
         try:
             import preview_signature as _ps  # noqa: E402

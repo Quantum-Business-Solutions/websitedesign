@@ -810,9 +810,17 @@ def r_stats(s, ctx):
 
 
 def r_services(s, ctx):
+    # a service list with photographs becomes a mosaic of photo tiles (a text catalogue of six or more rows reads as a directory)
+    if any(len(it) > 3 and it[3] for it in s["items"]):
+        try:
+            import preview_cd
+            tiles = dict(s, items=[[it[0], it[1], it[2], it[3] if len(it) > 3 else ""] for it in s["items"]], variant="mosaic")
+            return preview_cd._tiles(tiles, ctx)
+        except Exception:  # noqa: BLE001
+            pass
     rows = "".join(
         f'<a href="{E(ctx["L"](href))}"><div class="num" aria-hidden="true" data-folio="{i:02d}"></div><div><h3>{E(t)}</h3><p>{E(b)}</p></div><div class="more">Learn more</div></a>'
-        for i, (t, b, href) in enumerate(s["items"], 1))
+        for i, (t, b, href, *_img) in enumerate(s["items"], 1))
     return f'{sec_open(s)} <div class="q-container"><div class="pv-split"><h2 class="q-h2">{E(s["heading"])}</h2><p>{E(s.get("intro"))}</p></div><div class="pv-svc">{rows}</div></div></section>'
 
 

@@ -676,7 +676,7 @@ html.pv-js .pv-tl2:not(.in) .line i{height:0;width:auto}
 .pv-tl2 .img{--ar:16/10!important}
 .pv-tl2 li h3{font-size:19px!important}.pv-tl2 li p{font-size:16px!important}
 .pv-tl2 li:hover .card{transform:none}
-.tl-span{font-size:12px;gap:10px;padding:8px 14px}.tl-span i{width:30px}
+.tl-span{font-size:13px;gap:8px;padding:8px 12px}.tl-span i{width:30px}
 }
 @media(hover:none){.pv-tl2 ol:has(li:hover) li:not(:hover){opacity:1;filter:none}.pv-tl2 li:hover .card{transform:rotateY(var(--ry,0deg));box-shadow:0 24px 40px -24px rgba(0,0,0,.7);border-color:rgba(255,255,255,.12)}}
 @media(prefers-reduced-motion:reduce){.pv-tl2 *,.pv-tl2 li .card,.pv-tl2 li .card::after{transition:none!important;animation:none!important}.pv-tl2 li .img img{transform:none}}
