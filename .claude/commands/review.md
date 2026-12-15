@@ -11,6 +11,7 @@ output folder.** Nothing here touches HubSpot, Vercel or Client Command.
 1. `python3 scripts/directions_qa.py $ARGUMENTS` and read every FAIL and WARN. Fix the ones a content change can fix.
 2. Look. Read `../out-$ARGUMENTS/qa/contact-sheet.jpg`, then each `../out-$ARGUMENTS/qa/<direction>-home-1280.jpg` and `-390.jpg`
    (the Read tool shows images). Score each direction on the ten lines of `process/visual-rubric.md`, 0 to 2 each.
+2b. If `brands/$ARGUMENTS.astra.json` exists, it is a second reviewer that saw the same pages: per direction a score, the weakest spots (slice 1 to 4 of the page, top to bottom; what is wrong; one fix) and what is strong. Treat each weak spot as a finding to confirm by looking at the same slice of the picture, then fix it the same way as a rubric 0. Do not average its score with yours; record yours and list its disagreements under `left`.
 3. For every 0, and every 1 that is cheap: change the content file. The usual fixes: a missing or broken image (use the manifest:
    `brands/$ARGUMENTS.assets.json`, including the framed `screenshot` files for "the product"); a flat hero (use the client's
    own photograph or a framed screenshot); two directions that look alike (change the hero type and the order of the first five sections,

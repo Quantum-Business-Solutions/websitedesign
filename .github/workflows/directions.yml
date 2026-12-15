@@ -158,6 +158,15 @@ jobs:
       # The second pair of eyes: Claude looks at the pictures, scores each direction against process/visual-rubric.md, fixes the
       # content file for anything low and rebuilds, twice at most. It never blocks the upload; the score is written to
       # brands/<slug>.review.json and the gate shows it beside the build.
+      - name: Art director's read (language model, sees the screenshots)
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: |
+          python3 scripts/cc.py progress "$CC_BUILD_ID" review "An art director reads the finished pages" || true
+          pip install -q pillow || true
+          python3 scripts/astra_review.py "$SLUG" || true
+
       - name: Visual review (Claude subscription)
         id: rsub
         if: steps.auth.outputs.oauth == 'true' && steps.hold.outputs.handtuned != 'true'
