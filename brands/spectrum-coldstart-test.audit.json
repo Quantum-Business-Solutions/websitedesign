@@ -8719,18 +8719,18 @@
    "Question": 42,
    "Organization": 34,
    "WebPage": 25,
-   "Article": 25,
    "ImageObject": 25,
+   "Article": 25,
    "Service": 5,
-   "Blog": 1,
-   "City": 1,
-   "AboutPage": 1,
-   "PostalAddress": 1,
+   "ItemList": 1,
    "LocalBusiness": 1,
-   "BlogPosting": 1,
+   "AboutPage": 1,
+   "Blog": 1,
    "WebSite": 1,
-   "ContactPage": 1,
-   "ItemList": 1
+   "City": 1,
+   "BlogPosting": 1,
+   "PostalAddress": 1,
+   "ContactPage": 1
   },
   "by_type": {
    "company": {

@@ -1,7 +1,7 @@
-{"scores": {"showcase": 16, "clean": 17, "press": 16},
- "fixed": ["Clean: removed the hero stat row that repeated the stat band directly below it"],
- "left": ["Press timeline year labels (e.g. 1903) render at 12px at 390 wide; this comes from the template, not the content file",
-  "Showcase hero is a dark banner with little photographic presence; a person should judge whether it reads as theirs",
-  "Showcase and Press office map is a schematic outline; check it looks intentional",
-  "Scores come from reading downscaled full-page images, so small text and spacing were not inspected closely",
-  "Only one fix pass was made; the pictures were not re-read after the rebuild, only the gate"]}
+{"scores": {"showcase": 17, "clean": 17, "press": 16},
+ "fixed": ["Showcase home page trimmed from 11010px to under the 11,000px budget by shortening the range and journey intros (length warning cleared)"],
+ "left": ["Press at 390px: three timeline year labels (e.g. 1903) render at 12px, under the 13px floor. This comes from the shared timeline stylesheet, not the content file, so it needs a template change.",
+          "Showcase and Clean both carry a hero logo strip and a partners section, so the logos appear twice near the top; check it reads as intended.",
+          "Showcase and Clean phone pages are long; the 390px columns were judged from the contact sheet only, not zoomed in on every section.",
+          "Generated illustrations in Showcase (hero, copier, laptop, rack, doors) are labelled as generated; the real photographs are only in Clean and Press, so Showcase has the least of the client's own imagery.",
+          "Scores are my own read of the contact sheet and per-direction screenshots, not a measurement. Everything under To confirm in the pitch still needs a person."]}
