@@ -62,6 +62,8 @@ def plan(build_id: str, brief: dict, brand: dict) -> dict:
 def main() -> None:
     slug = sys.argv[1]
     dry = "--dry" in sys.argv
+    if os.path.exists(os.path.join(ROOT, "brands", f"{slug}.assets", "gen-hero.webp")) and "--force" not in sys.argv:
+        print("art already exists for this client; keeping it (use --force to remake)"); return
     brief = json.load(open(cc.brief_path(slug), encoding="utf-8"))
     build_id = os.environ.get("CC_BUILD_ID") or brief.get("build_id") or ""
     brand_path = os.path.join(ROOT, "brands", f"{slug}.brand.json")
