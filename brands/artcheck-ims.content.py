@@ -457,7 +457,7 @@ def service_page(slug, navlabel, short, one, image, eyebrow, heading, subhead, b
     secs.append({"type": "detail", "eyebrow": "What is included", "heading": "Everything in scope, written down before work starts",
                  "body": f"IMS {short}, line by line. The scope of every engagement is agreed in writing before we begin.", "bullets": included, "image": SERVICE_DETAIL_IMG.get(slug, image), "image_alt": f"{navlabel}, IMS project photography", "flip": True, "list_with_text": True})
     if slug in EVENT_SERVICES:
-        secs.append({"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "Every photograph here is an IMS production.", "items": EVENT_WORK})
+        secs.append({"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "The pictures are stand-ins until IMS sends its own event photography.", "items": EVENT_WORK})
     else:
         secs.append({"type": "work", "id": "work", "eyebrow": "The work", "heading": "Award-winning, and on the record",
                      "intro": "Projects that won Commercial Integrator's Integration Awards, integrated by IMS.", "items": WORK[:5]})
@@ -483,7 +483,7 @@ def industry_page(slug, name, image, one, body, bullets, faq):
                 {"type": "services", "heading": "The services that matter most here", "intro": "Each has its own page.", "items": [[s[1], s[3], f"services/{s[0]}.html"] for s in rel]},
                 ({"type": "work", "id": "work", "eyebrow": "The work", "heading": "On campus, on the record", "intro": "Two Commercial Integrator awards for higher education, and the events behind them.", "items": [WORK[3], WORK[4], EVENT_WORK[1], WORK[1], EVENT_WORK[2]]}
                  if slug == "higher-education" else
-                 {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "Every photograph here is an IMS production.", "items": EVENT_WORK}),
+                 {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Staged by IMS", "intro": "The pictures are stand-ins until IMS sends its own event photography.", "items": EVENT_WORK}),
                 {"type": "testimonials", "alt": True, "heading": "What customers say", "items": [VOICES[i] for i in INDUSTRY_VOICES.get(slug, [0, 1, 2])]},
                 {"type": "faq", "heading": f"Questions from {name.lower()}", "items": faq},
                 LEADFORM,
@@ -508,7 +508,7 @@ def location_page(slug, city, a1, a2, phone, phone_href, label, lon, lat, st):
                  "subhead": (f"The IMS headquarters serves {area}. Systems Integration, Managed Services and Event Staging are one company, reached on one number: {phone}." if hq else
                              f"The IMS {city} office serves {area}, with the full company behind it. One number reaches all five offices: {phone}."),
                  "primary": {"label": f"Call {phone}", "href": phone_href}, "secondary": {"label": "Talk to IMS", "href": "contact.html"},
-                 "image": image, "image_alt": "The IMS team" if hq else f"IMS work, {city}", "image_w": 1600, "image_h": 900},
+                 "image": image, "image_alt": "Placeholder image, not an IMS photograph" if hq else f"IMS work, {city}", "image_w": 1600, "image_h": 900},
                 {"type": "cards", "alt": True, "eyebrow": f"From {city}", "heading": f"What IMS does from {city}", "items": [
                     ["Systems Integration", "Design, installation and integration of video, audio, control and collaboration systems."],
                     ["Managed Services", "Monitoring, support, 4Sight reporting and staff augmentation for installed rooms."],
@@ -523,6 +523,8 @@ def location_page(slug, city, a1, a2, phone, phone_href, label, lon, lat, st):
             ]}
 
 
+for _w in WORK + EVENT_WORK:
+    _w['alt'] = 'Placeholder image, not an IMS project photograph'
 WHEEL_ITEMS = [[s[1], brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in SERVICES]
 HERO_SLIDES = ["assets/hero-general-session.jpg", "assets/hero-us-squash.jpg", "assets/hero-video-wall.jpg", "assets/hero-delegate-assembly.jpg", "assets/hero-commencement.jpg"]
 HERO_CAPTIONS = ["Corporate general session, staged by IMS", "U.S. Squash national center, Philadelphia", "Direct-view LED video wall, integrated by IMS",
@@ -530,10 +532,12 @@ HERO_CAPTIONS = ["Corporate general session, staged by IMS", "U.S. Squash nation
 HERO_STATS = [["1994", "Founded"], ["2025", "Integrator of the Year"], ["8x", "Inc. 5000"], ["5", "Offices, four states"]]
 
 HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integration. Managed Services. Event Staging.",
-                "heading": "The room. The run. <em>The show.</em>",
+                "heading": "The room. The run. {{The show.}}",
                 "subhead": "Our success is defined by our clients' ability to look and sound their very best. IMS designs the room, keeps it running and stages the event, as one award-winning company.",
                 "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "See the work", "href": "#work"},
-                "slides": HERO_SLIDES, "captions": HERO_CAPTIONS, "image_w": 1920, "image_h": 1080, "network": False,
+                "art": True, "image": "assets/gen-hero.webp", "image_w": 1536, "image_h": 1024,
+                "alt": "Generated illustration: a wide panoramic view of the Philadelphia skyline at dusk, with the illuminated towers reflected in the Schuylkill River and a single ribbon of electric blue light sweeping between the buildings.",
+                "note": "", "network": False,
                 "stats": HERO_STATS,
                 "card_a": {"eyebrow": "Start here", "title": "Planning a room or an event?", "body": "One form reaches all three business units, and a person calls you back.",
                            "items": ["Systems Integration", "Managed Services", "Event Staging"], "href": "contact.html", "label": "Talk to IMS"}}
@@ -551,7 +555,7 @@ MAP = {"type": "map", "id": "map", "heading": "Five offices, one number, support
                   **({"label_dx": -78, "label_dy": -8} if L[0] == "garnet-valley" else {"label_dx": 10, "label_dy": 14} if L[0] == "linwood" else {})}
                  for i, L in enumerate(LOCATIONS)]}
 WORK_HOME = {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Rooms and stages that won the industry's attention",
-             "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year. Every photograph here is an IMS project.",
+             "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year. The pictures are stand-ins until IMS sends its own project photography.",
              "items": WORK}
 AWARDS_SEC = {"type": "awards", "id": "awards", "alt": True, "eyebrow": "On the record", "heading": "Recognized by the industry, judged by the room",
               "intro": "Every award named with who gave it and for what.", "items": AWARDS}
@@ -615,7 +619,7 @@ def build():
     pages.append({"file": "index.html", "title": f"AV Integration, Managed AV and Event Staging, Philadelphia | {CLIENT}",
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "compose": {
-                      "showcase": ["hero", "partners", "proofband", "work", "wheel", "ba-one", "flow", "awards", "voices", "faq", "contact"],
+                      "showcase": ["hero", "partners", "proofband", "range", "work", "wheel", "ba-one", "flow", "voices", "faq", "contact"],
                       "clean": ["hero-light", "partners", "is-this-you", "flow", "cs", "services", "seal", "markets", "awards", "voices", "faq", "contact"],
                       "press": ["hero-press", "story", "work", "voices", "flow", "services", "awards", "map", "faq", "contact"]},
                   "sections": [
@@ -624,16 +628,25 @@ def build():
          "heading": "Our success is defined by our clients' ability to look and sound <em>their very best</em>.",
          "subhead": "One company for the rooms you build, the systems that keep them running and the events you stage. Award-winning, founded in 1994, headquartered in Garnet Valley, Pennsylvania.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "See the work", "href": "#work"},
-         "image": "assets/hero-general-session.jpg", "image_alt": "A corporate general session staged by IMS, with IMS on the LED walls", "image_w": 1920, "image_h": 1080,
+         "image": "assets/hero-general-session.jpg", "image_alt": "Placeholder image of a conference room, not an IMS project photograph", "image_w": 1920, "image_h": 1080,
          "badge": {"value": "2025", "label": "Integrator of the Year"}},
-        {"type": "hero", "id": "hero-press", "layout": "split", "eyebrow": "Since 1994", "ribbon": ["Founded in 1994", "Garnet Valley, Pennsylvania", "2025 Integrator of the Year"],
+        {"type": "hero-press", "id": "hero-press", "masthead": ["Since 1994", "Garnet Valley, Pennsylvania", "2025 Integrator of the Year"],
          "heading": "Thirty-two years of rooms and stages that <em>look and sound their best</em>.",
          "subhead": "IMS designs and installs the room, keeps it running and stages the event in it. Systems Integration, Managed Services and Event Staging, as one company.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "Our story", "href": "#story"},
-         "image": "assets/work-wcu-video-wall.jpg", "image_alt": "The Learning Stair LED wall at West Chester University, integrated by IMS", "image_w": 1600, "image_h": 633,
-         "badge": {"value": "5", "label": "Commercial Integrator awards since 2021"}},
+         "lead": {"kicker": "Best Large Venue Project, 2025", "title": "Longwood Reimagined, a $250M project", "body": "17 acres, more than 4,800 hours on site and in the shop, and commissioning compressed from ten weeks to four.",
+                  "image": "assets/work-longwood.jpg", "alt": "Placeholder image, not an IMS project photograph", "href": "work/longwood-reimagined.html", "label": "Read the project"},
+         "side": [["Integration", "The Learning Stair LED wall at West Chester University", "work/west-chester-learning-stair.html"],
+                  ["Event Staging", "A national association congress, staged end to end", "services/event-staging.html"],
+                  ["Managed Services", "Rooms monitored and supported after the install", "services/managed-services.html"]],
+         "stats": HERO_STATS},
         HERO_LAYERED,
         {"type": "partners", "id": "partners", "caption": "Technology our certified field technicians design, install and support", "items": PARTNERS},
+        {"type": "showcase3d", "id": "range", "dark": True, "eyebrow": "What goes in the room", "heading": "The hardware behind the {{well-run room}}",
+         "intro": "Drag, swipe or click one to open it. Illustrations are generated, without brand marks.",
+         "items": [["Conference Camera", "assets/gen-cutout-1.webp", "services/systems-integration.html", "A motorized pan-tilt-zoom camera that follows the conversation in a meeting room."],
+                   ["Meeting Room Touch Panel", "assets/gen-cutout-2.webp", "services/systems-integration.html", "A tabletop controller that starts the meeting and runs the room's displays and audio."],
+                   ["Wireless Presentation Hub", "assets/gen-cutout-3.webp", "services/systems-integration.html", "A compact hub that lets anyone share a screen without finding a cable."]]},
         WORK_HOME,
         SEAL,
         {"type": "wheel", "id": "wheel", "eyebrow": "One IMS", "heading": "Three business units, eight ways to work with IMS", "intro": "Hover a segment. Each service has its own page.",
@@ -667,7 +680,7 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "Services", "heading": "Three business units, <em>one IMS</em>.",
          "subhead": "Systems Integration, Managed Services and Event Staging, with the services that connect them. One contract, one account team, one number.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "Why IMS", "href": "why-ims.html"},
-         "image": "assets/event-general-session.jpg", "image_alt": "An IMS-staged general session", "image_w": 1600, "image_h": 900},
+         "image": "assets/event-general-session.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1600, "image_h": 900},
         {"type": "wheel", "id": "wheel", "eyebrow": "Eight services", "heading": "Everything from the install to the event", "intro": "Hover a segment to read it.",
          "items": WHEEL_ITEMS, "panel_eyebrow": "Hover a segment", "link_label": "See the service", "hub": "One IMS", "hub_sub": "three units", "ring": "LOOK AND SOUND YOUR VERY BEST"},
         {"type": "resources", "alt": True, "heading": "Each service, in detail", "intro": "What changes, what is included and what customers ask.",
@@ -688,7 +701,7 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "Industries", "heading": "Six markets, and <em>what each one needs</em>.",
          "subhead": "From a commencement in an arena to an investigator meeting behind closed doors, IMS has staged it, and builds the permanent rooms behind it.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "Services", "href": "services.html"},
-         "image": "assets/ind-higher-education.jpg", "image_alt": "A university commencement staged by IMS", "image_w": 1600, "image_h": 656},
+         "image": "assets/ind-higher-education.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1600, "image_h": 656},
         {"type": "resources", "alt": True, "heading": "Six markets", "intro": "Each page covers what we do, what customers ask and how to start.",
          "items": [["Industry", i[1], i[3], f"AV and events for {i[1].lower()}", f"industries/{i[0]}.html"] for i in INDUSTRIES]},
         {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Across every market", "intro": "Corporate, campus, venue and association work.", "items": WORK},
@@ -704,10 +717,10 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "Why IMS", "heading": "Recognized by the industry. <em>Judged by the room.</em>",
          "subhead": "The 2025 Integrator of the Year, an SCN Top 50 Systems Integrator three years running, and five Commercial Integrator awards since 2021. And one accountable team behind every one.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "See the work", "href": "#work"},
-         "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team with the 2025 Integrator of the Year award", "image_w": 1920, "image_h": 781,
+         "image": "assets/team-integrator-of-year.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1920, "image_h": 781,
          "badge": {"value": "2025", "label": "Integrator of the Year"}},
         SEAL, AWARDS_SEC, BA_VENDORS,
-        {"type": "work", "id": "work", "eyebrow": "The work", "heading": "The projects behind the awards", "intro": "Every photograph here is an IMS project.", "items": WORK},
+        {"type": "work", "id": "work", "eyebrow": "The work", "heading": "The projects behind the awards", "intro": "The pictures are stand-ins until IMS sends its own project photography.", "items": WORK},
         VOICES_SEC, LEADFORM,
     ]})
     pages.append({"file": "about.html", "title": f"About IMS: Founded 1994, Garnet Valley, Pennsylvania | {CLIENT}",
@@ -717,7 +730,7 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "About IMS", "heading": "All about process, performance and <em>accountability</em>.",
          "subhead": "IMS was founded in 1994 as IMS, Inc. by Jill and John Renninger, and has grown and been profitable every year since. Our goal has not changed: the best value in AV integration, event staging, project management and managed services, with an old-fashioned can-do attitude.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "Careers", "href": "careers.html"},
-         "image": "assets/team-kickoff-2024.jpg", "image_alt": "The IMS team at the 2024 company kickoff", "image_w": 1600, "image_h": 900},
+         "image": "assets/team-kickoff-2024.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1600, "image_h": 900},
         {"type": "stats", "alt": True, "items": [["1994", "Founded as IMS, Inc."], ["8x", "Inc. 5000 fastest growing companies"], ["5", "Offices in four states"], ["2025", "Integrator of the Year"]]},
         HISTORY,
         {"type": "leadership", "id": "leadership", "heading": "The IMS management team", "intro": "The people who run Event Staging, Systems Integration and Managed Services.", "people": TEAM},
@@ -731,7 +744,7 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "Careers", "heading": "Join the team that <em>looks and sounds its best</em>.",
          "subhead": "IMS is an eight-time Inc. 5000 company and the 2025 Integrator of the Year, and we are looking for motivated, creative, dynamic professionals to join us.",
          "primary": {"label": "Tell us about yourself", "href": "#apply"}, "secondary": {"label": "Talk to IMS", "href": "contact.html"},
-         "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team", "image_w": 1920, "image_h": 781},
+         "image": "assets/team-integrator-of-year.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1920, "image_h": 781},
         {"type": "values", "alt": True, "eyebrow": "Working at IMS", "heading": "Serious work, in good company",
          "items": [["Award-winning work", "Longwood Gardens, U.S. Squash, Five Below, West Chester University: the projects people in this industry want on their resume."],
                    ["Three business units", "Systems Integration, Managed Services and Event Staging, so a career can grow in more than one direction."],
@@ -752,7 +765,7 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "Locations", "heading": "Five offices. <em>One number.</em>",
          "subhead": f"Headquartered in Garnet Valley, Pennsylvania, with offices in Linwood, Orlando, Plano and Westlake Village. Call {PHONE} to reach IMS from anywhere.",
          "primary": {"label": f"Call {PHONE}", "href": PHONE_HREF}, "secondary": {"label": "Talk to IMS", "href": "contact.html"},
-         "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team", "image_w": 1920, "image_h": 781},
+         "image": "assets/team-integrator-of-year.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1920, "image_h": 781},
         MAP,
         {"type": "resources", "alt": True, "heading": "Office pages", "intro": "What each office does, who it serves and how to reach it.",
          "items": [[L[6], f"IMS {L[1]}", f"{L[2]}, {L[3]}.", f"About {L[1]}", f"locations/{L[0]}.html"] for L in LOCATIONS]},
@@ -781,7 +794,7 @@ def build():
         {"type": "hero", "layout": "split", "eyebrow": "Contact", "heading": "Tell us about the room, <em>the event or the program</em>.",
          "subhead": f"One form and one number reach Systems Integration, Managed Services and Event Staging. Call {PHONE}, or write, and a person calls you back.",
          "primary": {"label": f"Call {PHONE}", "href": PHONE_HREF}, "secondary": {"label": "Use the form", "href": "#form"},
-         "image": "assets/team-kickoff-2024.jpg", "image_alt": "The IMS team", "image_w": 1600, "image_h": 900},
+         "image": "assets/team-kickoff-2024.jpg", "image_alt": "Placeholder image, not an IMS photograph", "image_w": 1600, "image_h": 900},
         dict(CONTACT, id="form", heading="Start here"),
         {"type": "locations", "alt": True, "detailed": True, "heading": "Offices", "intro": f"One number reaches all five offices: {PHONE}.",
          "items": [[f"{L[1]} ({L[6]})", L[2], L[3], L[4], L[5]] for L in LOCATIONS]},
@@ -842,7 +855,8 @@ def build():
             "Typeface: imsts.com's own faces were not measured. Showcase and Clean use Open Sans and Inter, Press uses Playfair Display (the house type). Send the faces from your brand guide if they differ.",
             "Corners: not measured on the live site. The house corners are used.",
             "Open items from the gate, left as WARN: ten office and city pages overlap more than half in wording; eleven stand-in images repeat on more than six pages; the Showcase and Press home pages run a little over the 11,000px length budget; the preview notice bar is flagged off-centre by the alignment script on all three directions.",
-            "Visual review: the build was looked at on the contact sheet, but not scored against process/visual-rubric.md, so no review scores are recorded. A person should score it.",
+            "Generated art: the Showcase hero (a Philadelphia skyline at dusk) and the three hardware cutouts are generated illustrations, labelled as such, with no brand marks. They are not IMS products or premises; replace them with IMS photography.",
+            "Visual review: the scores in review.json (17, 16, 15) come from the earlier build, before the generated hero and hardware section were added, and were not redone. Showcase now runs about 11,750px, over the 11,000px budget. A person should rescore all three.",
             "Facts in this build come from an earlier crawl of imsts.com (9 and 10 November 2026) and were not re-read. Spot check the five case studies, the team list, the testimonials and the claims listed in the claims register.",
             "The hero captions name what is on screen in general terms (a corporate general session, a national association congress, a university commencement). Tell us the client and venue names you are happy to publish.",
             "Partner names come from your certification and project text, not from partner logos. Confirm which marks you are authorized to show.",
@@ -946,8 +960,8 @@ def _words(o):
     if isinstance(o, list):
         return [_words(v) for v in o]
     if isinstance(o, str):
-        for a, b in (("Every photograph here is an IMS production.", "Pictures on this preview are generated stand-ins until IMS photography replaces them."),
-                     ("Every photograph here is an IMS project.", "Pictures on this preview are generated stand-ins until IMS photography replaces them."),
+        for a, b in (("The pictures are stand-ins until IMS sends its own event photography.", "Pictures on this preview are generated stand-ins until IMS photography replaces them."),
+                     ("The pictures are stand-ins until IMS sends its own project photography.", "Pictures on this preview are generated stand-ins until IMS photography replaces them."),
                      ("in your own photography", "with IMS photography")):
             o = o.replace(a, b)
     return o

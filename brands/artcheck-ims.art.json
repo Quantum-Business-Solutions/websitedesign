@@ -1,0 +1,25 @@
+{
+ "hero": {
+  "file": "assets/gen-hero.webp",
+  "w": 1536,
+  "h": 1024,
+  "alt": "Generated illustration: A wide panoramic view of the Philadelphia skyline at dusk, with the illuminated towers reflected in the Schuylkill River and a single ribbon of confident electric blue light sweeping between the buildings."
+ },
+ "cutouts": [
+  {
+   "file": "assets/gen-cutout-1.webp",
+   "title": "Conference Camera",
+   "alt": "Generated illustration: A standalone motorized pan-tilt-zoom conference camera with a dark graphite housing, prominent glass lens and rounded rotating base, without brand marks."
+  },
+  {
+   "file": "assets/gen-cutout-2.webp",
+   "title": "Meeting Room Touch Panel",
+   "alt": "Generated illustration: A slim tabletop touchscreen controller with a black glass face, angled aluminum stand and minimal blue meeting controls, without brand marks."
+  },
+  {
+   "file": "assets/gen-cutout-3.webp",
+   "title": "Wireless Presentation Hub",
+   "alt": "Generated illustration: A compact rectangular wireless presentation hub with a matte charcoal enclosure, subtle ventilation slots and a single blue status light, without brand marks."
+  }
+ ]
+}
