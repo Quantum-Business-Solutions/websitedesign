@@ -603,7 +603,7 @@
      "dark": true,
      "eyebrow": "What we put in your office",
      "heading": "The hardware and the help behind it.",
-     "intro": "Drag, swipe or use the arrow keys. Click one to open it. Illustrations are generated.",
+     "intro": "Drag, swipe or click one to open it. Illustrations are generated.",
      "items": [
       [
        "Copiers and printers",
@@ -631,7 +631,7 @@
      "alt": true,
      "eyebrow": "How managed print runs",
      "heading": "Follow one office from the first scan to {{fewer calls}}",
-     "intro": "Five steps, one local team. Scroll to follow the program, or select a step to see what happens and what you receive.",
+     "intro": "Five steps, one local team. Select a step to see what happens and what you receive.",
      "detail_eyebrow": "What happens",
      "receive_label": "What you receive",
      "steps": [
