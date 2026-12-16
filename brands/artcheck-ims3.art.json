@@ -1,0 +1,25 @@
+{
+ "hero": {
+  "file": "assets/gen-hero.webp",
+  "w": 1536,
+  "h": 1024,
+  "alt": "Generated illustration: A wide panoramic dusk view of the Philadelphia skyline near IMS Technology Services\u2019 Garnet Valley headquarters, with one continuous ribbon of confident electric blue light weaving between the illuminated buildings beneath a deep indigo sky."
+ },
+ "cutouts": [
+  {
+   "file": "assets/gen-cutout-1.webp",
+   "title": "Video Conferencing Bar",
+   "alt": "Generated illustration: A sleek charcoal all-in-one video conferencing bar with a central camera lens, perforated speaker grille and subtle blue status light, shown in three-quarter view without brand marks."
+  },
+  {
+   "file": "assets/gen-cutout-2.webp",
+   "title": "Room Control Panel",
+   "alt": "Generated illustration: A compact tabletop touchscreen controller on an angled graphite stand, displaying a minimal blue-and-white meeting room interface with no brand marks."
+  },
+  {
+   "file": "assets/gen-cutout-3.webp",
+   "title": "Conference Room Display",
+   "alt": "Generated illustration: A large wall-mounted commercial flat-panel display with a slim matte-black bezel and an abstract blue gradient screen, shown in three-quarter view without brand marks."
+  }
+ ]
+}
