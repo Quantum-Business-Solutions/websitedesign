@@ -1,10 +1,17 @@
-{"scores": {"showcase": 15, "clean": 15, "press": 15},
+{
+ "scores": {
+  "showcase": 15,
+  "clean": 15,
+  "press": 15
+ },
  "fixed": [
   "Showcase: moved the customer reviews directly under the stat band so proof comes early",
   "Clean: swapped the repeated cybersecurity four-stage process for the help desk Level 1 to Level 3 flow",
   "Press: dropped the generic mission block, moved the reviews up under the story, and used the cybersecurity flow in place of the help desk one so Clean and Press no longer share a process section",
   "Press: replaced the internal-note intro on the leadership section with a plain one-line intro",
-  "Press: added the print feature detail after the timeline so the blueprint's story slot is filled"],
+  "Press: added the print feature detail after the timeline so the blueprint's story slot is filled",
+  "Clean: replaced the cybersecurity headline 'Someone is watching while you work' with 'A local team watches for threats, even after five'"
+ ],
  "left": [
   "All three: the reviewer saw a white strip cutting through the logo and nav at the top of the 1280 shots; I could not confirm it at contact-sheet size, and it may be a sticky-header screenshot artifact. Check the real page and fix in the template if it is there",
   "Showcase: the five-step managed print journey is still long and expands every step at once; a compact one-step-at-a-time selector needs a template change",
@@ -13,5 +20,7 @@
   "Clean: the Healthcare tab reuses the help desk photograph; needs a healthcare-specific approved photo or a labelled stand-in",
   "Clean: the 3 in the stat band sits on a different baseline from the other figures and the blue is low-contrast on navy; a template fix",
   "Showcase and Clean: the six-solution grid reuses photographs already seen higher up",
-  "Scores are my own from the contact sheet and the second reviewer's notes; I did not re-read each full-size picture after the last rebuild. Gate shows 82 pass, 1 warn (the rubric warn, which reads the earlier score), 0 fail"
- ]}
+  "Scores are my own from the contact sheet, the top-of-page crop and the second reviewer's notes; I did not re-read each full-size picture after the last rebuild. Gate after the second pass: 83 pass, 1 warn (the rubric warn, which reads these scores), 0 fail. The white strip over the logo and nav is not confirmed in the crop I looked at: the crop showed it, so check the live page",
+  "Press: the 1911 to 2026 timeline comes before the six-solution grid; the second reviewer would put customer-facing sections first"
+ ]
+}

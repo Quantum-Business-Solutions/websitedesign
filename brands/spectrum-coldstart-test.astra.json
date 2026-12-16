@@ -4,62 +4,63 @@
   "weakest": [
    {
     "slice": 1,
-    "what": "A white horizontal strip cuts straight through the Spectrum logo and navigation. The first thing a customer sees looks broken.",
-    "fix": "Keep the entire navigation row on a continuous navy background above the hero, with the logo and menu fully visible."
-   },
-   {
-    "slice": 2,
-    "what": "The managed-print timeline repeats every step title, exposes stray S, P, A, R and K letters, and stretches five generic descriptions across nearly a full screen. The promised story of one office never materializes.",
-    "fix": "Replace the expanded stack with a compact five-step SPARK selector showing one step at a time, using a concrete office printing problem and its corresponding deliverable."
+    "what": "A white horizontal strip cuts straight through the Spectrum logo, navigation labels and search icon. The first thing a customer sees looks broken.",
+    "fix": "Remove the white strip and keep the entire navigation row on a continuous navy background above the hero."
    },
    {
     "slice": 3,
-    "what": "The office map looks like an unfinished wireframe. Three tiny dots sit inside a largely empty, angular outline with no recognizable roads, state boundary labels or geographic landmarks.",
-    "fix": "Replace the outline with a regional map showing the I-10 corridor between El Paso and Las Cruces, with three numbered office markers keyed to the address list."
+    "what": "The managed-print sequence repeats every step name, leaves isolated S, P, A, R and K letters between headings, and consumes nearly a full screen without showing the promised office or its results. 'Plan' delivers 'A print plan.'",
+    "fix": "Replace the five expanded panels with one compact SPARK timeline that spells out each initial once and gives each step a tangible customer deliverable, starting with the device count and cost per page."
    },
    {
     "slice": 4,
-    "what": "The customer reviews arrive after the product carousel, service wheel, five-step process, audience cards and office map. The strongest independent endorsement is buried, while the early proof relies on Spectrum's own figures.",
-    "fix": "Move Cesar Echavarria's attributed Google review directly beneath the statistics band and remove the separate three-review section."
-   }
-  ],
-  "wow": [
-   "The El Paso skyline, mountain silhouette and illuminated network arcs give the hero a convincing regional identity.",
-   "The headline about earning the right to be boring about reliability is unusually confident and memorable for an IT provider founded in 1903.",
-   "The dimensional product carousel makes physical hardware feel central to Spectrum's offer rather than an afterthought, and the generated illustrations are explicitly disclosed.",
-   "The six-segment service wheel gives the breadth of the business a distinctive visual explanation.",
-   "The three audience cards distinguish new buyers, existing customers and public-sector procurement with genuinely useful details, including Texas DIR and Region 19 contracts."
-  ]
- },
- "clean": {
-  "score": 13,
-  "weakest": [
-   {
-    "slice": 1,
-    "what": "The white hero cuts straight through the Spectrum logo and navigation labels. The first impression is a broken header.",
-    "fix": "Give the navigation its own full-height navy row beneath the utility bar, with the entire logo and menu visible before the white hero begins."
-   },
-   {
-    "slice": 1,
-    "what": "The statistics look like distorted, overlapping blue lettering. The oversized 3 sits on a different baseline from the other figures, and the dark blue loses contrast against navy.",
-    "fix": "Replace the decorative numerals with solid, bright blue figures at a consistent size and baseline across all four columns."
+    "what": "The office map looks unfinished: three tiny dots sit inside a nearly blank angular outline, with no roads, city boundaries or geographic landmarks to explain their relationship.",
+    "fix": "Replace the outline with a regional map showing the I-10 corridor between Las Cruces and El Paso, with accurately placed, labelled office pins."
    },
    {
     "slice": 2,
-    "what": "The six-solution grid immediately recycles all three photographs already used above it. The following four-stage process repeats the cybersecurity copy, making the middle of the page feel assembled from interchangeable sections.",
-    "fix": "Move the four-stage process to the cybersecurity page and let the six-solution grid lead directly into the three audience routes."
-   },
-   {
-    "slice": 3,
-    "what": "The Healthcare tab shows the same two help-desk employees already seen in the hero and Managed IT card. Nothing in the photograph demonstrates the secure printing or scan-to-chart workflow described beside it.",
-    "fix": "Replace the repeated photograph with a healthcare-specific image of secure document release at a multifunction printer, using an approved client photograph or a labelled stand-in."
+    "what": "The hardware carousel and six-service wheel ask visitors to explore overlapping offerings through two consecutive interactive controls. 'Drag, swipe or click', 'Drag, swipe or use the arrow keys' and 'Hover a segment' make the interface more prominent than Spectrum's expertise.",
+    "fix": "Keep the six-service wheel as the primary service directory and replace the preceding carousel with a photograph of Spectrum's local device staging operation, captioned with the 25,000-square-foot facility detail."
    }
   ],
   "wow": [
-   "The Spectrum-branded help-desk photograph and the El Paso and Las Cruces dateline give the opening an authentic local identity.",
-   "\u201cA company this old has earned the right to be boring about reliability\u201d is distinctive copy that makes the 1903 founding date meaningful.",
-   "\u201cToner arrives before it runs out\u201d translates managed print into a customer benefit, backed by the concrete detail about parts stocked in El Paso.",
-   "The three audience routes distinguish prospective buyers, existing customers and public-sector purchasers, with actual regional contract names rather than generic sales language."
+   "The El Paso skyline, mountain silhouette and 'Since 1903' immediately establish a regional identity that a national IT reseller could not easily borrow.",
+   "'A company this old has earned the right to be boring about reliability' is confident, memorable copy, backed by locally specific figures and a visible source.",
+   "The early Google reviews give the page named customer evidence before visitors encounter the longer service explanations.",
+   "The three audience cards distinguish prospective buyers, existing customers and public-sector purchasers with genuinely different next steps. Naming Texas DIR, Region 19, New Mexico and GSA contracts makes the public-sector route especially credible.",
+   "The alternating dark and light grounds, restrained blue accents and curved dividers give the long page a coherent visual rhythm."
+  ]
+ },
+ "clean": {
+  "score": 14,
+  "weakest": [
+   {
+    "slice": 1,
+    "what": "The white hero cuts straight through the Spectrum logo and navigation labels. The first impression is a broken header, despite the otherwise polished hero.",
+    "fix": "Give the entire navigation row its own full-height navy background above the white hero, with the logo and links fully contained."
+   },
+   {
+    "slice": 3,
+    "what": "Healthcare uses the same help-desk photograph already seen in the hero and Managed IT card. Nothing in the image illustrates the secure document workflows described alongside it.",
+    "fix": "Replace it with a Spectrum-supplied photograph of secure print release or document scanning in a healthcare setting."
+   },
+   {
+    "slice": 2,
+    "what": "The first three cards under 'Six solutions, one team' repeat the three photographs visitors have just seen. The grid feels like a recap of the template rather than a discovery of Spectrum's capabilities.",
+    "fix": "Move the six-service grid immediately after the statistics band and replace its repeated photographs with distinct service-specific images."
+   },
+   {
+    "slice": 2,
+    "what": "'Someone is watching while you work' sounds like employee surveillance rather than cybersecurity protection.",
+    "fix": "Replace the headline with 'Your local team watches for threats, even after five.'"
+   }
+  ],
+  "wow": [
+   "The Spectrum-branded office photograph, El Paso and Las Cruces location line, and single primary hero action establish a credible local business immediately.",
+   "The dark statistics band is the strongest section. 'A company this old has earned the right to be boring about reliability' gives the 1903 founding date genuine personality.",
+   "The print section makes a concrete customer promise: toner arrives before it runs out, backed by technicians and parts stocked in El Paso.",
+   "The three audience cards distinguish prospective buyers, existing customers and public-sector purchasers with genuinely different actions. Naming Texas DIR, Region 19 and New Mexico contracts makes this feel specific to Spectrum.",
+   "The six-card grid is balanced, and the alternating photographic layouts, navy sections and blue italic accents create a coherent visual identity."
   ]
  },
  "press": {
@@ -67,31 +68,32 @@
   "weakest": [
    {
     "slice": 1,
-    "what": "The cream hero cuts through the Spectrum logo and navigation labels. The headline sells longevity before explaining what Spectrum actually does, and nine historical milestones precede the services.",
-    "fix": "Restore the full navy navigation bar and move \u201cSix solutions, one team\u201d directly below the hero, ahead of the timeline."
+    "what": "The cream hero cuts straight through the Spectrum logo and navigation. The first impression is a broken header, before anyone reads the headline.",
+    "fix": "Give the entire navigation row its own uninterrupted navy band above the hero, with the logo and links fully visible."
+   },
+   {
+    "slice": 1,
+    "what": "The hero sells an unspecified promise, then nine historical milestones occupy the next screen. Visitors encounter the 1911 mimeograph long before they see the full range of services or a customer endorsement. The 1986 'A new vision' entry says nothing specific.",
+    "fix": "Move the six-solution grid and Cesar Echavarria's attributed Google review directly below the hero, and relocate the timeline beneath the customer-facing sections."
    },
    {
     "slice": 3,
-    "what": "The strongest independent proof, Cesar Echavarria\u2019s Google review specifically praising IT support in El Paso, is buried beneath the help desk, leadership and partner sections.",
-    "fix": "Move Cesar\u2019s attributed review immediately below the hero as a single editorial pull quote."
-   },
-   {
-    "slice": 2,
-    "what": "The mission section repeats the Web & Automation photograph and uses a generic paragraph about productivity, efficiency and success. It adds little after two consecutive sections explaining the offerings.",
-    "fix": "Replace the mission section with a photograph of Spectrum\u2019s local operations and a short account of how devices are staged, parts are stocked and customers are supported across its three offices."
+    "what": "The four-stage 'Assess, prioritize, protect, keep watch' sequence could belong to any cybersecurity provider. It also appears without explanation on a homepage selling six different services.",
+    "fix": "Replace the generic process with a Spectrum-specific walkthrough of managed print, from automatic page-count reporting to toner delivery and servicing with parts stocked in El Paso."
    },
    {
     "slice": 3,
-    "what": "\u201cThe people behind the promise\u201d delivers six anonymous-looking initial badges rather than people. \u201cLeadership, in the order Spectrum lists them\u201d reads like an internal research note left on the published page.",
-    "fix": "Replace the initials with approved leadership portraits and remove the editorial note."
+    "what": "'The people behind the promise' introduces six sets of initials instead of people. The identical pale circles make a local, century-old company's leadership look like an unfinished directory.",
+    "fix": "Replace the initials grid with one authentic photograph of Spectrum's leadership and a caption identifying the six executives."
    }
   ],
   "wow": [
-   "The historical El Paso streetscape blending into the modern skyline through Spectrum\u2019s multicolour swoosh is a distinctive, client-specific hero concept.",
-   "The 1903\u20132026 timeline makes the transition from mimeographs to cybersecurity and AI tangible. The illuminated connecting lines and oversized dates give the history real visual presence.",
-   "\u201cA company this old has earned the right to be boring about reliability\u201d is memorable, confident copy that another technology provider could not easily claim.",
-   "The cream, midnight navy and blue italic typography establish a coherent editorial identity, particularly in the hero and help-desk sections.",
-   "The three-level support diagram explains who handles everyday problems versus complex engineering work more clearly than a conventional list of IT services."
+   "The historic-to-modern El Paso skyline, joined by Spectrum's multicolour sweep, gives the hero a genuinely company-specific visual identity.",
+   "The oversized dates, illuminated timeline and navy ground make the company's 1903 origins feel substantial rather than decorative.",
+   "'Toner arrives before it runs out' is excellent customer-facing copy, backed by named manufacturers and the concrete detail about locally stocked parts.",
+   "The six-service photographic grid is balanced, immediately scannable and considerably more persuasive than a conventional icon grid.",
+   "The blue statistics on navy are highly legible, and the three offices, 3,000+ customers and 25,000 square feet give the local-service proposition real substance.",
+   "The hardware carousel explicitly labels its generated illustrations, and the customer reviews retain names and attribution."
   ]
  }
 }
