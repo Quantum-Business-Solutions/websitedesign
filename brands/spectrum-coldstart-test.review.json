@@ -1,13 +1,17 @@
-{"scores": {"showcase": 14, "clean": 15, "press": 14},
- "fixed": ["Healthcare industry image was a bingo-game team photo; now the help desk photograph, and other industry pages no longer use the hugging or bingo team shots",
-           "Mission block on press home swapped from the unlabelled hugging photo to a web and automation work photograph with alt text",
-           "Press hero heading no longer strands the word 'hasn't.' on its own line",
-           "Spread industry photographs so no single image runs past six pages"],
- "left": ["Header in all three 1280 captures looks cut by the hero (logo and nav sliced at about 130px); likely a sticky-header capture artifact, but a person should confirm in a real browser",
-          "Showcase SPARK timeline repeats each step heading with a stray initial; this is the builder's block, not fixable from the content file",
-          "Showcase stat numerals look overlapped and the lone '3' dominates; renderer styling, needs a person's look",
-          "Showcase office map is a thin outline with three dots; a real corridor map would be stronger",
-          "Clean: the six-solutions cards reuse hero and feature photographs, and the four-step cybersecurity flow echoes the feature above it; the client's site has only about ten distinct photographs",
-          "Press: leadership shows initials, not people, and the review sits below the leaders; no leadership photographs were in the manifest",
-          "Astra scores (showcase 13, clean 14, press 13) are lower than mine; I did not average them",
-          "Confirm permission to reuse every client photograph and logo; the stand-in illustrations are labelled generated"]}
+{"scores": {"showcase": 15, "clean": 15, "press": 15},
+ "fixed": [
+  "Showcase: moved the customer reviews directly under the stat band so proof comes early",
+  "Clean: swapped the repeated cybersecurity four-stage process for the help desk Level 1 to Level 3 flow",
+  "Press: dropped the generic mission block, moved the reviews up under the story, and used the cybersecurity flow in place of the help desk one so Clean and Press no longer share a process section",
+  "Press: replaced the internal-note intro on the leadership section with a plain one-line intro",
+  "Press: added the print feature detail after the timeline so the blueprint's story slot is filled"],
+ "left": [
+  "All three: the reviewer saw a white strip cutting through the logo and nav at the top of the 1280 shots; I could not confirm it at contact-sheet size, and it may be a sticky-header screenshot artifact. Check the real page and fix in the template if it is there",
+  "Showcase: the five-step managed print journey is still long and expands every step at once; a compact one-step-at-a-time selector needs a template change",
+  "Showcase, Clean, Press: the office map is a plain outline with three approximate pins, no roads or labels; needs a better map asset",
+  "Press: leadership shows six initial badges, not portraits; needs approved photographs from the client",
+  "Clean: the Healthcare tab reuses the help desk photograph; needs a healthcare-specific approved photo or a labelled stand-in",
+  "Clean: the 3 in the stat band sits on a different baseline from the other figures and the blue is low-contrast on navy; a template fix",
+  "Showcase and Clean: the six-solution grid reuses photographs already seen higher up",
+  "Scores are my own from the contact sheet and the second reviewer's notes; I did not re-read each full-size picture after the last rebuild. Gate shows 82 pass, 1 warn (the rubric warn, which reads the earlier score), 0 fail"
+ ]}

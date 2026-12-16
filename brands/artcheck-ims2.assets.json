@@ -1,0 +1,274 @@
+{
+ "domain": "imsts.com",
+ "pages_read": [
+  "https://imsts.com/"
+ ],
+ "count": 24,
+ "has_logo": true,
+ "has_photography": true,
+ "assets": [
+  {
+   "file": "assets/logo-1.png",
+   "role": "logo",
+   "width": 140,
+   "height": 71,
+   "bytes": 4465,
+   "alt": "IMS Technology Services",
+   "source": "https://imsts.com/sites/default/files/IMS_Logo.png",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-1.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 781,
+   "bytes": 480559,
+   "alt": "event staging and production",
+   "source": "https://imsts.com/sites/default/files/2025-12/ims-technology-services-integrator-of-year-2025.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-2.jpg",
+   "role": "photo",
+   "width": 1903,
+   "height": 780,
+   "bytes": 754323,
+   "alt": "event staging and production",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-13-ims-event-staging-delegate-assembly-national-conference_0.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-3.jpg",
+   "role": "photo",
+   "width": 1903,
+   "height": 784,
+   "bytes": 1425660,
+   "alt": "IMS Systems Integration - 2-story video wall | West Chester PA",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-ims-systems-integration-philadelphia-pa_1.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-4.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 781,
+   "bytes": 434515,
+   "alt": "event staging and production, scenic design",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-ims-event-staging-production-corporate-general-session2.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-5.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 780,
+   "bytes": 1027788,
+   "alt": "Systems design and integration - large sporting venues",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-ims-systems-integration-us-squash-center.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-6.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 780,
+   "bytes": 433946,
+   "alt": "event staging and production",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-ims-event-staging-production-corporate-general-session3_0.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-7.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 780,
+   "bytes": 500363,
+   "alt": "AV and systems integration for corporate headquarters and meeting spaces",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/ims-si-ims-systems-integration-headquarters-space.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-8.jpg",
+   "role": "photo",
+   "width": 1903,
+   "height": 780,
+   "bytes": 706849,
+   "alt": "event staging and production for outdoor events",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-8-ims-event-staging-design-outdoor-events.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-9.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 781,
+   "bytes": 711959,
+   "alt": "AV and systems integration - lobby and common areas",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/ims-systems-integration-av-meeting-room.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-10.jpg",
+   "role": "photo",
+   "width": 1920,
+   "height": 780,
+   "bytes": 568417,
+   "alt": "Philadelphia area event staging and production",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-ims-event-staging-production-association-general-session3.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-11.jpg",
+   "role": "hero",
+   "width": 1920,
+   "height": 790,
+   "bytes": 819096,
+   "alt": "AV and systems integration - lobby and common areas",
+   "source": "https://imsts.com/sites/default/files/md-slider-image/sl-ims-systems-integration-lobby-area_0.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-12.jpg",
+   "role": "photo",
+   "width": 900,
+   "height": 900,
+   "bytes": 549948,
+   "alt": "System Design and Integration",
+   "source": "https://imsts.com/sites/default/files/2023-03/home-systems-integration-3.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-13.jpg",
+   "role": "photo",
+   "width": 701,
+   "height": 700,
+   "bytes": 157184,
+   "alt": "printeri",
+   "source": "https://imsts.com/sites/default/files/h-managed-services.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-14.jpg",
+   "role": "photo",
+   "width": 702,
+   "height": 700,
+   "bytes": 200041,
+   "alt": "event production and staging",
+   "source": "https://imsts.com/sites/default/files/home-event-staging-n.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-15.jpg",
+   "role": "photo",
+   "width": 703,
+   "height": 700,
+   "bytes": 556090,
+   "alt": "event production and staging",
+   "source": "https://imsts.com/sites/default/files/home-ims-virtual-events.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-16.jpg",
+   "role": "photo",
+   "width": 500,
+   "height": 333,
+   "bytes": 65316,
+   "alt": "",
+   "source": "https://imsts.com/sites/default/files/home-systems-integration-tab.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-17.jpg",
+   "role": "photo",
+   "width": 600,
+   "height": 450,
+   "bytes": 139398,
+   "alt": "event staging and production",
+   "source": "https://imsts.com/sites/default/files/home-event-staging-tab.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-18.jpg",
+   "role": "photo",
+   "width": 500,
+   "height": 375,
+   "bytes": 121022,
+   "alt": "event staging and production",
+   "source": "https://imsts.com/sites/default/files/home-event-staging-tab2.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-19.jpg",
+   "role": "photo",
+   "width": 555,
+   "height": 415,
+   "bytes": 39631,
+   "alt": "Managed Services",
+   "source": "https://imsts.com/sites/default/files/ims-managed-services.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-20.jpg",
+   "role": "photo",
+   "width": 644,
+   "height": 403,
+   "bytes": 77185,
+   "alt": "digital signage",
+   "source": "https://imsts.com/sites/default/files/si-digital-signage.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-21.jpg",
+   "role": "photo",
+   "width": 614,
+   "height": 344,
+   "bytes": 185223,
+   "alt": "digital signage",
+   "source": "https://imsts.com/sites/default/files/inline-images/ims-digital-signage-events2.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/photo-22.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 800,
+   "bytes": 121790,
+   "alt": "Top 50 Systems Integrators 2026",
+   "source": "https://imsts.com/sites/default/files/2026-12/ci-integration-awards-2026-scn-sq.jpg",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/badge-1.png",
+   "role": "badge",
+   "width": 380,
+   "height": 380,
+   "bytes": 44992,
+   "alt": "Systems Integration Award 2026",
+   "source": "https://imsts.com/sites/default/files/2026-09/ci-integration-awards-2026-r.png",
+   "page": "https://imsts.com/"
+  },
+  {
+   "file": "assets/shots/home-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 1302903,
+   "alt": "Live, Hybrid, Virtual Event Production | Systems Integration | Managed Services | IMS Tech on imsts.com, on a laptop (screenshot of the live page)",
+   "source": "https://imsts.com/",
+   "page": "https://imsts.com/",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/home-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 271620,
+   "alt": "Live, Hybrid, Virtual Event Production | Systems Integration | Managed Services | IMS Tech on imsts.com, on a phone (screenshot of the live page)",
+   "source": "https://imsts.com/",
+   "page": "https://imsts.com/",
+   "kind": "phone"
+  }
+ ],
+ "has_screenshots": true
+}

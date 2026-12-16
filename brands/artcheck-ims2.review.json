@@ -1,0 +1,11 @@
+{"scores": {"showcase": 15, "clean": 14, "press": 14},
+ "fixed": ["Showcase hero: replaced the generated Philadelphia skyline with IMS's own general session photograph, so the first screen is theirs (the rotating slide mode blanked the hero in the gate, so it is a single photograph)",
+           "Services intro copy: removed the design-note line 'Each has its own page' from the home and industry service blocks"],
+ "left": ["Showcase: the three hardware cutouts are still generated and labelled; swap for IMS product shots. The 'Follow one customer' journey names no customer, so a person should decide whether to build it around Longwood Reimagined",
+          "Showcase: the 'Already a customer' door photo reads as stock-like (headset team); replace with an IMS technician photo if one exists",
+          "Clean and Press: the services mosaic has an empty last cell, and the 'One IMS' flow repeats the three business units a third time; needs a layout change in the section, not a content change, so not fixed",
+          "Press: the history is told in the hero, intro and timeline before the services appear; consider moving the timeline to About",
+          "Astra rated the blue stat numerals on navy as low contrast (Clean, Press); the gate passes contrast, so I did not change it, but a person should look at 1994 and the italic 'One IMS' on dark",
+          "Clean: Corporate industry panel reuses the auditorium photo, and 'Professional and financial services' wraps in the tab row",
+          "Press home images total about 2.6 MB; 11 photographs are used on more than six pages because IMS publishes few project photos; ten location pairs overlap on one template",
+          "Scores are my own reading of the contact sheet and home pictures, not a full slice-by-slice pass; astra scored 14, 14 and 13 for the first build"]}

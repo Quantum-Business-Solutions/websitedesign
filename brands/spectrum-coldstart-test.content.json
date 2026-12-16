@@ -391,12 +391,12 @@
      "hero",
      "partners",
      "proofband",
+     "voices",
      "range",
      "wheel",
      "journey",
      "doors",
      "map",
-     "voices",
      "faq",
      "contact"
     ],
@@ -407,7 +407,7 @@
      "feat-print",
      "feat-sec",
      "services",
-     "flow-sec",
+     "flow-desk",
      "doors-l",
      "markets",
      "voices",
@@ -417,14 +417,14 @@
     "press": [
      "hero-press",
      "story",
+     "feat-print",
+     "voices",
      "services",
      "range",
-     "mission",
      "proofband-l",
-     "flow-desk",
+     "flow-sec",
      "leaders",
      "partners",
-     "voices",
      "map",
      "faq",
      "contact"
@@ -1368,7 +1368,7 @@
      "type": "leadership",
      "id": "leaders",
      "heading": "The people behind {{the promise}}",
-     "intro": "Leadership, in the order Spectrum lists them.",
+     "intro": "The leadership team at Spectrum.",
      "people": [
       [
        "Kyle Elliott",
@@ -5327,7 +5327,7 @@
      "type": "leadership",
      "id": "team",
      "heading": "The people behind the promise",
-     "intro": "Leadership, in the order Spectrum lists them.",
+     "intro": "The leadership team at Spectrum.",
      "people": [
       [
        "Kyle Elliott",
@@ -5951,9 +5951,9 @@
    "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
   ],
   "review": {
-   "showcase": 16,
+   "showcase": 15,
    "clean": 15,
-   "press": 16
+   "press": 15
   },
   "footer": "Prepared for Spectrum Technologies as an internal test. Nothing here is live or indexed. Every fact comes from spectrumistechnology.com or the brief; what we could not source is listed under To confirm."
  },

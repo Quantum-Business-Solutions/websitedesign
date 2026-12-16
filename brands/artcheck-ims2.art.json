@@ -1,0 +1,25 @@
+{
+ "hero": {
+  "file": "assets/gen-hero.webp",
+  "w": 1536,
+  "h": 1024,
+  "alt": "Generated illustration: A wide cinematic view of the Philadelphia skyline at dusk, with a single ribbon of confident blue light flowing between illuminated office towers beneath a deepening indigo sky."
+ },
+ "cutouts": [
+  {
+   "file": "assets/gen-cutout-1.webp",
+   "title": "Conference Camera",
+   "alt": "Generated illustration: An unbranded black robotic conference camera with a rounded pan-and-tilt housing, prominent glass lens and compact pedestal base."
+  },
+  {
+   "file": "assets/gen-cutout-2.webp",
+   "title": "Meeting Room Display",
+   "alt": "Generated illustration: A sleek unbranded widescreen commercial display with an ultra-thin black bezel, dark reflective glass and a discreet wall mount."
+  },
+  {
+   "file": "assets/gen-cutout-3.webp",
+   "title": "Touchscreen Controller",
+   "alt": "Generated illustration: An unbranded tabletop room-control touchscreen with a gently angled charcoal enclosure, edge-to-edge glass and a minimal blue interface."
+  }
+ ]
+}

@@ -438,9 +438,9 @@ def build():
     pages.append({"file": "index.html", "title": f"Managed IT, Cybersecurity and Print in El Paso | {CLIENT}",
         "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",
         "compose": {
-            "showcase": ["hero", "partners", "proofband", "range", "wheel", "journey", "doors", "map", "voices", "faq", "contact"],
-            "clean": ["hero-light", "partners", "proofband-l", "feat-print", "feat-sec", "services", "flow-sec", "doors-l", "markets", "voices", "faq", "contact"],
-            "press": ["hero-press", "story", "services", "range", "mission", "proofband-l", "flow-desk", "leaders", "partners", "voices", "map", "faq", "contact"]},
+            "showcase": ["hero", "partners", "proofband", "voices", "range", "wheel", "journey", "doors", "map", "faq", "contact"],
+            "clean": ["hero-light", "partners", "proofband-l", "feat-print", "feat-sec", "services", "flow-desk", "doors-l", "markets", "voices", "faq", "contact"],
+            "press": ["hero-press", "story", "feat-print", "voices", "services", "range", "proofband-l", "flow-sec", "leaders", "partners", "map", "faq", "contact"]},
         "sections": [
         {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office runs on}}.",
          "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
@@ -510,7 +510,7 @@ def build():
         {"type": "timeline", "id": "story", "eyebrow": "Our story", "heading": "A legacy of {{innovation}} in El Paso", "intro": "Milestones from the Spectrum story.", "items": TIMELINE},
         {"type": "resources", "id": "industries", "alt": True, "heading": "Industries we serve", "intro": "Technology shaped around the way each industry operates.",
          "items": [[i[1], i[1], brief(i[3], 100), f"{i[1]} solutions", f"industries/{i[0]}.html"] for i in INDUSTRIES[:6]]},
-        {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "Leadership, in the order Spectrum lists them.", "people": LEADERS},
+        {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "The leadership team at Spectrum.", "people": LEADERS},
         {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "In customers' own words", "items": [t[:3] for t in HOME_VOICES]},
@@ -547,7 +547,7 @@ def build():
         {"type": "detail", "eyebrow": "Mission", "heading": "Technology that makes customers more productive", "body": "We are a business technology solutions provider specializing in document imaging devices, network and IT infrastructure and software, website development and optimization, print reproduction services and related management and support programs. Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.",
          "bullets": ["Customer values: high-quality, competitively priced solutions supported by a caring and courteous team", "Employee values: the opportunity to maximize their potential", "Country and community values: giving back to our community as we are led and able to do"], "image": "assets/photo-11.webp"},
         {"type": "timeline", "id": "story", "eyebrow": "Our story", "heading": "A legacy of innovation in El Paso", "items": TIMELINE},
-        {"type": "leadership", "id": "team", "heading": "The people behind the promise", "intro": "Leadership, in the order Spectrum lists them.", "people": LEADERS, "orgs_intro": "Technology partners", "orgs": PARTNERS[:8]},
+        {"type": "leadership", "id": "team", "heading": "The people behind the promise", "intro": "The leadership team at Spectrum.", "people": LEADERS, "orgs_intro": "Technology partners", "orgs": PARTNERS[:8]},
         {"type": "faq", "heading": "About Spectrum", "items": [["How long has Spectrum been in El Paso?", "Since 1903."], ["Who leads the company?", "Kyle Elliott is President and CEO, named in 2013."], ["Where are the offices?", "Two in El Paso and one in Las Cruces."]]},
         LEADFORM]})
     pages.append({"file": "locations.html", "title": f"Locations in El Paso and Las Cruces | {CLIENT}", "description": "Two Spectrum offices in El Paso and one in Las Cruces, New Mexico. Addresses, phone numbers and hours.",
@@ -619,7 +619,7 @@ def build():
             "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions and the Replay and Pause bar in the Showcase journey is off the axis of its neighbours (qa_alignment); the Press timeline year labels render at 12px on a phone (type-floor warn).",
             "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap.",
         ],
-        "review": {"showcase": 16, "clean": 15, "press": 16},
+        "review": {"showcase": 15, "clean": 15, "press": 15},
         "footer": "Prepared for Spectrum Technologies as an internal test. Nothing here is live or indexed. Every fact comes from spectrumistechnology.com or the brief; what we could not source is listed under To confirm.",
     }
     return {"client": CLIENT, "short": SHORT, "slug": "spectrum-coldstart-test", "domain_hint": "spectrumistechnology.com", "brand": brand, "schema": schema, "nav": nav, "pages": pages, "pitch": pitch,
