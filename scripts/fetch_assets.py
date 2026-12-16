@@ -232,6 +232,19 @@ def main(argv=None):
             continue
         counters[role] = counters.get(role, 0) + 1
         name = f"{role}-{counters[role]}{ext if ext != '.jpeg' else '.jpg'}"
+        if role in ("photo", "og") and ext in (".jpg", ".jpeg") and len(data) > 350_000:
+            try:  # recompress big photographs once, at the source: 1920 px wide, quality 80
+                import io
+                from PIL import Image
+                im = Image.open(io.BytesIO(data)).convert("RGB")
+                if im.width > 1920:
+                    im = im.resize((1920, round(im.height * 1920 / im.width)))
+                buf = io.BytesIO()
+                im.save(buf, "JPEG", quality=80, optimize=True, progressive=True)
+                if len(buf.getvalue()) < len(data):
+                    data, w, h = buf.getvalue(), im.width, im.height
+            except Exception:  # noqa: BLE001
+                pass
         with open(os.path.join(outdir, name), "wb") as f:
             f.write(data)
         total += len(data)

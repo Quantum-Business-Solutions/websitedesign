@@ -148,7 +148,7 @@ POLISH_CSS = r"""
 @media(max-width:480px){.mo-sc b{font-size:clamp(26px,9vw,36px)}.mo-sc b.mo-sc-t{font-size:20px}.mo-sc-in{min-height:140px}}
 [data-dir="press"] .q-eyebrow,.pv-hero-c .q-eyebrow{letter-spacing:.12em}
 @media(max-width:480px){[data-dir="press"] .q-eyebrow{letter-spacing:.08em;font-size:13px;text-wrap:balance}}
-@media(max-width:640px){.lf-hp-mast{flex-direction:column;gap:2px;letter-spacing:.1em;font-size:12.5px}.lf-hp-mast span{text-wrap:balance}}
+@media(max-width:640px){.lf-hp-mast{flex-direction:column;gap:2px;letter-spacing:.08em;font-size:13px}.lf-hp-mast span{text-wrap:balance}}
 /* E: dealer portal mock */
 .mo-pt{display:block;color:inherit;text-decoration:none}
 .mo-pt:focus-visible{outline:3px solid var(--accent-ink);outline-offset:3px}
