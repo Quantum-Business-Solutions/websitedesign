@@ -50,6 +50,41 @@ def package_size(out, limit_mb=50):
     print(f"package: {n} files, {raw / 1048576:.1f} MB raw, about {mb:.1f} MB zipped (limit {limit_mb} MB)" + ("  WARNING: close to the limit" if mb > limit_mb * 0.85 else ""))
 
 
+
+def _slim_photos(adir, limit=350_000, width=1920, quality=80):
+    """Recompress heavy photographs in the output copy (never the saved originals): 1920 px wide, quality 80."""
+    try:
+        from PIL import Image
+    except ImportError:
+        return
+    n = saved = 0
+    for f in sorted(glob.glob(os.path.join(adir, "*.jp*g"))):
+        size = os.path.getsize(f)
+        if size <= limit:
+            continue
+        try:
+            im = Image.open(f)
+            im.load()
+            if im.width > width:
+                im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
+            im = im.convert("RGB")
+            tmp = f + ".tmp"
+            im.save(tmp, "JPEG", quality=quality, optimize=True, progressive=True)
+            if os.path.getsize(tmp) > 420_000:  # still heavy: one tighter pass
+                if im.width > 1600:
+                    im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
+                im.save(tmp, "JPEG", quality=70, optimize=True, progressive=True)
+            if os.path.getsize(tmp) < size:
+                saved += size - os.path.getsize(tmp)
+                os.replace(tmp, f)
+                n += 1
+            else:
+                os.remove(tmp)
+        except Exception as e:  # noqa: BLE001
+            print("could not slim", os.path.basename(f), e)
+    if n:
+        print(f"slimmed {n} heavy photographs, {saved // 1024} KB saved")
+
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("slug")
@@ -88,6 +123,7 @@ def main(argv=None):
     if os.path.isdir(extra):
         shutil.copytree(extra, os.path.join(out, "assets"), dirs_exist_ok=True)
         print(f"copied client assets from {os.path.relpath(extra, ROOT)}")
+        _slim_photos(os.path.join(out, "assets"))
     pages_dir = os.path.join(ROOT, "brands", f"{a.slug}.pages")
     if os.path.isdir(pages_dir):
         shutil.copytree(pages_dir, out, dirs_exist_ok=True)

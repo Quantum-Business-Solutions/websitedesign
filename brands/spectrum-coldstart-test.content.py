@@ -439,8 +439,8 @@ def build():
         "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",
         "compose": {
             "showcase": ["hero", "partners", "proofband", "range", "wheel", "journey", "ba", "doors", "map", "voices", "faq", "contact"],
-            "clean": ["hero-light", "partners", "proofband-l", "services", "doors-l", "is-this-you", "flow-sec", "markets", "seal", "voices", "faq", "contact"],
-            "press": ["hero-press", "mission", "story", "services", "range", "proofband-l", "flow-desk", "leaders", "partners", "voices", "map", "faq", "contact"]},
+            "clean": ["hero-light", "partners", "proofband-l", "feat-print", "feat-sec", "services", "flow-sec", "doors-l", "markets", "voices", "faq", "contact"],
+            "press": ["hero-press", "story", "services", "range", "mission", "proofband-l", "flow-desk", "leaders", "partners", "voices", "map", "faq", "contact"]},
         "sections": [
         {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office runs on}}.",
          "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
@@ -494,6 +494,12 @@ def build():
             ["Toner delivered before the cartridge is empty", "Page counts reported automatically", "Our own technicians, parts stocked locally"]),
         {"type": "proof", "id": "proof", "alt": True, "eyebrow": "Customers served", "value": "3,000+", "text": "Customers across El Paso and Las Cruces, from three local offices.", "source": "Source: spectrumistechnology.com"},
         {"type": "stats", "id": "stats", "alt": True, "items": [["1903", "Founded in El Paso"], ["3,000+", "Customers"], ["3", "Local offices"], ["25,000 sq ft", "Operations center"]]},
+        {"type": "detail", "id": "feat-print", "eyebrow": "Print and document", "heading": "Toner arrives {{before it runs out}}", "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
+         "bullets": ["Toner delivered before the cartridge is empty", "Page counts reported automatically", "One predictable cost per page"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office", "image_w": 1280, "image_h": 714,
+         "cta": {"label": "See managed print", "href": "services/managed-print.html"}},
+        {"type": "detail", "id": "feat-sec", "flip": True, "eyebrow": "Cybersecurity", "heading": "Someone is {{watching}} while you work", "body": "Assess, prioritize, protect and keep watch: a local team monitors your systems and trains your people.",
+         "bullets": ["A risk assessment that ranks what to fix first", "Monitoring that does not stop at five o'clock", "Staff training so one reused password does not open your email"], "image": "assets/photo-4.webp", "image_alt": "A Spectrum technician watching a security monitoring dashboard", "image_w": 1280, "image_h": 721,
+         "cta": {"label": "See cybersecurity", "href": "services/cybersecurity.html"}},
         {"type": "seal", "id": "seal", "eyebrow": f"What every {SHORT} customer gets", "heading": "Not a slogan. {{A list}} you can check.", "intro": "Each line is on the Spectrum website.", "items": SEAL_ITEMS, "source": "Source: spectrumistechnology.com"},
         {"type": "checklist", "id": "is-this-you", "alt": True, "eyebrow": "Is this you?", "heading": "Six signs your technology is {{costing you more}} than it should", "intro": "Count how many sound like your office.",
          "items": ["Cartridges go on a credit card and nobody sees the whole print bill", "Your IT person is fixing printers", "Nobody has tested a restore of your backups", "You cannot answer the cyber insurance questionnaire with confidence", "A reused password would open your email", "New computers pile up in the hallway before anyone can set them up"],

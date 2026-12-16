@@ -405,22 +405,22 @@
      "hero-light",
      "partners",
      "proofband-l",
+     "feat-print",
+     "feat-sec",
      "services",
-     "doors-l",
-     "is-this-you",
      "flow-sec",
+     "doors-l",
      "markets",
-     "seal",
      "voices",
      "faq",
      "contact"
     ],
     "press": [
      "hero-press",
-     "mission",
      "story",
      "services",
      "range",
+     "mission",
      "proofband-l",
      "flow-desk",
      "leaders",
@@ -1044,6 +1044,47 @@
        "Operations center"
       ]
      ]
+    },
+    {
+     "type": "detail",
+     "id": "feat-print",
+     "eyebrow": "Print and document",
+     "heading": "Toner arrives {{before it runs out}}",
+     "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
+     "bullets": [
+      "Toner delivered before the cartridge is empty",
+      "Page counts reported automatically",
+      "One predictable cost per page"
+     ],
+     "image": "assets/photo-6.webp",
+     "image_alt": "A Canon multifunction copier in a bright office",
+     "image_w": 1280,
+     "image_h": 714,
+     "cta": {
+      "label": "See managed print",
+      "href": "services/managed-print.html"
+     }
+    },
+    {
+     "type": "detail",
+     "id": "feat-sec",
+     "flip": true,
+     "eyebrow": "Cybersecurity",
+     "heading": "Someone is {{watching}} while you work",
+     "body": "Assess, prioritize, protect and keep watch: a local team monitors your systems and trains your people.",
+     "bullets": [
+      "A risk assessment that ranks what to fix first",
+      "Monitoring that does not stop at five o'clock",
+      "Staff training so one reused password does not open your email"
+     ],
+     "image": "assets/photo-4.webp",
+     "image_alt": "A Spectrum technician watching a security monitoring dashboard",
+     "image_w": 1280,
+     "image_h": 721,
+     "cta": {
+      "label": "See cybersecurity",
+      "href": "services/cybersecurity.html"
+     }
     },
     {
      "type": "seal",
