@@ -52,7 +52,8 @@
      "types": [
       "beforeafter"
      ],
-     "from": "DeskAlerts, Kelly, IMS"
+     "from": "DeskAlerts, Kelly, IMS",
+     "needs": "before_after"
     },
     {
      "slot": "process",
@@ -133,7 +134,7 @@
       "hero",
       "hero-video"
      ],
-     "from": "Nexus clean, IMS clean"
+     "from": "one button, the client's own photograph"
     },
     {
      "slot": "partners",
@@ -143,34 +144,38 @@
       "seal"
      ],
      "needs": "partners",
-     "from": "all"
+     "from": "Spectrum, Kelly"
     },
     {
-     "slot": "commitments",
+     "slot": "proof",
+     "required": true,
      "types": [
-      "seal",
-      "awards"
+      "proofband",
+      "proof",
+      "stats3d",
+      "stats"
      ],
-     "from": "Kelly, IMS awards"
+     "from": "Spectrum: one dark proof band, sourced"
+    },
+    {
+     "slot": "features",
+     "required": true,
+     "types": [
+      "detail"
+     ],
+     "needs": "photos",
+     "from": "Spectrum Clean: two or three photo-led features, one per lead service, image beside text, alternating sides"
     },
     {
      "slot": "services",
      "required": true,
      "types": [
-      "wheel",
       "services",
-      "tiles"
+      "tiles",
+      "wheel"
      ],
      "needs": "service_lines",
-     "from": "Kelly"
-    },
-    {
-     "slot": "fit",
-     "types": [
-      "checklist",
-      "p3assess"
-     ],
-     "from": "Nexus is-this-you, DMP assess"
+     "from": "Spectrum: photo tiles"
     },
     {
      "slot": "process",
@@ -181,10 +186,11 @@
       "routes",
       "plan"
      ],
-     "from": "Van Ausdall, Ramtech"
+     "from": "Spectrum, Van Ausdall"
     },
     {
      "slot": "results",
+     "required": false,
      "types": [
       "casestudy",
       "work",
@@ -195,28 +201,39 @@
     },
     {
      "slot": "places",
+     "required": false,
      "types": [
       "map",
       "locations"
      ],
      "needs": "offices",
-     "from": "all"
+     "from": "Kelly"
     },
     {
      "slot": "voices",
+     "required": false,
      "types": [
       "testimonials"
      ],
      "needs": "published_quotes",
-     "from": "Kelly"
+     "from": "Spectrum"
+    },
+    {
+     "slot": "commitments",
+     "required": false,
+     "types": [
+      "seal",
+      "awards"
+     ],
+     "needs": "commitments",
+     "from": "only after the testimonials, only when the client publishes them; never a grid of boxes before the work"
     },
     {
      "slot": "faq",
      "required": true,
      "types": [
       "faq"
-     ],
-     "from": "all"
+     ]
     },
     {
      "slot": "contact",
@@ -224,8 +241,7 @@
      "types": [
       "contact",
       "leadform"
-     ],
-     "from": "all"
+     ]
     }
    ]
   },
@@ -253,6 +269,16 @@
      "from": "Nexus, IMS, DMP"
     },
     {
+     "slot": "proof",
+     "required": false,
+     "types": [
+      "proofband",
+      "proof",
+      "stats"
+     ],
+     "from": "one sourced proof band after the story"
+    },
+    {
      "slot": "services",
      "required": true,
      "types": [
@@ -268,7 +294,8 @@
       "seal",
       "awards"
      ],
-     "from": "Kelly, IMS"
+     "from": "Kelly, IMS",
+     "needs": "commitments"
     },
     {
      "slot": "results",
@@ -936,5 +963,25 @@
     }
    ]
   }
+ },
+ "recipe": {
+  "hero_buttons": 1,
+  "max_proof_modules": 1,
+  "clean_min_photo_features": 2,
+  "showcase_max_pitch_modules": 2,
+  "pitch_modules": [
+   "wheel",
+   "beforeafter",
+   "journey",
+   "flow",
+   "process",
+   "timeline",
+   "tracks",
+   "routes"
+  ],
+  "avoid_on_clean": [
+   "checklist",
+   "p3assess"
+  ]
  }
 }

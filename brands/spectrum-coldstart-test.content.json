@@ -394,7 +394,6 @@
      "range",
      "wheel",
      "journey",
-     "ba",
      "doors",
      "map",
      "voices",
@@ -442,10 +441,6 @@
       "label": "Talk to an Expert",
       "href": "contact.html"
      },
-     "secondary": {
-      "label": "See all solutions",
-      "href": "services.html"
-     },
      "art": true,
      "image": "assets/gen-hero.webp",
      "image_w": 1536,
@@ -470,10 +465,6 @@
       "label": "Talk to an Expert",
       "href": "contact.html"
      },
-     "secondary": {
-      "label": "View all solutions",
-      "href": "services.html"
-     },
      "image": "assets/photo-3.webp",
      "image_alt": "Two Spectrum Technologies technicians working together at a help desk",
      "image_w": 1616,
@@ -493,10 +484,6 @@
      "primary": {
       "label": "Talk to an Expert",
       "href": "contact.html"
-     },
-     "secondary": {
-      "label": "Read our story",
-      "href": "about.html"
      }
     },
     {
@@ -1503,6 +1490,7 @@
     {
      "type": "contact",
      "id": "contact",
+     "dark": true,
      "heading": "Ready to keep your business moving?",
      "body": "Tell us about your office and an account executive will call you first thing next business day.",
      "options": [

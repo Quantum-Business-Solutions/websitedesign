@@ -125,6 +125,50 @@ def home_types(content: dict, dslug: str) -> list:
     return [s.get("type") for s in secs]
 
 
+
+PROOF = ("proofband", "proof", "stats", "stats3d")
+
+
+def home_sections(content: dict, dslug: str) -> list:
+    home = next((p for p in content.get("pages", []) if p.get("file") == "index.html"), None)
+    if not home:
+        return []
+    secs = home.get("sections") or []
+    comp = (home.get("compose") or {}).get(dslug)
+    by_id = {x.get("id"): x for x in secs if x.get("id")}
+    return [by_id[i] for i in comp if i in by_id] if comp else secs
+
+
+def _recipe_checks(content: dict, d: str) -> list:
+    """The house recipe, as the visual rubric scores it: one button on the first screen, one proof per page, photographs
+    leading on Clean, no pitch told three times on Showcase."""
+    R = BP.get("recipe", {})
+    secs = home_sections(content, d)
+    if not secs:
+        return []
+    out = []
+    types = [s.get("type") for s in secs]
+    hero = next((s for s in secs if s.get("type") in HEROES), None)
+    if hero and R.get("hero_buttons") == 1 and hero.get("secondary"):
+        out.append(("WARN", d, f"{d} hero has two buttons; the first screen has one (drop the secondary link)"))
+    if hero and (hero.get("card_a") or hero.get("card_b")):
+        out.append(("WARN", d, f"{d} hero carries floating cards that repeat the buttons and services; let the photograph stand alone"))
+    nproof = sum(1 for t in types if t in PROOF)
+    if nproof > R.get("max_proof_modules", 1):
+        out.append(("WARN", d, f"{d} home has {nproof} proof sections; one proof per page, placed early"))
+    if d == "clean":
+        feats = [s for s in secs if s.get("type") == "detail" and s.get("image")]
+        if len(feats) < R.get("clean_min_photo_features", 2):
+            out.append(("WARN", d, "clean home has fewer than two photo-led features; the middle reads as a catalogue"))
+        bad = [t for t in types if t in R.get("avoid_on_clean", [])]
+        if bad:
+            out.append(("WARN", d, f"clean home uses {', '.join(sorted(set(bad)))}; use photo-led features instead"))
+    if d == "showcase":
+        n = sum(1 for t in types if t in R.get("pitch_modules", []))
+        if n > R.get("showcase_max_pitch_modules", 2):
+            out.append(("WARN", d, f"showcase home tells the pitch {n} times (wheel, before and after, process, timeline); keep two"))
+    return out
+
 def check(content: dict, dslugs: list) -> list:
     """Return [(level, direction, message)] for the gate."""
     out = []
@@ -139,6 +183,7 @@ def check(content: dict, dslugs: list) -> list:
                 miss.append(f"{s['slot']} ({' or '.join(s['types'][:3])})")
         if miss:
             out.append(("WARN", d, f"{d} home has no {', '.join(miss)}; the blueprint's required slots come from the best builds"))
+        out += _recipe_checks(content, d)
         n = len(set(types) & sig)
         if n < BP["min_signature_modules"]:
             out.append(("WARN", d, f"{d} home uses only {n} signature modules (the blueprint expects {BP['min_signature_modules']} or more)"))
