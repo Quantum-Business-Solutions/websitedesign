@@ -488,7 +488,7 @@
      "image_w": 1920,
      "image_h": 1081,
      "eyebrow": "Since 1903",
-     "heading": "A lot has changed. Our {{commitment hasn't}}.",
+     "heading": "A lot has changed. {{Our commitment hasn't}}.",
      "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
      "primary": {
       "label": "Talk to an Expert",
@@ -520,8 +520,8 @@
      "type": "wheel",
      "id": "wheel",
      "eyebrow": "Our solutions",
-     "heading": "One partner for the technology your {{office runs on}}",
-     "intro": "Hover a segment. Six solutions, one local team.",
+     "heading": "Six services, {{one El Paso}} support team",
+     "intro": "Hover a segment to see what each one covers.",
      "items": [
       [
        "Managed IT",
@@ -1091,7 +1091,7 @@
      "alt": true,
      "eyebrow": "Is this you?",
      "heading": "Six signs your technology is {{costing you more}} than it should",
-     "intro": "Check what sounds familiar.",
+     "intro": "Count how many sound like your office.",
      "items": [
       "Cartridges go on a credit card and nobody sees the whole print bill",
       "Your IT person is fixing printers",
@@ -1101,7 +1101,6 @@
       "New computers pile up in the hallway before anyone can set them up"
      ],
      "messages": [
-      "Check what sounds familiar.",
       "One is normal.",
       "Two is worth a conversation.",
       "Three or more, and it is time to talk."
