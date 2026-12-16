@@ -99,6 +99,7 @@ POP1_CSS = r"""
 .pp-proof .pp-hd .q-h2{color:#fff}
 .pp-pr-grid{display:grid;grid-template-columns:repeat(var(--pn,3),minmax(0,1fr));gap:clamp(18px,3vw,56px);margin:0 auto;list-style:none;padding:0;align-items:end}
 .pp-pr{display:flex;flex-direction:column;align-items:center;gap:14px;min-width:0}
+.pp-pr-grid{align-items:start}
 .pp-num{display:block;max-width:100%;font-family:var(--q-display,var(--q-sans));font-weight:800;font-size:clamp(64px,calc(42vw / var(--pn,3)),224px);line-height:.88;letter-spacing:-.055em;color:transparent;-webkit-text-stroke:2px var(--accent-lift,var(--q-gold));background:linear-gradient(180deg,color-mix(in srgb,var(--accent-lift,var(--q-gold)) 55%,#fff),var(--accent-lift,var(--q-gold))) no-repeat left bottom/100% 100%;-webkit-background-clip:text;background-clip:text;padding-bottom:.04em}
 .pp-num{overflow-wrap:normal!important;word-break:keep-all}.pp-num.t{font-size:clamp(40px,calc(21vw / var(--pn,3)),126px);letter-spacing:-.04em;white-space:nowrap}
 html.pv-js .pp-pr .pp-num{background-size:0% 100%;transition:background-size 1.5s cubic-bezier(.2,.7,.2,1)}
@@ -423,9 +424,11 @@ def _newsfeat(s, ctx):
 def _proof(s, ctx):
     E = ctx["E"]
     items = []
+    # one numeral size per band: if any figure is long ("3,000+"), every figure uses the smaller size so none towers over its neighbours
+    allt = any(it.get("text") or len(str(it["n"])) > 4 for it in s["items"])
     for it in s["items"]:
         cnt = f' data-count="{int(it["count"])}"' if it.get("count") else ""
-        t = " t" if (it.get("text") or len(str(it["n"])) > 4) else ""
+        t = " t" if allt else ""
         sub = f'<span class="s">{E(it["sub"])}</span>' if it.get("sub") else ""
         items.append(f'<li class="pp-pr"><span class="pp-num{t}"{cnt}>{E(it["n"])}</span><b>{E(it["label"])}</b>{sub}</li>')
     foot = f'<p class="pp-pr-foot"><span>{E(s["foot"])}</span></p>' if s.get("foot") else ""
