@@ -157,6 +157,10 @@ def main(argv=None):
     LOWER = [x for x in STARTER if x.islower() or x.startswith("<")]
     bad = [(w, t[:60]) for w, t in visible for s in STARTER if (s.lower() in t.lower() if s in LOWER else s in t)]
     g.add("FAIL", "starter-text", f"{len(bad)} starter strings left, e.g. {bad[0]}", bad[0][0]) if bad else g.ok("starter-text")
+    # copy that talks about the page instead of to the customer: a design note that leaked into the words
+    NOTE = re.compile(r"\b(each has its own page|see the (design|layout)|this (section|page|block) (shows|lists|explains|covers)|placeholder|lorem|tbd)\b", re.I)
+    notes = [(w, t[:60]) for w, t in visible if NOTE.search(t)]
+    g.add("WARN", "design-note-copy", f"{len(notes)} lines read like notes about the design, e.g. {notes[0]}", notes[0][0]) if notes else g.ok("design-note-copy")
     dashes = sorted({w for w, t in visible if "—" in t or "–" in t})
     g.add("FAIL", "em-dash", f"em or en dashes on {len(dashes)} pages", ", ".join(dashes[:4])) if dashes else g.ok("em-dash")
     bangs = sorted({w for w, t in visible if "!" in t})

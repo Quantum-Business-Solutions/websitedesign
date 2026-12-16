@@ -98,6 +98,7 @@ a.q-card:hover,.pv-res a:hover{translate:0 -3px;border-color:color-mix(in srgb,v
 .pv-tst:not(.pv-tst-feature) > figure:last-child:nth-child(odd){grid-column:1/-1}
 .pv-tst-feature{gap:var(--s-8)}
 .pv-tst-feature figure.lead{box-shadow:none}
+@media(min-width:901px){.pv-tst.pv-tst-feature{align-items:stretch}.pv-tst.pv-tst-feature figure.lead{display:flex;flex-direction:column;justify-content:center;padding:clamp(28px,3.4vw,52px);background:var(--card,#fff);border:1px solid var(--border);border-radius:calc(var(--radius) + 8px)}}
 .pv-tst-feature figure.lead blockquote{font-size:clamp(22px,2.1vw,28px);line-height:1.4}
 .pv-tabs [role=tablist]{gap:var(--s-5);margin-bottom:var(--s-6)}
 .pv-tabs [role=tab]{font-size:16px;padding:12px 2px;transition:color .2s,border-color .2s}

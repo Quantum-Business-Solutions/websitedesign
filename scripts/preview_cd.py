@@ -55,7 +55,11 @@ def _tiles(s, ctx):
         if left % 4 == 2:
             cls[-1] = cls[-2] = "wide"
         elif left % 4 == 1:
-            cls[-1] = "wide"
+            cls[-1] = "full"      # a lone last tile takes the whole row
+        elif left % 4 == 3:
+            cls[-3] = "wide"      # two small tiles and one wide one close the row
+    elif n == 5:
+        cls = ["third"] * 3 + ["half"] * 2   # three across, then two across: no empty cell
     tiles = []
     for i, it in enumerate(items):
         title, text, href, img = (list(it) + ["", "", "", ""])[:4]
@@ -182,7 +186,7 @@ CD_CSS = r"""
 .cd-tgrid[data-n="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}.cd-tgrid[data-n="6"]{grid-template-columns:repeat(3,minmax(0,1fr))}.cd-tgrid[data-n="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
 .cd-mosaic{grid-auto-rows:minmax(0,1fr)}
 .cd-tile a{position:relative;display:block;height:100%;min-height:300px;border-radius:calc(var(--radius) + 6px);overflow:hidden;color:#fff;text-decoration:none;background:#0b1220;isolation:isolate;box-shadow:0 18px 44px rgba(0,5,69,.18);transition:transform .35s,box-shadow .35s}
-.cd-tgrid[data-n="4"] .cd-tile a{min-height:400px}.cd-tile.big{grid-column:span 2;grid-row:span 2}.cd-tile.big a{min-height:620px}.cd-tile.wide{grid-column:span 2}
+.cd-tgrid[data-n="4"] .cd-tile a{min-height:400px}.cd-tgrid[data-n="5"]{grid-template-columns:repeat(6,minmax(0,1fr))}.cd-tile.third{grid-column:span 2}.cd-tile.half{grid-column:span 3}.cd-tile.full{grid-column:1/-1}.cd-tile.full a{min-height:300px}.cd-tile.big{grid-column:span 2;grid-row:span 2}.cd-tile.big a{min-height:620px}.cd-tile.wide{grid-column:span 2}
 .cd-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1);z-index:-2}
 .cd-tile a:hover{transform:translateY(-5px);box-shadow:0 28px 60px rgba(0,5,69,.3)}.cd-tile a:hover img{transform:scale(1.07)}
 .cd-shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(5,10,24,.05) 25%,rgba(5,10,24,.88) 100%)}
@@ -190,13 +194,13 @@ CD_CSS = r"""
 .cd-tt b{font-family:var(--q-sans);font-weight:800;font-size:clamp(20px,1.7vw,26px);line-height:1.12;letter-spacing:-.02em;color:#fff}.cd-tile.big .cd-tt b{font-size:clamp(28px,2.8vw,40px)}
 .cd-no{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--q-gold)}
 .cd-tx{font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.84);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:0;opacity:0;transition:max-height .4s,opacity .4s}
-.cd-tile.big .cd-tx,.cd-tile.wide .cd-tx{max-height:5em;opacity:1}
+.cd-tile.big .cd-tx,.cd-tile.wide .cd-tx,.cd-tile.full .cd-tx,.cd-tile.half .cd-tx{max-height:5em;opacity:1}
 .cd-tile a:hover .cd-tx,.cd-tile a:focus-visible .cd-tx{max-height:5em;opacity:1}
 .cd-go{position:absolute;right:18px;top:-48px;width:44px;height:44px;border-radius:50%;background:var(--q-gold);color:var(--cta-fg);display:grid;place-items:center;font-weight:800;transform:translateX(8px);opacity:0;transition:.3s}
 .cd-tile a:hover .cd-go,.cd-tile a:focus-visible .cd-go{opacity:1;transform:none}.cd-tile a:focus-visible{outline:3px solid var(--q-gold);outline-offset:3px}
 @media(hover:none){.cd-tx{max-height:5em;opacity:1}.cd-go{opacity:1;transform:none}}
-@media(max-width:1024px){.cd-tgrid,.cd-tgrid[data-n]{grid-template-columns:repeat(2,minmax(0,1fr))}.cd-tile.big a{min-height:420px}.cd-tile a{min-height:260px}}
-@media(max-width:600px){.cd-tgrid,.cd-tgrid[data-n]{grid-template-columns:1fr}.cd-tile.big,.cd-tile.wide{grid-column:auto;grid-row:auto}.cd-tile.big a,.cd-tile a{min-height:240px}}
+@media(max-width:1024px){.cd-tgrid,.cd-tgrid[data-n]{grid-template-columns:repeat(2,minmax(0,1fr))}.cd-tile.third,.cd-tile.half{grid-column:auto}.cd-tile.third:last-child,.cd-tile.half:last-child{grid-column:1/-1}.cd-tile.big a{min-height:420px}.cd-tile a{min-height:260px}}
+@media(max-width:600px){.cd-tgrid,.cd-tgrid[data-n]{grid-template-columns:1fr}.cd-tile.big,.cd-tile.wide,.cd-tile.full,.cd-tile.third,.cd-tile.half{grid-column:auto;grid-row:auto}.cd-tile.big a,.cd-tile a{min-height:240px}}
 
 /* callboard */
 .cd-lines{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.cd-lines[data-n="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}.cd-lines[data-n="3"] .cd-num{font-size:clamp(28px,3vw,42px)}

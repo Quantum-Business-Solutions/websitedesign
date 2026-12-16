@@ -360,7 +360,7 @@ def industry_page(ind):
         flow,
         {"type": "detail", "eyebrow": "Local matters", "heading": f"Close by when {name.lower()} offices need it", "body": "Local technicians, not a call center three states away.",
          "bullets": ["Toner and parts stocked locally", "Serving this region since 1903, from three local offices"] + [f"Core services for {name.lower()}: " + ", ".join(SVC[b[3]][1] for b in brief4[:3])], "image": img, "flip": True},
-        {"type": "resources", "alt": True, "heading": f"Core services for {name.lower()}", "intro": "Each has its own page.",
+        {"type": "resources", "alt": True, "heading": f"Core services for {name.lower()}", "intro": f"What we run for {name.lower()} teams, with a page for each.",
          "items": [[SVC[b[3]][1], SVC[b[3]][1], brief(SVC[b[3]][3], 100), f"See {SVC[b[3]][1]}", f"services/{b[3]}.html"] for b in brief4[:3]]},
         {"type": "faq", "heading": f"Questions from {name.lower()} offices", "items": [
             ["Where are your offices?", "Two in El Paso, on Pellicano Dr. and Doniphan Dr., and one in Las Cruces on Commerce Dr."],

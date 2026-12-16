@@ -50,6 +50,7 @@ EXTRA_CSS = r'''
 .pv-tl p{font-size:14.5px;line-height:1.6;color:var(--fg-muted);margin:0}
 /* ===== tabs ===== */
 .pv-tabs [role=tablist]{display:flex;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--border);margin-bottom:28px}
+@media(min-width:901px){.pv-tabs [role=tablist][data-n="5"]{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}.pv-tabs [role=tablist][data-n="5"] [role=tab]:nth-child(-n+3){grid-column:span 2}.pv-tabs [role=tablist][data-n="5"] [role=tab]:nth-child(n+4){grid-column:span 3}.pv-tabs [role=tablist][data-n="6"]{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.pv-tabs [role=tablist][data-n="7"],.pv-tabs [role=tablist][data-n="8"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}}
 .pv-tabs [role=tab]{min-height:44px;font-size:15px}
 .pv-tabs [role=tabpanel]{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
 .pv-tabs [role=tabpanel][hidden]{display:none}
@@ -247,7 +248,7 @@ def _tabs(s, ctx):
         link = f'<p><a class="q-btn-ghost" href="{E(ctx["L"](t["href"]))}">{E(t.get("link_label", "Learn more"))}<span style="width:22px;height:1px;background:currentColor;display:inline-block"></span></a></p>' if t.get("href") else ""
         panels += f'<div role="tabpanel" tabindex="0" id="{tid}-p{i}" aria-labelledby="{tid}-t{i}"{"" if i == 0 else " hidden"}><div><h3>{E(t["title"])}</h3><p>{E(t["body"])}</p>{f"<ul>{bullets}</ul>" if bullets else ""}{link}</div>{img}</div>'
     js = f'''<script>(function(){{var r=document.getElementById("{tid}");if(!r)return;var tabs=r.querySelectorAll("[role=tab]"),panels=r.querySelectorAll("[role=tabpanel]");tabs.forEach(function(t,i){{t.addEventListener("click",function(){{tabs.forEach(function(x,j){{x.setAttribute("aria-selected",j===i?"true":"false");x.tabIndex=j===i?0:-1;panels[j].hidden=j!==i}})}});t.addEventListener("keydown",function(e){{var k=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;var n;if(e.key==="Home")n=0;else if(e.key==="End")n=tabs.length-1;else{{if(!k)return;n=(i+k+tabs.length)%tabs.length}}e.preventDefault();tabs[n].click();tabs[n].focus()}})}})}})();</script>'''
-    return f'{ctx["sec_open"](s)} <div class="q-container pv-tabs" id="{tid}"><div class="pv-center" style="margin-bottom:36px"><div class="q-eyebrow">{E(s.get("eyebrow"))}</div><h2 class="q-h2" style="margin-top:22px;max-width:760px">{E(s["heading"])}</h2></div><div role="tablist" aria-label="{E(s["heading"])}">{tabs}</div>{panels}</div>{js}</section>'
+    return f'{ctx["sec_open"](s)} <div class="q-container pv-tabs" id="{tid}"><div class="pv-center" style="margin-bottom:36px"><div class="q-eyebrow">{E(s.get("eyebrow"))}</div><h2 class="q-h2" style="margin-top:22px;max-width:760px">{E(s["heading"])}</h2></div><div role="tablist" data-n="{len(s["items"])}" aria-label="{E(s["heading"])}">{tabs}</div>{panels}</div>{js}</section>'
 
 
 def _calculator(s, ctx):

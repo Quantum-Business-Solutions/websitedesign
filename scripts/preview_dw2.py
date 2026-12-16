@@ -186,7 +186,7 @@ def wrap(RENDER):
         return out.replace('class="q-section mo-stats"', 'class="q-section mo-stats q-bg-alt"', 1) if s.get("alt") else out
     RENDER["stats3d"] = stats
     # headings that had no visual anchor get an icon badge
-    anchored("faq", "support", True)
+    anchored("faq", "docs", True)
     anchored("contact", "support", False)
     anchored("leadform", "docs", False)
 

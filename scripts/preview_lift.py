@@ -13,7 +13,7 @@ import re
 
 EXTRA_CSS4 = r"""
 /* ===== stage sections: navy ground, accent glow, hairline top ===== */
-.lf-dark{--bg:#0b1220;--bg-alt:#121c30;--fg:#f4f6fb;--fg-muted:#b7c0d3;--border:rgba(255,255,255,.14);--card:rgba(255,255,255,.055);--accent-ink:var(--stage-accent,#ffd23d);--q-gold:var(--stage-accent,#ffd23d);--q-gold-bright:color-mix(in srgb,var(--stage-accent,#ffd23d) 55%,#fff);--cta-fg:#111;
+.lf-dark{--bg:#0b1220;--bg-alt:#121c30;--fg:#f4f6fb;--fg-muted:#b7c0d3;--border:rgba(255,255,255,.14);--card:rgba(255,255,255,.055);--accent-ink:var(--stage-accent,#ffd23d);--accent-lift:var(--stage-accent,#ffd23d);--q-gold:var(--stage-accent,#ffd23d);--q-gold-bright:color-mix(in srgb,var(--stage-accent,#ffd23d) 55%,#fff);--cta-fg:#111;
  position:relative;isolation:isolate;color:var(--fg);overflow:hidden;
  background:radial-gradient(900px 440px at 88% -8%,color-mix(in srgb,var(--stage-accent,#ffd23d) 16%,transparent),transparent 62%),radial-gradient(700px 380px at 4% 108%,rgba(80,120,255,.14),transparent 60%),linear-gradient(165deg,#121c30,#0b1220 64%)}
 .lf-dark::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--stage-accent,#ffd23d) 70%,transparent),transparent);z-index:1}

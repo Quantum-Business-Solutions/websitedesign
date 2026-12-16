@@ -18,6 +18,7 @@ EXTRA_CSS2 = r"""
 .pv-lh-art .bg img,.pv-lh-art .bg video{opacity:1;object-position:70% center;animation:none;transform:none}
 .pv-lh-art .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--stage,#06122e) 92%,transparent) 0%,color-mix(in srgb,var(--stage,#06122e) 55%,transparent) 36%,transparent 68%),linear-gradient(180deg,transparent 70%,var(--stage,#06122e) 100%)}
 .pv-lh-art{min-height:min(74vh,660px)}
+.pv-lh-art .stack{display:none}.pv-lh.pv-lh-art .q-container{grid-template-columns:minmax(0,680px);padding-top:72px;padding-bottom:80px}
 .pv-lh-photo .bg::after{background:linear-gradient(90deg,color-mix(in srgb,var(--stage) 90%,transparent) 0%,color-mix(in srgb,var(--stage) 62%,transparent) 48%,color-mix(in srgb,var(--stage) 18%,transparent) 100%),linear-gradient(180deg,transparent 62%,var(--stage) 100%)}
 .pv-lh-cap{position:absolute;right:28px;bottom:22px;z-index:2;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.75);height:1.4em}
 .pv-lh-cap span{position:absolute;right:0;bottom:0;white-space:nowrap;opacity:0}

@@ -62,6 +62,15 @@ def plan(build_id: str, brief: dict, brand: dict) -> dict:
 def main() -> None:
     slug = sys.argv[1]
     dry = "--dry" in sys.argv
+    def real_hero():
+        """A ranked real photograph that is wide and crisp enough for the hero beats a generated skyline."""
+        try:
+            import subprocess
+            subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "rank_photos.py"), slug], capture_output=True, timeout=60)
+            h = json.load(open(os.path.join(ROOT, "brands", f"{slug}.photos.json"), encoding="utf-8")).get("hero")
+            return bool(h and (h.get("score") or 0) >= 60)
+        except Exception:  # noqa: BLE001
+            return False
     if os.path.exists(os.path.join(ROOT, "brands", f"{slug}.assets", "gen-hero.webp")) and "--force" not in sys.argv:
         print("art already exists for this client; keeping it (use --force to remake)"); return
     brief = json.load(open(cc.brief_path(slug), encoding="utf-8"))
@@ -81,9 +90,12 @@ def main() -> None:
     out_dir = os.path.join(ROOT, "brands", f"{slug}.assets")
     os.makedirs(out_dir, exist_ok=True)
     made = {"hero": None, "cutouts": []}
-    r = ask("image", build_id, f"{HERO_STYLE} {hero}. Colour palette: deep navy, {brand['accent']} highlights.", "hero art", size="1536x1024")
-    save_webp(r["b64"], os.path.join(out_dir, "gen-hero.webp"), 1536)
-    made["hero"] = {"file": "assets/gen-hero.webp", "w": 1536, "h": 1024, "alt": f"Generated illustration: {hero}"}
+    if real_hero():
+        print("the client has a strong photograph for the hero; no generated hero (real photography leads)")
+    else:
+        r = ask("image", build_id, f"{HERO_STYLE} {hero}. Colour palette: deep navy, {brand['accent']} highlights.", "hero art", size="1536x1024")
+        save_webp(r["b64"], os.path.join(out_dir, "gen-hero.webp"), 1536)
+        made["hero"] = {"file": "assets/gen-hero.webp", "w": 1536, "h": 1024, "alt": f"Generated illustration: {hero}"}
     for i, c in enumerate(cuts):
         try:
             r = ask("image", build_id, f"{CUT_STYLE} {c['object']}.", f"cutout {c['name']}", size="1024x1024", transparent=True)
