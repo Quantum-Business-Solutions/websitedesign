@@ -1,16 +1,12 @@
-{"scores": {"showcase": 16, "clean": 16, "press": 16},
- "fixed": [
-  "Showcase: removed the floating 'Start here' card from the hero so one button and an unobstructed photograph remain",
-  "Showcase: dropped the before/after slider whose sentence was cut off and which repeated the three-unit pitch",
-  "Showcase: moved the project gallery ahead of the stat band so proof of work comes first",
-  "Clean: removed the 'Is this you?' checklist so the Longwood case study flows straight into the four-stage timeline",
-  "All three: the FAQ now opens with the Philadelphia-area question, with five offices and four states named, and the 'Can IMS support AV we already have?' question replaces the duplicate geography one"],
- "left": [
-  "Showcase and Clean stat bands still repeat the hero figures (1994, 8x Inc. 5000, 5 offices); a single sourced endorsement band would be less repetitive",
-  "Press: the Longwood image is reused in the awards gallery and the 2026 timeline card uses a generic headset image; needs real IMS project and team photography",
-  "Clean: the eight-row services directory runs on white with no photograph; three photographic service features would read better",
-  "Clean: industry tabs may leave one label on a second row; check at 1280 and 390",
-  "Press: FAQ still asks where IMS is based right after the office map",
-  "Astra scored every direction 14; I scored 16 each and did not average. The gap is mostly repetition in the closing stretch",
-  "Image weight warnings (photo-3, photo-5, photo-11), image reuse across pages and near-duplicate location pages are untouched; they need recompression and fresh photographs",
-  "Hero images on Clean and Press are labelled placeholders, not IMS photographs"]}
+{"scores": {"showcase": 15, "clean": 14, "press": 15},
+ "fixed": ["Showcase: second stat band repeated the hero figures; replaced with Longwood by the numbers ($250M, 4,800 hours, 4 weeks to commission) with an accent phrase",
+           "Showcase: hero headline now keeps 'The room. The run.' together instead of breaking after the second 'The'"],
+ "left": ["Under 16 on Clean and below 16 on the others by my reading: not ready without the items below",
+          "Clean: eight service rows then commitment cards with no photograph; astra suggests three photographic features (not done)",
+          "Clean: markets tabs strand 'Professional and financial services' on a second line",
+          "All: five testimonials leave an empty area under the left quote; the ECOG-ACRIN story is buried",
+          "Press: Longwood photo is a general IMS interior reused as the portfolio tile; timeline 1994 and 2026 images are not archival or confirmed. Needs client photography",
+          "Press: FAQ, contact and footer run together on near identical cream grounds",
+          "Showcase: two adjacent 'One IMS' sections (wheel and four-stage flow) say similar things",
+          "Gate WARNs left: duplicate location pages, press home images 2.5 MB, image reuse across pages",
+          "Astra scored 14, 13, 14; I scored slightly higher and did not average them"]}

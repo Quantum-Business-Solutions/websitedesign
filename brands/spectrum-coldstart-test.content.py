@@ -217,9 +217,9 @@ INDUSTRIES = [
      [["Mailing day", "The appeal letter goes out on your printer.", "Devices sized for campaign volume", "Predictable costs with managed print"], ["Shared desk", "Donated laptops still need to work.", "Older equipment kept secure and usable", "A local help desk for a small staff"],
       ["Supply closet", "The router on the shelf guards your donor list.", "Backups you can actually restore", "Sign-in security and staff training"], ["Grant season", "AI can help draft the grant. Your story stays yours.", "Clear rules for what AI can touch", "Donor and client information kept out of public tools"]]],
 ]
-INDUSTRY_IMG = {"healthcare": "assets/photo-12.webp", "legal": "assets/photo-11.webp", "finance": "assets/photo-4.webp", "education": "assets/photo-11.webp", "government": "assets/photo-10.webp",
-                "manufacturing": "assets/photo-6.webp", "construction": "assets/photo-8.webp", "engineering": "assets/photo-4.webp", "real-estate": "assets/photo-12.webp",
-                "hospitality": "assets/photo-11.webp", "non-profit": "assets/photo-10.webp"}
+INDUSTRY_IMG = {"healthcare": "assets/photo-3.webp", "legal": "assets/photo-8.webp", "finance": "assets/photo-4.webp", "education": "assets/photo-3.webp", "government": "assets/photo-4.webp",
+                "manufacturing": "assets/photo-6.webp", "construction": "assets/photo-8.webp", "engineering": "assets/photo-4.webp", "real-estate": "assets/photo-6.webp",
+                "hospitality": "assets/photo-3.webp", "non-profit": "assets/photo-10.webp"}
 SVC = {s[0]: s for s in SERVICES}
 
 
@@ -452,7 +452,7 @@ def build():
          "ribbon": ["Managed IT", "Cybersecurity", "Print and document", "Web and automation"],
          "primary": {"label": "Talk to an Expert", "href": "contact.html"},
          "image": "assets/photo-3.webp", "image_alt": "Two Spectrum Technologies technicians working together at a help desk", "image_w": 1616, "image_h": 1080},
-        {"type": "hero", "id": "hero-press", "layout": "split", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "A lot has changed. {{Our commitment hasn't}}.",
+        {"type": "hero", "id": "hero-press", "layout": "split", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "A lot has changed. {{Our promise}} has not.",
          "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Trusted technology partners", "items": PARTNERS},
@@ -487,7 +487,7 @@ def build():
          "items": [{"kicker": "New to Spectrum", "title": "A no-pressure look at your technology.", "image": "assets/gen-print.webp", "alt": "Generated illustration: a technician checking printers in a bright office", "bullets": ["A free technology assessment", "IT, security and print in one conversation"], "href": "contact.html", "cta": "Talk to an Expert", "icon": "partner"},
                    {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/gen-laptop.webp", "alt": "Generated illustration: a laptop showing a monitoring dashboard", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Public sector", "title": "Buy through a contract you already hold.", "image": "assets/gen-security.webp", "alt": "Generated illustration: a security operations corner with a shield on the wall display", "bullets": ["Texas DIR and Region 19 contracts", "New Mexico and GSA contracts"], "href": "industries/government.html", "cta": "See public sector", "icon": "lock"}]},
-        {"type": "detail", "id": "mission", "eyebrow": "Our mission", "heading": "Technology that makes customers {{more productive}}", "body": "Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.", "bullets": ["Document imaging devices", "Network and IT infrastructure and software", "Website development and optimization", "Print reproduction services and related support programs"], "image": "assets/photo-11.webp"},
+        {"type": "detail", "id": "mission", "eyebrow": "Our mission", "heading": "Technology that makes customers {{more productive}}", "body": "Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.", "bullets": ["Document imaging devices", "Network and IT infrastructure and software", "Website development and optimization", "Print reproduction services and related support programs"], "image": "assets/photo-8.webp", "image_alt": "A Spectrum web and automation team member at work on code"},
         _ba("ba", "Five printers, five cartridges, {{one invoice}}", "Nobody tracking any of it", "Five printers, five different cartridges and nobody tracking any of it.",
             ["Cartridges on a credit card", "A service call here, an hour of IT time there", "Your IT person fixing printers"],
             "One predictable cost per page", "SPARK managed print: we monitor, deliver toner before you run out and fix what breaks.",
@@ -619,7 +619,7 @@ def build():
             "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions and the Replay and Pause bar in the Showcase journey is off the axis of its neighbours (qa_alignment); the Press timeline year labels render at 12px on a phone (type-floor warn).",
             "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap.",
         ],
-        "review": {"showcase": 17, "clean": 17, "press": 16},
+        "review": {"showcase": 16, "clean": 15, "press": 16},
         "footer": "Prepared for Spectrum Technologies as an internal test. Nothing here is live or indexed. Every fact comes from spectrumistechnology.com or the brief; what we could not source is listed under To confirm.",
     }
     return {"client": CLIENT, "short": SHORT, "slug": "spectrum-coldstart-test", "domain_hint": "spectrumistechnology.com", "brand": brand, "schema": schema, "nav": nav, "pages": pages, "pitch": pitch,
