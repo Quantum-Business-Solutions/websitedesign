@@ -1,0 +1,98 @@
+{
+ "showcase": {
+  "score": 14,
+  "weakest": [
+   {
+    "slice": 2,
+    "what": "The 'Already a customer' card uses a conspicuously stock-looking photograph of smiling headset operators alongside two photographs of actual AV installations. It breaks the credibility of the whole row.",
+    "fix": "Replace the headset photograph with an authentic IMS technician monitoring a room or an actual 4Sight reporting screen."
+   },
+   {
+    "slice": 2,
+    "what": "'Follow one customer from the room to the event' promises a customer story but delivers four generic process descriptions without a customer, project or result. The service wheel, process timeline and three-door cards explain substantially the same offering three times.",
+    "fix": "Replace the four-stage timeline with one documented IMS customer project, using a real installation photograph, the customer's challenge and the delivered outcome."
+   },
+   {
+    "slice": 3,
+    "what": "The oversized hardware carousel makes IMS look like a generic equipment retailer. A generated conferencing bar, projector and control panel say less about its expertise than the installations already shown above.",
+    "fix": "Replace the carousel with an annotated photograph of an IMS-installed meeting room identifying the equipment and explaining how IMS integrated it."
+   },
+   {
+    "slice": 4,
+    "what": "The most memorable customer evidence\u2014the ECOG-ACRIN story about getting an electric car through a ballroom\u2014is buried near the bottom among five lengthy testimonials, followed by an FAQ and contact form on nearly identical pale backgrounds.",
+    "fix": "Move the ECOG-ACRIN quotation directly below the statistics band as the featured customer proof and remove the remaining testimonial grid from the homepage."
+   }
+  ],
+  "wow": [
+   "The IMS-branded arena photograph and 'The room. The run. The show.' headline give the opening a genuine identity and communicate the company's three-part proposition economically.",
+   "The dark statistics band has strong numerical hierarchy, legible blue figures and a visible source. The 2025 Integrator of the Year recognition is particularly persuasive.",
+   "The eight-segment One IMS service wheel is a distinctive visual expression of the company's actual business structure, rather than another interchangeable card grid.",
+   "The five-office map, complete addresses and single telephone number make the nationwide support claim tangible.",
+   "The curved dividers, fine rules and italic blue headline accents establish a recognizable visual language without interfering with the text."
+  ]
+ },
+ "clean": {
+  "score": 15,
+  "weakest": [
+   {
+    "slice": 2,
+    "what": "The eight-card service grid immediately repeats the three service sections above it, recycling the same conference room, auditorium and event photographs. The page feels like it starts over.",
+    "fix": "Keep the three detailed service sections and replace the grid with a compact strip of links to the five additional capabilities."
+   },
+   {
+    "slice": 3,
+    "what": "The Corporate industry tab uses the rainbow-seat auditorium photograph for the third time. Its copy about annual meetings and product launches could belong to any AV supplier.",
+    "fix": "Replace the Corporate panel with a named IMS corporate installation or event, its own photograph and one specific delivery outcome."
+   },
+   {
+    "slice": 1,
+    "what": "The five-line hero headline gives most of the first screen to a general statement about client success. The actual offer is relegated to a tiny uppercase eyebrow and supporting paragraph.",
+    "fix": "Lead with 'We build the room, keep it running and stage the event.' Retain the existing client-success statement as supporting copy."
+   },
+   {
+    "slice": 3,
+    "what": "The five customer testimonials create a second substantial proof section after the sourced Longwood figures. The memorable electric-car-in-the-ballroom story competes with four less distinctive endorsements.",
+    "fix": "Keep the ECOG-ACRIN quotation as a single featured customer story alongside Event Staging and move the other four endorsements off the home page."
+   }
+  ],
+  "wow": [
+   "The Longwood Reimagined band is the strongest visual moment: luminous blue figures on navy, a named project, a source and a meaningful commissioning reduction from ten weeks to four.",
+   "The IMS-branded arena photograph immediately establishes the scale of the company's event work without relying on generic stock imagery.",
+   "The alternating service photographs, fine hairlines and blue italic headline accents give the clean direction a consistent editorial identity.",
+   "The electric-car-in-the-ballroom testimonial is unusually specific, human and memorable. It demonstrates the team's resourcefulness better than a marketing claim could.",
+   "The Design, Build, Run, Stage sequence makes the relationship between IMS's three business units understandable."
+  ]
+ },
+ "press": {
+  "score": 15,
+  "weakest": [
+   {
+    "slice": 2,
+    "what": "The history timeline undermines its own credibility. The 1994 founding is illustrated with a modern IMS-branded arena, 2012 reuses the Streaming Services photograph, and 2026 introduces a stock-looking headset team.",
+    "fix": "Replace the timeline photographs with dated IMS archival material, using typography alone for milestones without authentic photographs."
+   },
+   {
+    "slice": 3,
+    "what": "The statistics band immediately repeats the timeline's 1994 founding, 2025 award and eight Inc. 5000 listings. Two consecutive dark sections spend nearly a screen telling the same story.",
+    "fix": "Move the statistics band directly beneath the opening project feature and retain the timeline as the later company-history section."
+   },
+   {
+    "slice": 1,
+    "what": "The photograph accompanying the $250M Longwood Reimagined feature is the same generic-looking presentation room used again for Systems Integration. The flagship project deserves unmistakable visual evidence.",
+    "fix": "Replace the lead photograph with a verified Longwood Reimagined installation image that shows the venue and IMS's work in context."
+   },
+   {
+    "slice": 4,
+    "what": "The FAQ opens with 'What is One IMS?' after the hero, company introduction, timeline and four-stage diagram have already explained the three business units. The closing stretch feels repetitive rather than useful.",
+    "fix": "Remove that question and open the FAQ with 'Can IMS support AV we already have?' followed by a concrete answer about taking over an existing installation."
+   }
+  ],
+  "wow": [
+   "The opening masthead, fine rules, newspaper-style project hierarchy and blue italic serif create a convincing editorial identity for an AV company.",
+   "The Longwood feature's 4,800 hours and commissioning reduced from ten weeks to four give the opening real commercial substance.",
+   "The asymmetric services mosaic fills its rows cleanly and makes the breadth of IMS's work immediately visible.",
+   "The ECOG-ACRIN testimonial about getting an electric car through a ballroom is memorable, specific and far more persuasive than a conventional endorsement.",
+   "The genuine team photograph with the Integrator of the Year award gives the company a human identity worth showing customers."
+  ]
+ }
+}
