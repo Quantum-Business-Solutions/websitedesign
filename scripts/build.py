@@ -154,6 +154,15 @@ def main(argv=None):
     sh([sys.executable, os.path.join(HERE, "dedupe_assets.py"), out])
     package_size(out)
 
+    # the hub's three cards each show their direction's first screen: one clipped screenshot per direction (1440 x 810)
+    os.makedirs(os.path.join(out, "screenshots"), exist_ok=True)
+    for t in cfg["themes"]:
+        d = t.replace("Quantum ", "").lower()
+        page = os.path.join(out, d, "index.html")
+        if os.path.exists(page):
+            subprocess.run(["node", os.path.join(HERE, "_clip.mjs"), page, "1440", "body", "0", "810",
+                            os.path.join(out, "screenshots", f"{d.replace(' ', '-')}-home-1440.jpg")], cwd=HERE, text=True, capture_output=True)
+
     if a.shots:
         os.makedirs(os.path.join(out, "screenshots"), exist_ok=True)
         for w, name in ((1280, "hub-1280"), (390, "hub-390")):

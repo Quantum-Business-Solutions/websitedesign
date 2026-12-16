@@ -87,8 +87,8 @@ def hub(content, themes, recommend, base, roles, standard, client_tokens, out_di
         face = (tok.get("--q-serif") or nat.get("--q-serif") or "").split(",")[0].strip().strip("'\"")
         rec = '<span class="rec">our recommendation</span>' if t == recommend else ""
         thumb = f"screenshots/{_slug(t)}-home-1440.jpg"
-        has_thumb = bool(out_dir) and os.path.exists(os.path.join(out_dir, thumb))
-        thumb_html = (f'<a class="thumb" href="{_slug(t)}/index.html" target="_blank" rel="noopener"><img src="{thumb}" alt="{_e(short)} home page at desktop width" width="720" height="450" loading="lazy"></a>'
+        has_thumb = bool(out_dir)  # build.py writes the screenshot right after the render
+        thumb_html = (f'<a class="thumb" href="{_slug(t)}/index.html" target="_blank" rel="noopener"><img src="{thumb}" alt="{_e(short)} home page at desktop width" width="720" height="405" onerror="this.parentNode.remove()"></a>'
                       if has_thumb else "")
         specs.append(
             '<article class="dir">' + thumb_html + '<div class="dir-h">'
@@ -173,7 +173,8 @@ html{{scroll-padding-top:80px}}
 .top{{background:var(--chrome);position:sticky;top:0;z-index:20}}
 @media(max-width:900px){{.top{{position:static}}html{{scroll-padding-top:12px}}}}.top .wrap{{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}}.top img{{height:36px}}
 .top nav{{display:flex;gap:4px;flex-wrap:wrap}}.top nav a{{color:rgba(255,255,255,.82);text-decoration:none;font-size:13.5px;padding:10px 10px;border-radius:8px;min-height:44px;display:inline-flex;align-items:center}}.top nav a:hover{{color:#fff;background:rgba(255,255,255,.08)}}
-.wrap{{max-width:1040px;margin:0 auto;padding:0 24px}}
+.wrap{{max-width:1040px;margin:0 auto;padding:0 24px}}.wrap.wide{{max-width:1240px}}
+section.first{{padding:16px 0 30px}}.first .eyebrow{{margin:0 0 6px;font-size:12px}}.first h1{{font-size:clamp(26px,3.4vw,38px);max-width:none;margin:0 0 6px}}.first .lead{{margin:0 0 16px;font-size:15.5px;max-width:78ch}}.first .dir{{padding:12px;gap:10px;border-radius:12px}}.first .dir-h p{{margin:2px 0 0;font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}}.first .dir-h .n{{display:none}}.first .dir h2.h3{{font-size:20px;display:inline}}.first .dirs{{gap:14px}}.first .thumb{{aspect-ratio:16/9}}.first .thumb img{{object-fit:cover;object-position:top;width:100%;height:auto;border-radius:8px;display:block}}.first .btn{{margin:0}}.first .specd{{display:none}}
 section{{padding:64px 0;border-bottom:1px solid var(--border)}}
 .eyebrow{{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink);font-weight:600;margin:0 0 14px}}
 h1{{font-size:clamp(32px,5vw,52px);line-height:1.04;letter-spacing:-.02em;margin:0 0 16px;text-wrap:balance;max-width:20ch}}
@@ -230,9 +231,10 @@ select{{max-width:100%}}
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap"><img src="{_e(hub_logo)}" alt="{_e(content["client"])}" height="36" width="99"><nav aria-label="Sections"><a href="#three">The three</a>{'<a href="#pick">Our pick</a>' if recommend else ''}<a href="#compare">Compare</a><a href="#search">Search</a>{seo["nav"] if seo else ""}<a href="#every">Every page</a><a href="#plan">The plan</a><a href="#turn">Your turn</a>{ds_link}</nav></div></header>
 <main id="main">
-<section><div class="wrap"><p class="eyebrow">Quantum Business Solutions for {_e(content["client"])}</p><h1>Same site. Three ways to design it.</h1>
-<p class="lead">Each one is the whole site, not a home page and two mockups: every page is built and live in all three. The words are the same in all three and the composition is not, so the decision in front of you is about direction, not copy. Open any one, then use the Directions tab at the edge of the page to flip between all three without losing your place.</p></div></section>
-<section id="three"><div class="wrap">{three_head}<div class="dirs">{"".join(specs)}</div>{pick_html}</div></section>
+<section class="first"><div class="wrap wide"><p class="eyebrow">Quantum Business Solutions for {_e(content["client"])}</p><h1>Same site. Three ways to design it.</h1>
+<p class="lead">The whole site in each, every page live. Same words, different composition.</p>
+<div id="three" class="dirs">{"".join(specs)}</div></div></section>
+<section id="choose"><div class="wrap">{three_head}{pick_html}</div></section>
 <section id="compare"><div class="wrap"><p class="eyebrow">Side by side</p><h2>The same page, all three at once</h2><div class="cmp-bar"><label for="cmp">Pick a page</label><select id="cmp">{page_opts}</select></div><p class="cmp-note">Side by side needs a wider screen. On a phone, open each direction from the cards above.</p><div class="frames">{frames}</div></div></section>
 {search_html}
 <section id="heard"><div class="wrap"><p class="eyebrow">What we found</p><h2>And what we would do about it</h2><ul>{found}</ul></div></section>
