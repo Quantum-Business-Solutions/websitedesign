@@ -193,12 +193,12 @@ CD_CSS = r"""
 .cd-tt{position:absolute;left:0;right:0;bottom:0;padding:22px 22px 20px;display:grid;gap:6px;justify-items:start}
 .cd-tt b{font-family:var(--q-sans);font-weight:800;font-size:clamp(20px,1.7vw,26px);line-height:1.12;letter-spacing:-.02em;color:#fff}.cd-tile.big .cd-tt b{font-size:clamp(28px,2.8vw,40px)}
 .cd-no{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--q-gold)}
-.cd-tx{font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.84);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-height:0;opacity:0;transition:max-height .4s,opacity .4s}
-.cd-tile.big .cd-tx,.cd-tile.wide .cd-tx,.cd-tile.full .cd-tx,.cd-tile.half .cd-tx{max-height:5em;opacity:1}
-.cd-tile a:hover .cd-tx,.cd-tile a:focus-visible .cd-tx{max-height:5em;opacity:1}
+.cd-tx{font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.84);overflow:hidden;max-height:0;opacity:0;transition:max-height .4s,opacity .4s}
+.cd-tile.big .cd-tx,.cd-tile.wide .cd-tx,.cd-tile.full .cd-tx,.cd-tile.half .cd-tx{max-height:9em;opacity:1}
+.cd-tile a:hover .cd-tx,.cd-tile a:focus-visible .cd-tx{max-height:9em;opacity:1}
 .cd-go{position:absolute;right:18px;top:-48px;width:44px;height:44px;border-radius:50%;background:var(--q-gold);color:var(--cta-fg);display:grid;place-items:center;font-weight:800;transform:translateX(8px);opacity:0;transition:.3s}
 .cd-tile a:hover .cd-go,.cd-tile a:focus-visible .cd-go{opacity:1;transform:none}.cd-tile a:focus-visible{outline:3px solid var(--q-gold);outline-offset:3px}
-@media(hover:none){.cd-tx{max-height:5em;opacity:1}.cd-go{opacity:1;transform:none}}
+@media(hover:none){.cd-tx{max-height:9em;opacity:1}.cd-go{opacity:1;transform:none}}
 @media(max-width:1024px){.cd-tgrid,.cd-tgrid[data-n]{grid-template-columns:repeat(2,minmax(0,1fr))}.cd-tile.third,.cd-tile.half{grid-column:auto}.cd-tile.third:last-child,.cd-tile.half:last-child{grid-column:1/-1}.cd-tile.big a{min-height:420px}.cd-tile a{min-height:260px}}
 @media(max-width:600px){.cd-tgrid,.cd-tgrid[data-n]{grid-template-columns:1fr}.cd-tile.big,.cd-tile.wide,.cd-tile.full,.cd-tile.third,.cd-tile.half{grid-column:auto;grid-row:auto}.cd-tile.big a,.cd-tile a{min-height:240px}}
 

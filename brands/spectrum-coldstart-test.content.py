@@ -438,9 +438,9 @@ def build():
     pages.append({"file": "index.html", "title": f"Managed IT, Cybersecurity and Print in El Paso | {CLIENT}",
         "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",
         "compose": {
-            "showcase": ["hero", "partners", "proofband", "voices", "range", "wheel", "journey", "doors", "map", "faq", "contact"],
+            "showcase": ["hero", "partners", "proofband", "voices", "wheel", "range", "journey", "doors", "map", "faq", "contact"],
             "clean": ["hero-light", "partners", "proofband-l", "feat-print", "feat-sec", "services", "flow-desk", "doors-l", "markets", "voices", "faq", "contact"],
-            "press": ["hero-press", "story", "feat-print", "voices", "services", "range", "proofband-l", "flow-sec", "leaders", "partners", "map", "faq", "contact"]},
+            "press": ["hero-press", "feat-print", "voices", "services", "range", "story", "proofband-l", "flow-sec", "leaders", "partners", "map", "faq", "contact"]},
         "sections": [
         {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office runs on}}.",
          "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",

@@ -167,6 +167,11 @@ def _recipe_checks(content: dict, d: str) -> list:
         n = sum(1 for t in types if t in R.get("pitch_modules", []))
         if n > R.get("showcase_max_pitch_modules", 2):
             out.append(("WARN", d, f"showcase home tells the pitch {n} times (wheel, before and after, process, timeline); keep two"))
+        gen = [s for s in secs if s.get("type") in ("showcase3d", "story3d", "model3d")
+               and "generated" in json.dumps(s.get("intro", "")).lower()]
+        svc = next((i for i, t in enumerate(types) if t in ("wheel", "services", "tiles")), None)
+        if gen and svc is not None and secs.index(gen[0]) < svc:
+            out.append(("WARN", d, "showcase shows generated product art before the services; put it after them or use photographs of the real work"))
     return out
 
 def check(content: dict, dslugs: list) -> list:

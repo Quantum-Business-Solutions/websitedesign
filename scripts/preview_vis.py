@@ -34,8 +34,10 @@ VIS_CSS += r"""
 VIS_CSS += r"""
 /* Leadership cards: monogram was absolute, so a long name or title rode up over the initials. Now it is a normal block. */
 .p2-lp{justify-content:flex-start}
-.p2-lmono{position:static;margin:-20px -20px 14px;height:128px;flex:none}
-@media(max-width:768px){.p2-lmono{height:96px;margin-bottom:12px}}
+.p2-lp{min-height:0;justify-content:flex-start;gap:6px}
+.p2-lmono{position:static;margin:0 0 12px;width:52px;height:52px;flex:none;border:0;border-radius:50%}
+.p2-lmono em{font-size:20px;letter-spacing:0}
+@media(max-width:768px){.p2-lmono{margin-bottom:8px}}
 /* Timeline entries with no photo: a short band, not a full-height empty card, on phones */
 @media(max-width:767px){.pv-tl2 li .img.ph{aspect-ratio:auto;height:64px}}
 @media(max-width:768px){.p2-lgrid > li:last-child:nth-child(odd){grid-column:1/-1}}
@@ -80,4 +82,21 @@ VIS_CSS += r"""
 /* phones: the fixed Directions pill and sticky bar must never cover the last footer links, and the pill text must hold AA contrast */
 @media(max-width:640px){body:has(.pv-switch-m) .q-footer{padding-bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 .pv-switch-m summary{color:#fff}}
+"""
+
+VIS_CSS += r"""
+/* Leadership with no portraits: one even grid of compact cards (monogram chip, name, title). No oversized lead card, no wall of initials. */
+.pv-dark .pv-lead{grid-template-columns:repeat(3,minmax(0,1fr))}
+.pv-dark .pv-lead .q-card,.pv-dark .pv-lead .q-card:first-child{grid-column:auto;flex-direction:row;align-items:center;gap:16px;min-height:0;padding:18px 20px}
+.pv-dark .pv-lead .av,.pv-dark .pv-lead .q-card:first-child .av{width:52px;height:52px;border-radius:50%;font-size:19px;letter-spacing:0;flex:none}
+.pv-dark .pv-lead .q-card:first-child h3,.pv-dark .pv-lead .q-card h3{font-size:19px}
+.pv-dark .pv-lead .q-card:last-child:nth-child(4n){grid-column:auto}
+@media(max-width:900px){.pv-dark .pv-lead{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pv-dark .pv-lead{grid-template-columns:1fr}}
+"""
+VIS_CSS += r"""
+/* the same compact monogram on the light grounds (Clean, Press) */
+.pv-lead .q-card .av{width:56px;height:56px;font-size:20px;flex:none}
+.pv-lead[style*="--cols:2"] .q-card{grid-template-columns:56px 1fr;padding:18px 20px}
+.pv-lead[style*="--cols:3"] .q-card{grid-template-columns:56px 1fr}
 """

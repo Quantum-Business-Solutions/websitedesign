@@ -2,8 +2,8 @@
  "facts": {
   "partners": false,
   "photos": true,
-  "service_lines": false,
-  "offices": false,
+  "service_lines": true,
+  "offices": true,
   "published_quotes": null,
   "published_cases": null
  },
@@ -39,7 +39,7 @@
      "services"
     ],
     "from": "Kelly, Van Ausdall",
-    "status": "skip",
+    "status": "use",
     "needs": "service_lines"
    },
    {
@@ -115,7 +115,7 @@
      "hqmap"
     ],
     "from": "all",
-    "status": "skip",
+    "status": "use",
     "needs": "offices"
    },
    {
@@ -193,7 +193,7 @@
      "tiles"
     ],
     "from": "Kelly",
-    "status": "skip",
+    "status": "use",
     "needs": "service_lines"
    },
    {
@@ -240,7 +240,7 @@
      "locations"
     ],
     "from": "all",
-    "status": "skip",
+    "status": "use",
     "needs": "offices"
    },
    {
@@ -308,7 +308,7 @@
      "wheel"
     ],
     "from": "Kelly",
-    "status": "skip",
+    "status": "use",
     "needs": "service_lines"
    },
    {
@@ -364,7 +364,7 @@
      "locations"
     ],
     "from": "all",
-    "status": "skip",
+    "status": "use",
     "needs": "offices"
    },
    {
