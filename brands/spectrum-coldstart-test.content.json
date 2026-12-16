@@ -488,7 +488,7 @@
      "image_w": 1920,
      "image_h": 1081,
      "eyebrow": "Since 1903",
-     "heading": "A lot has changed. {{Our commitment hasn't}}.",
+     "heading": "A lot has changed. {{Our promise}} has not.",
      "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
      "primary": {
       "label": "Talk to an Expert",
@@ -985,7 +985,8 @@
       "Website development and optimization",
       "Print reproduction services and related support programs"
      ],
-     "image": "assets/photo-11.webp"
+     "image": "assets/photo-8.webp",
+     "image_alt": "A Spectrum web and automation team member at work on code"
     },
     {
      "type": "beforeafter",
@@ -1164,7 +1165,7 @@
         "Tighter HIPAA security rules are proposed.",
         "Texas requires AI disclosure in care."
        ],
-       "image": "assets/photo-12.webp",
+       "image": "assets/photo-3.webp",
        "image_alt": "Healthcare",
        "href": "industries/healthcare.html",
        "link_label": "Healthcare solutions"
@@ -1178,7 +1179,7 @@
         "Confidentiality is a technology question now.",
         "The Texas Bar has spoken on AI."
        ],
-       "image": "assets/photo-11.webp",
+       "image": "assets/photo-8.webp",
        "image_alt": "Legal",
        "href": "industries/legal.html",
        "link_label": "Legal solutions"
@@ -1206,7 +1207,7 @@
         "Texas districts must have a cybersecurity plan.",
         "AI training is now on the calendar."
        ],
-       "image": "assets/photo-11.webp",
+       "image": "assets/photo-3.webp",
        "image_alt": "Education",
        "href": "industries/education.html",
        "link_label": "Education solutions"
@@ -1220,7 +1221,7 @@
         "Texas created a Cyber Command.",
         "AI training now reaches local government."
        ],
-       "image": "assets/photo-10.webp",
+       "image": "assets/photo-4.webp",
        "image_alt": "Government",
        "href": "industries/government.html",
        "link_label": "Government solutions"
@@ -3010,7 +3011,7 @@
         "Texas now limits where records can live.",
         "Tighter HIPAA security rules are proposed."
        ],
-       "image": "assets/photo-12.webp",
+       "image": "assets/photo-3.webp",
        "image_alt": "Healthcare",
        "href": "industries/healthcare.html",
        "link_label": "Healthcare solutions"
@@ -3024,7 +3025,7 @@
         "Cloud files carry the same duty.",
         "Confidentiality is a technology question now."
        ],
-       "image": "assets/photo-11.webp",
+       "image": "assets/photo-8.webp",
        "image_alt": "Legal",
        "href": "industries/legal.html",
        "link_label": "Legal solutions"
@@ -3052,7 +3053,7 @@
         "Buying through contracts you already use.",
         "Texas districts must have a cybersecurity plan."
        ],
-       "image": "assets/photo-11.webp",
+       "image": "assets/photo-3.webp",
        "image_alt": "Education",
        "href": "industries/education.html",
        "link_label": "Education solutions"
@@ -3066,7 +3067,7 @@
         "Buy through the contracts you already use.",
         "Texas created a Cyber Command."
        ],
-       "image": "assets/photo-10.webp",
+       "image": "assets/photo-4.webp",
        "image_alt": "Government",
        "href": "industries/government.html",
        "link_label": "Government solutions"
@@ -3122,7 +3123,7 @@
         "Agents work from everywhere.",
         "Wire fraud follows the closing."
        ],
-       "image": "assets/photo-12.webp",
+       "image": "assets/photo-6.webp",
        "image_alt": "Real Estate",
        "href": "industries/real-estate.html",
        "link_label": "Real Estate solutions"
@@ -3136,7 +3137,7 @@
         "Guests expect the Wi-Fi to work.",
         "Card security rules got stricter."
        ],
-       "image": "assets/photo-11.webp",
+       "image": "assets/photo-3.webp",
        "image_alt": "Hospitality",
        "href": "industries/hospitality.html",
        "link_label": "Hospitality solutions"
@@ -3316,7 +3317,7 @@
       "Serving this region since 1903, from three local offices",
       "Core services for healthcare: Copiers & Printers, Managed IT, Cybersecurity"
      ],
-     "image": "assets/photo-12.webp",
+     "image": "assets/photo-3.webp",
      "flip": true
     },
     {
@@ -3501,7 +3502,7 @@
       "Serving this region since 1903, from three local offices",
       "Core services for legal: Copiers & Printers, Managed IT, Cybersecurity"
      ],
-     "image": "assets/photo-11.webp",
+     "image": "assets/photo-8.webp",
      "flip": true
     },
     {
@@ -3871,7 +3872,7 @@
       "Serving this region since 1903, from three local offices",
       "Core services for education: Managed Print Services, Imaging & Asset Tagging, Cybersecurity"
      ],
-     "image": "assets/photo-11.webp",
+     "image": "assets/photo-3.webp",
      "flip": true
     },
     {
@@ -4056,7 +4057,7 @@
       "Serving this region since 1903, from three local offices",
       "Core services for government: Copiers & Printers, Managed IT, Cybersecurity"
      ],
-     "image": "assets/photo-10.webp",
+     "image": "assets/photo-4.webp",
      "flip": true
     },
     {
@@ -4796,7 +4797,7 @@
       "Serving this region since 1903, from three local offices",
       "Core services for real estate: Copiers & Printers, Managed IT, Cybersecurity"
      ],
-     "image": "assets/photo-12.webp",
+     "image": "assets/photo-6.webp",
      "flip": true
     },
     {
@@ -4981,7 +4982,7 @@
       "Serving this region since 1903, from three local offices",
       "Core services for hospitality: Managed Print Services, Managed IT, Cybersecurity"
      ],
-     "image": "assets/photo-11.webp",
+     "image": "assets/photo-3.webp",
      "flip": true
     },
     {
@@ -5962,8 +5963,8 @@
    "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
   ],
   "review": {
-   "showcase": 17,
-   "clean": 17,
+   "showcase": 16,
+   "clean": 15,
    "press": 16
   },
   "footer": "Prepared for Spectrum Technologies as an internal test. Nothing here is live or indexed. Every fact comes from spectrumistechnology.com or the brief; what we could not source is listed under To confirm."

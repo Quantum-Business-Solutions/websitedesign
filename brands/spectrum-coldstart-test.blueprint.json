@@ -3,7 +3,7 @@
   "partners": true,
   "photos": true,
   "service_lines": false,
-  "offices": true,
+  "offices": false,
   "published_quotes": null,
   "published_cases": null
  },
@@ -115,7 +115,7 @@
      "hqmap"
     ],
     "from": "all",
-    "status": "use",
+    "status": "skip",
     "needs": "offices"
    },
    {
@@ -240,7 +240,7 @@
      "locations"
     ],
     "from": "all",
-    "status": "use",
+    "status": "skip",
     "needs": "offices"
    },
    {
@@ -364,7 +364,7 @@
      "locations"
     ],
     "from": "all",
-    "status": "use",
+    "status": "skip",
     "needs": "offices"
    },
    {

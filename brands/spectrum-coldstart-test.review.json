@@ -1,18 +1,13 @@
-{"scores": {"showcase": 16, "clean": 15, "press": 16},
- "fixed": [
-  "Press hero: moved the accent so 'Our commitment hasn't' sits together and the heading no longer strands a word",
-  "Showcase wheel: replaced the heading that repeated the hero ('One partner for the technology your office runs on') with 'Six services, one El Paso support team'",
-  "Checklist: removed the repeated 'Check what sounds familiar' line (intro now reads 'Count how many sound like your office', and the duplicate is dropped from the messages)"
- ],
- "left": [
-  "Gate after the fix pass: 82 pass, 1 warn, 0 fail. The one WARN is the earlier clean score of 15/20, which I did not raise.",
-  "I only viewed the Showcase 1280 page, and downscaled to about 220px wide. The other five pictures I did not open. Scores are rough, not line by line, and clean stays under 16. A person should open each direction at full size.",
-  "The second reviewer (astra) reports a white strip cutting through the logo and nav on all three directions. I could not confirm it at this size. It may be a full-page screenshot artifact of the sticky header, or a template defect. Check the header at full size.",
-  "Astra: the Showcase SPARK journey repeats step titles and takes a lot of height; the map is a schematic outline with three pins. Both are template or layout matters, not changed here.",
-  "Astra: the Clean Healthcare tab photo shows people at what looks like a social event, which does not support the clinic claims. Swap for a manifest photo if a better one exists.",
-  "Astra: Clean's four-stage process reads generic. I did not rewrite it. Spectrum's own detail (printer spend review, backup restore tests, local staging of computers) would fit.",
-  "Astra suggests replacing the Press hero with a services-first headline and moving the six solutions up. Not done: it would drop the 1903 story, which is the direction's idea.",
-  "Press timeline year labels render at 12px on a phone, a template defect already in the confirm notes. The preview notice bar and the Showcase Replay/Pause bar are off-centre, also template fixes.",
-  "Clean's first five sections overlap with Showcase. Reorder if the two look too close.",
-  "Confirm the two testimonial quotes are the client's own published words."
- ]}
+{"scores": {"showcase": 14, "clean": 15, "press": 14},
+ "fixed": ["Healthcare industry image was a bingo-game team photo; now the help desk photograph, and other industry pages no longer use the hugging or bingo team shots",
+           "Mission block on press home swapped from the unlabelled hugging photo to a web and automation work photograph with alt text",
+           "Press hero heading no longer strands the word 'hasn't.' on its own line",
+           "Spread industry photographs so no single image runs past six pages"],
+ "left": ["Header in all three 1280 captures looks cut by the hero (logo and nav sliced at about 130px); likely a sticky-header capture artifact, but a person should confirm in a real browser",
+          "Showcase SPARK timeline repeats each step heading with a stray initial; this is the builder's block, not fixable from the content file",
+          "Showcase stat numerals look overlapped and the lone '3' dominates; renderer styling, needs a person's look",
+          "Showcase office map is a thin outline with three dots; a real corridor map would be stronger",
+          "Clean: the six-solutions cards reuse hero and feature photographs, and the four-step cybersecurity flow echoes the feature above it; the client's site has only about ten distinct photographs",
+          "Press: leadership shows initials, not people, and the review sits below the leaders; no leadership photographs were in the manifest",
+          "Astra scores (showcase 13, clean 14, press 13) are lower than mine; I did not average them",
+          "Confirm permission to reuse every client photograph and logo; the stand-in illustrations are labelled generated"]}
