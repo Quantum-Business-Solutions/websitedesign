@@ -530,7 +530,7 @@ HERO_CAPTIONS = ["Corporate general session, staged by IMS", "U.S. Squash nation
 HERO_STATS = [["1994", "Founded"], ["2025", "Integrator of the Year"], ["8x", "Inc. 5000"], ["5", "Offices, four states"]]
 
 HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integration. Managed Services. Event Staging.",
-                "heading": "The room. The run. {{The show.}}",
+                "heading": "The room.\u00a0The\u00a0run. {{The\u00a0show.}}",
                 "subhead": "Our success is defined by our clients' ability to look and sound their very best. IMS designs the room, keeps it running and stages the event, as one award-winning company.",
                 "primary": {"label": "Talk to IMS", "href": "contact.html"}, "secondary": {"label": "See the work", "href": "#work"},
                 "art": False, "image": "assets/photo-5.jpg", "image_w": 1920, "image_h": 780,
@@ -657,12 +657,11 @@ def build():
          "items": WHEEL_ITEMS, "panel_eyebrow": "Hover a segment", "link_label": "See the service", "hub": "One IMS", "hub_sub": "three units", "ring": "LOOK AND SOUND YOUR VERY BEST"},
         SERVICES_LIST, BA_VENDORS, FLOW_HOME, AWARDS_SEC, HISTORY, MAP, VOICES_SEC, HOME_FAQ, CONTACT,
         # Direction-specific modules (each from facts above): a proof band for Showcase, and for Clean a checklist, one case study and industry tabs.
-        {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "On the record", "heading": "Thirty-two years, and the industry has noticed.",
-         "items": [{"n": "1994", "text": True, "label": "Founded", "sub": "As IMS, Inc., in the Philadelphia area"},
-                   {"n": "5", "count": 5, "label": "Commercial Integrator award projects", "sub": "Each year from 2021 to 2025"},
-                   {"n": "8", "count": 8, "label": "Inc. 5000 listings", "sub": "2012 to 2017, 2019 and 2024"},
-                   {"n": "5", "count": 5, "label": "Offices", "sub": "In Pennsylvania, Florida, Texas and California"}],
-         "foot": "Figures as stated on imsts.com."},
+        {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "Longwood Reimagined", "heading": "One project, {{by the numbers}}.",
+         "items": [{"n": "$250M", "text": True, "label": "Project value", "sub": "Best Large Venue Project, 2025"},
+                   {"n": "4,800", "text": True, "label": "Hours on site and in the shop", "sub": "More than 4,800"},
+                   {"n": "4", "count": 4, "label": "Weeks to commission", "sub": "Down from ten"}],
+         "foot": "Figures from the Longwood Reimagined case study on imsts.com."},
         {"type": "checklist", "id": "is-this-you", "alt": True, "eyebrow": "Is this you?", "heading": "Signs your rooms and events need {{one accountable team}}",
          "intro": "Five signs we hear on first calls.",
          "items": ["Three vendors for the install, the support and the event, and nobody owns the whole result",
@@ -851,7 +850,7 @@ def build():
                      ["/managed-services and managedservices.imsts.com", "/services/managed-services", "managed AV services; the subdomain folds in"],
                      ["/lp/case-study-*", "the work, on every direction", "the five award projects"]],
             "note": "Rankings or traffic by a date. Those depend on the market and on what you publish after launch. What we promise is that nothing about the build is the reason they do not come, and that the same analysis is re-run at 30, 60 and 90 days."},
-        "review": {"showcase": 16, "clean": 16, "press": 16},
+        "review": {"showcase": 15, "clean": 15, "press": 15},
         "confirm": [
             "Legal name: the careers page says IMS Technology Services, LLC and the About page says the company began as IMS, Inc. Schema uses IMS Technology Services.",
                         "Logo: the header uses IMS_Logo.png from imsts.com, 140 pixels wide, so it softens on high-density screens. Please send the logo as a vector, and a white version for dark backgrounds.",
