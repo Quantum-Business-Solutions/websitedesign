@@ -73,7 +73,6 @@
    "phone_href": "tel:+16103611870"
   },
   "social": {
-   "linkedin": "https://www.linkedin.com/company/artcheck-ims",
    "youtube": "https://www.youtube.com/user/imsav",
    "facebook": "https://www.facebook.com/IMSESandSI",
    "x": "https://twitter.com/IMSEventStaging"
@@ -193,7 +192,6 @@
   "org_logo": "https://www.imsts.com/sites/default/files/IMS_Logo.png",
   "org_description": "IMS Technology Services designs and installs AV and collaboration systems, runs them through Managed Services, and stages live, virtual and hybrid events. Founded in 1994, headquartered in Garnet Valley, Pennsylvania.",
   "sameAs": [
-   "https://www.linkedin.com/company/artcheck-ims",
    "https://www.youtube.com/user/imsav",
    "https://www.facebook.com/IMSESandSI",
    "https://twitter.com/IMSEventStaging"
@@ -440,7 +438,6 @@
      "flow",
      "services",
      "story",
-     "awards",
      "map",
      "faq",
      "contact"
@@ -487,8 +484,8 @@
      },
      "image": "assets/photo-2.jpg",
      "image_alt": "A general session hall set with LED screens and a long center aisle, staged by IMS",
-     "image_w": 1600,
-     "image_h": 656,
+     "image_w": 1903,
+     "image_h": 780,
      "badge": {
       "value": "2025",
       "label": "Integrator of the Year"
@@ -573,8 +570,8 @@
      },
      "art": false,
      "image": "assets/photo-5.jpg",
-     "image_w": 1600,
-     "image_h": 650,
+     "image_w": 1920,
+     "image_h": 780,
      "alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS",
      "note": "",
      "network": false,
@@ -1427,8 +1424,8 @@
      },
      "image": "assets/photo-4.jpg",
      "image_alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "wheel",
@@ -1710,8 +1707,8 @@
      },
      "image": "assets/photo-11.jpg",
      "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 658
+     "image_w": 1920,
+     "image_h": 790
     },
     {
      "type": "cards",
@@ -1960,8 +1957,8 @@
      },
      "image": "assets/photo-9.jpg",
      "image_alt": "Two wall displays in a meeting room, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "cards",
@@ -2172,8 +2169,8 @@
      },
      "image": "assets/photo-10.jpg",
      "image_alt": "A general session stage with three wide LED screens, staged by IMS",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "cards",
@@ -2411,8 +2408,8 @@
      },
      "image": "assets/photo-7.jpg",
      "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "cards",
@@ -2638,8 +2635,8 @@
      },
      "image": "assets/photo-3.jpg",
      "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
-     "image_w": 1600,
-     "image_h": 659
+     "image_w": 1903,
+     "image_h": 784
     },
     {
      "type": "cards",
@@ -2817,8 +2814,8 @@
      },
      "image": "assets/photo-6.jpg",
      "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "cards",
@@ -2997,8 +2994,8 @@
      },
      "image": "assets/photo-4.jpg",
      "image_alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "cards",
@@ -3171,8 +3168,8 @@
      },
      "image": "assets/photo-2.jpg",
      "image_alt": "A general session hall set with LED screens and a long center aisle, staged by IMS",
-     "image_w": 1600,
-     "image_h": 656
+     "image_w": 1903,
+     "image_h": 780
     },
     {
      "type": "cards",
@@ -3409,8 +3406,8 @@
      ],
      "image": "assets/photo-11.jpg",
      "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 658,
+     "image_w": 1920,
+     "image_h": 790,
      "flip": true,
      "list_with_text": true
     },
@@ -3606,8 +3603,8 @@
      ],
      "image": "assets/photo-9.jpg",
      "image_alt": "Two wall displays in a meeting room, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 651,
+     "image_w": 1920,
+     "image_h": 781,
      "flip": true,
      "list_with_text": true
     },
@@ -3801,8 +3798,8 @@
      ],
      "image": "assets/photo-7.jpg",
      "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
-     "image_w": 1600,
-     "image_h": 650,
+     "image_w": 1920,
+     "image_h": 780,
      "flip": true,
      "list_with_text": true
     },
@@ -3975,8 +3972,8 @@
      ],
      "image": "assets/photo-3.jpg",
      "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
-     "image_w": 1600,
-     "image_h": 659,
+     "image_w": 1903,
+     "image_h": 784,
      "flip": true,
      "list_with_text": true
     },
@@ -4175,8 +4172,8 @@
      ],
      "image": "assets/photo-5.jpg",
      "image_alt": "A large sporting venue with an LED ribbon board and truss lighting, systems designed and integrated by IMS",
-     "image_w": 1600,
-     "image_h": 650,
+     "image_w": 1920,
+     "image_h": 780,
      "flip": true,
      "list_with_text": true
     },
@@ -4310,8 +4307,8 @@
      },
      "image": "assets/photo-3.jpg",
      "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
-     "image_w": 1600,
-     "image_h": 659
+     "image_w": 1903,
+     "image_h": 784
     },
     {
      "type": "resources",
@@ -4524,8 +4521,8 @@
      },
      "image": "assets/photo-7.jpg",
      "image_alt": "A tiered conference theater in an exposed-brick building, with colored seating and three large displays",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "detail",
@@ -4701,8 +4698,8 @@
      },
      "image": "assets/photo-3.jpg",
      "image_alt": "A two-story LED video wall above a campus dining hall, integrated by IMS in West Chester, Pennsylvania",
-     "image_w": 1600,
-     "image_h": 659
+     "image_w": 1903,
+     "image_h": 784
     },
     {
      "type": "detail",
@@ -4878,8 +4875,8 @@
      },
      "image": "assets/photo-6.jpg",
      "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "detail",
@@ -5055,8 +5052,8 @@
      },
      "image": "assets/photo-10.jpg",
      "image_alt": "A general session stage with three wide LED screens, staged by IMS",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "detail",
@@ -5232,8 +5229,8 @@
      },
      "image": "assets/photo-9.jpg",
      "image_alt": "Two wall displays in a meeting room, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "detail",
@@ -5409,8 +5406,8 @@
      },
      "image": "assets/photo-11.jpg",
      "image_alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
-     "image_w": 1600,
-     "image_h": 658
+     "image_w": 1920,
+     "image_h": 790
     },
     {
      "type": "detail",
@@ -5582,8 +5579,8 @@
      },
      "image": "assets/photo-1.jpg",
      "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
-     "image_w": 1600,
-     "image_h": 651,
+     "image_w": 1920,
+     "image_h": 781,
      "badge": {
       "value": "2025",
       "label": "Integrator of the Year"
@@ -5863,8 +5860,8 @@
      },
      "image": "assets/photo-1.jpg",
      "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "stats",
@@ -6177,8 +6174,8 @@
      },
      "image": "assets/photo-1.jpg",
      "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "values",
@@ -6311,8 +6308,8 @@
      },
      "image": "assets/photo-1.jpg",
      "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "map",
@@ -6504,8 +6501,8 @@
      },
      "image": "assets/photo-1.jpg",
      "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "cards",
@@ -6680,8 +6677,8 @@
      },
      "image": "assets/photo-4.jpg",
      "image_alt": "A stage with IMS branded LED screens and purple lighting, staged by IMS",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "cards",
@@ -6856,8 +6853,8 @@
      },
      "image": "assets/photo-6.jpg",
      "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "cards",
@@ -7208,8 +7205,8 @@
      },
      "image": "assets/photo-6.jpg",
      "image_alt": "A branded stage set with blue and orange lighting and LED cross panels, staged by IMS",
-     "image_w": 1600,
-     "image_h": 650
+     "image_w": 1920,
+     "image_h": 780
     },
     {
      "type": "cards",
@@ -7433,8 +7430,8 @@
      },
      "image": "assets/photo-1.jpg",
      "image_alt": "The IMS team in the headquarters lobby, with the 2025 Integrator of the Year award",
-     "image_w": 1600,
-     "image_h": 651
+     "image_w": 1920,
+     "image_h": 781
     },
     {
      "type": "contact",
@@ -7642,6 +7639,7 @@
    "Award badges: the 2026 Commercial Integrator badge and the SCN Top 50 2026 badge are the files published on imsts.com. The other awards wall medallions (2021 to 2025, Integrator of the Year) are typeset rings, not the marks the awarding bodies issue. Send the official files and confirm you may show them. The SCN 2026 listing is taken from the badge file on imsts.com; confirm the years 2023 to 2026.",
    "Typeface: imsts.com loads Open Sans and Roboto (read from its stylesheets); Showcase and Clean use Open Sans headings with Roboto body, Press uses Playfair Display (the house type). Client Command did not return a measured brand block for this build, so the accent #004B8D comes from the logo file and the blue header bar of the live site. Confirm against your brand guide.",
    "Corners: the live theme mixes 0, 3 and 4 pixel radii and a 30 pixel pill on some buttons; 4 pixels is used for cards and buttons. Confirm.",
+   "LinkedIn: no company page URL is published in the sources read, so none is shown or listed in schema sameAs. Send the page address.",
    "Open items from the gate are listed in qa.json and read by a person before the link goes.",
    "Generated art: the three hardware cutouts in the Showcase range section are generated illustrations, labelled as such, with no brand marks. They are not IMS products; replace them with IMS product photography. The Showcase hero is IMS's own photograph; the generated skyline from art.json is not used.",
    "Visual review: the scores in pitch review (16, 15, 16) are one reviewer pass on the contact sheet, not a full rubric walk; a person should rescore. The alignment script flags the preview notice bar as off-centre on all three directions (template), and Press shows five small texts under 13px at 390.",

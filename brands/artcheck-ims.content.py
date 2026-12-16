@@ -586,7 +586,7 @@ def build():
         "launcher": {"label": "Already a customer?", "eyebrow": "Reach your account team", "title": "What do you need today?",
                      "links": [["Call 610-361-1870", PHONE_HREF], ["Managed Services", "services/managed-services.html"], ["Plan an event", "services/event-staging.html"], ["Contact", "contact.html"]],
                      "note": "Your IMS account manager picks it up.", "phone": PHONE, "phone_href": PHONE_HREF},
-        "social": {"linkedin": "https://www.linkedin.com/company/artcheck-ims", "youtube": "https://www.youtube.com/user/imsav", "facebook": "https://www.facebook.com/IMSESandSI", "x": "https://twitter.com/IMSEventStaging"},
+        "social": {"youtube": "https://www.youtube.com/user/imsav", "facebook": "https://www.facebook.com/IMSESandSI", "x": "https://twitter.com/IMSEventStaging"},
         "tagline": "Award-winning systems integration, managed services and event staging since 1994. Headquartered in Garnet Valley, Pennsylvania.",
         "footer_columns": [
             {"title": "Services", "links": [[s[1], f"services/{s[0]}.html"] for s in SERVICES]},
@@ -597,7 +597,7 @@ def build():
     }
     schema = {"org_name": CLIENT, "org_url": SITE, "org_logo": f"{SITE}/sites/default/files/IMS_Logo.png",
               "org_description": "IMS Technology Services designs and installs AV and collaboration systems, runs them through Managed Services, and stages live, virtual and hybrid events. Founded in 1994, headquartered in Garnet Valley, Pennsylvania.",
-              "sameAs": ["https://www.linkedin.com/company/artcheck-ims", "https://www.youtube.com/user/imsav", "https://www.facebook.com/IMSESandSI", "https://twitter.com/IMSEventStaging"],
+              "sameAs": ["https://www.youtube.com/user/imsav", "https://www.facebook.com/IMSESandSI", "https://twitter.com/IMSEventStaging"],
               "telephone": "+1-610-361-1870", "founded": FOUNDED, "slogan": "Our success is defined by our clients' ability to look and sound their very best.",
               "short_name": SHORT, "title_city": "Philadelphia",
               "cities": ["Garnet Valley", "Philadelphia", "Linwood", "Orlando", "Plano", "Westlake Village", "Pennsylvania", "PA"],
@@ -619,7 +619,7 @@ def build():
                   "compose": {
                       "showcase": ["hero", "partners", "proofband", "work", "wheel", "ba-one", "flow", "voices", "faq", "contact"],
                       "clean": ["hero-light", "partners", "cs", "is-this-you", "flow", "services", "seal", "markets", "awards", "voices", "faq", "contact"],
-                      "press": ["hero-press", "press-about", "work", "voices-press", "flow", "services", "story", "awards", "map", "faq", "contact"]},
+                      "press": ["hero-press", "press-about", "work", "voices-press", "flow", "services", "story", "map", "faq", "contact"]},
                   "sections": [
         {"type": "hero", "id": "hero-light", "layout": "split", "eyebrow": "Systems Integration. Managed Services. Event Staging.", "stats": HERO_STATS,
          "ribbon": ["2025 Integrator of the Year", "SCN Top 50 Systems Integrators, 2023 to 2025", "ISO/IEC 27001:2022"],
@@ -857,7 +857,8 @@ def build():
                         "Award badges: the 2026 Commercial Integrator badge and the SCN Top 50 2026 badge are the files published on imsts.com. The other awards wall medallions (2021 to 2025, Integrator of the Year) are typeset rings, not the marks the awarding bodies issue. Send the official files and confirm you may show them. The SCN 2026 listing is taken from the badge file on imsts.com; confirm the years 2023 to 2026.",
                         "Typeface: imsts.com loads Open Sans and Roboto (read from its stylesheets); Showcase and Clean use Open Sans headings with Roboto body, Press uses Playfair Display (the house type). Client Command did not return a measured brand block for this build, so the accent #004B8D comes from the logo file and the blue header bar of the live site. Confirm against your brand guide.",
                         "Corners: the live theme mixes 0, 3 and 4 pixel radii and a 30 pixel pill on some buttons; 4 pixels is used for cards and buttons. Confirm.",
-                        "Open items from the gate are listed in qa.json and read by a person before the link goes.",
+                        "LinkedIn: no company page URL is published in the sources read, so none is shown or listed in schema sameAs. Send the page address.",
+    "Open items from the gate are listed in qa.json and read by a person before the link goes.",
                         "Generated art: the three hardware cutouts in the Showcase range section are generated illustrations, labelled as such, with no brand marks. They are not IMS products; replace them with IMS product photography. The Showcase hero is IMS's own photograph; the generated skyline from art.json is not used.",
                         "Visual review: the scores in pitch review (16, 15, 16) are one reviewer pass on the contact sheet, not a full rubric walk; a person should rescore. The alignment script flags the preview notice bar as off-centre on all three directions (template), and Press shows five small texts under 13px at 390.",
             "Facts in this build come from an earlier crawl of imsts.com (9 and 10 November 2026) and were not re-read. Spot check the five case studies, the team list, the testimonials and the claims listed in the claims register.",
