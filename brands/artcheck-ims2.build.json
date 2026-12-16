@@ -1,0 +1,16 @@
+{
+ "content": "brands/artcheck-ims2.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "IMS's whole story in one scroll: a layered hero, the hardware, one company in three units, and a walk from the room to the event. The most sales-forward of the three.",
+  "Clean": "For the IT and facilities buyer: one project by the numbers, a photo feature for each business unit, and the services as tiles. The fastest to scan.",
+  "Press": "For the heritage story: thirty-two years and the award record, told in an editorial serif."
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/7e09c2f00b62dcacc90bac4462f88a5e",
+ "out": "../out-artcheck-ims2"
+}
