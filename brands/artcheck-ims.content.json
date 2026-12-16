@@ -407,10 +407,9 @@
     "showcase": [
      "hero",
      "partners",
-     "proofband",
      "work",
+     "proofband",
      "wheel",
-     "ba-one",
      "flow",
      "voices",
      "faq",
@@ -420,7 +419,6 @@
      "hero-light",
      "partners",
      "cs",
-     "is-this-you",
      "flow",
      "services",
      "seal",
@@ -592,19 +590,7 @@
        "5",
        "Offices, four states"
       ]
-     ],
-     "card_a": {
-      "eyebrow": "Start here",
-      "title": "Planning a room or an event?",
-      "body": "One form reaches all three business units, and a person calls you back.",
-      "items": [
-       "Systems Integration",
-       "Managed Services",
-       "Event Staging"
-      ],
-      "href": "contact.html",
-      "label": "Talk to IMS"
-     }
+     ]
     },
     {
      "type": "detail",
@@ -1176,6 +1162,10 @@
      "heading": "Questions we get on the first call",
      "items": [
       [
+       "Do you work outside the Philadelphia area?",
+       "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."
+      ],
+      [
        "What is One IMS?",
        "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."
       ],
@@ -1184,8 +1174,8 @@
        "Headquarters are at 3055 McCann Farm Drive in Garnet Valley, Pennsylvania. Event Staging is in Linwood, Pennsylvania, with offices in Orlando, Plano and Westlake Village."
       ],
       [
-       "Do you work outside the Philadelphia area?",
-       "Yes. Many customers are in Greater Philadelphia, and IMS serves the northeast and customers nationally."
+       "Can IMS support AV we already have?",
+       "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."
       ],
       [
        "Can one company really build the room and run the event?",
@@ -7351,6 +7341,10 @@
      "heading": "Common questions",
      "items": [
       [
+       "Do you work outside the Philadelphia area?",
+       "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."
+      ],
+      [
        "What is One IMS?",
        "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."
       ],
@@ -7359,8 +7353,8 @@
        "Headquarters are at 3055 McCann Farm Drive in Garnet Valley, Pennsylvania. Event Staging is in Linwood, Pennsylvania, with offices in Orlando, Plano and Westlake Village."
       ],
       [
-       "Do you work outside the Philadelphia area?",
-       "Yes. Many customers are in Greater Philadelphia, and IMS serves the northeast and customers nationally."
+       "Can IMS support AV we already have?",
+       "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."
       ],
       [
        "Can one company really build the room and run the event?",
@@ -7629,7 +7623,7 @@
   },
   "review": {
    "showcase": 16,
-   "clean": 15,
+   "clean": 16,
    "press": 16
   },
   "confirm": [

@@ -539,6 +539,7 @@ HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integr
                 "stats": HERO_STATS,
                 "card_a": {"eyebrow": "Start here", "title": "Planning a room or an event?", "body": "One form reaches all three business units, and a person calls you back.",
                            "items": ["Systems Integration", "Managed Services", "Event Staging"], "href": "contact.html", "label": "Talk to IMS"}}
+HERO_LAYERED.pop("card_a")
 HISTORY = {"type": "timeline", "id": "story", "eyebrow": "Since 1994", "heading": "From IMS, Inc. to One IMS",
            "intro": "Founded by Jill and John Renninger, and growing and profitable every year since.",
            "items": [["1994", "Founded as IMS, Inc.", "Jill and John Renninger start the company in the Philadelphia area. It has grown and been profitable every year since.", "assets/event-show-control.jpg"],
@@ -561,9 +562,10 @@ SEAL = {"type": "seal", "id": "seal", "eyebrow": "What every IMS customer gets",
         "intro": "Six commitments behind every room, every program and every show.", "items": SEAL_ITEMS}
 VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "Customers, in their own words", "items": VOICES}
 HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the first call", "items": [
+    ["Do you work outside the Philadelphia area?", "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
     ["Where is IMS based?", "Headquarters are at 3055 McCann Farm Drive in Garnet Valley, Pennsylvania. Event Staging is in Linwood, Pennsylvania, with offices in Orlando, Plano and Westlake Village."],
-    ["Do you work outside the Philadelphia area?", "Yes. Many customers are in Greater Philadelphia, and IMS serves the northeast and customers nationally."],
+    ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
     ["Can one company really build the room and run the event?", "That is the point of IMS. A town hall can run in a room IMS designed, installed and monitors, staged by a crew that knows it."],
     ["Which certifications does IMS hold?", "AVIXA AV Provider of Excellence (APEx), InfoComm Diamond level certification and ISO/IEC 27001:2022, with field technicians certified across the major manufacturers."]]}
 CONTACT = {"type": "contact", "id": "contact", "heading": "Ready to look and sound your best?",
@@ -617,8 +619,8 @@ def build():
     pages.append({"file": "index.html", "title": f"AV Integration, Managed AV and Event Staging, Philadelphia | {CLIENT}",
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "compose": {
-                      "showcase": ["hero", "partners", "proofband", "work", "wheel", "ba-one", "flow", "voices", "faq", "contact"],
-                      "clean": ["hero-light", "partners", "cs", "is-this-you", "flow", "services", "seal", "markets", "awards", "voices", "faq", "contact"],
+                      "showcase": ["hero", "partners", "work", "proofband", "wheel", "flow", "voices", "faq", "contact"],
+                      "clean": ["hero-light", "partners", "cs", "flow", "services", "seal", "markets", "awards", "voices", "faq", "contact"],
                       "press": ["hero-press", "press-about", "work", "voices-press", "flow", "services", "story", "map", "faq", "contact"]},
                   "sections": [
         {"type": "hero", "id": "hero-light", "layout": "split", "eyebrow": "Systems Integration. Managed Services. Event Staging.", "stats": HERO_STATS,
@@ -849,7 +851,7 @@ def build():
                      ["/managed-services and managedservices.imsts.com", "/services/managed-services", "managed AV services; the subdomain folds in"],
                      ["/lp/case-study-*", "the work, on every direction", "the five award projects"]],
             "note": "Rankings or traffic by a date. Those depend on the market and on what you publish after launch. What we promise is that nothing about the build is the reason they do not come, and that the same analysis is re-run at 30, 60 and 90 days."},
-        "review": {"showcase": 16, "clean": 15, "press": 16},
+        "review": {"showcase": 16, "clean": 16, "press": 16},
         "confirm": [
             "Legal name: the careers page says IMS Technology Services, LLC and the About page says the company began as IMS, Inc. Schema uses IMS Technology Services.",
                         "Logo: the header uses IMS_Logo.png from imsts.com, 140 pixels wide, so it softens on high-density screens. Please send the logo as a vector, and a white version for dark backgrounds.",
