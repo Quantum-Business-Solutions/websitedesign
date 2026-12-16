@@ -1,33 +1,33 @@
 {
  "showcase": {
-  "score": 13,
+  "score": 14,
   "weakest": [
    {
     "slice": 3,
-    "what": "The comparison slider visibly cuts off the sentence after 'a rental house for the'. It also repeats the One IMS proposition immediately after the service wheel and immediately before the four-stage timeline.",
-    "fix": "Remove the comparison slider and incorporate its strongest point, one contract and one accountable team, into the four-stage timeline introduction."
+    "what": "The comparison slider cuts off the sentence after \u2018a rental house for the\u2019. It also repeats the three-business-unit pitch immediately after the service wheel and immediately before the four-stage timeline.",
+    "fix": "Remove the comparison slider and move its strongest point, \u2018The team that built the room supports the event in it\u2019, into the timeline introduction."
    },
    {
     "slice": 1,
-    "what": "The hero contains three 'Talk to IMS' buttons including the navigation, a secondary link and a floating card that repeats the three services. The heavily darkened photograph struggles to sell the spectacular work IMS actually produces.",
-    "fix": "Remove the floating 'Start here' card and let the venue photograph occupy the right side of the hero unobstructed."
+    "what": "The first screen has three \u2018Talk to IMS\u2019 buttons, a secondary \u2018See the work\u2019 link and a floating \u2018Start here\u2019 panel that obscures the venue photograph. The sales prompts compete with the headline.",
+    "fix": "Remove the floating panel and retain one primary hero button beneath the introduction, leaving the right half of the photograph unobstructed."
    },
    {
     "slice": 1,
-    "what": "The oversized statistics section repeats the founding year, Inc. 5000 count and office count already shown in the hero. Its dark blue numerals have weak contrast against navy, and the actual project photography is pushed further down.",
-    "fix": "Consolidate the statistics into the hero's existing four-column row, retain the source attribution and move the award-winning project gallery directly below the technology strip."
+    "what": "The dark statistics section repeats three of the four figures already shown in the hero. Its oversized blue numerals have weak contrast, and the smaller 1994 sits noticeably lower than the other figures.",
+    "fix": "Replace the second statistics band with a single sourced 2025 Integrator of the Year endorsement and bring the project gallery forward."
    },
    {
     "slice": 4,
-    "what": "The final stretch becomes a succession of pale, text-heavy sections. The FAQ opens with another explanation of One IMS, and the contact section repeats the same headset icon and generic white background. The italic headline signature has disappeared after the hero.",
-    "fix": "Replace the white contact section with a navy closing panel featuring an IMS event photograph and the headline 'Ready for your next show?' with 'show' italicised."
+    "what": "The FAQ opens with \u2018What is One IMS?\u2019, answering a question the page has already addressed repeatedly. The FAQ and contact sections also repeat the same headset icon and curved white divider, making the closing stretch feel templated.",
+    "fix": "Lead the FAQ with \u2018Do you work outside the Philadelphia area?\u2019 and give the answer concrete detail about the five offices across Pennsylvania, Florida, Texas and California."
    }
   ],
   "wow": [
-   "The asymmetric project gallery is the strongest selling section. Named venues, award categories and years make the work feel specific to IMS rather than interchangeable AV marketing.",
-   "The service wheel gives the three-business-unit proposition a memorable visual identity, with a useful conventional link list alongside it.",
-   "The ECOG-ACRIN testimonial about getting an electric car through a ballroom is unusually vivid, credible customer proof that demonstrates what the staging team actually handles.",
-   "The hero's 'The room. The run. The show.' has a distinctive cadence and connects the three business units in a way that could become an ownable brand line."
+   "\u2018The room. The run. The show.\u2019 is a memorable, client-specific headline that captures the relationship between IMS\u2019s three businesses.",
+   "The asymmetric project gallery is the strongest section. Named installations, award categories and years give the photographs commercial credibility, and all seven tiles fit without an orphan.",
+   "The circular One IMS service selector gives the eight offerings a distinctive visual identity rather than another interchangeable card grid.",
+   "The ECOG-ACRIN testimonial about rolling an electric car through a ballroom is unusually vivid evidence of what IMS crews actually do for customers."
   ]
  },
  "clean": {
@@ -35,31 +35,30 @@
   "weakest": [
    {
     "slice": 2,
-    "what": "The four-stage diagram, eight service rows and six commitment cards create an entire screen of white, text-heavy explanation. An audiovisual company goes this long without showing anything audiovisual.",
-    "fix": "Replace the eight-row service directory with three photographed service features showing an IMS installation, a managed room and a live production. Move the remaining services to the services page."
+    "what": "The four-stage timeline, eight-row service directory and six commitment cards run consecutively on white. An entire screenful of AV services goes by without showing a single installation or event. The directory reads like an expanded navigation menu.",
+    "fix": "Replace the eight-row directory with three photographic service features showing an IMS installation, a monitored room and a staged event. Move the remaining service links to the service pages."
    },
    {
     "slice": 1,
-    "what": "The strongest project, Longwood Reimagined, is presented as a quotation and four spreadsheet-like boxes. The $250M project and 100,000+ feet of cable deserve more visual prominence than the generic five-checkbox diagnostic below.",
-    "fix": "Replace the checkbox section with a full-width photograph of the completed Longwood installation and integrate the existing project figures and attributed quotation into that feature."
+    "what": "The five-checkbox 'Is this you?' section interrupts the momentum of the Longwood Gardens case study with a generic sales qualification exercise. The tiny checkboxes and detached 'Talk to IMS' link make it feel unfinished.",
+    "fix": "Remove the checklist and bring the four-stage One IMS timeline directly after Longwood, connecting the project results to how IMS delivers them."
    },
    {
     "slice": 3,
-    "what": "The six-market navigation strands 'Professional and financial services' on a second line by itself, visibly breaking the otherwise disciplined grid.",
-    "fix": "Arrange the six industry choices in two balanced rows of three, retaining the active blue underline."
+    "what": "The industry navigation leaves 'Professional and financial services' stranded on a second row. Below it, eight award cards repeat nearly identical circular badges, and the SCN date range extends to 2026 despite the earlier claim ending in 2025.",
+    "fix": "Arrange the six industry selectors in two balanced rows of three, and reduce the awards display to four verified distinctions with consistent dates."
    },
    {
-    "slice": 3,
-    "what": "Eight award cards immediately followed by five testimonials make the lower page feel like a credentials archive. The SCN recognition also says 2023 to 2026 here but 2023 to 2025 near the hero.",
-    "fix": "Keep the four most recent awards with verified dates, follow them with the distinctive ECOG-ACRIN electric-car testimonial, and move the remaining credentials to Why IMS."
+    "slice": 4,
+    "what": "The testimonial column trails down one side into a large empty space, followed by another long white FAQ section. By the contact form, the repeated headset icon and generic 'Ready to look and sound your best?' headline have lost the visual energy of the opening.",
+    "fix": "Keep the distinctive ECOG-ACRIN testimonial and two shorter customer quotes, then move the contact form immediately below them, with the FAQ after the form."
    }
   ],
   "wow": [
-   "The IMS-branded arena photograph immediately establishes real production scale and makes the hero unmistakably theirs.",
-   "The Longwood Gardens quotation names Michael Parisi and pairs his endorsement with unusually specific delivery figures, including commissioning compressed from ten weeks to four.",
-   "The navy typography, blue italic emphasis and fine rules give the opening screen a restrained, credible corporate identity.",
-   "The Design, Build, Run, Stage sequence makes the relationship between the three IMS business units easy to understand.",
-   "The electric-car-through-the-ballroom testimonial is memorable, human and far more persuasive than a generic claim about customer service."
+   "The IMS-branded convention hall photograph immediately establishes the scale of the company's event staging capabilities. The blue italic 'their very best' gives the opening a recognizable voice.",
+   "Longwood Reimagined is the strongest section on the page. Michael Parisi's attributed endorsement alongside 4,800+ labor hours, 100,000+ feet of cable and commissioning compressed from ten weeks to four makes the expertise tangible.",
+   "The Design, Build, Run, Stage sequence communicates the advantage of using one company across three business units more clearly than the service directory does.",
+   "The ECOG-ACRIN customer's story about an electric car being delivered through the ballroom is memorable, credible and much more persuasive than a conventional testimonial."
   ]
  },
  "press": {
@@ -67,31 +66,31 @@
   "weakest": [
    {
     "slice": 2,
-    "what": "\u201cFrom the room, to the run, to the event\u201d repeats the opening proposition, then \u201cEverything from the install to the event\u201d repeats it again across eight service rows. The middle of the page becomes a catalogue.",
-    "fix": "Keep the four-stage diagram, put the relevant service links inside each stage and remove the separate eight-row directory."
+    "what": "\u201cFrom the room, to the run, to the event\u201d repeats the hero and \u201cOne Company\u201d section, then immediately gives way to another eight-item services directory. The page spends three sections explaining the same business structure.",
+    "fix": "Replace the four-step diagram and eight-row directory with three linked business-unit entries, each anchored by a named IMS project and a concrete deliverable."
    },
    {
     "slice": 1,
-    "what": "The most prominent photograph, used twice for Longwood Reimagined, shows an ordinary-looking room with rectangular screens. It does little to sell the scale of a $250M transformation.",
-    "fix": "Lead with a verified wide photograph of the completed Longwood Gardens installation that shows the technology in its architectural setting, and use a different detail shot in the project grid."
+    "what": "The Longwood Reimagined photograph shows a fairly ordinary interior with display screens, then reappears as the largest image in the awards gallery. Neither placement conveys the scale of a $250M garden transformation.",
+    "fix": "Lead with a wide, verified Longwood Gardens installation photograph that shows the AV work in its architectural setting, reserving the current interior shot for the case study."
    },
    {
     "slice": 3,
-    "what": "The eight award badges repeat the project gallery and timeline immediately above them. The 2026 timeline photograph also looks like generic headset stock photography beside the much more credible 2025 IMS team portrait.",
-    "fix": "Replace the badge grid with a compact, linked awards record alongside the timeline, and use an actual IMS operations-team photograph for 2026."
+    "what": "The 2026 timeline card uses a generic-looking image of headset operators beside the highly specific 2025 IMS team photograph. It makes the newest milestone feel less credible than the previous one.",
+    "fix": "Replace the headset image with a photograph of the actual IMS managed-services team or monitoring operation."
    },
    {
     "slice": 4,
-    "what": "The FAQ opens with \u201cWhat is One IMS?\u201d after the page has already explained the three business units several times. Two more questions repeat the office map directly above.",
-    "fix": "Replace the three introductory questions with practical buying questions about taking over an existing AV installation, after-hours monitoring and event-production lead times, using confirmed IMS answers."
+    "what": "The FAQ asks where IMS is based and whether it works outside Philadelphia immediately after a nationwide map and five complete office addresses. The repeated information stretches an already long cream-background closing sequence.",
+    "fix": "Remove both geography questions and replace them with one practical buying question about support for an existing AV installation."
    }
   ],
   "wow": [
-   "The opening masthead, fine rules, cream ground and blue italic headline establish a convincing editorial identity rather than a conventional AV contractor homepage.",
-   "The Longwood commissioning detail, from ten weeks to four, is unusually persuasive evidence of delivery capability.",
-   "The asymmetric navy project gallery gives the page its strongest visual moment, with a clear lead project and a fully occupied grid.",
-   "The attributed ECOG-ACRIN testimonial about rolling an electric car through a ballroom is memorable, specific and much more convincing than a generic endorsement.",
-   "The five-office map paired with actual addresses and individual office links makes the national footprint tangible."
+   "The opening masthead, fine rules, warm paper ground and blue italic headline give the Press direction a convincing editorial identity.",
+   "The Longwood commissioning detail\u2014ten weeks compressed to four\u2014is unusually persuasive evidence placed early in the page.",
+   "The navy awards gallery has a strong lead-story hierarchy, a fully occupied grid and genuinely varied project photography.",
+   "The ECOG-ACRIN testimonial about rolling an electric car through a ballroom is memorable, attributed and unmistakably specific to event production.",
+   "The five-office map and address directory make the nationwide support claim tangible."
   ]
  }
 }
