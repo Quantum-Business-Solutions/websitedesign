@@ -1327,6 +1327,30 @@ def _h1_fit(m):
     return f'<h1 class="{cls}"{m.group(1)}>{m.group(2)}</h1>'
 
 
+def _plain_repeat_tiles(body):
+    """A service tile whose photograph already appeared higher on the same page is drawn as a plain accent tile, so no
+    page shows one picture twice (the reviewer reads that as a page that starts over)."""
+    seen = set()
+    pos = 0
+    out = []
+    for m in re.finditer(r'<li class="cd-tile ([^"]*)"><a href="([^"]*)">(<img src="([^"]+)"[^>]*>)?', body):
+        out.append(body[pos:m.start()])
+        # images earlier in the page that are not tile images
+        for im in re.finditer(r'<img src="([^"]+)"', body[pos:m.start()]):
+            seen.add(im.group(1))
+        src = m.group(4)
+        if src and src in seen:
+            out.append(f'<li class="cd-tile {m.group(1)} cd-plain"><a href="{m.group(2)}">')
+        else:
+            out.append(m.group(0))
+            if src:
+                seen.add(src)
+        pos = m.end()
+    out.append(body[pos:])
+    return "".join(out)
+
+
+
 def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir, dslug):
     recommend = None  # house rule: no recommended direction (design/guardrails.md)
     b = content["brand"]
@@ -1383,6 +1407,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
     if any(x["type"] in ("leadform", "contact") for x in secs) and secs and secs[-1]["type"] == "cta":
         secs = secs[:-1]   # two "start with the assessment" blocks in a row read as a template bug
     body = "".join(RENDER[s["type"]](s, ctx) for s in secs)
+    body = _plain_repeat_tiles(body)
     body = re.sub(r'<h1 class="q-h1"([^>]*)>(.*?)</h1>', _h1_fit, body, flags=re.S)
     body = preview_signature.convert_markers(body)
     wow = preview_wow.uses(secs)   # the opt-in sections bring their own CSS and JS, and only to pages that use them

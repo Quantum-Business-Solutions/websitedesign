@@ -100,3 +100,13 @@ VIS_CSS += r"""
 .pv-lead[style*="--cols:2"] .q-card{grid-template-columns:56px 1fr;padding:18px 20px}
 .pv-lead[style*="--cols:3"] .q-card{grid-template-columns:56px 1fr}
 """
+VIS_CSS += r"""
+/* a tile whose photograph already appeared on the page: plain accent ground instead of a repeat */
+.cd-tile.cd-plain a{background:linear-gradient(150deg,color-mix(in srgb,var(--stage-accent,#2f6bff) 34%,#0b1220),#0b1220 70%)}
+"""
+VIS_CSS += r"""
+.cd-tile.cd-plain a{min-height:200px;border-top:3px solid var(--stage-accent,#2f6bff)}
+.cd-tile.cd-plain .cd-tx{max-height:9em;opacity:1}
+.cd-tile.cd-plain .cd-tt{position:static;padding:24px 22px;height:100%;align-content:end}
+@media(max-width:1024px){.cd-tile.cd-plain a{min-height:170px}}
+"""
