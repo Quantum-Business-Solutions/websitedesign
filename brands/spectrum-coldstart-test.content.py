@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """Spectrum Technologies (El Paso, TX and Las Cruces, NM): three directions. Every fact is from spectrumistechnology.com
 (fetched 14 Dec 2026) or the brief. Anything not sourced is on pitch["confirm"].
@@ -225,18 +226,21 @@ SVC = {s[0]: s for s in SERVICES}
 
 # ------------------------------------------------------------------ helpers
 def desc(text, n=155):
+    """A meta description: whole sentences up to the limit, never a clipped one."""
     if len(text) <= n:
         return text
-    cut = text[:n]
-    return cut[:cut.rfind(" ")].rstrip(",;:") + "."
+    out = ""
+    for sent in re.split(r"(?<=[.?]) ", text):
+        if len((out + " " + sent).strip()) > n:
+            break
+        out = (out + " " + sent).strip()
+    return out or text[:n].rsplit(" ", 1)[0].rstrip(",;:") + "."
 
 
 def brief(text, n=150):
-    if len(text) <= n:
-        return text
-    cut = text[:n]
-    i = max(cut.rfind(". "), cut.rfind("? "))
-    return cut[:i + 1] if i > 60 else cut[:cut.rfind(" ")].rstrip(",;:") + "."
+    """A blurb for a tile or card: the first whole sentence. Never cut a sentence to fit (a clipped line reads as a publishing error)."""
+    first = re.split(r"(?<=[.?]) ", text.strip(), maxsplit=1)[0]
+    return first if first.endswith((".", "?")) else first.rstrip(",;:") + "."
 
 
 def plain(t):
@@ -511,7 +515,7 @@ def build():
         {"type": "resources", "id": "industries", "alt": True, "heading": "Industries we serve", "intro": "Technology shaped around the way each industry operates.",
          "items": [[i[1], i[1], brief(i[3], 100), f"{i[1]} solutions", f"industries/{i[0]}.html"] for i in INDUSTRIES[:6]]},
         {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "The leadership team at Spectrum.", "people": LEADERS},
-        {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "ring": 18,
+        {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "In customers' own words", "items": [t[:3] for t in HOME_VOICES]},
         {"type": "faq", "id": "faq", "alt": True, "heading": "Questions we get on the first call", "items": [
@@ -553,7 +557,7 @@ def build():
     pages.append({"file": "locations.html", "title": f"Locations in El Paso and Las Cruces | {CLIENT}", "description": "Two Spectrum offices in El Paso and one in Las Cruces, New Mexico. Addresses, phone numbers and hours.",
         "sections": [
         {"type": "hero", "layout": "centered", "eyebrow": "Locations", "heading": "Three offices, {{one local team}}.", "subhead": f"Two in El Paso, one in Las Cruces. {HOURS}.", "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
-        {"type": "map", "heading": "Where we are", "intro": "Pin positions are approximate.", "region": REGION, "ring": 18,
+        {"type": "map", "heading": "Where we are", "intro": "Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "locations", "alt": True, "detailed": True, "heading": "Addresses and phone", "intro": HOURS + ".", "items": [[l[1], l[2], l[3], l[4], l[5]] for l in LOCATIONS]},
         {"type": "cards", "eyebrow": "Reaching us", "heading": "Which office, which number", "items": [["El Paso", f"Two offices, on Pellicano Dr. and Doniphan Dr. Call {PHONE}."], ["Las Cruces", f"One office, on Commerce Dr. Call {PHONE_LC}."], ["Hours", HOURS + "."], ["Existing customers", "Use the Customer Portal, or call the office nearest you."]]},

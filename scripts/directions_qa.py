@@ -161,6 +161,10 @@ def main(argv=None):
     NOTE = re.compile(r"\b(each has its own page|see the (design|layout)|this (section|page|block) (shows|lists|explains|covers)|placeholder|lorem|tbd)\b", re.I)
     notes = [(w, t[:60]) for w, t in visible if NOTE.search(t)]
     g.add("WARN", "design-note-copy", f"{len(notes)} lines read like notes about the design, e.g. {notes[0]}", notes[0][0]) if notes else g.ok("design-note-copy")
+    # a sentence cut off to fit a tile: ends on a joining word or an adjective that needs a noun
+    CUT = re.compile(r"\b(a|an|the|and|or|of|with|your|our|that|dedicated)\.$", re.I)
+    cuts = [(w, t[-50:]) for w, t in visible if len(t) >= 40 and CUT.search(t.strip())]
+    g.add("WARN", "cut-off-copy", f"{len(cuts)} lines end mid-sentence, e.g. {cuts[0]}", cuts[0][0]) if cuts else g.ok("cut-off-copy")
     dashes = sorted({w for w, t in visible if "—" in t or "–" in t})
     g.add("FAIL", "em-dash", f"em or en dashes on {len(dashes)} pages", ", ".join(dashes[:4])) if dashes else g.ok("em-dash")
     bangs = sorted({w for w, t in visible if "!" in t})

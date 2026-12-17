@@ -1,3 +1,4 @@
+import re
 #!/usr/bin/env python3
 """IMS Technology Services: the three website directions, as data.
 
@@ -370,19 +371,22 @@ INDUSTRIES = [
 ]
 
 # ------------------------------------------------------------------ helpers
-def desc(text, n=158):
+def desc(text, n=155):
+    """A meta description: whole sentences up to the limit, never a clipped one."""
     if len(text) <= n:
         return text
-    cut = text[:n]
-    return cut[:cut.rfind(" ")].rstrip(",;:") + "."
+    out = ""
+    for sent in re.split(r"(?<=[.?]) ", text):
+        if len((out + " " + sent).strip()) > n:
+            break
+        out = (out + " " + sent).strip()
+    return out or text[:n].rsplit(" ", 1)[0].rstrip(",;:") + "."
 
 
 def brief(text, n=150):
-    if len(text) <= n:
-        return text
-    cut = text[:n]
-    i = max(cut.rfind(". "), cut.rfind("? "))
-    return cut[:i + 1] if i > 60 else cut[:cut.rfind(" ")].rstrip(",;:") + "."
+    """A blurb for a tile or card: the first whole sentence. Never cut a sentence to fit (a clipped line reads as a publishing error)."""
+    first = re.split(r"(?<=[.?]) ", text.strip(), maxsplit=1)[0]
+    return first if first.endswith((".", "?")) else first.rstrip(",;:") + "."
 
 
 def _flow(fid, eyebrow, heading, intro, steps, receive_label="What you receive", alt=True):

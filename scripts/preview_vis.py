@@ -101,12 +101,25 @@ VIS_CSS += r"""
 .pv-lead[style*="--cols:3"] .q-card{grid-template-columns:56px 1fr}
 """
 VIS_CSS += r"""
-/* a tile whose photograph already appeared on the page: plain accent ground instead of a repeat */
-.cd-tile.cd-plain a{background:linear-gradient(150deg,color-mix(in srgb,var(--stage-accent,#2f6bff) 34%,#0b1220),#0b1220 70%)}
+/* a tile whose photograph already appeared on the page: a compact light text card, never an empty dark block */
+.cd-tile.cd-plain{align-self:start}
+.cd-tile.cd-plain a{min-height:0;background:var(--card,#fff);border:1px solid var(--border,rgba(0,0,0,.12));border-top:3px solid var(--stage-accent,var(--q-gold,#2f6bff));box-shadow:none}
+.cd-tile.cd-plain .cd-shade,.cd-tile.cd-plain .cd-go{display:none}
+.cd-tile.cd-plain .cd-tt{position:static;padding:22px;height:auto}
+.cd-tile.cd-plain .cd-tt b{color:var(--fg,#111)}
+.cd-tile.cd-plain .cd-tx{color:var(--fg-muted,#555);max-height:none;opacity:1}
+.cd-tile.cd-plain .cd-no{color:var(--accent-lift,var(--q-gold))}
 """
 VIS_CSS += r"""
-.cd-tile.cd-plain a{min-height:200px;border-top:3px solid var(--stage-accent,#2f6bff)}
-.cd-tile.cd-plain .cd-tx{max-height:9em;opacity:1}
-.cd-tile.cd-plain .cd-tt{position:static;padding:24px 22px;height:100%;align-content:end}
-@media(max-width:1024px){.cd-tile.cd-plain a{min-height:170px}}
+.cd-tgrid:has(.cd-plain){grid-auto-rows:auto;align-items:start}
+.cd-tgrid:has(.cd-plain) .cd-tile:not(.cd-plain){align-self:stretch}
+.pp-num{padding-right:.1em}
+"""
+VIS_CSS += r"""
+/* zoomed service-area map: pins and type keep their on-screen size, a faint graticule and the main road give it geography */
+.pv-map-svg[style*="--mk"] text{font-size:calc(11px*var(--mk,1));stroke:var(--bg,#fff);stroke-width:calc(3px*var(--mk,1));paint-order:stroke}
+.pv-map-svg[style*="--mk"] .pin{r:calc(5.5px*var(--mk,1));stroke-width:calc(1.5px*var(--mk,1))}
+.pv-map-svg .grat{stroke:var(--border,rgba(0,0,0,.1));stroke-width:.6;vector-effect:non-scaling-stroke;opacity:.7}
+.pv-map-svg .road{fill:none;stroke:var(--fg-muted,#777);stroke-width:2.2;stroke-dasharray:6 4;vector-effect:non-scaling-stroke;opacity:.65}
+.pv-map-svg text.roadl{font-weight:700;letter-spacing:.06em;fill:var(--fg-muted,#777)}
 """

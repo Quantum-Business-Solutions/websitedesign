@@ -1402,6 +1402,7 @@
      "heading": "Three offices, {{one local team}}",
      "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.",
      "region": "borderplex",
+     "zoom": true,
      "ring": 18,
      "items": [
       {
@@ -1604,7 +1605,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ],
@@ -1618,7 +1619,7 @@
       [
        "Web & Automation",
        "Web & Automation",
-       "Websites, online stores and automated processes, designed and run by a local team that sticks around after.",
+       "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch.",
        "See Web & Automation",
        "services/web-automation.html"
       ]
@@ -1652,7 +1653,7 @@
   {
    "file": "services/managed-it.html",
    "title": "Managed IT in El Paso | Spectrum Technologies",
-   "description": "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team. Help desk, monitoring, Microsoft 365, security and senior.",
+   "description": "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
    "crumbs": [
     [
      "Home",
@@ -1837,7 +1838,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ]
@@ -1879,7 +1880,7 @@
   {
    "file": "services/cybersecurity.html",
    "title": "Cybersecurity in El Paso | Spectrum Technologies",
-   "description": "Consulting, protection, monitoring and training for organizations across the Borderplex. Consulting, protection, monitoring and training for organizations.",
+   "description": "Consulting, protection, monitoring and training for organizations across the Borderplex.",
    "crumbs": [
     [
      "Home",
@@ -2056,7 +2057,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ]
@@ -2098,7 +2099,7 @@
   {
    "file": "services/copiers-printers.html",
    "title": "Copiers & Printers in El Paso | Spectrum Technologies",
-   "description": "Canon, Sharp and HP devices, installed and serviced by a local team. Canon, Sharp and HP devices, installed and serviced by a local team with parts and.",
+   "description": "Canon, Sharp and HP devices, installed and serviced by a local team.",
    "crumbs": [
     [
      "Home",
@@ -2270,7 +2271,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ]
@@ -2308,7 +2309,7 @@
   {
    "file": "services/managed-print.html",
    "title": "Managed Print Services in El Paso | Spectrum Technologies",
-   "description": "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page. We monitor printers, deliver toner.",
+   "description": "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
    "crumbs": [
     [
      "Home",
@@ -2532,7 +2533,7 @@
   {
    "file": "services/imaging-asset-tagging.html",
    "title": "Imaging & Asset Tagging in El Paso | Spectrum Technologies",
-   "description": "We procure, image, tag, store and deliver your computers so people open a device that simply works. We procure, image, tag, store and deliver your.",
+   "description": "We procure, image, tag, store and deliver your computers so people open a device that simply works.",
    "crumbs": [
     [
      "Home",
@@ -2758,7 +2759,7 @@
   {
    "file": "services/web-automation.html",
    "title": "Web & Automation in El Paso | Spectrum Technologies",
-   "description": "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch. Websites, online stores and automated.",
+   "description": "Websites, online stores and automated processes, designed and run by a local team that sticks around after launch.",
    "crumbs": [
     [
      "Home",
@@ -3554,7 +3555,7 @@
   {
    "file": "industries/finance.html",
    "title": "IT, Print and Security for Finance in El Paso | Spectrum Technologies",
-   "description": "Print, IT, cybersecurity and AI for accounting, tax and financial offices. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las.",
+   "description": "Print, IT, cybersecurity and AI for accounting, tax and financial offices.",
    "crumbs": [
     [
      "Home",
@@ -3872,7 +3873,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ],
@@ -4109,7 +4110,7 @@
   {
    "file": "industries/manufacturing.html",
    "title": "IT, Print and Security for Manufacturing in El Paso | Spectrum Technologies",
-   "description": "Print, IT, cybersecurity and AI for plants, warehouses and front offices. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las.",
+   "description": "Print, IT, cybersecurity and AI for plants, warehouses and front offices.",
    "crumbs": [
     [
      "Home",
@@ -4242,7 +4243,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ],
@@ -4664,7 +4665,7 @@
   {
    "file": "industries/real-estate.html",
    "title": "IT, Print and Security for Real Estate in El Paso | Spectrum Technologies",
-   "description": "Print, IT, cybersecurity and compliance for brokerages, title and property offices. Managed IT, cybersecurity, print and AI from a local team in El Paso.",
+   "description": "Print, IT, cybersecurity and compliance for brokerages, title and property offices.",
    "crumbs": [
     [
      "Home",
@@ -4982,7 +4983,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ],
@@ -5034,7 +5035,7 @@
   {
    "file": "industries/non-profit.html",
    "title": "IT, Print and Security for Non-Profit in El Paso | Spectrum Technologies",
-   "description": "Print, IT, cybersecurity and AI for nonprofits and community organizations. Managed IT, cybersecurity, print and AI from a local team in El Paso and Las.",
+   "description": "Print, IT, cybersecurity and AI for nonprofits and community organizations.",
    "crumbs": [
     [
      "Home",
@@ -5167,7 +5168,7 @@
       [
        "Managed Print Services",
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable.",
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
        "See Managed Print Services",
        "services/managed-print.html"
       ],
@@ -5416,6 +5417,7 @@
      "heading": "Where we are",
      "intro": "Pin positions are approximate.",
      "region": "borderplex",
+     "zoom": true,
      "ring": 18,
      "items": [
       {
@@ -5525,7 +5527,7 @@
   {
    "file": "locations/el-paso.html",
    "title": "Spectrum in El Paso, TX: 11550 Pellicano Dr. and 4500 Doniphan Dr. | Spectrum Technologies",
-   "description": "Spectrum Technologies at 11550 Pellicano Dr. and 4500 Doniphan Dr., El Paso, TX. Managed IT, cybersecurity, print and web from a local team. Call (915).",
+   "description": "Spectrum Technologies at 11550 Pellicano Dr. and 4500 Doniphan Dr., El Paso, TX. Managed IT, cybersecurity, print and web from a local team.",
    "crumbs": [
     [
      "Home",
@@ -5597,7 +5599,7 @@
       ],
       [
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable."
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page."
       ]
      ]
     },
@@ -5615,7 +5617,7 @@
   {
    "file": "locations/las-cruces.html",
    "title": "Spectrum in Las Cruces, NM: 1135 Commerce Dr. | Spectrum Technologies",
-   "description": "Spectrum Technologies at 1135 Commerce Dr., Las Cruces, NM. Managed IT, cybersecurity, print and web from a local team. Call (575) 522-6776. Monday to.",
+   "description": "Spectrum Technologies at 1135 Commerce Dr., Las Cruces, NM. Managed IT, cybersecurity, print and web from a local team. Call (575) 522-6776.",
    "crumbs": [
     [
      "Home",
@@ -5680,7 +5682,7 @@
       ],
       [
        "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable."
+       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page."
       ]
      ]
     },

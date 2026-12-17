@@ -349,7 +349,8 @@ US_OUTLINE = [[-124.73,48.17],[-124.65,48.39],[-123.98,48.16],[-123.13,48.18],[-
 BORDERPLEX_OUTLINE = [(-109.05, 31.33), (-108.21, 31.33), (-108.21, 31.78), (-106.53, 31.78), (-105.9, 31.35), (-105.0, 30.7), (-104.5, 30.7), (-104.5, 33.2), (-109.05, 33.2)]
 REGIONS = {"nc": {"name": "North Carolina", "outlines": [NC_OUTLINE], "scale": 100},
            "us": {"name": "the United States", "outlines": [US_OUTLINE], "scale": 12},
-           "borderplex": {"name": "El Paso and southern New Mexico", "outlines": [BORDERPLEX_OUTLINE], "scale": 150},
+           "borderplex": {"name": "El Paso and southern New Mexico", "outlines": [BORDERPLEX_OUTLINE], "scale": 150,
+                          "roads": [{"label": "I-10", "pts": [(-106.2, 31.77), (-106.49, 31.79), (-106.62, 32.05), (-106.78, 32.27), (-107.1, 32.3), (-107.6, 32.28)]}]},
            "west": {"name": "California and Nevada", "outlines": [CA_OUTLINE, NV_OUTLINE], "scale": 72}}
 
 
@@ -371,15 +372,30 @@ def _map(s, ctx):
     w, h = max(xs) - min(xs) + 40, max(ys) - min(ys) + 40
     ox, oy = min(xs) - 20, min(ys) - 20
     path = " ".join("M" + " L".join(f"{x - ox:.1f},{y - oy:.1f}" for x, y in [proj(*p) for p in o]) + " Z" for o in outlines)
-    pins, rows = [], []
+    pins, rows, pin_xy = [], [], []
     for it in s["items"]:
         name, lon, lat, href, sub, hq = it["name"], it["lon"], it["lat"], it["href"], it.get("sub", ""), it.get("hq", False)
         x, y = proj(lon, lat); x -= ox; y -= oy
+        pin_xy.append((x, y))
         dx, dy = it.get("label_dx", 10), it.get("label_dy", 4)
         ring = f'<circle class="ring" cx="{x:.1f}" cy="{y:.1f}" r="{s.get("ring", 42)}"/>' if it.get("ring", True) else ""
         pins.append(f'{ring}<circle class="pin{" hq" if hq else ""}" cx="{x:.1f}" cy="{y:.1f}" r="5.5"/><text x="{x + dx:.1f}" y="{y + dy:.1f}">{E(name)}</text>')
         rows.append(f'<li><div><b>{E(name)}{" (headquarters)" if hq else ""}</b><small>{E(sub)}</small></div><a href="{E(ctx["L"](href))}">{E(it.get("link", "Branch page"))}</a></li>')
-    svg = f'<svg class="pv-map-svg" viewBox="0 0 {w:.0f} {h:.0f}" role="img" aria-label="{E(s.get("alt", f"Map of {region.get(chr(110)+chr(97)+chr(109)+chr(101), chr(78)+chr(67))} with {ctx.get(chr(99)+chr(108)+chr(105)+chr(101)+chr(110)+chr(116)+chr(95)+chr(115)+chr(104)+chr(111)+chr(114)+chr(116), chr(111)+chr(117)+chr(114))} locations"))}"><path class="land" d="{path}"/>{"".join(pins)}</svg>'
+    vb, k, extra = f"0 0 {w:.0f} {h:.0f}", 1.0, ""
+    if s.get("zoom") and pin_xy:
+        px = [a for a, _ in pin_xy]; py = [b for _, b in pin_xy]
+        bw, bh = max(px) - min(px), max(py) - min(py)
+        vw = max(bw * 2.6, 230.0); vh = max(bh * 2.6, vw * h / w)
+        vw = max(vw, vh * w / h)
+        cx, cy = (max(px) + min(px)) / 2, (max(py) + min(py)) / 2
+        vb, k = f"{cx - vw / 2:.0f} {cy - vh / 2:.0f} {vw:.0f} {vh:.0f}", vw / w
+        extra = "".join(f'<line class="grat" x1="{gx}" y1="{cy - vh / 2:.0f}" x2="{gx}" y2="{cy + vh / 2:.0f}"/>' for gx in range(int((cx - vw / 2) // 40 * 40), int(cx + vw / 2) + 40, 40))
+        extra += "".join(f'<line class="grat" x1="{cx - vw / 2:.0f}" y1="{gy}" x2="{cx + vw / 2:.0f}" y2="{gy}"/>' for gy in range(int((cy - vh / 2) // 40 * 40), int(cy + vh / 2) + 40, 40))
+    roads = ""
+    for rd in region.get("roads", []):
+        rp = [proj(*q) for q in rd["pts"]]
+        roads += f'<path class="road" d="M{" L".join(f"{x - ox:.1f},{y - oy:.1f}" for x, y in rp)}"/><text class="roadl" x="{rp[2][0] - ox + 10:.1f}" y="{rp[2][1] - oy:.1f}">{E(rd["label"])}</text>'
+    svg = f'<svg class="pv-map-svg" style="--mk:{k:.3f}" viewBox="{vb}" role="img" aria-label="{E(s.get("alt", "Map of " + region.get("name", "the region") + " with our locations"))}"><path class="land" d="{path}"/>{extra}{roads}{"".join(pins)}</svg>'
     head = f'<div class="pv-split" style="margin-bottom:40px"><h2 class="q-h2">{E(s["heading"])}</h2><p>{E(s.get("intro", ""))}</p></div>'
     return f'{ctx["sec_open"](s)} <div class="q-container">{head}<div class="pv-map-wrap">{svg}<ul class="pv-map-list">{"".join(rows)}</ul></div></div></section>'
 
