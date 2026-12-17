@@ -101,18 +101,11 @@ VIS_CSS += r"""
 .pv-lead[style*="--cols:3"] .q-card{grid-template-columns:56px 1fr}
 """
 VIS_CSS += r"""
-/* a tile whose photograph already appeared on the page: a compact light text card, never an empty dark block */
-.cd-tile.cd-plain{align-self:start}
-.cd-tile.cd-plain a{min-height:0;background:var(--card,#fff);border:1px solid var(--border,rgba(0,0,0,.12));border-top:3px solid var(--stage-accent,var(--q-gold,#2f6bff));box-shadow:none}
-.cd-tile.cd-plain .cd-shade,.cd-tile.cd-plain .cd-go{display:none}
-.cd-tile.cd-plain .cd-tt{position:static;padding:22px;height:auto}
-.cd-tile.cd-plain .cd-tt b{color:var(--fg,#111)}
-.cd-tile.cd-plain .cd-tx{color:var(--fg-muted,#555);max-height:none;opacity:1}
-.cd-tile.cd-plain .cd-no{color:var(--accent-lift,var(--q-gold))}
+/* a tile whose photograph already appeared on the page: a tight crop of another part of it */
+.cd-tile.cd-crop a img{transform:scale(1.8);transform-origin:var(--ox,50% 50%)}
+.cd-tile.cd-crop a:hover img{transform:scale(1.9)}
 """
 VIS_CSS += r"""
-.cd-tgrid:has(.cd-plain){grid-auto-rows:auto;align-items:start}
-.cd-tgrid:has(.cd-plain) .cd-tile:not(.cd-plain){align-self:stretch}
 .pp-num{padding-right:.1em}
 """
 VIS_CSS += r"""

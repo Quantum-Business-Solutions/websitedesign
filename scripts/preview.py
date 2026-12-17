@@ -754,7 +754,7 @@ MOBILE_LAST_CSS = r"""
 # ----------------------------------------------------------------------------- sections
 
 def sec_open(s: dict, extra_cls: str = "") -> str:
-    cls = "q-section" + (" q-bg-alt" if s.get("alt") else "") + (" lf-dark" if s.get("dark") else "") + (" pv-dark" if s.get("stage") else "") + (" " + s["cls"] if s.get("cls") else "") + (" " + extra_cls if extra_cls else "")
+    cls = "q-section" + (" q-bg-alt" if s.get("alt") else "") + (" lf-dark" if s.get("dark", s.get("type") == "contact") else "") + (" pv-dark" if s.get("stage") else "") + (" " + s["cls"] if s.get("cls") else "") + (" " + extra_cls if extra_cls else "")
     idattr = f' id="{E(s["id"])}"' if s.get("id") else ""
     return f'<section class="{cls}"{idattr}>'
 
@@ -1328,27 +1328,47 @@ def _h1_fit(m):
 
 
 def _plain_repeat_tiles(body):
-    """A service tile whose photograph already appeared higher on the same page is drawn as a plain accent tile, so no
-    page shows one picture twice (the reviewer reads that as a page that starts over)."""
+    """A service tile whose photograph already appeared higher on the same page is shown as a tight crop of a different
+    part of that photograph, so no page repeats a picture whole (the reviewer reads that as a page that starts over)."""
     seen = set()
     pos = 0
     out = []
-    for m in re.finditer(r'<li class="cd-tile ([^"]*)"><a href="([^"]*)">(<img src="([^"]+)"[^>]*>)?', body):
+    n = 0
+    origins = ["14% 22%", "86% 78%", "86% 18%", "14% 84%"]
+    for m in re.finditer(r'<li class="cd-tile ([^"]*)"><a href="([^"]*)">(<img src="([^"]+)")', body):
         out.append(body[pos:m.start()])
-        # images earlier in the page that are not tile images
         for im in re.finditer(r'<img src="([^"]+)"', body[pos:m.start()]):
             seen.add(im.group(1))
         src = m.group(4)
-        if src and src in seen:
-            out.append(f'<li class="cd-tile {m.group(1)} cd-plain"><a href="{m.group(2)}">')
+        if src in seen:
+            o = origins[n % len(origins)]
+            n += 1
+            out.append(f'<li class="cd-tile {m.group(1)} cd-crop" style="--ox:{o}"><a href="{m.group(2)}">{m.group(3)}')
         else:
             out.append(m.group(0))
-            if src:
-                seen.add(src)
+            seen.add(src)
         pos = m.end()
     out.append(body[pos:])
     return "".join(out)
 
+
+def _plain_repeat_timeline(body):
+    """A timeline entry whose photograph already appeared on the page keeps its row with the signal graphic instead of repeating the picture."""
+    seen = set()
+    pos = 0
+    out = []
+    for m in re.finditer(r'<div class="img"><img src="([^"]+)" alt="" width="600" height="400" loading="lazy"></div>', body):
+        for im in re.finditer(r'<img src="([^"]+)"', body[pos:m.start()]):
+            seen.add(im.group(1))
+        out.append(body[pos:m.start()])
+        if m.group(1) in seen:
+            out.append('<div class="img ph" aria-hidden="true"><b></b></div>')
+        else:
+            out.append(m.group(0))
+            seen.add(m.group(1))
+        pos = m.end()
+    out.append(body[pos:])
+    return "".join(out)
 
 
 def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir, dslug):
@@ -1408,6 +1428,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
         secs = secs[:-1]   # two "start with the assessment" blocks in a row read as a template bug
     body = "".join(RENDER[s["type"]](s, ctx) for s in secs)
     body = _plain_repeat_tiles(body)
+    body = _plain_repeat_timeline(body)
     body = re.sub(r'<h1 class="q-h1"([^>]*)>(.*?)</h1>', _h1_fit, body, flags=re.S)
     body = preview_signature.convert_markers(body)
     wow = preview_wow.uses(secs)   # the opt-in sections bring their own CSS and JS, and only to pages that use them
