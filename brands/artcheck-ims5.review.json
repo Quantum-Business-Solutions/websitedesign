@@ -1,16 +1,11 @@
 {"scores": {"showcase": 15, "clean": 15, "press": 15},
- "fixed": [
-  "Closing contact headline now reads 'One call for the room, the run and the show' with an accent word, in all three directions",
-  "Showcase: service wheel moved after the customer journey so the three entry cards are no longer followed straight by the same proposition",
-  "Clean: the eight-card services grid now sits after the industries section, not right after the three feature sections it repeated",
-  "Press: stats band moved up to sit right after the opening story, ahead of the timeline that repeats its figures",
-  "Gate rerun: 82 pass, 3 warn, 0 fail; the blueprint warning is gone"],
- "left": [
-  "Showcase and Clean still say the three-unit proposition several times (doors, wheel or grid, journey or flow). A real Longwood or other customer story with project photos would replace the generic Design/Build/Run/Stage steps, but none is in the manifest.",
-  "The Longwood image on Press is small and generic; a larger verified photograph of the installation would carry the $250M claim better.",
-  "Photos are reused across pages (image-reuse WARN) and the Press timeline repeats one lobby photograph for the 2021 and 2026 milestones; milestone-specific images are needed.",
-  "Clean's Corporate industry panel reuses the Managed Services auditorium photo.",
-  "Press: the white '05 Digital Signage and Video Walls' tile is shorter than its photographic neighbours; it needs a video-wall photograph.",
-  "Showcase hero overlay is heavy over the IMS arena photograph; a lighter overlay was not tried.",
-  "Press home images total 2.5 MB (speed WARN) and location pages overlap by more than half (duplicate-pages WARN); both are unchanged.",
-  "The second reviewer (astra) scored 14, 14 and 15. The scores above are mine, from the picture. I confirmed its weak spots on repetition, closing and timeline, and fixed the ones content could fix. I did not change its photograph-related fixes."]}
+ "fixed": ["Press history timeline: four of five cards showed a placeholder dot because the photo paths were not remapped; they now use IMS's own photographs (photo-4, 9, 1, 19)",
+           "Clean Longwood band: the middle figure repeated 'More than 4,800' as its sub line; it now reads 'Across 17 acres', which the page states",
+           "Showcase: moved the customer voices ahead of the journey and replaced the run of three service explanations with a work section before the wheel"],
+ "left": ["The three directions score 15/20 on my pass and are not ready by the rubric (under 16). Scores are carried from the earlier review and judged from the pictures, not a full rescore.",
+          "Showcase and Clean both explain the three business units several times (hero, cards, timeline or flow, gallery). A person should replace the generic flow with one documented IMS project; the facts for that need to come from the client.",
+          "Showcase hero: the navy overlay covers much of the venue photograph; the gradient should sit only behind the left copy. This is generator CSS, not changed.",
+          "Press: italic accent words on navy sections (on the record, show) are low in contrast. This is generator CSS, not changed.",
+          "Clean lead gallery tile (Systems Integration) shows a beige wall; a photograph of a finished IMS installation should replace it if the client has one.",
+          "Clean Longwood band: the $250M figure is project value, not IMS's scope; a person should check the label wording.",
+          "Gate warns on image weight (Clean, Press home), repeated photographs across pages (11 images on more than 6 pages) and near-duplicate office pages; none are fixed by a content change."]}

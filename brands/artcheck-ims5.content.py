@@ -539,10 +539,10 @@ HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integr
 HISTORY = {"type": "timeline", "id": "story", "eyebrow": "Since 1994", "heading": "From IMS, Inc. to One IMS",
            "intro": "Founded by Jill and John Renninger, and growing and profitable every year since.",
            "items": [["1994", "Founded as IMS, Inc.", "Jill and John Renninger start the company in the Philadelphia area. It has grown and been profitable every year since.", "assets/event-show-control.jpg"],
-                     ["2012", "The first of eight Inc. 5000 listings", "Among America's fastest growing private companies: 2012 to 2017, 2019 and 2024.", "assets/event-general-session.jpg"],
-                     ["2021", "Best Large Venue: U.S. Squash", "The first Commercial Integrator award of the current run. Awards follow in 2022, 2023, 2024, 2025 and 2026.", "assets/work-us-squash.jpg"],
-                     ["2025", "Integrator of the Year", "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.", "assets/team-integrator-of-year.jpg"],
-                     ["2026", "ISO/IEC 27001:2022, and One IMS", "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.", "assets/svc-ms-lobby.jpg"]]}
+                     ["2012", "The first of eight Inc. 5000 listings", "Among America's fastest growing private companies: 2012 to 2017, 2019 and 2024.", "assets/photo-4.jpg"],
+                     ["2021", "Best Large Venue: U.S. Squash", "The first Commercial Integrator award of the current run. Awards follow in 2022, 2023, 2024, 2025 and 2026.", "assets/photo-9.jpg"],
+                     ["2025", "Integrator of the Year", "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.", "assets/photo-1.jpg"],
+                     ["2026", "ISO/IEC 27001:2022, and One IMS", "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.", "assets/photo-19.jpg"]]}
 MAP = {"type": "map", "id": "map", "heading": "Five offices, one number, support nationwide",
        "intro": f"Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village. One number reaches IMS: {PHONE}.",
        "region": REGION, "ring": 22, "alt": "Map of the United States with the five IMS offices",
@@ -617,7 +617,7 @@ def build():
                    {"n": "8", "count": 8, "label": "Inc. 5000 listings", "sub": "2012 to 2017, 2019 and 2024"},
                    {"n": "5", "count": 5, "label": "Offices in four states", "sub": "Pennsylvania, Florida, Texas and California"}]
     PROOF_LONGWOOD = [{"n": "$250M", "text": True, "label": "Project value", "sub": "Best Large Venue Project, 2025"},
-                      {"n": "4,800", "text": True, "label": "Hours on site and in the shop", "sub": "More than 4,800"},
+                      {"n": "4,800", "text": True, "label": "Hours on site and in the shop", "sub": "Across 17 acres"},
                       {"n": "4", "count": 4, "label": "Weeks to commission", "sub": "Down from ten"}]
     def _feat(fid, slug, heading, image, alt, label, flip=False):
         sv = SVC[slug]
@@ -635,13 +635,13 @@ def build():
                         "bullets": ["Monitoring, support and reporting", f"Call {PHONE}"], "href": "services/managed-services.html", "cta": "See Managed Services", "icon": "support"}]}
     RANGE = {"type": "showcase3d", "id": "range", "dark": False, "eyebrow": "What goes in the room", "heading": "The hardware behind the {{well-run room}}",
              "intro": "Drag, swipe or click one to open it. Illustrations are generated, without brand marks.",
-             "items": [["Conference room display", "assets/gen-cutout-1.webp", "services/systems-integration.html", "A large wall-mounted flat-panel display for the meeting or presentation room."],
-                       ["Video conferencing camera", "assets/gen-cutout-2.webp", "services/systems-integration.html", "A compact tabletop pan-tilt-zoom camera that carries the room into a video call."],
-                       ["Room control panel", "assets/gen-cutout-3.webp", "services/systems-integration.html", "A tabletop touchscreen that starts the meeting and runs the room's displays and audio."]]}
+             "items": [["Video conferencing bar", "assets/gen-cutout-1.webp", "services/systems-integration.html", "An all-in-one bar with camera and speakers that carries the room into a video call."],
+                       ["Room control panel", "assets/gen-cutout-2.webp", "services/systems-integration.html", "A tabletop touchscreen that starts the meeting and runs the room's displays and audio."],
+                       ["Ceiling microphone", "assets/gen-cutout-3.webp", "services/systems-integration.html", "A ceiling array that picks up the whole room so remote guests hear every speaker."]]}
     pages.append({"file": "index.html", "title": f"AV Integration, Managed AV and Event Staging, Philadelphia | {CLIENT}",
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "compose": {
-                      "showcase": ["hero", "partners", "proofband", "doors", "journey", "wheel", "voices", "map", "faq", "contact"],
+                      "showcase": ["hero", "partners", "proofband", "doors", "voices", "journey", "work", "wheel", "map", "faq", "contact"],
                       "clean": ["hero-light", "partners", "proofband-l", "feat-si", "feat-ms", "feat-ev", "flow", "markets", "services", "voices", "faq", "contact"],
                       "press": ["hero-press", "press-about", "proofband-p", "services", "voices-press", "story", "flow", "partners", "map", "faq", "contact"]},
                   "sections": [

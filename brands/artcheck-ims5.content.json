@@ -409,9 +409,10 @@
      "partners",
      "proofband",
      "doors",
-     "journey",
-     "wheel",
      "voices",
+     "journey",
+     "work",
+     "wheel",
      "map",
      "faq",
      "contact"
@@ -635,7 +636,7 @@
        "n": "4,800",
        "text": true,
        "label": "Hours on site and in the shop",
-       "sub": "More than 4,800"
+       "sub": "Across 17 acres"
       },
       {
        "n": "4",
@@ -655,22 +656,22 @@
      "intro": "Drag, swipe or click one to open it. Illustrations are generated, without brand marks.",
      "items": [
       [
-       "Conference room display",
+       "Video conferencing bar",
        "assets/gen-cutout-1.webp",
        "services/systems-integration.html",
-       "A large wall-mounted flat-panel display for the meeting or presentation room."
-      ],
-      [
-       "Video conferencing camera",
-       "assets/gen-cutout-2.webp",
-       "services/systems-integration.html",
-       "A compact tabletop pan-tilt-zoom camera that carries the room into a video call."
+       "An all-in-one bar with camera and speakers that carries the room into a video call."
       ],
       [
        "Room control panel",
-       "assets/gen-cutout-3.webp",
+       "assets/gen-cutout-2.webp",
        "services/systems-integration.html",
        "A tabletop touchscreen that starts the meeting and runs the room's displays and audio."
+      ],
+      [
+       "Ceiling microphone",
+       "assets/gen-cutout-3.webp",
+       "services/systems-integration.html",
+       "A ceiling array that picks up the whole room so remote guests hear every speaker."
       ]
      ]
     },
@@ -1142,7 +1143,7 @@
        "2026",
        "ISO/IEC 27001:2022, and One IMS",
        "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.",
-       "assets/photo-9.jpg"
+       "assets/photo-19.jpg"
       ]
      ]
     },
@@ -5958,7 +5959,7 @@
        "2026",
        "ISO/IEC 27001:2022, and One IMS",
        "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.",
-       "assets/photo-9.jpg"
+       "assets/photo-19.jpg"
       ]
      ]
     },
