@@ -1,0 +1,11 @@
+{"scores": {"showcase": 16, "clean": 16, "press": 16},
+ "fixed": ["Showcase: removed the generated hardware carousel from the home page and moved the three photographic doors up, right after the stat band",
+           "Clean: service tile no longer ends mid-sentence ('with a dedicated.')",
+           "Press: Systems Integration tile now uses the West Chester two-story video wall photograph instead of an empty navy gradient; digital signage took the swapped image"],
+ "left": ["Showcase, Clean and Press each explain the three business units more than once on the home page; consider trimming the wheel, flow or journey",
+          "The journey and flow stages are generic; a verified single IMS customer walkthrough (for example Longwood) would be stronger, needs the client's confirmation",
+          "Clean stat band: '4,800' with the sub-line 'More than 4,800' repeats, and $250M may be read as IMS's contract value; check wording against the case study",
+          "Clean Corporate panel reuses the rainbow-seat auditorium photo from Managed Services; no other corporate photo was in the manifest",
+          "Press home images total about 2.6 MB; recompress",
+          "Location pages overlap by up to 62 percent, and some photos repeat on more than six pages",
+          "Astra scores (15 each) were not averaged in; I did not re-look at every pixel after the rebuild, so a person should view the three home pages once"]}

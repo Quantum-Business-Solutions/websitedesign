@@ -1,0 +1,20 @@
+{
+ "hero": null,
+ "cutouts": [
+  {
+   "file": "assets/gen-cutout-1.webp",
+   "title": "Conference Room Display",
+   "alt": "Generated illustration: A large wall-mounted flat-panel display with a slim matte-black bezel, a subtly reflective dark screen and no brand marks."
+  },
+  {
+   "file": "assets/gen-cutout-2.webp",
+   "title": "Video Conferencing Camera",
+   "alt": "Generated illustration: A compact tabletop pan-tilt-zoom camera with a precision glass lens, rounded graphite housing and a low-profile base, without brand marks."
+  },
+  {
+   "file": "assets/gen-cutout-3.webp",
+   "title": "Room Control Panel",
+   "alt": "Generated illustration: An angled tabletop touchscreen controller with a minimalist charcoal enclosure, a simple blue interface and no brand marks."
+  }
+ ]
+}
