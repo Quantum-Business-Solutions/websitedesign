@@ -120,4 +120,7 @@ VIS_CSS += r"""
 /* accent-coloured italic words on dark bands use the lifted stage accent, never the dark ink that vanishes on navy */
 .lf-dark .q-h1 em.q-acc,.lf-dark .q-h2 em.q-acc,.lf-dark h3 em.q-acc,.pv-dark .q-h2 em.q-acc,.pv-dark .q-h1 em.q-acc,.pv-lh .q-h1 em.q-acc,.pv-lh .q-h2 em.q-acc,.pp-proof .q-h2 em.q-acc,.mo-stats .q-h2 em.q-acc,.pv-hero-video .q-h1 em.q-acc,.q-section[class*="dark"] .q-h2 em.q-acc{color:var(--stage-accent,var(--q-gold))}
 .lf-dark .q-h1 em,.lf-dark .q-h2 em,.pv-dark .q-h2 em{color:var(--stage-accent,var(--q-gold))}
+
+/* hero ends right under its button: no dead band above or below the copy (reviewer: empty navy area) */
+@media (min-width:768px){.q-section.pv-lh.pv-lh-art{min-height:0;padding-top:24px;padding-bottom:0}.pv-lh.pv-lh-art .q-container{padding-top:56px;padding-bottom:64px}}
 """
