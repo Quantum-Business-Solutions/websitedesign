@@ -70,7 +70,7 @@
    },
    {
     "slot": "process",
-    "required": true,
+    "required": false,
     "types": [
      "flow",
      "process",
@@ -371,7 +371,7 @@
    },
    {
     "slot": "process",
-    "required": true,
+    "required": false,
     "types": [
      "flow",
      "process"
