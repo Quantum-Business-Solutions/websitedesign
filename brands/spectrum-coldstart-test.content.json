@@ -479,8 +479,8 @@
      "image_w": 1920,
      "image_h": 1081,
      "eyebrow": "Since 1903",
-     "heading": "A lot has changed. {{Our promise}} has not.",
-     "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
+     "heading": "El Paso's local team for {{IT, security}} and print.",
+     "subhead": "A lot has changed since the mimeograph, and our promise has not: the same El Paso company, helping businesses thrive since 1903.",
      "primary": {
       "label": "Talk to an Expert",
       "href": "contact.html"
@@ -1287,11 +1287,6 @@
        "Office copiers join the line."
       ],
       [
-       "1986",
-       "A new vision",
-       "The story marks 1986 as a new vision for the company."
-      ],
-      [
        "2013",
        "Kyle Elliott named President and CEO",
        "Kyle Elliott becomes President and CEO."
@@ -1493,7 +1488,7 @@
      "type": "contact",
      "id": "contact",
      "dark": true,
-     "heading": "Ready to keep your business moving?",
+     "heading": "Talk to your {{local team}} next business day",
      "body": "Tell us about your office and an account executive will call you first thing next business day.",
      "options": [
       "Copiers & Printers",
@@ -5296,11 +5291,6 @@
        "1970",
        "The first office copiers",
        "Office copiers join the line."
-      ],
-      [
-       "1986",
-       "A new vision",
-       "The story marks 1986 as a new vision for the company."
       ],
       [
        "2013",

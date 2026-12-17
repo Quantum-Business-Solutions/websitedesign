@@ -49,7 +49,6 @@ TIMELINE = [
     ["1911", "The mimeograph", "Fred Norton, Sr. signs on as the local authorized distributor for the A.B. Dick mimeograph machine."],
     ["1958", "A.B. Dick Products of El Paso", "The business takes the name A.B. Dick Products of El Paso."],
     ["1970", "The first office copiers", "Office copiers join the line."],
-    ["1986", "A new vision", "The story marks 1986 as a new vision for the company."],
     ["2013", "Kyle Elliott named President and CEO", "Kyle Elliott becomes President and CEO."],
     ["2017", "Web Services division", "The Web Services division is established."],
     ["2019", "Cybersecurity division", "The Cybersecurity division is established."],
@@ -456,8 +455,8 @@ def build():
          "ribbon": ["Managed IT", "Cybersecurity", "Print and document", "Web and automation"],
          "primary": {"label": "Talk to an Expert", "href": "contact.html"},
          "image": "assets/photo-3.webp", "image_alt": "Two Spectrum Technologies technicians working together at a help desk", "image_w": 1616, "image_h": 1080},
-        {"type": "hero", "id": "hero-press", "layout": "split", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "A lot has changed. {{Our promise}} has not.",
-         "subhead": "From the mimeograph to managed IT, the same El Paso company, helping businesses thrive since 1903.",
+        {"type": "hero", "id": "hero-press", "layout": "split", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "El Paso's local team for {{IT, security}} and print.",
+         "subhead": "A lot has changed since the mimeograph, and our promise has not: the same El Paso company, helping businesses thrive since 1903.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Trusted technology partners", "items": PARTNERS},
         {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, {{one El Paso}} support team", "intro": "Hover a segment to see what each one covers.", "items": WHEEL_ITEMS, "panel_eyebrow": "Hover a segment", "link_label": "See the solution"},
@@ -523,7 +522,7 @@ def build():
             ["Where are you?", "Two offices in El Paso and one in Las Cruces, New Mexico."],
             ["Can we buy through a public contract?", "Yes. Spectrum sells through Texas DIR, Region 19, New Mexico and GSA contracts."],
             ["Is there a quick way to check our exposure?", "The free outside-in security check on spectrumistechnology.com takes under a minute and needs no sign-up."]]},
-        {"type": "contact", "id": "contact", "dark": True, "heading": "Ready to keep your business moving?", "body": "Tell us about your office and an account executive will call you first thing next business day.", "options": FORM_OPTIONS, "submit": "Talk to an Expert", "note": "A person calls back, not an autoresponder."},
+        {"type": "contact", "id": "contact", "dark": True, "heading": "Talk to your {{local team}} next business day", "body": "Tell us about your office and an account executive will call you first thing next business day.", "options": FORM_OPTIONS, "submit": "Talk to an Expert", "note": "A person calls back, not an autoresponder."},
     ]})
     pages.append({"file": "services.html", "title": f"Solutions: Managed IT, Security, Print and Web | {CLIENT}", "description": "Managed IT, cybersecurity, copiers and managed print, imaging and asset tagging, and web and automation. One local team in El Paso and Las Cruces.",
         "sections": [
