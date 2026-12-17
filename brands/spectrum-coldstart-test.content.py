@@ -27,7 +27,7 @@ TESTIMONIALS = [  # Google reviews published on the home page
     ["We are extremely pleased with our new website. The process was seamless and the outcome is phenomenal.", "Henry Brutus", "Google review"],
     ["Definitely recommend this place! Amazing company and amazing customer service.", "Janessa Garcia", "Google review"],
 ]
-HOME_VOICES = [TESTIMONIALS[1]]
+HOME_VOICES = [TESTIMONIALS[1], TESTIMONIALS[3], TESTIMONIALS[2]]
 LOCATIONS = [  # slug, city, address 1, address 2, phone, phone href, region label, lon, lat (pins approximate, see confirm)
     ["el-paso", "El Paso", "11550 Pellicano Dr.", "El Paso, TX", PHONE, PHONE_HREF, "East El Paso", -106.30, 31.77],
     ["el-paso", "El Paso", "4500 Doniphan Dr.", "El Paso, TX", PHONE, PHONE_HREF, "West El Paso", -106.57, 31.83],
@@ -497,7 +497,7 @@ def build():
         {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "The leadership team at Spectrum.", "people": LEADERS},
         {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
-        {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "In a customer's own words", "items": [t[:3] for t in HOME_VOICES]},
+        {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "What El Paso businesses say about our {{support}}", "items": [t[:3] for t in HOME_VOICES]},
         {"type": "faq", "id": "faq", "alt": True, "heading": "Questions we get on the first call", "items": [
             ["What does the free technology assessment cover?", "A no-pressure review of your IT, security and print environment, so you know where you stand before you decide anything."],
             ["Who handles service in Las Cruces?", "The Las Cruces office on Commerce Dr. has its own local team, and the help desk answers from El Paso or Las Cruces."],

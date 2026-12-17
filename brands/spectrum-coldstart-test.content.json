@@ -1151,11 +1151,21 @@
      "alt": true,
      "layout": "feature",
      "eyebrow": "What our customers say",
-     "heading": "In a customer's own words",
+     "heading": "What El Paso businesses say about our {{support}}",
      "items": [
       [
        "If you are looking for a trusted IT partner that provides timely and competent IT support in the El Paso area, these guys are the real deal.",
        "Cesar Echavarria",
+       "Google review"
+      ],
+      [
+       "They are responsive and provide a dedicated support person to your account. Overall it was a great experience.",
+       "Tabitha Burke",
+       "Google review"
+      ],
+      [
+       "From day one I felt comfortable with this company. Everything was very well explained and until this day I haven't had any issues on my services.",
+       "Rosa Reyes",
        "Google review"
       ]
      ]

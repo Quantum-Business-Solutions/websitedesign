@@ -1,98 +1,98 @@
 {
  "showcase": {
-  "score": 15,
+  "score": 14,
   "weakest": [
    {
+    "slice": 3,
+    "what": "The single Google review occupies the left half of a two-column layout, leaving an enormous empty right half. It looks like a second testimonial failed to load.",
+    "fix": "Replace the testimonial grid with one centred, wide pull quote, retaining Cesar Echavarria's attribution and Google review source."
+   },
+   {
     "slice": 1,
-    "what": "The hero leaves an enormous expanse of empty navy beneath the button. The historic-to-modern El Paso photograph is so dark that its most distinctive detail nearly disappears.",
-    "fix": "Shorten the hero by roughly a quarter and lift the exposure on the historic streetscape so the partner strip and opening reliability headline appear sooner."
+    "what": "The hero fades into a large expanse of empty navy beneath the button, pushing the partner logos and the compelling 1903 history unnecessarily far down the page.",
+    "fix": "Shorten the hero by roughly 25% so the partner strip and the beginning of the local-history section appear sooner."
    },
    {
     "slice": 2,
-    "what": "The services wheel repeats all six labels in the adjacent list, while two separate instructions tell visitors to hover. The small radial labels make the section feel like a presentation graphic rather than useful navigation.",
-    "fix": "Make the six-item list the primary selectable navigation, remove both hover instructions and use the wheel as a synchronized visual that also responds to taps."
+    "what": "The solutions introduction ends with 'each with its own page', which describes the website rather than a customer benefit. The six service names are then repeated in both the wheel and the adjacent list.",
+    "fix": "Replace the introductory sentence with 'From a copier that needs parts to a network that needs protecting, call the same local team.'"
    },
    {
     "slice": 3,
-    "what": "The testimonials section gives two generic Google reviews almost as much prominence as the one that explicitly mentions IT support in El Paso. The following FAQ repeats the same pale ground and centered headline treatment.",
-    "fix": "Keep Cesar Echavarria's locally specific review as a single featured quotation immediately after the statistics, then let the FAQ follow the audience cards directly."
-   },
-   {
-    "slice": 3,
-    "what": "The laughing group on the new-customer card and the anonymous monitoring-screen photograph on the public-sector card look interchangeable with other IT providers. The middle photograph, with Spectrum branding visible behind the staff, is considerably more convincing.",
-    "fix": "Replace the two generic-looking photographs with verified Spectrum photography of an onsite assessment and equipment being staged at its local operations facility."
+    "what": "The distinctive italic headline treatment disappears across the audience cards, testimonial and FAQ sections. 'In a customer's own words' is particularly generic and repeats the eyebrow immediately above it.",
+    "fix": "Replace the testimonial heading with 'What El Paso businesses say about our support', italicising 'support' in Spectrum blue."
    }
   ],
   "wow": [
-   "The historic El Paso streetscape blending into the modern skyline beneath the multicolour Spectrum arc is a genuinely company-specific visual idea.",
-   "\u201cA company this old has earned the right to be boring about reliability\u201d is memorable, confident copy that makes the 1903 founding date commercially relevant.",
-   "The four blue statistics have strong contrast, balanced spacing and unusually concrete local detail, particularly the 25,000 square feet of operations.",
-   "The three audience cards distinguish prospective buyers, existing customers and public-sector purchasers with genuinely different actions, including named procurement contracts.",
-   "The closing contact section makes a specific next-business-day promise and offers a direct local telephone number alongside the form."
+   "The historical El Paso streetscape blending into the modern nighttime skyline beneath the spectrum arc gives the hero a genuinely local identity.",
+   "The 1903 founding date, 3,000+ customers, three offices and 25,000 square feet of operations create a persuasive, sourced proof band early in the page.",
+   "The six-segment service wheel makes the one-partner proposition tangible and distinguishes the page from a conventional IT services card grid.",
+   "The public-sector card names Texas DIR, Region 19, New Mexico and GSA contracts, giving a specific audience a credible reason to act.",
+   "The alternating dark and light sections, curved transitions and consistent blue accents create a coherent visual rhythm."
   ]
  },
  "clean": {
   "score": 14,
   "weakest": [
    {
-    "slice": 3,
-    "what": "The audience cards undermine credibility. A family portrait represents customer support, a social gathering represents prospective buyers, and the public-sector card recycles the cybersecurity photograph from slice 2.",
-    "fix": "Replace the three photographs with Spectrum-specific images of an on-site assessment, the local help desk and a public-sector installation."
+    "slice": 1,
+    "what": "The single Google review sits in the left half of a two-column layout beneath a centred heading. The entire right half is empty, making the section look unfinished.",
+    "fix": "Centre Cesar Echavarria\u2019s review as one wide quotation with the Google attribution directly underneath, and remove the redundant heading."
    },
    {
     "slice": 2,
-    "what": "The SPARK process interrupts the service overview and returns to managed print immediately after cybersecurity. Its five steps, isolated acronym letters and expanded detail panel give one service disproportionate space.",
-    "fix": "Move the full SPARK process to the managed print page and add a single link beneath the toner feature."
-   },
-   {
-    "slice": 1,
-    "what": "\u201cBusiness technology that keeps you moving\u201d could headline almost any IT provider. The historic-to-modern city montage is distinctive, but its bottom half is largely empty navy space.",
-    "fix": "Lead with \u201cEl Paso\u2019s technology team since 1903\u201d and bring managed IT, cybersecurity and print into the first supporting sentence."
+    "what": "The SPARK managed-print process follows the cybersecurity feature, abruptly returning visitors to printers. Its five steps also repeat information across the headline, timeline and detail panel.",
+    "fix": "Move SPARK directly below the toner feature and replace the repeated five-verb headline with \u201cWhat does each printed page cost you?\u201d"
    },
    {
     "slice": 3,
-    "what": "The strongest independent proof, Cesar Echavarria\u2019s named Google review about timely IT support in El Paso, appears only after the service grid and audience cards.",
-    "fix": "Move that review directly beneath the partner logos, ahead of the company statistics."
+    "what": "The two consecutive card grids feel assembled from the same image library. The Managed IT photograph reappears in the customer support card, and the cybersecurity photograph reappears in the public-sector card despite having no obvious connection to procurement.",
+    "fix": "Replace the three audience-card photographs with distinct, task-specific icons and lead the public-sector card with its Texas DIR, Region 19 and New Mexico contract options."
+   },
+   {
+    "slice": 1,
+    "what": "\u201cBusiness technology that keeps you moving\u201d could headline almost any IT provider. Spectrum\u2019s much more distinctive story is relegated to a small eyebrow and the statistics below.",
+    "fix": "Replace the hero headline with \u201cEl Paso\u2019s technology team since 1903.\u201d Keep the service description and give \u201c1903\u201d the blue italic accent."
    }
   ],
   "wow": [
-   "The 1903 founding date, three local offices and 25,000 square feet of operations make the statistics band genuinely specific to Spectrum.",
-   "\u201cA company this old has earned the right to be boring about reliability\u201d has a distinctive, confident voice that most technology websites lack.",
-   "\u201cToner arrives before it runs out\u201d turns managed print into an immediately understandable customer benefit, reinforced by the detail about parts stocked in El Paso.",
-   "The navy and white sections, fine rules and blue italic accents create a coherent visual identity without overwhelming the content.",
-   "The public-sector card names Texas DIR, Region 19, New Mexico and GSA contracts, giving institutional buyers a concrete reason to continue."
+   "The historic-to-modern El Paso skyline joined by Spectrum\u2019s multicolour sweep gives the hero a recognisable local identity.",
+   "The dark statistics band is excellent: 1903, 3,000+ customers, three local offices and 25,000 square feet make the company\u2019s scale immediately tangible.",
+   "\u201cA company this old has earned the right to be boring about reliability\u201d has genuine personality and makes longevity relevant to the buyer.",
+   "\u201cToner arrives before it runs out\u201d sells a concrete customer benefit, backed by the genuinely useful detail that technicians stock parts in El Paso.",
+   "The separate paths for new buyers, existing customers and public-sector procurement reflect how Spectrum\u2019s customers actually use the business."
   ]
  },
  "press": {
   "score": 15,
   "weakest": [
    {
+    "slice": 2,
+    "what": "The single Google review sits in the left half of a two-column layout beneath a centred heading. The entire right half is empty, making the section look unfinished.",
+    "fix": "Replace the orphan card with one centred, generously sized pull quote, retaining Cesar Echavarria's name and Google review attribution."
+   },
+   {
     "slice": 3,
-    "what": "The mission section is the weakest part of the page. The paragraph about providing \u2018products, services, ideas and energy\u2019 could belong to any technology reseller. The unexplained group photo and repeated service list add little.",
-    "fix": "Replace the mission section with a behind-the-scenes feature on Spectrum\u2019s 25,000 square feet of local operations, showing where technicians stage devices and stock replacement parts."
+    "what": "The local operations section promises a look inside 25,000 square feet of El Paso facilities but repeats the showroom copier photograph from the solutions grid. The most tangible local differentiator goes unseen.",
+    "fix": "Replace the repeated copier image with an actual photograph of Spectrum's El Paso staging floor, stocked parts shelves or technicians preparing equipment."
    },
    {
     "slice": 2,
-    "what": "The eight-card timeline consumes an entire screen, and several descriptions merely repeat their headings. \u2018Cybersecurity division\u2019 followed by \u2018The Cybersecurity division is established\u2019 is particularly wasteful.",
-    "fix": "Condense the timeline into four defining milestones\u20141903, 1911, 1970 and 2019\u2014and use the recovered space to bring the customer and operations figures forward."
+    "what": "The eight-card history timeline runs directly into another dark section celebrating the company's age. Several milestone descriptions merely repeat their headings, particularly the Web Services, Cybersecurity and AI entries.",
+    "fix": "Condense the timeline to four defining milestones\u20141903, 1911, 1970 and 2019\u2014and let the following statistics establish Spectrum's present-day scale."
    },
    {
-    "slice": 1,
-    "what": "The six service tiles are neatly arranged but visually interchangeable with a generic managed-services website. The anonymous hand feeding paper and developer facing a monitor are especially weak beside the branded Managed IT photograph.",
-    "fix": "Replace the generic service imagery with photographs of Spectrum employees performing those services at its El Paso facilities or customer sites."
-   },
-   {
-    "slice": 2,
-    "what": "Three Google reviews compete for attention, but only Cesar Echavarria\u2019s review specifically identifies the service and location. The other two offer generic praise.",
-    "fix": "Keep Cesar\u2019s attributed review as a single prominent proof point and place it immediately beneath the hero, before the solutions grid."
+    "slice": 4,
+    "what": "The closing headline reads awkwardly as 'Talk to your local team next business day', and the dark blue italic words lose contrast against the navy background.",
+    "fix": "Rewrite the headline as 'Your local team will call you tomorrow.' if that commitment is accurate, or 'Hear from us the next business day.' with a brighter blue italic accent on 'next'."
    }
   ],
   "wow": [
-   "The opening headline establishes El Paso, IT, security and print immediately. The mimeograph reference and historical-to-modern skyline make the company\u2019s longevity feel distinctive.",
-   "The cream ground, editorial serif typography, navy sections and blue italic accents give the page a coherent, established character.",
-   "\u2018A company this old has earned the right to be boring about reliability\u2019 is excellent brand writing: confident, memorable and specific to Spectrum\u2019s history.",
-   "The four operational figures are legible and substantive, especially the three local offices and 25,000 square feet of facilities.",
-   "The closing promise of a real person calling the next business day gives the contact form a concrete reason to submit."
+   "The opening headline immediately establishes El Paso, the service offering and the local positioning. The historic-to-modern city photograph gives the 1903 claim a visual identity.",
+   "The six photographic solution tiles form a disciplined, complete grid with immediately understandable service labels.",
+   "The blue statistics on navy are striking, and the breakdown of three offices into two in El Paso and one in Las Cruces makes the local promise credible.",
+   "The mimeograph history and the line about being boring about reliability give Spectrum a distinctive voice that most managed IT competitors could not claim.",
+   "The FAQ questions about Las Cruces coverage and public contracts feel grounded in the actual regional customer base."
   ]
  }
 }
