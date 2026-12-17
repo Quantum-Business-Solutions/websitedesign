@@ -539,9 +539,9 @@ HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integr
 HISTORY = {"type": "timeline", "id": "story", "eyebrow": "Since 1994", "heading": "From IMS, Inc. to One IMS",
            "intro": "Founded by Jill and John Renninger, and growing and profitable every year since.",
            "items": [["1994", "Founded as IMS, Inc.", "Jill and John Renninger start the company in the Philadelphia area. It has grown and been profitable every year since.", ""],
-                     ["2012", "The first of eight Inc. 5000 listings", "Among America's fastest growing private companies: 2012 to 2017, 2019 and 2024.", "assets/photo-4.jpg"],
+                     ["2012", "The first of eight Inc. 5000 listings", "Among America's fastest growing private companies: 2012 to 2017, 2019 and 2024.", ""],
                      ["2021", "Best Large Venue: U.S. Squash", "The first Commercial Integrator award of the current run. Awards follow in 2022, 2023, 2024, 2025 and 2026.", ""],
-                     ["2025", "Integrator of the Year", "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.", "assets/photo-1.jpg"],
+                     ["2025", "Integrator of the Year", "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.", ""],
                      ["2026", "ISO/IEC 27001:2022, and One IMS", "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.", ""]]}
 MAP = {"type": "map", "id": "map", "heading": "Five offices, one number, support nationwide",
        "intro": f"Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village. One number reaches IMS: {PHONE}.",
