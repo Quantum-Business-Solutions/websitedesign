@@ -217,7 +217,7 @@ INDUSTRIES = [
      [["Mailing day", "The appeal letter goes out on your printer.", "Devices sized for campaign volume", "Predictable costs with managed print"], ["Shared desk", "Donated laptops still need to work.", "Older equipment kept secure and usable", "A local help desk for a small staff"],
       ["Supply closet", "The router on the shelf guards your donor list.", "Backups you can actually restore", "Sign-in security and staff training"], ["Grant season", "AI can help draft the grant. Your story stays yours.", "Clear rules for what AI can touch", "Donor and client information kept out of public tools"]]],
 ]
-INDUSTRY_IMG = {"healthcare": "assets/photo-3.webp", "legal": "assets/photo-8.webp", "finance": "assets/photo-4.webp", "education": "assets/photo-3.webp", "government": "assets/photo-4.webp",
+INDUSTRY_IMG = {"healthcare": "assets/photo-12.webp", "legal": "assets/photo-8.webp", "finance": "assets/photo-4.webp", "education": "assets/photo-11.webp", "government": "assets/photo-4.webp",
                 "manufacturing": "assets/photo-6.webp", "construction": "assets/photo-8.webp", "engineering": "assets/photo-4.webp", "real-estate": "assets/photo-6.webp",
                 "hospitality": "assets/photo-3.webp", "non-profit": "assets/photo-10.webp"}
 SVC = {s[0]: s for s in SERVICES}
@@ -439,7 +439,7 @@ def build():
         "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",
         "compose": {
             "showcase": ["hero", "partners", "proofband", "voices", "wheel", "range", "journey", "doors", "map", "faq", "contact"],
-            "clean": ["hero-light", "partners", "proofband-l", "feat-print", "feat-sec", "services", "flow-desk", "doors-l", "markets", "voices", "faq", "contact"],
+            "clean": ["hero-light", "partners", "proofband-l", "doors-l", "feat-print", "feat-sec", "services", "flow-desk", "markets", "voices", "faq", "contact"],
             "press": ["hero-press", "services", "voices", "proofband-l", "feat-print", "partners", "range", "flow-sec", "story", "leaders", "map", "faq", "contact"]},
         "sections": [
         {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office runs on}}.",

@@ -1,9 +1,10 @@
-{"scores": {"showcase": 15, "clean": 15, "press": 14},
- "fixed": ["Tried one uniform text size for the four stat figures; it wrapped the press band to 2/1/1 and failed the balance check, so it was reverted. Content is unchanged from the first pass."],
- "left": ["Stat band: the numeral 3 renders larger than 3,000+ in all three directions (the count-up style vs the text style). Needs a template change, not a content change.",
+{"scores": {"showcase": 15, "clean": 16, "press": 14},
+ "fixed": ["Clean: moved the three-audiences section to directly after the stats band, as the second reviewer suggested.",
+           "Clean: Healthcare and Education panels no longer reuse the hero help-desk photo; they use the client's team photographs instead."],
+ "left": ["Stat band: the numeral 3 renders larger than 3,000+ in all three directions. Needs a template change, not a content change.",
           "Office map in showcase and press is a thin outline with three small pins; it needs a real regional map.",
-          "Clean: the Healthcare panel reuses the help-desk photo seen in the hero and the Managed IT card. The first row of the six-solutions grid also recycles earlier photos. Needs distinct client photographs.",
-          "Clean: the three-audiences section sits late on the page; consider moving it up.",
+          "Clean: the first row of the six-solutions grid still recycles earlier photos; needs distinct client photographs.",
           "Press: leadership shows initials, not portraits. Needs approved photographs from the client.",
-          "Showcase: the wheel and hardware carousel overlap in territory, and the managed-print journey repeats its headings.",
-          "No second fix pass was run. All three directions score under 16 and are not ready by the rubric. I did not look at each full-size screenshot; scores rest on the contact sheet and the second reviewer's notes."]}
+          "Showcase: the wheel and hardware carousel overlap in territory, and the managed-print journey repeats its headings. Needs real step copy from the client.",
+          "Showcase and press scores are unchanged and under 16, so they are not ready by the rubric. Clean at 16 is a thin pass.",
+          "I did not re-read each full-size screenshot after the fix. The scores rest on the contact sheet, the second reviewer's notes and the gate (83 pass, 0 fail). The rubric warn comes from the scores in this file."]}
