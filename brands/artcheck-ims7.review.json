@@ -1,0 +1,22 @@
+{
+  "scores": {"showcase": 16, "clean": 16, "press": 15},
+  "fixed": [
+    "Showcase: replaced the Three doors section (which reused gallery photographs) with the services section, filling the missing services slot",
+    "Clean: added the One IMS process flow between the feature sections and the service tiles, filling the missing process slot and breaking up three plain white sections",
+    "Clean: hero paragraph no longer restates the headline; it now leads with the 1994 founding and the Garnet Valley team",
+    "Showcase and clean: the home testimonial wall is cut from five quotes to three, keeping the ECOG-ACRIN story first",
+    "Press: the 1994, 2021 and 2026 timeline cards no longer carry recycled service photographs and use the signal graphic instead",
+    "Longwood tile alt text no longer claims the glass conservatory, since the photograph shows a lobby lounge"
+  ],
+  "left": [
+    "No verified photograph of the Longwood Gardens installation is in the manifest. The lead tile in Showcase and the lead story in Press still show a lobby lounge with displays and a city mural. Get a Longwood image from IMS or the Commercial Integrator writeup.",
+    "Several svc-*.jpg files are byte-identical (systems integration, managed services and the lobby), so service tiles and detail images repeat. Fresh imsts.com photographs for each service would fix it.",
+    "Clean: the Corporate tab photograph is the same rainbow-seating room used on Managed Services. It needs a named corporate project photograph.",
+    "Press: the leadership grid uses initials, not portraits. IMS has not published portraits, so none were invented. The astra reviewer suggests moving it to About.",
+    "Showcase: the Longwood journey is still four dark text panels with no project photographs. Add photographs once they exist.",
+    "Press still shows all three testimonials plus the featured layout; it was not shortened further.",
+    "Gate warnings left: home image weight over 2.5 MB in showcase, clean and press; 11 images reused on more than 6 pages; near-duplicate location pages (63% overlap).",
+    "The gate's rubric warning compares against the previous review scores. My scores are showcase 16, clean 16 and press 15. Press is under 16 and not ready.",
+    "My scores are lower than the astra reviewer's for clean (it gave 16) and equal elsewhere. I did not average them."
+  ]
+}
