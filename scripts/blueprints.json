@@ -57,7 +57,7 @@
     },
     {
      "slot": "process",
-     "required": true,
+     "required": false,
      "types": [
       "flow",
       "process",
@@ -317,7 +317,7 @@
     },
     {
      "slot": "process",
-     "required": true,
+     "required": false,
      "types": [
       "flow",
       "process"
@@ -968,20 +968,22 @@
   "hero_buttons": 1,
   "max_proof_modules": 1,
   "clean_min_photo_features": 2,
-  "showcase_max_pitch_modules": 2,
+  "showcase_max_pitch_modules": 1,
   "pitch_modules": [
-   "wheel",
    "beforeafter",
-   "journey",
    "flow",
+   "journey",
    "process",
+   "routes",
+   "story3d",
    "timeline",
    "tracks",
-   "routes"
+   "wheel"
   ],
   "avoid_on_clean": [
    "checklist",
    "p3assess"
-  ]
+  ],
+  "max_pitch_modules": 1
  }
 }

@@ -163,10 +163,13 @@ def _recipe_checks(content: dict, d: str) -> list:
         bad = [t for t in types if t in R.get("avoid_on_clean", [])]
         if bad:
             out.append(("WARN", d, f"clean home uses {', '.join(sorted(set(bad)))}; use photo-led features instead"))
+    npitch = sum(1 for t in types if t in R.get("pitch_modules", []) and t not in ("timeline",))
+    if d in ("clean", "press") and npitch > R.get("max_pitch_modules", 1):
+        out.append(("WARN", d, f"{d} home explains the offer {npitch} times (process, flow, wheel); keep one, and only if it follows a real named project"))
     if d == "showcase":
         n = sum(1 for t in types if t in R.get("pitch_modules", []))
-        if n > R.get("showcase_max_pitch_modules", 2):
-            out.append(("WARN", d, f"showcase home tells the pitch {n} times (wheel, before and after, process, timeline); keep two"))
+        if n > R.get("showcase_max_pitch_modules", 1):
+            out.append(("WARN", d, f"showcase home tells the pitch {n} times (wheel, before and after, process, timeline); keep one"))
         gen = [s for s in secs if s.get("type") in ("showcase3d", "story3d", "model3d")
                and "generated" in json.dumps(s.get("intro", "")).lower()]
         svc = next((i for i, t in enumerate(types) if t in ("wheel", "services", "tiles")), None)

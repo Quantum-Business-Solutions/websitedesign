@@ -81,7 +81,7 @@ def main() -> None:
     city = (brief.get("cities") or ["the city"])[0]
     p = plan(build_id, brief, brand)
     hero = p.get("hero") or f"{city} skyline at dusk with a ribbon of light in {brand['accent']} joining the office towers"
-    cuts = (p.get("cutouts") or [])[:3] or [
+    cuts = [] if not os.environ.get("GENART_CUTOUTS") else (p.get("cutouts") or [])[:3] or [
         {"name": "Copiers and printers", "object": "a floor-standing office multifunction copier with a touch screen"},
         {"name": "Managed IT", "object": "a laptop showing an abstract dashboard beside a small network switch"},
         {"name": "Servers, networks and backup", "object": "a small black server rack with blue indicator lights"}]

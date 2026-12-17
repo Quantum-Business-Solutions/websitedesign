@@ -1362,7 +1362,7 @@ def _plain_repeat_timeline(body):
             seen.add(im.group(1))
         out.append(body[pos:m.start()])
         if m.group(1) in seen:
-            out.append('<div class="img ph" aria-hidden="true"><b></b></div>')
+            out.append(m.group(0).replace('<img ', '<img style="transform:scale(1.9);transform-origin:' + ["12% 20%", "88% 80%", "88% 15%", "12% 85%"][len(out) % 4] + '" ', 1))
         else:
             out.append(m.group(0))
             seen.add(m.group(1))

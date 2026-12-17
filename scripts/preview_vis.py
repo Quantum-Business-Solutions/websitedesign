@@ -116,3 +116,8 @@ VIS_CSS += r"""
 .pv-map-svg .road{fill:none;stroke:var(--fg-muted,#777);stroke-width:2.2;stroke-dasharray:6 4;vector-effect:non-scaling-stroke;opacity:.65}
 .pv-map-svg text.roadl{font-weight:700;letter-spacing:.06em;fill:var(--fg-muted,#777)}
 """
+VIS_CSS += r"""
+/* accent-coloured italic words on dark bands use the lifted stage accent, never the dark ink that vanishes on navy */
+.lf-dark .q-h1 em.q-acc,.lf-dark .q-h2 em.q-acc,.lf-dark h3 em.q-acc,.pv-dark .q-h2 em.q-acc,.pv-dark .q-h1 em.q-acc,.pv-lh .q-h1 em.q-acc,.pv-lh .q-h2 em.q-acc,.pp-proof .q-h2 em.q-acc,.mo-stats .q-h2 em.q-acc,.pv-hero-video .q-h1 em.q-acc,.q-section[class*="dark"] .q-h2 em.q-acc{color:var(--stage-accent,var(--q-gold))}
+.lf-dark .q-h1 em,.lf-dark .q-h2 em,.pv-dark .q-h2 em{color:var(--stage-accent,var(--q-gold))}
+"""
