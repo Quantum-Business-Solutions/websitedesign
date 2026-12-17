@@ -8712,25 +8712,25 @@
    }
   },
   "schema_types": {
-   "ListItem": 50,
    "BreadcrumbList": 50,
-   "Question": 42,
+   "ListItem": 50,
    "Answer": 42,
+   "Question": 42,
    "FAQPage": 42,
    "Organization": 34,
-   "WebPage": 25,
    "ImageObject": 25,
+   "WebPage": 25,
    "Article": 25,
    "Service": 5,
-   "Blog": 1,
-   "BlogPosting": 1,
-   "AboutPage": 1,
-   "WebSite": 1,
-   "ItemList": 1,
-   "PostalAddress": 1,
    "LocalBusiness": 1,
    "City": 1,
-   "ContactPage": 1
+   "PostalAddress": 1,
+   "AboutPage": 1,
+   "ItemList": 1,
+   "ContactPage": 1,
+   "BlogPosting": 1,
+   "WebSite": 1,
+   "Blog": 1
   },
   "by_type": {
    "company": {

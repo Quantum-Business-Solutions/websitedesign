@@ -393,9 +393,7 @@
      "proofband",
      "wheel",
      "doors",
-     "map",
      "voices",
-     "seal",
      "faq",
      "contact"
     ],
@@ -403,14 +401,12 @@
      "hero-light",
      "partners",
      "proofband-l",
+     "voices",
      "feat-print",
      "feat-sec",
      "flow",
      "services-more",
      "doors-l",
-     "markets",
-     "voices",
-     "seal",
      "faq",
      "contact"
     ],
@@ -422,8 +418,6 @@
      "proofband-l",
      "mission",
      "partners",
-     "leaders",
-     "map",
      "faq",
      "contact"
     ]
@@ -506,7 +500,7 @@
      "id": "wheel",
      "eyebrow": "Our solutions",
      "heading": "Six services, {{one El Paso}} support team",
-     "intro": "Hover a segment to see what each one covers.",
+     "intro": "Managed IT, security, print, imaging and web, each with its own page.",
      "items": [
       [
        "Managed IT",
@@ -545,7 +539,7 @@
        "Web & Automation"
       ]
      ],
-     "panel_eyebrow": "Hover a segment",
+     "panel_eyebrow": "Pick a segment",
      "link_label": "See the solution"
     },
     {
@@ -689,8 +683,8 @@
       {
        "kicker": "Already a customer",
        "title": "Your portal and the help desk, one click away.",
-       "image": "assets/photo-11.webp",
-       "alt": "Three Spectrum colleagues sharing a hug",
+       "image": "assets/photo-3.webp",
+       "alt": "Two Spectrum Technologies technicians working together at a help desk",
        "bullets": [
         "Customer portal sign-in",
         "El Paso (915) 781-2000, Las Cruces (575) 522-6776"
@@ -717,19 +711,18 @@
     {
      "type": "detail",
      "id": "mission",
-     "eyebrow": "Our mission",
-     "heading": "Technology that makes customers {{more productive}}",
-     "body": "Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.",
+     "eyebrow": "Local operations",
+     "heading": "Where your devices are {{staged and stocked}}",
+     "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.",
      "bullets": [
-      "Document imaging devices",
-      "Network and IT infrastructure and software",
-      "Website development and optimization",
-      "Print reproduction services and related support programs"
+      "Devices configured before they reach your office",
+      "Parts and toner stocked locally",
+      "Two El Paso offices and one in Las Cruces"
      ],
-     "image": "assets/photo-11.webp",
-     "image_alt": "Three Spectrum colleagues sharing a hug",
-     "image_w": 600,
-     "image_h": 660
+     "image": "assets/photo-6.webp",
+     "image_alt": "A Canon multifunction copier in a bright office",
+     "image_w": 1280,
+     "image_h": 714
     },
     {
      "type": "detail",
@@ -1158,21 +1151,11 @@
      "alt": true,
      "layout": "feature",
      "eyebrow": "What our customers say",
-     "heading": "In customers' own words",
+     "heading": "In a customer's own words",
      "items": [
       [
        "If you are looking for a trusted IT partner that provides timely and competent IT support in the El Paso area, these guys are the real deal.",
        "Cesar Echavarria",
-       "Google review"
-      ],
-      [
-       "From day one I felt comfortable with this company. Everything was very well explained and until this day I haven't had any issues on my services.",
-       "Rosa Reyes",
-       "Google review"
-      ],
-      [
-       "Definitely recommend this place! Amazing company and amazing customer service.",
-       "Janessa Garcia",
        "Google review"
       ]
      ]
@@ -5645,7 +5628,7 @@
    "Corner shape: your buttons are pills (999px) and cards use a 12px radius, read from your stylesheet. Client Command's branding measure was empty.",
    "Photography: the hero is the night skyline image from your own home page; team, copier, security and web photographs are yours too. Nothing on the home pages is generated. Confirm permission to reuse every photograph and logo.",
    "Logo and partner marks were fetched from your site (white logo, partner SVGs). Confirm permission to show Canon, Dell, Microsoft, HP, Sharp, Lexmark, Cisco Meraki, SMART, Scale Computing and SentinelOne.",
-   "Testimonials are six Google reviews published on your home page. Confirm each reviewer is happy to be quoted. Each quote appears on one page only.",
+   "Testimonials: the home pages feature one Google review (Cesar Echavarria), the only one that names the service and the place. Six reviews are on your site; confirm each reviewer is happy to be quoted.",
    "Map pins are approximate (no coordinates on your site), and the map outline is a schematic clip of far west Texas and southern New Mexico. Postal codes are not on your pages and are left out of the schema.",
    "Timeline: the story lists nine dates with a title only, except 1911. The bodies are plain restatements of the titles. Supply real text and photographs.",
    "Leadership: only the six executives with full names are shown. The later list gives first names only (Pat, Felix, Michelle and others); say who may be named in full. The bios behind Read bio were not read.",
@@ -5655,10 +5638,11 @@
    "Learning Center: 24 articles exist on your live site. This preview does not rebuild them and has no blog index. Decide whether they carry over as they are.",
    "Regulatory notes on the industry pages (Texas SB 2610, SB 1188, TRAIGA, CMMC dates, FinCEN) are copied from your pages dated November 2026. Counsel should confirm each before launch.",
    "The clean home page carries Spectrum's own SPARK managed print process (from its managed print page); Showcase and Press carry no process diagram, because no named customer project is published to walk through.",
-   "Scores come from the contact sheet at small size, not a full-size read of every section.",
+   "Scores come from the contact sheet and the full-size pictures; not every section was read at full size.",
    "Claims taken from your own pages: around-the-clock monitoring, toner shipped before it runs out, parts stocked locally. They are listed in the claims register with sources.",
    "The search baseline predates your rebuilt live site (new title and headline). Re-measure before using it with the client.",
    "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions; the Press timeline year labels render at 12px on a phone (type-floor warn).",
+   "House-recipe pass on 17 Dec 2026: the commitment checklist, the three-pin map, the reused-photo industry tabs and the initials-only leaders block were cut from the home pages. Press now has fewer signature modules than the blueprint expects (adding the process flow made it too close to Clean). The rubric scores below are carried over from the earlier review and were not re-scored.",
    "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
   ],
   "review": {

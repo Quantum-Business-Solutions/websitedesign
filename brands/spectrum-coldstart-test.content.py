@@ -27,7 +27,7 @@ TESTIMONIALS = [  # Google reviews published on the home page
     ["We are extremely pleased with our new website. The process was seamless and the outcome is phenomenal.", "Henry Brutus", "Google review"],
     ["Definitely recommend this place! Amazing company and amazing customer service.", "Janessa Garcia", "Google review"],
 ]
-HOME_VOICES = [TESTIMONIALS[1], TESTIMONIALS[2], TESTIMONIALS[5]]
+HOME_VOICES = [TESTIMONIALS[1]]
 LOCATIONS = [  # slug, city, address 1, address 2, phone, phone href, region label, lon, lat (pins approximate, see confirm)
     ["el-paso", "El Paso", "11550 Pellicano Dr.", "El Paso, TX", PHONE, PHONE_HREF, "East El Paso", -106.30, 31.77],
     ["el-paso", "El Paso", "4500 Doniphan Dr.", "El Paso, TX", PHONE, PHONE_HREF, "West El Paso", -106.57, 31.83],
@@ -441,9 +441,9 @@ def build():
     pages.append({"file": "index.html", "title": f"Managed IT, Cybersecurity and Print in El Paso | {CLIENT}",
         "description": "Managed IT, cybersecurity, cloud, managed print and web for businesses in El Paso, TX and Las Cruces, NM. One local team, serving the region since 1903.",
         "compose": {
-            "showcase": ["hero", "partners", "proofband", "wheel", "doors", "map", "voices", "seal", "faq", "contact"],
-            "clean": ["hero-light", "partners", "proofband-l", "feat-print", "feat-sec", "flow", "services-more", "doors-l", "markets", "voices", "seal", "faq", "contact"],
-            "press": ["hero-press", "services", "voices", "story", "proofband-l", "mission", "partners", "leaders", "map", "faq", "contact"]},
+            "showcase": ["hero", "partners", "proofband", "wheel", "doors", "voices", "faq", "contact"],
+            "clean": ["hero-light", "partners", "proofband-l", "voices", "feat-print", "feat-sec", "flow", "services-more", "doors-l", "faq", "contact"],
+            "press": ["hero-press", "services", "voices", "story", "proofband-l", "mission", "partners", "faq", "contact"]},
         "sections": [
         {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office runs on}}.",
          "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
@@ -459,7 +459,7 @@ def build():
          "subhead": "A lot has changed since the mimeograph, and our promise has not: the same El Paso company, helping businesses thrive since 1903.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Trusted technology partners", "items": PARTNERS},
-        {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, {{one El Paso}} support team", "intro": "Hover a segment to see what each one covers.", "items": WHEEL_ITEMS, "panel_eyebrow": "Hover a segment", "link_label": "See the solution"},
+        {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, {{one El Paso}} support team", "intro": "Managed IT, security, print, imaging and web, each with its own page.", "items": WHEEL_ITEMS, "panel_eyebrow": "Pick a segment", "link_label": "See the solution"},
         {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "Local since 1903", "heading": "A company this old has earned the right to be boring about reliability.",
          "items": [{"n": "1903", "text": True, "label": "Founded in El Paso", "sub": "From the mimeograph to managed IT"},
                    {"n": "3,000+", "text": True, "label": "Customers", "sub": "Across El Paso and Las Cruces"},
@@ -478,9 +478,9 @@ def build():
          "foot": "Figures as stated on the Spectrum website."},
         {"type": "doors", "id": "doors-l", "dark": True, "eyebrow": "Whoever you are", "heading": "Get a quote, get support or {{buy on contract}}.", "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
          "items": [{"kicker": "New to Spectrum", "title": "A no-pressure look at your technology.", "image": "assets/photo-12.webp", "alt": "Team members laughing together at Spectrum Technologies", "bullets": ["A free technology assessment", "IT, security and print in one conversation"], "href": "contact.html", "cta": "Talk to an Expert", "icon": "partner"},
-                   {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/photo-11.webp", "alt": "Three Spectrum colleagues sharing a hug", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
+                   {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/photo-3.webp", "alt": "Two Spectrum Technologies technicians working together at a help desk", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Public sector", "title": "Buy through a contract you already hold.", "image": "assets/photo-5.webp", "alt": "A security analyst reviewing alerts on two monitors", "bullets": ["Texas DIR and Region 19 contracts", "New Mexico and GSA contracts"], "href": "industries/government.html", "cta": "See public sector", "icon": "lock"}]},
-        {"type": "detail", "id": "mission", "eyebrow": "Our mission", "heading": "Technology that makes customers {{more productive}}", "body": "Our daily mission is to provide technology-based products, services, ideas and energy that bring value to our customers and partner with them to make their businesses and organizations more productive, efficient and successful.", "bullets": ["Document imaging devices", "Network and IT infrastructure and software", "Website development and optimization", "Print reproduction services and related support programs"], "image": "assets/photo-11.webp", "image_alt": "Three Spectrum colleagues sharing a hug", "image_w": 600, "image_h": 660},
+        {"type": "detail", "id": "mission", "eyebrow": "Local operations", "heading": "Where your devices are {{staged and stocked}}", "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.", "bullets": ["Devices configured before they reach your office", "Parts and toner stocked locally", "Two El Paso offices and one in Las Cruces"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office", "image_w": 1280, "image_h": 714},
         {"type": "detail", "id": "feat-print", "eyebrow": "Print and document", "heading": "Toner arrives {{before it runs out}}", "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
          "bullets": ["Toner delivered before the cartridge is empty", "Page counts reported automatically", "One predictable cost per page"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office", "image_w": 1280, "image_h": 714,
          "cta": {"label": "See managed print", "href": "services/managed-print.html"}},
@@ -497,7 +497,7 @@ def build():
         {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "The leadership team at Spectrum.", "people": LEADERS},
         {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
-        {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "In customers' own words", "items": [t[:3] for t in HOME_VOICES]},
+        {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "In a customer's own words", "items": [t[:3] for t in HOME_VOICES]},
         {"type": "faq", "id": "faq", "alt": True, "heading": "Questions we get on the first call", "items": [
             ["What does the free technology assessment cover?", "A no-pressure review of your IT, security and print environment, so you know where you stand before you decide anything."],
             ["Who handles service in Las Cruces?", "The Las Cruces office on Commerce Dr. has its own local team, and the help desk answers from El Paso or Las Cruces."],
@@ -589,7 +589,7 @@ def build():
             "Corner shape: your buttons are pills (999px) and cards use a 12px radius, read from your stylesheet. Client Command's branding measure was empty.",
             "Photography: the hero is the night skyline image from your own home page; team, copier, security and web photographs are yours too. Nothing on the home pages is generated. Confirm permission to reuse every photograph and logo.",
             "Logo and partner marks were fetched from your site (white logo, partner SVGs). Confirm permission to show Canon, Dell, Microsoft, HP, Sharp, Lexmark, Cisco Meraki, SMART, Scale Computing and SentinelOne.",
-            "Testimonials are six Google reviews published on your home page. Confirm each reviewer is happy to be quoted. Each quote appears on one page only.",
+            "Testimonials: the home pages feature one Google review (Cesar Echavarria), the only one that names the service and the place. Six reviews are on your site; confirm each reviewer is happy to be quoted.",
             "Map pins are approximate (no coordinates on your site), and the map outline is a schematic clip of far west Texas and southern New Mexico. Postal codes are not on your pages and are left out of the schema.",
             "Timeline: the story lists nine dates with a title only, except 1911. The bodies are plain restatements of the titles. Supply real text and photographs.",
             "Leadership: only the six executives with full names are shown. The later list gives first names only (Pat, Felix, Michelle and others); say who may be named in full. The bios behind Read bio were not read.",
@@ -599,10 +599,11 @@ def build():
             "Learning Center: 24 articles exist on your live site. This preview does not rebuild them and has no blog index. Decide whether they carry over as they are.",
             "Regulatory notes on the industry pages (Texas SB 2610, SB 1188, TRAIGA, CMMC dates, FinCEN) are copied from your pages dated November 2026. Counsel should confirm each before launch.",
             "The clean home page carries Spectrum's own SPARK managed print process (from its managed print page); Showcase and Press carry no process diagram, because no named customer project is published to walk through.",
-            "Scores come from the contact sheet at small size, not a full-size read of every section.",
+            "Scores come from the contact sheet and the full-size pictures; not every section was read at full size.",
             "Claims taken from your own pages: around-the-clock monitoring, toner shipped before it runs out, parts stocked locally. They are listed in the claims register with sources.",
             "The search baseline predates your rebuilt live site (new title and headline). Re-measure before using it with the client.",
             "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions; the Press timeline year labels render at 12px on a phone (type-floor warn).",
+            "House-recipe pass on 17 Dec 2026: the commitment checklist, the three-pin map, the reused-photo industry tabs and the initials-only leaders block were cut from the home pages. Press now has fewer signature modules than the blueprint expects (adding the process flow made it too close to Clean). The rubric scores below are carried over from the earlier review and were not re-scored.",
             "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap.",
         ],
         "review": {"showcase": 15, "clean": 15, "press": 15},
