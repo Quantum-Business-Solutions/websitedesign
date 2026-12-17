@@ -217,7 +217,7 @@ INDUSTRIES = [
      [["Mailing day", "The appeal letter goes out on your printer.", "Devices sized for campaign volume", "Predictable costs with managed print"], ["Shared desk", "Donated laptops still need to work.", "Older equipment kept secure and usable", "A local help desk for a small staff"],
       ["Supply closet", "The router on the shelf guards your donor list.", "Backups you can actually restore", "Sign-in security and staff training"], ["Grant season", "AI can help draft the grant. Your story stays yours.", "Clear rules for what AI can touch", "Donor and client information kept out of public tools"]]],
 ]
-INDUSTRY_IMG = {"healthcare": "assets/photo-12.webp", "legal": "assets/photo-8.webp", "finance": "assets/photo-4.webp", "education": "assets/photo-11.webp", "government": "assets/photo-4.webp",
+INDUSTRY_IMG = {"healthcare": "assets/photo-6.webp", "legal": "assets/photo-8.webp", "finance": "assets/photo-4.webp", "education": "assets/photo-11.webp", "government": "assets/photo-4.webp",
                 "manufacturing": "assets/photo-6.webp", "construction": "assets/photo-8.webp", "engineering": "assets/photo-4.webp", "real-estate": "assets/photo-6.webp",
                 "hospitality": "assets/photo-3.webp", "non-profit": "assets/photo-10.webp"}
 SVC = {s[0]: s for s in SERVICES}
@@ -486,7 +486,7 @@ def build():
                    {"n": "3", "count": 3, "label": "Local offices", "sub": "Two in El Paso, one in Las Cruces"},
                    {"n": "25,000", "count": 25000, "label": "Square feet of local operations", "sub": "Where devices are staged and parts are stocked"}],
          "foot": "Figures as stated on the Spectrum website."},
-        {"type": "doors", "id": "doors-l", "dark": True, "eyebrow": "Whoever you are", "heading": "Three doors in. Pick the one you came for.", "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
+        {"type": "doors", "id": "doors-l", "dark": True, "eyebrow": "Whoever you are", "heading": "Get a quote, get support or {{buy on contract}}.", "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
          "items": [{"kicker": "New to Spectrum", "title": "A no-pressure look at your technology.", "image": "assets/gen-print.webp", "alt": "Generated illustration: a technician checking printers in a bright office", "bullets": ["A free technology assessment", "IT, security and print in one conversation"], "href": "contact.html", "cta": "Talk to an Expert", "icon": "partner"},
                    {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/gen-laptop.webp", "alt": "Generated illustration: a laptop showing a monitoring dashboard", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Public sector", "title": "Buy through a contract you already hold.", "image": "assets/gen-security.webp", "alt": "Generated illustration: a security operations corner with a shield on the wall display", "bullets": ["Texas DIR and Region 19 contracts", "New Mexico and GSA contracts"], "href": "industries/government.html", "cta": "See public sector", "icon": "lock"}]},
@@ -518,8 +518,8 @@ def build():
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "In customers' own words", "items": [t[:3] for t in HOME_VOICES]},
         {"type": "faq", "id": "faq", "alt": True, "heading": "Questions we get on the first call", "items": [
-            ["What does Spectrum do?", "Managed IT, cybersecurity, print and document solutions, and web and automation, delivered by one local team."],
-            ["Where are you?", "Two offices in El Paso and one in Las Cruces, New Mexico."],
+            ["What does the free technology assessment cover?", "A no-pressure review of your IT, security and print environment, so you know where you stand before you decide anything."],
+            ["Who handles service in Las Cruces?", "The Las Cruces office on Commerce Dr. has its own local team, and the help desk answers from El Paso or Las Cruces."],
             ["Can we buy through a public contract?", "Yes. Spectrum sells through Texas DIR, Region 19, New Mexico and GSA contracts."],
             ["Is there a quick way to check our exposure?", "The free outside-in security check on spectrumistechnology.com takes under a minute and needs no sign-up."]]},
         {"type": "contact", "id": "contact", "dark": True, "heading": "Talk to your {{local team}} next business day", "body": "Tell us about your office and an account executive will call you first thing next business day.", "options": FORM_OPTIONS, "submit": "Talk to an Expert", "note": "A person calls back, not an autoresponder."},

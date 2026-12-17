@@ -4,31 +4,31 @@
   "weakest": [
    {
     "slice": 3,
-    "what": "The managed-print timeline looks unfinished. Every step repeats its title, stray blue letters spell out SPARK vertically, and five oversized panels promise to follow one office without ever describing a particular office.",
-    "fix": "Replace the five expanded panels with a compact SPARK sequence using one title per step and a single worked example showing how an office moves from device inventory to ongoing supply monitoring."
+    "what": "The managed print timeline consumes nearly an entire screen with five repetitive panels. Each step name appears twice, stray S/P/A/R/K letters float underneath, and 'Plan' delivers 'A print plan.' The promised story of one office never materialises.",
+    "fix": "Replace the five expanded panels with a compact SPARK walkthrough following one documented Spectrum customer, showing the original fleet, changes made and verified result."
+   },
+   {
+    "slice": 1,
+    "what": "The dark skyline and glowing network arcs could advertise any regional IT provider. Nothing in the hero shows Spectrum's people, equipment or substantial local operation.",
+    "fix": "Replace the skyline with a commissioned photograph of a Spectrum technician preparing a copier at the El Paso facility, retaining the current headline and CTA."
    },
    {
     "slice": 2,
-    "what": "The service wheel and hardware carousel are consecutive interactive catalogues covering much of the same ground. The generated copier takes centre stage while Spectrum's actual installation and service operation remains invisible.",
-    "fix": "Keep the distinctive service wheel and replace the carousel with a photograph of Spectrum's staging facility and a short account of how equipment is prepared, delivered and serviced locally."
+    "what": "The service wheel and hardware carousel repeat much of the same offering in consecutive interactive sections. The carousel adds generated equipment illustrations, three sets of interaction instructions and little evidence of Spectrum's actual capabilities.",
+    "fix": "Keep the service wheel and replace the carousel with a photographic feature on how Spectrum stages equipment and stocks parts across its 25,000 square feet of local operations."
    },
    {
     "slice": 4,
-    "what": "The office map looks like a placeholder: an almost empty grid, three tiny dots, a dashed I-10 and an unexplained black boundary. It undersells the company's strongest differentiator, its physical local presence.",
-    "fix": "Replace the schematic with a recognisable El Paso\u2013Las Cruces corridor map showing the three verified office locations and labelled major roads."
-   },
-   {
-    "slice": 4,
-    "what": "The closing headline, 'Ready to keep your business moving?', could belong to virtually any business-services website. The more persuasive promise of a personal callback the next business day is buried underneath.",
-    "fix": "Lead with 'Talk to your local team tomorrow morning' and retain the next-business-day qualification alongside the form."
+    "what": "The FAQ opens with 'What does Spectrum do?' after the page has already answered that question repeatedly. 'Where are you?' sits immediately beneath a map and three addresses.",
+    "fix": "Replace those two questions with practical buying questions about what the free technology assessment includes and how Spectrum handles on-site service in Las Cruces."
    }
   ],
   "wow": [
-   "The dusk skyline, mountain silhouette and restrained network arcs give the hero a convincing regional identity rather than a generic corporate IT aesthetic.",
-   "The early statistics band is exceptionally effective: 1903, 3,000+ customers, three offices and 25,000 square feet make the local-service proposition tangible, with a visible source note.",
-   "The six-segment service wheel makes Spectrum's unusually broad combination of IT, print, imaging and automation understandable at a glance.",
-   "The three audience cards are genuinely useful, particularly the public-sector route naming Texas DIR, Region 19, New Mexico and GSA contracts.",
-   "The alternating navy and pale grounds, curved transitions and blue italic accents give the page a recognisable visual language."
+   "The 1903 founding date, 3,000+ customers, three offices and 25,000 square feet make a convincing early case for local scale. The source note is visible.",
+   "The line about earning the right to be boring about reliability gives a century-old technology business an unusually human voice.",
+   "The six-segment service wheel makes Spectrum's unusually broad offering understandable and gives the page a distinctive visual anchor.",
+   "The three audience cards have genuinely different destinations, particularly the public-sector route naming Texas DIR, Region 19, New Mexico and GSA contracts.",
+   "The alternating navy and pale grounds, curved transitions and blue italic accents create a coherent visual identity across a long page."
   ]
  },
  "clean": {
@@ -36,64 +36,63 @@
   "weakest": [
    {
     "slice": 3,
-    "what": "The Healthcare tab shows a laughing group holding papers at what looks like a social event. Nothing in the photograph supports the claims about patient records, secure printing or HIPAA.",
-    "fix": "Replace it with a photograph of a Spectrum-installed device in a clinical setting, showing secure document release."
-   },
-   {
-    "slice": 3,
-    "what": "The help-desk section repeats \u2018Everyday fixes\u2019 and the same list of password, email and printer problems twice. The large white panel adds almost nothing to the three-level diagram.",
-    "fix": "Replace the repeating panel with one verified example of a customer problem progressing from Spectrum\u2019s help desk to a senior systems engineer."
+    "what": "The Healthcare tab shows people laughing over a bingo sheet. It has no apparent connection to patient records, secure printing or clinical workflows and undermines the industry's credibility.",
+    "fix": "Replace the bingo photograph with a real clinic workstation showing a staff member releasing a secure print job."
    },
    {
     "slice": 2,
-    "what": "\u2018Six solutions, one team\u2019 looks like two unrelated grids: three white description cards followed by three photographic tiles without descriptions. The subtitle names only four service categories.",
-    "fix": "Give all six services matching photographic cards with a one-sentence customer benefit, and remove the incomplete subtitle."
+    "what": "The six-solution grid immediately recycles the hero photograph, cybersecurity monitor and Canon copier. Three familiar images make the section feel assembled from leftovers.",
+    "fix": "Move the six-solution grid ahead of the two service spotlights and give its first three cards distinct photographs from Spectrum's operations."
+   },
+   {
+    "slice": 3,
+    "what": "The help-desk section spends a full screen explaining three support levels, then repeats the Level 1 description in a mostly empty panel. The headline 'the right person has the problem' is awkward.",
+    "fix": "Replace the detail panel with one concrete example of a customer issue escalating from the local help desk to a senior systems engineer."
    },
    {
     "slice": 1,
-    "what": "The partner strip, statistics and audience cards occupy a long stretch before a single customer speaks. \u2018Figures as stated on the Spectrum website\u2019 is weak attribution for the prominent 3,000+ customer claim.",
-    "fix": "Move Cesar Echavarria\u2019s attributed Google review directly beneath the statistics and remove the generic source sentence in favor of a direct citation for the figures."
+    "what": "The strongest line on the page, 'A company this old has earned the right to be boring about reliability,' is followed by another dark section with the generic 'Three doors in' headline. The two sections merge into one long navy block.",
+    "fix": "Put the three audience cards on a light ground and replace the introductory headline with 'Get a quote, get support or buy on contract.'"
    }
   ],
   "wow": [
-   "The branded help-desk photograph makes the hero feel like Spectrum rather than an interchangeable managed IT provider.",
-   "\u2018A company this old has earned the right to be boring about reliability\u2019 is distinctive, confident copy that makes the 1903 founding date commercially relevant.",
-   "The bright blue statistics on navy are immediately legible, and the 25,000 square feet of local operations gives the company tangible scale.",
-   "\u2018Toner arrives before it runs out\u2019 turns an ordinary managed-print offering into a clear customer benefit, backed by the detail about parts stocked in El Paso.",
-   "The three audience routes acknowledge existing customers and public-sector buyers instead of treating every visitor as a new sales lead."
+   "The branded photograph of two Spectrum employees working together makes the opening feel genuinely local rather than like a generic IT provider.",
+   "The 1903 founding date, 3,000+ customers, three offices and 25,000 square feet of operations make a compelling, sourced credibility band.",
+   "The reliability headline has an unusually confident voice that a century-old company can legitimately own.",
+   "\u2018Toner arrives before it runs out\u2019 sells a tangible customer benefit, and the reference to parts stocked in El Paso makes it specific to Spectrum.",
+   "The public-sector route names Texas DIR, Region 19, New Mexico and GSA contracts rather than relying on vague procurement language."
   ]
  },
  "press": {
   "score": 14,
   "weakest": [
    {
-    "slice": 1,
-    "what": "\u201cA lot has changed. Our promise has not.\u201d establishes heritage but leaves the business unclear. The historic-to-modern skyline reinforces the date rather than showing what Spectrum actually delivers.",
-    "fix": "Replace the hero headline with \u201cEl Paso\u2019s local team for IT, cybersecurity and print.\u201d Keep the mimeograph-to-managed-IT line underneath as the distinctive heritage story."
-   },
-   {
     "slice": 3,
-    "what": "The four-stage \u201cAssess, prioritize, protect, keep watch\u201d section could belong to any cybersecurity provider. It also introduces a security-specific process without explaining why it follows the hardware carousel.",
-    "fix": "Replace the generic process with a Spectrum-specific security assessment example, showing what its technicians inspect and the ranked findings a customer receives."
-   },
-   {
-    "slice": 3,
-    "what": "The history timeline loses credibility at 1986: \u201cThe story marks 1986 as a new vision for the company\u201d says nothing. Several later cards merely repeat their headings, and the dark blue italic \u201cinnovation\u201d nearly disappears against navy.",
-    "fix": "Condense the timeline to six substantiated milestones, dropping 1986 unless Spectrum can supply the actual event, and use a lighter blue for the headline accent."
+    "what": "\u201cThe people behind the promise\u201d introduces six executives with initials instead of faces. For a company selling the value of its local team, this looks like an unfinished staff directory.",
+    "fix": "Replace the initial badges with genuine Spectrum leadership portraits, or use one authentic team photograph alongside the six names and roles."
    },
    {
     "slice": 2,
-    "what": "The copier appears in the solutions grid, again beside the toner feature, and again as the default carousel product. The generated hardware showcase consumes almost a full screen while repeating the same Canon, Sharp and HP message.",
-    "fix": "Remove the hardware carousel and replace it with a photograph of Spectrum\u2019s local staging and parts operation, connecting it directly to the 25,000-square-foot statistic."
+    "what": "The generated hardware carousel repeats the copier already shown in the solutions grid and managed print feature. Its overlapping cards obscure the side labels, and the section consumes nearly half a screen without adding meaningful proof.",
+    "fix": "Replace the carousel with a photograph of Spectrum\u2019s local staging and parts operation, using the existing 25,000-square-foot figure to explain how equipment is prepared and serviced."
+   },
+   {
+    "slice": 3,
+    "what": "\u201cAssess, prioritize, protect, keep watch\u201d appears immediately after the hardware carousel without identifying itself as a cybersecurity process. \u201cFour stages, from the first look to the habit\u201d adds little clarity.",
+    "fix": "Move this process to the cybersecurity service page and let the homepage progress directly from products to Spectrum\u2019s history."
+   },
+   {
+    "slice": 4,
+    "what": "The three-office map resembles an unfinished wireframe: an almost empty grid, disconnected-looking lines and tiny labels undermine the otherwise persuasive local presence.",
+    "fix": "Replace the schematic with a recognizable El Paso\u2013Las Cruces regional map showing the three verified office locations and the I-10 corridor."
    }
   ],
   "wow": [
-   "The historic El Paso skyline transitioning into the modern city through Spectrum\u2019s multicolour brand arc is a genuinely distinctive visual idea.",
-   "The six photographic solution cards form a clean, complete grid with immediately understandable service labels.",
-   "The early Google reviews are attributed to named customers, and the prominent review specifically mentions IT support in El Paso.",
-   "The navy statistics band makes the company\u2019s longevity, customer base, local offices and physical operating capacity tangible.",
-   "\u201cToner arrives before it runs out\u201d is the strongest service headline on the page: a concrete customer benefit backed by locally stocked parts and named equipment brands.",
-   "The three-office schematic and street addresses give the local-service promise a physical footprint competitors cannot simply borrow."
+   "The opening headline immediately establishes location and services. The historic-to-modern El Paso skyline and mimeograph reference give Spectrum an identity competitors cannot easily borrow.",
+   "The six-service grid fills both rows cleanly, with consistent image crops and readily scannable labels.",
+   "The navy statistics band makes 1903, 3,000+ customers, three offices and 25,000 square feet memorable, with a visible source attribution.",
+   "\u201cToner arrives before it runs out\u201d is excellent customer-first copy, backed by specific equipment brands and locally stocked parts.",
+   "The historical timeline earns its space with genuinely distinctive details, particularly the 1911 mimeograph distributorship and the former A.B. Dick Products of El Paso name."
   ]
  }
 }
