@@ -36,7 +36,7 @@ EXTRA_CSS2 = r"""
 .pv-lh.hv-still *{animation-play-state:paused!important}
 .pv-lh .hv-pp{position:absolute;right:20px;top:20px;z-index:6;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid rgba(255,255,255,.45);background:rgba(8,10,14,.7);color:#fff;font:700 14px/1 inherit;font-family:inherit;cursor:pointer}.pv-lh .hv-pp:hover{background:rgba(8,10,14,.9);border-color:#fff}.pv-lh .hv-pp:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 5px #000}
 .pv-lh:has(.bg.hv) .net{display:none}
-.pv-lh .bg.hv::after{background:linear-gradient(90deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 88%,transparent) 0%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 64%,transparent) 48%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 20%,transparent) 100%),linear-gradient(180deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 30%,transparent) 0%,transparent 30%,transparent 55%,var(--lh-bg,#0c0d0f) 100%)}
+.pv-lh .bg.hv::after{background:linear-gradient(90deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 80%,transparent) 0%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 50%,transparent) 48%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 8%,transparent) 100%),linear-gradient(180deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 30%,transparent) 0%,transparent 30%,transparent 55%,var(--lh-bg,#0c0d0f) 100%)}
 @media (max-width:767px){.pv-lh .bg.hv img.hv-poster{opacity:.55}.pv-lh .bg.hv::after{background:linear-gradient(180deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 88%,transparent),color-mix(in srgb,var(--lh-bg,#0c0d0f) 80%,transparent))}}
 .pv-lh .net{position:absolute;inset:0;z-index:0;width:100%;height:100%;pointer-events:none;opacity:.9}
 .pv-lh .hero3d{position:relative;height:580px;margin-left:12%;animation:pv-float 8s ease-in-out infinite}
@@ -50,7 +50,7 @@ EXTRA_CSS2 = r"""
 .pv-lh .lane .k{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:rgba(255,255,255,.7);margin-right:6px}
 .pv-lh .lane a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.28);color:#fff;text-decoration:none;font-size:14px;font-weight:600;background:rgba(255,255,255,.06)}
 .pv-lh .lane a:hover{border-color:var(--q-gold);color:var(--q-gold)}
-.pv-lh .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 92%,transparent) 0%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 78%,transparent) 45%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 40%,transparent) 100%),linear-gradient(180deg,transparent 60%,var(--lh-bg,#0c0d0f) 100%)}
+.pv-lh .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,color-mix(in srgb,var(--lh-bg,#0c0d0f) 84%,transparent) 0%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 56%,transparent) 45%,color-mix(in srgb,var(--lh-bg,#0c0d0f) 16%,transparent) 100%),linear-gradient(180deg,transparent 78%,var(--lh-bg,#0c0d0f) 100%)}
 .pv-lh .glow{position:absolute;inset:-20%;z-index:0;pointer-events:none;background:radial-gradient(600px circle at var(--mx,70%) var(--my,40%),color-mix(in srgb,var(--q-gold) 26%,transparent),transparent 60%);transition:opacity .4s;opacity:.9}
 .pv-lh .q-container{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center;padding-top:104px;padding-bottom:120px}
 .pv-lh .q-eyebrow{color:var(--stage-accent,var(--q-gold))}.pv-lh .q-eyebrow::before{background:var(--stage-accent,var(--q-gold))}
