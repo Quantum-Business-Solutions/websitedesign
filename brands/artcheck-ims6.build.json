@@ -1,0 +1,16 @@
+{
+ "content": "brands/artcheck-ims6.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "the whole business made visible, image-led, layered, the most sales-forward of the three",
+  "Clean": "the disciplined, fast, easy-to-read site that lets the proof do the talking",
+  "Press": "editorial, serif, the one that reads like an established company"
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/f189bfba171e0c37d53c31a1b502d3ba",
+ "out": "../out-artcheck-ims6"
+}
