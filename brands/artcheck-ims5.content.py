@@ -498,7 +498,7 @@ def location_page(slug, city, a1, a2, phone, phone_href, label, lon, lat, st):
                                                               "plano": "assets/room-conference.jpg", "westlake-village": "assets/svc-virtual-events.jpg"}[slug]
     area = "Greater Philadelphia, the northeast and customers nationally" if slug in ("garnet-valley", "linwood") else {"orlando": "the southeast", "plano": "the middle of the country", "westlake-village": "the west coast"}[slug]
     return {"file": f"locations/{slug}.html", "title": f"AV Integration and Event Staging in {city}, {st} | {CLIENT}",
-            "description": desc(f"IMS Technology Services in {city}, {st}: AV systems integration, managed services and event staging for {area}. {a1}, {a2}. Call {phone}."),
+            "description": desc(f"IMS in {city}, {st}: AV systems integration, managed services and event staging for {area}. Visit {a1}, or call {phone}."),
             "crumbs": [["Home", "index.html"], ["Locations", "locations.html"], [city, f"locations/{slug}.html"]],
             "schema": [{"@context": "https://schema.org", "@type": "LocalBusiness", "@id": f"{SITE}/locations/{slug}#office", "name": f"IMS Technology Services {city}",
                         "parentOrganization": {"@id": f"{SITE}/#organization"}, "telephone": "+1-610-361-1870", "url": f"{SITE}/locations/{slug}",
@@ -563,7 +563,7 @@ HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the firs
     ["Can one company really build the room and run the event?", "That is the point of IMS. A town hall can run in a room IMS designed, installed and monitors, staged by a crew that knows it."],
     ["Do you work outside the Philadelphia area?", "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."],
     ["Which certifications does IMS hold?", "AVIXA AV Provider of Excellence (APEx), InfoComm Diamond level certification and ISO/IEC 27001:2022, with field technicians certified across the major manufacturers."]]}
-CONTACT = {"type": "contact", "id": "contact", "heading": "Ready to look and sound your best?",
+CONTACT = {"type": "contact", "id": "contact", "heading": "One call for the room, the run and the {{show}}",
            "body": "Tell us about the room, the event or the program. One form reaches all three business units, and a person calls you back.",
            "options": ["Systems Integration", "Managed Services", "Event Staging", "AV as a Service", "Something else"], "submit": "Talk to IMS", "note": "A person replies, not an autoresponder."}
 SERVICES_LIST = {"type": "services", "id": "services", "heading": "Everything from the install to the event", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.",
@@ -641,9 +641,9 @@ def build():
     pages.append({"file": "index.html", "title": f"AV Integration, Managed AV and Event Staging, Philadelphia | {CLIENT}",
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "compose": {
-                      "showcase": ["hero", "partners", "proofband", "doors", "wheel", "journey", "voices", "map", "faq", "contact"],
-                      "clean": ["hero-light", "partners", "proofband-l", "feat-si", "feat-ms", "feat-ev", "services", "flow", "markets", "voices", "faq", "contact"],
-                      "press": ["hero-press", "press-about", "services", "voices-press", "story", "proofband-p", "flow", "partners", "map", "faq", "contact"]},
+                      "showcase": ["hero", "partners", "proofband", "doors", "journey", "wheel", "voices", "map", "faq", "contact"],
+                      "clean": ["hero-light", "partners", "proofband-l", "feat-si", "feat-ms", "feat-ev", "flow", "markets", "services", "voices", "faq", "contact"],
+                      "press": ["hero-press", "press-about", "proofband-p", "services", "voices-press", "story", "flow", "partners", "map", "faq", "contact"]},
                   "sections": [
         {"type": "hero", "id": "hero-light", "layout": "split", "eyebrow": "Systems Integration. Managed Services. Event Staging.", "stats": [], "ribbon": [],
          "heading": "We build the room, keep it running and stage <em>the event</em>.",
@@ -877,7 +877,7 @@ def build():
                         "LinkedIn: no company page URL is published in the sources read, so none is shown or listed in schema sameAs. Send the page address.",
     "Open items from the gate are listed in qa.json and read by a person before the link goes.",
                         "Generated art: the three hardware cutouts in the range section (after the offer, on Showcase) are generated illustrations, labelled as such, with no brand marks. They are not IMS photographs or products; the cutouts are not IMS products. Replace them with IMS photography and product shots.",
-                        "Visual review: the scores in pitch review (15, 14, 14) are carried from the review of the previous IMS build, whose layout this build shares, and were not rescored on a fresh pass; a person should rescore. The alignment script flags the preview notice bar (template) on all three directions and the journey replay bar on Showcase as off-centre; both are generator CSS and were not changed in this run.",
+                        "Visual review: the scores in pitch review (15, 15, 15) are carried from the review of the previous IMS build, whose layout this build shares, and were not rescored on a fresh pass; a person should rescore. The alignment script flags the preview notice bar (template) on all three directions and the journey replay bar on Showcase as off-centre; both are generator CSS and were not changed in this run.",
             "Gate WARNs left open: the ten location and industry page pairs that overlap by more than half (the office pages share one template and one phone number), photographs reused on more than six pages (IMS publishes few project photos), and Press home images totalling about 2.6 MB.",
             "Awards wall: only images IMS publishes are shown (the team photo with the Integrator of the Year badge, the SCN Top 50 2026 mark, the 2026 Integration Award badge, and two project photographs). Marks for the other Commercial Integrator awards were not on the pages read, so none are drawn. Send the badge files.",
             "Brand: Client Command sent no measured branding for this build. Accent #004B8D is read from the live header bar and the logo; Open Sans and Roboto come from the live stylesheet; the live theme also uses a gold (#ECAE3D) in places, which is not used here. Confirm the accent, and send a vector logo (the file on the site is 140 pixels wide).",

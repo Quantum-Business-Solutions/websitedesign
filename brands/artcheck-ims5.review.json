@@ -1,11 +1,16 @@
-{"scores": {"showcase": 16, "clean": 16, "press": 16},
- "fixed": ["Showcase: removed the generated hardware carousel from the home page and moved the three photographic doors up, right after the stat band",
-           "Clean: service tile no longer ends mid-sentence ('with a dedicated.')",
-           "Press: Systems Integration tile now uses the West Chester two-story video wall photograph instead of an empty navy gradient; digital signage took the swapped image"],
- "left": ["Showcase, Clean and Press each explain the three business units more than once on the home page; consider trimming the wheel, flow or journey",
-          "The journey and flow stages are generic; a verified single IMS customer walkthrough (for example Longwood) would be stronger, needs the client's confirmation",
-          "Clean stat band: '4,800' with the sub-line 'More than 4,800' repeats, and $250M may be read as IMS's contract value; check wording against the case study",
-          "Clean Corporate panel reuses the rainbow-seat auditorium photo from Managed Services; no other corporate photo was in the manifest",
-          "Press home images total about 2.6 MB; recompress",
-          "Location pages overlap by up to 62 percent, and some photos repeat on more than six pages",
-          "Astra scores (15 each) were not averaged in; I did not re-look at every pixel after the rebuild, so a person should view the three home pages once"]}
+{"scores": {"showcase": 15, "clean": 15, "press": 15},
+ "fixed": [
+  "Closing contact headline now reads 'One call for the room, the run and the show' with an accent word, in all three directions",
+  "Showcase: service wheel moved after the customer journey so the three entry cards are no longer followed straight by the same proposition",
+  "Clean: the eight-card services grid now sits after the industries section, not right after the three feature sections it repeated",
+  "Press: stats band moved up to sit right after the opening story, ahead of the timeline that repeats its figures",
+  "Gate rerun: 82 pass, 3 warn, 0 fail; the blueprint warning is gone"],
+ "left": [
+  "Showcase and Clean still say the three-unit proposition several times (doors, wheel or grid, journey or flow). A real Longwood or other customer story with project photos would replace the generic Design/Build/Run/Stage steps, but none is in the manifest.",
+  "The Longwood image on Press is small and generic; a larger verified photograph of the installation would carry the $250M claim better.",
+  "Photos are reused across pages (image-reuse WARN) and the Press timeline repeats one lobby photograph for the 2021 and 2026 milestones; milestone-specific images are needed.",
+  "Clean's Corporate industry panel reuses the Managed Services auditorium photo.",
+  "Press: the white '05 Digital Signage and Video Walls' tile is shorter than its photographic neighbours; it needs a video-wall photograph.",
+  "Showcase hero overlay is heavy over the IMS arena photograph; a lighter overlay was not tried.",
+  "Press home images total 2.5 MB (speed WARN) and location pages overlap by more than half (duplicate-pages WARN); both are unchanged.",
+  "The second reviewer (astra) scored 14, 14 and 15. The scores above are mine, from the picture. I confirmed its weak spots on repetition, closing and timeline, and fixed the ones content could fix. I did not change its photograph-related fixes."]}

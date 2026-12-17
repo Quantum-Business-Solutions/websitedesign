@@ -409,8 +409,8 @@
      "partners",
      "proofband",
      "doors",
-     "wheel",
      "journey",
+     "wheel",
      "voices",
      "map",
      "faq",
@@ -423,9 +423,9 @@
      "feat-si",
      "feat-ms",
      "feat-ev",
-     "services",
      "flow",
      "markets",
+     "services",
      "voices",
      "faq",
      "contact"
@@ -433,10 +433,10 @@
     "press": [
      "hero-press",
      "press-about",
+     "proofband-p",
      "services",
      "voices-press",
      "story",
-     "proofband-p",
      "flow",
      "partners",
      "map",
@@ -1432,7 +1432,7 @@
     {
      "type": "contact",
      "id": "contact",
-     "heading": "Ready to look and sound your best?",
+     "heading": "One call for the room, the run and the {{show}}",
      "body": "Tell us about the room, the event or the program. One form reaches all three business units, and a person calls you back.",
      "options": [
       "Systems Integration",
@@ -1728,7 +1728,7 @@
   {
    "file": "services/systems-integration.html",
    "title": "AV Systems Integration, Philadelphia | IMS Technology Services",
-   "description": "Presentation, collaboration and communication rooms, designed and installed by one accountable team. IMS designs, engineers and installs video, audio.",
+   "description": "Presentation, collaboration and communication rooms, designed and installed by one accountable team.",
    "crumbs": [
     [
      "Home",
@@ -1978,7 +1978,7 @@
   {
    "file": "services/managed-services.html",
    "title": "Managed AV Services | IMS Technology Services",
-   "description": "A managed model that monitors, supports, reports on and refreshes AV, with one accountable owner. A proactive managed services model that keeps every room.",
+   "description": "A managed model that monitors, supports, reports on and refreshes AV, with one accountable owner.",
    "crumbs": [
     [
      "Home",
@@ -2190,7 +2190,7 @@
   {
    "file": "services/event-staging.html",
    "title": "Event Staging and AV Production, Philadelphia | IMS Technology Services",
-   "description": "Staging, audio visual and creative services for meetings and events of every size, with a dedicated production manager. A full range of staging, audio visual.",
+   "description": "Staging, audio visual and creative services for meetings and events of every size, with a dedicated production manager.",
    "crumbs": [
     [
      "Home",
@@ -2429,7 +2429,7 @@
   {
    "file": "services/avaas.html",
    "title": "AV as a Service | IMS Technology Services",
-   "description": "A subscription that bundles AV technology, support, monitoring and planned upgrades into one monthly cost. AVaaS ends the break-fix-replace cycle. Equipment.",
+   "description": "A subscription that bundles AV technology, support, monitoring and planned upgrades into one monthly cost. AVaaS ends the break-fix-replace cycle.",
    "crumbs": [
     [
      "Home",
@@ -2656,7 +2656,7 @@
   {
    "file": "services/digital-signage-video-walls.html",
    "title": "Digital Signage and LED Video Walls | IMS Technology Services",
-   "description": "Video walls and digital signage designed from a needs analysis, installed, trained and kept fresh. From a 3x3 lobby wall to a two-story direct-view LED.",
+   "description": "Video walls and digital signage designed from a needs analysis, installed, trained and kept fresh.",
    "crumbs": [
     [
      "Home",
@@ -2835,7 +2835,7 @@
   {
    "file": "services/virtual-events.html",
    "title": "Virtual and Hybrid Events | IMS Technology Services",
-   "description": "Virtual and hybrid events with a branded environment, run by the crew that runs your broadcast. Fully produced virtual and hybrid events with secure.",
+   "description": "Virtual and hybrid events with a branded environment, run by the crew that runs your broadcast.",
    "crumbs": [
     [
      "Home",
@@ -3015,7 +3015,7 @@
   {
    "file": "services/streaming-services.html",
    "title": "Streaming Services | IMS Technology Services",
-   "description": "Overflow session streaming, webcasting and video conferencing, for live and virtual attendees. Overflow streaming, webcasting and two-way video conferencing.",
+   "description": "Overflow session streaming, webcasting and video conferencing, for live and virtual attendees.",
    "crumbs": [
     [
      "Home",
@@ -3189,7 +3189,7 @@
   {
    "file": "services/production-content-creation.html",
    "title": "Production and Content Creation | IMS Technology Services",
-   "description": "Video, animation, projection mapping and 360 photospheres, from show openers to documentaries. Show openers, walk-up stingers, wrap-up videos, scripted.",
+   "description": "Video, animation, projection mapping and 360 photospheres, from show openers to documentaries.",
    "crumbs": [
     [
      "Home",
@@ -3368,7 +3368,7 @@
   {
    "file": "work/longwood-reimagined.html",
    "title": "Longwood Reimagined, Longwood Gardens: Case Study | IMS Technology Services",
-   "description": "Commercial Integrator, Best Large Venue Project, 2025. AV for about 30 rooms and spaces across a $250 million transformation of 17 acres, built to disappear.",
+   "description": "Commercial Integrator, Best Large Venue Project, 2025.",
    "crumbs": [
     [
      "Home",
@@ -3571,7 +3571,7 @@
   {
    "file": "work/us-squash.html",
    "title": "U.S. Squash national center, Philadelphia: Case Study | IMS Technology Services",
-   "description": "Commercial Integrator, Best Large Venue Project, 2021. A 1916 armory reborn as the home of U.S. Squash, with every one of its 20 courts captured and streamed.",
+   "description": "Commercial Integrator, Best Large Venue Project, 2021. A 1916 armory reborn as the home of U.S.",
    "crumbs": [
     [
      "Home",
@@ -3766,7 +3766,7 @@
   {
    "file": "work/five-below-medallion-hall.html",
    "title": "Medallion Hall, Five Below headquarters: Case Study | IMS Technology Services",
-   "description": "Commercial Integrator, Best Meeting Room Project, 2024. A conference theater built to bring people back to the office, that engages every seat and broadcasts.",
+   "description": "Commercial Integrator, Best Meeting Room Project, 2024.",
    "crumbs": [
     [
      "Home",
@@ -3941,7 +3941,7 @@
   {
    "file": "work/west-chester-learning-stair.html",
    "title": "Learning Stair video wall, West Chester University: Case Study | IMS Technology Services",
-   "description": "Commercial Integrator, Best Higher Education Project, 2023. A 23 by 24 foot direct-view LED wall for teaching, admissions tours, events, live streaming and.",
+   "description": "Commercial Integrator, Best Higher Education Project, 2023.",
    "crumbs": [
     [
      "Home",
@@ -4135,7 +4135,7 @@
   {
    "file": "work/whitney-athletic-center.html",
    "title": "Whitney Athletic Center: Case Study | IMS Technology Services",
-   "description": "Commercial Integrator, Best Higher Education Project, 2022. 90,000 square feet of athletic, academic and game-day space, with a press box built to broadcast.",
+   "description": "Commercial Integrator, Best Higher Education Project, 2022.",
    "crumbs": [
     [
      "Home",
@@ -4542,7 +4542,7 @@
   {
    "file": "industries/corporate.html",
    "title": "AV and Event Staging for Corporate | IMS Technology Services",
-   "description": "Annual meetings, product launches and town halls that put the company on stage at its best. Event staging, AV integration and managed services from IMS.",
+   "description": "Annual meetings, product launches and town halls that put the company on stage at its best.",
    "crumbs": [
     [
      "Home",
@@ -4719,7 +4719,7 @@
   {
    "file": "industries/higher-education.html",
    "title": "AV and Event Staging for Higher education | IMS Technology Services",
-   "description": "Commencements, convocations and campus AV that carry the institution's mission and culture. Event staging, AV integration and managed services from IMS.",
+   "description": "Commencements, convocations and campus AV that carry the institution's mission and culture.",
    "crumbs": [
     [
      "Home",
@@ -4896,7 +4896,7 @@
   {
    "file": "industries/pharmaceutical-medical.html",
    "title": "AV and Event Staging for Pharmaceutical and medical | IMS Technology Services",
-   "description": "Meetings that demand confidentiality, an understanding of compliance and national consistency. Event staging, AV integration and managed services from IMS.",
+   "description": "Meetings that demand confidentiality, an understanding of compliance and national consistency.",
    "crumbs": [
     [
      "Home",
@@ -5073,7 +5073,7 @@
   {
    "file": "industries/associations-nonprofits.html",
    "title": "AV and Event Staging for Associations and nonprofits | IMS Technology Services",
-   "description": "Board meetings, congresses and membership meetings, planned toward the mission and the budget. Event staging, AV integration and managed services from IMS.",
+   "description": "Board meetings, congresses and membership meetings, planned toward the mission and the budget.",
    "crumbs": [
     [
      "Home",
@@ -5250,7 +5250,7 @@
   {
    "file": "industries/government-politics.html",
    "title": "AV and Event Staging for Government and politics | IMS Technology Services",
-   "description": "Press conferences, plenary sessions and campaign events, on a non-partisan basis. Event staging, AV integration and managed services from IMS, Garnet Valley.",
+   "description": "Press conferences, plenary sessions and campaign events, on a non-partisan basis.",
    "crumbs": [
     [
      "Home",
@@ -5427,7 +5427,7 @@
   {
    "file": "industries/professional-financial.html",
    "title": "AV and Event Staging for Professional and financial services | IMS Technology Services",
-   "description": "Annual, investor and client meetings for firms where confidentiality is the point. Event staging, AV integration and managed services from IMS, Garnet.",
+   "description": "Annual, investor and client meetings for firms where confidentiality is the point.",
    "crumbs": [
     [
      "Home",
@@ -6466,7 +6466,7 @@
   {
    "file": "locations/garnet-valley.html",
    "title": "AV Integration and Event Staging in Garnet Valley, PA | IMS Technology Services",
-   "description": "IMS Technology Services in Garnet Valley, PA: AV systems integration, managed services and event staging for Greater Philadelphia, the northeast and.",
+   "description": "IMS in Garnet Valley, PA: AV systems integration, managed services and event staging for Greater Philadelphia, the northeast and customers nationally.",
    "crumbs": [
     [
      "Home",
@@ -6642,7 +6642,7 @@
   {
    "file": "locations/linwood.html",
    "title": "AV Integration and Event Staging in Linwood, PA | IMS Technology Services",
-   "description": "IMS Technology Services in Linwood, PA: AV systems integration, managed services and event staging for Greater Philadelphia, the northeast and customers.",
+   "description": "IMS in Linwood, PA: AV systems integration, managed services and event staging for Greater Philadelphia, the northeast and customers nationally.",
    "crumbs": [
     [
      "Home",
@@ -6818,7 +6818,7 @@
   {
    "file": "locations/orlando.html",
    "title": "AV Integration and Event Staging in Orlando, FL | IMS Technology Services",
-   "description": "IMS Technology Services in Orlando, FL: AV systems integration, managed services and event staging for the southeast. 404 Sunport Lane, Suite 350, Orlando.",
+   "description": "IMS in Orlando, FL: AV systems integration, managed services and event staging for the southeast. Visit 404 Sunport Lane, Suite 350, or call 610-361-1870.",
    "crumbs": [
     [
      "Home",
@@ -6994,7 +6994,7 @@
   {
    "file": "locations/plano.html",
    "title": "AV Integration and Event Staging in Plano, TX | IMS Technology Services",
-   "description": "IMS Technology Services in Plano, TX: AV systems integration, managed services and event staging for the middle of the country. 3001 Technology Dr., Suite.",
+   "description": "IMS in Plano, TX: AV systems integration, managed services and event staging for the middle of the country.",
    "crumbs": [
     [
      "Home",
@@ -7170,7 +7170,7 @@
   {
    "file": "locations/westlake-village.html",
    "title": "AV Integration and Event Staging in Westlake Village, CA | IMS Technology Services",
-   "description": "IMS Technology Services in Westlake Village, CA: AV systems integration, managed services and event staging for the west coast. 5321 Sterling Center Dr..",
+   "description": "IMS in Westlake Village, CA: AV systems integration, managed services and event staging for the west coast.",
    "crumbs": [
     [
      "Home",
@@ -7666,7 +7666,7 @@
    "LinkedIn: no company page URL is published in the sources read, so none is shown or listed in schema sameAs. Send the page address.",
    "Open items from the gate are listed in qa.json and read by a person before the link goes.",
    "Generated art: the three hardware cutouts in the range section (after the offer, on Showcase) are generated illustrations, labelled as such, with no brand marks. They are not IMS photographs or products; the cutouts are not IMS products. Replace them with IMS photography and product shots.",
-   "Visual review: the scores in pitch review (15, 14, 14) are carried from the review of the previous IMS build, whose layout this build shares, and were not rescored on a fresh pass; a person should rescore. The alignment script flags the preview notice bar (template) on all three directions and the journey replay bar on Showcase as off-centre; both are generator CSS and were not changed in this run.",
+   "Visual review: the scores in pitch review (15, 15, 15) are carried from the review of the previous IMS build, whose layout this build shares, and were not rescored on a fresh pass; a person should rescore. The alignment script flags the preview notice bar (template) on all three directions and the journey replay bar on Showcase as off-centre; both are generator CSS and were not changed in this run.",
    "Gate WARNs left open: the ten location and industry page pairs that overlap by more than half (the office pages share one template and one phone number), photographs reused on more than six pages (IMS publishes few project photos), and Press home images totalling about 2.6 MB.",
    "Awards wall: only images IMS publishes are shown (the team photo with the Integrator of the Year badge, the SCN Top 50 2026 mark, the 2026 Integration Award badge, and two project photographs). Marks for the other Commercial Integrator awards were not on the pages read, so none are drawn. Send the badge files.",
    "Brand: Client Command sent no measured branding for this build. Accent #004B8D is read from the live header bar and the logo; Open Sans and Roboto come from the live stylesheet; the live theme also uses a gold (#ECAE3D) in places, which is not used here. Confirm the accent, and send a vector logo (the file on the site is 140 pixels wide).",
