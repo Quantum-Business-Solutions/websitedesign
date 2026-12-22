@@ -1,0 +1,16 @@
+{
+ "content": "brands/gflesch-newest-templates.content.py",
+ "themes": [
+  "Quantum Showcase",
+  "Quantum Clean",
+  "Quantum Press"
+ ],
+ "recommend": null,
+ "roles": {
+  "Showcase": "the whole business made visible, image-led, layered, the most sales-forward of the three",
+  "Clean": "the disciplined, fast, easy-to-read site that lets the proof do the talking",
+  "Press": "editorial, serif, the one that reads like an established company"
+ },
+ "base_url": "https://clientcommand.thequantumleap.business/s/b8e49a12fa67d4ca4818f6cb1439506b",
+ "out": "../out-gflesch-newest-templates"
+}

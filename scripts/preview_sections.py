@@ -347,10 +347,15 @@ US_OUTLINE = [[-124.73,48.17],[-124.65,48.39],[-123.98,48.16],[-123.13,48.18],[-
 
 # Schematic clip of far west Texas and south-central New Mexico, for the El Paso and Las Cruces offices (not a survey outline).
 BORDERPLEX_OUTLINE = [(-109.05, 31.33), (-108.21, 31.33), (-108.21, 31.78), (-106.53, 31.78), (-105.9, 31.35), (-105.0, 30.7), (-104.5, 30.7), (-104.5, 33.2), (-109.05, 33.2)]
+# Schematic outline of Wisconsin, Illinois, Indiana, Ohio, Iowa and southeast South Dakota, for multi-state Midwest offices (not a survey outline).
+MIDWEST_OUTLINE = [(-98.0, 45.9), (-92.9, 46.7), (-90.4, 46.6), (-87.0, 45.7), (-87.0, 45.2), (-87.8, 43.0), (-87.5, 41.7), (-86.8, 41.76), (-84.8, 41.7), (-83.4, 41.73), (-82.7, 41.45),
+                   (-81.7, 41.5), (-80.52, 41.98), (-80.52, 40.64), (-80.9, 39.7), (-82.6, 38.4), (-84.8, 39.1), (-85.9, 38.0), (-87.5, 37.9), (-88.1, 37.8), (-89.1, 37.0), (-89.5, 37.3),
+                   (-90.2, 38.8), (-91.4, 40.4), (-95.8, 40.6), (-96.2, 41.5), (-96.5, 42.5), (-98.0, 42.9)]
 REGIONS = {"nc": {"name": "North Carolina", "outlines": [NC_OUTLINE], "scale": 100},
            "us": {"name": "the United States", "outlines": [US_OUTLINE], "scale": 12},
            "borderplex": {"name": "El Paso and southern New Mexico", "outlines": [BORDERPLEX_OUTLINE], "scale": 150,
                           "roads": [{"label": "I-10", "pts": [(-106.2, 31.77), (-106.49, 31.79), (-106.62, 32.05), (-106.78, 32.27), (-107.1, 32.3), (-107.6, 32.28)]}]},
+           "midwest": {"name": "the Midwest", "outlines": [MIDWEST_OUTLINE], "scale": 44},
            "west": {"name": "California and Nevada", "outlines": [CA_OUTLINE, NV_OUTLINE], "scale": 72}}
 
 

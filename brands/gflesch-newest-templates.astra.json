@@ -1,0 +1,133 @@
+{
+ "showcase": {
+  "score": 17,
+  "lines": {
+   "1": 2,
+   "2": 2,
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "6": 2,
+   "7": 1,
+   "8": 1,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 2,
+    "what": "The strongest independent endorsement, from the Chicago Cubs' VP of Technology, is buried below the entire eight-office directory. The early statistics are attributed only to Gordon Flesch's own website.",
+    "fix": "Move the Chicago Cubs quotation and its named attribution directly below the statistics band, before the services wheel."
+   },
+   {
+    "slice": 2,
+    "what": "The 'Already a customer' card contains a miniature website screenshot, complete with navigation and a chat widget. It looks like a screenshot of the mock-up rather than a useful illustration of customer support.",
+    "fix": "Replace the miniature homepage with a designed portal preview showing three specific actions: order supplies, request service and view invoices."
+   },
+   {
+    "slice": 1,
+    "what": "The lime highlight runs into the italic lettering in 'local' and 'regional'. The same heavy marker treatment recurs throughout the page, reducing the distinction between the accent word and its underline.",
+    "fix": "Replace the thick lime blocks with a fine offset underline that clears the letterforms, and reserve the italic treatment for one word per headline."
+   },
+   {
+    "slice": 3,
+    "what": "The closing 'Talk to your regional team' section repeats the free-assessment offer without the concrete details that make it worthwhile. Its left column feels particularly empty beside the tall form.",
+    "fix": "Bring the existing assessment details into this section: a 30-minute visit, usually at the customer's office, covering printers, security and IT infrastructure."
+   }
+  ],
+  "wow": [
+   "The full-bleed photographic hero, the Clean direction's side-by-side composition and the Press direction's centered editorial cover are unmistakably different layouts, even with the logos covered.",
+   "The navy and lime statistics band has excellent contrast and a clear numerical hierarchy. The six-state footprint and independent Canon dealer ranking make the scale of the business immediately tangible.",
+   "The eight-segment services wheel gives Gordon Flesch a distinctive visual explanation of its one-partner proposition rather than another interchangeable service-card grid.",
+   "The regional map paired with eight named offices and street addresses makes the promise of local service credible.",
+   "The 390px layout preserves the complete hero headline, a generous assessment button and readable stacked statistics without visible horizontal overflow."
+  ]
+ },
+ "clean": {
+  "score": 16,
+  "lines": {
+   "1": 2,
+   "2": 2,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "6": 2,
+   "7": 1,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 2,
+    "what": "Three cards in 'More ways we help' use screenshots of the company's website as backgrounds. Managed Voice Services visibly contains a second navigation bar and a 'Managed Print' headline. Leasing and Financing has unrelated assessment copy behind its title. These look like incorrectly assigned assets.",
+    "fix": "Replace the screenshot backgrounds on cards 03, 05 and 06 with service-specific imagery or deliberately labelled Photo placeholder tiles, keeping the existing six-card grid."
+   },
+   {
+    "slice": 1,
+    "what": "The Cubs testimonial sits alone in the left half of a wide section beneath a centred headline, leaving the entire right half conspicuously empty. The headline promises a game-day printing story that the quotation never explains.",
+    "fix": "Turn this into a single centred testimonial feature, with the quotation and attribution directly beneath a headline drawn from Steven Inman's actual endorsement."
+   },
+   {
+    "slice": 3,
+    "what": "The Education panel spreads six industry tabs across the full width but leaves the selected content confined to the left half. The strongest detail, more than 4,000 educational institutions and school districts, is buried in a small paragraph beside a large blank area.",
+    "fix": "Move the 4,000-plus education figure into a prominent right-hand callout alongside the Education benefits and link."
+   },
+   {
+    "slice": 2,
+    "what": "The repeated blue italic and lime highlight treatment becomes heavy-handed. 'Any size of business' occupies almost an entire highlighted line, and the same treatment appears immediately below on the generic 'More ways we help' heading.",
+    "fix": "Rewrite the equipment headline as 'Copiers and printers, leased on your terms' with only 'leased' accented, and rename the following section 'Beyond managed print' with only 'Beyond' accented."
+   }
+  ],
+  "wow": [
+   "The three directions genuinely differ in composition: Clean uses a split photograph and headline, Showcase uses an immersive full-bleed photograph, and Press centres its editorial headline above a framed image.",
+   "The navy statistics band with oversized lime figures is the strongest visual moment. The customer count, longevity, Canon ranking and six-state footprint establish scale immediately.",
+   "The Packers four-step project walkthrough is distinctly Gordon Flesch. Delivery around the NFL schedule gives the process a memorable, client-specific detail.",
+   "The 390px layout preserves the complete hero headline, a comfortably sized assessment button, a well-proportioned photograph and an orderly dealer list. The statistics remain exceptionally legible when stacked.",
+   "The first screen communicates managed print, voice and IT, identifies the precise service territory and gives visitors one clear next action."
+  ]
+ },
+ "press": {
+  "score": 15,
+  "lines": {
+   "1": 2,
+   "2": 2,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "6": 2,
+   "7": 1,
+   "8": 1,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 1,
+    "what": "The services section promises eight services but shows only four, all related to print. Neither voice nor IT makes it into the grid, despite receiving equal billing in the hero.",
+    "fix": "Add a second four-card row using the remaining services already named in the footer, including Managed Voice Services and Managed IT and Security."
+   },
+   {
+    "slice": 2,
+    "what": "The strongest customer proof, the Chicago Cubs case study, comes after the company history. Its headline strands 'moving' on a line by itself, and 'Fewer' and 'Badge' read like unfinished statistics.",
+    "fix": "Move the case study directly after services and lead with 'How the Cubs handle 200,000+ prints per machine each season at Wrigley Field.'"
+   },
+   {
+    "slice": 1,
+    "what": "The awards photograph in 'A family company that gives back' has an embedded caption visibly cut off at both edges. The accompanying bullets repeat information already stated elsewhere.",
+    "fix": "Replace the bullet list with a complete, readable caption identifying the people and the Conway Center award, and crop the embedded caption out of the photograph."
+   },
+   {
+    "slice": 3,
+    "what": "The lime highlight cuts through the white italic 'regional team' lettering, reducing contrast precisely where the closing invitation should be clearest. The same heavy highlighting is repeated across entire phrases throughout the page.",
+    "fix": "Change the closing headline to 'Talk to your local GFC team' and accent only 'local' in solid lime italics without the overlapping highlight."
+   }
+  ],
+  "wow": [
+   "The centered editorial hero, framed photograph and warm paper ground give Press a genuinely different composition from Showcase's full-bleed photograph and Clean's split hero.",
+   "The navy statistics band has excellent visual hierarchy: the four lime figures are immediately readable and evenly distributed.",
+   "The Wrigley Field print volumes and attributed Steven Inman quotation are unusually specific, persuasive customer evidence.",
+   "The 390px layout preserves the editorial character without clipping the headline, squeezing the assessment button or compromising the service-card labels."
+  ]
+ }
+}
