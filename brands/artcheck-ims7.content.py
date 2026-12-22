@@ -543,13 +543,13 @@ HISTORY = {"type": "timeline", "id": "story", "eyebrow": "Since 1994", "heading"
                      ["2021", "Best Large Venue: U.S. Squash", "The first Commercial Integrator award of the current run. Awards follow in 2022, 2023, 2024, 2025 and 2026.", ""],
                      ["2025", "Integrator of the Year", "Named by NSCA, Commercial Integrator and Security Sales & Integration, and an SCN Top 50 Systems Integrator for the third year running.", ""],
                      ["2026", "ISO/IEC 27001:2022, and One IMS", "Information security compliance in June, and three business units brought together as one company, one CRM and one set of account teams.", ""]]}
-MAP = {"type": "map", "id": "map", "heading": "Five offices, one number, support nationwide",
+MAP = {"type": "map", "id": "map", "heading": "Five offices, one number, support {{nationwide}}",
        "intro": f"Headquartered in Garnet Valley, Pennsylvania, with Event Staging in Linwood and offices in Orlando, Plano and Westlake Village. One number reaches IMS: {PHONE}.",
        "region": REGION, "ring": 22, "alt": "Map of the United States with the five IMS offices",
        "items": [{"name": L[1], "lon": L[7], "lat": L[8], "href": f"locations/{L[0]}.html", "sub": f"{L[2]}, {L[3]}", "hq": i == 0, "link": "Office page",
                   **({"label_dx": -78, "label_dy": -8} if L[0] == "garnet-valley" else {"label_dx": 10, "label_dy": 14} if L[0] == "linwood" else {})}
                  for i, L in enumerate(LOCATIONS)]}
-WORK_HOME = {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Rooms and stages that won the industry's attention",
+WORK_HOME = {"type": "work", "id": "work", "eyebrow": "The work", "heading": "Rooms and stages that won the industry's {{attention}}",
              "intro": "Five Commercial Integrator Integration Awards since 2021, and the 2025 Integrator of the Year.",
              "items": WORK}
 AWARDS_SEC = {"type": "awards", "id": "awards", "alt": True, "eyebrow": "On the record", "heading": "Recognized by the industry, judged by the room",
@@ -648,7 +648,7 @@ def build():
          "primary": {"label": "Talk to IMS", "href": "contact.html"},
          "image": "assets/hero-general-session.jpg", "image_alt": "A general session hall set with LED screens, staged by IMS", "image_w": 1920, "image_h": 780},
         {"type": "hero-press", "id": "hero-press", "masthead": ["Since 1994", "Garnet Valley, Pennsylvania", "2025 Integrator of the Year"],
-         "heading": "Thirty-two years of rooms and stages that <em>look and sound their best</em>.",
+         "heading": "Thirty-two years of rooms and stages that look and sound their <em>best</em>.",
          "subhead": "IMS designs and installs the room, keeps it running and stages the event in it. Systems Integration, Managed Services and Event Staging, as one company.",
          "primary": {"label": "Talk to IMS", "href": "contact.html"},
          "lead": {"kicker": "Best Large Venue Project, 2025", "title": "Longwood Reimagined, a $250M project", "body": "17 acres, more than 4,800 hours on site and in the shop, and commissioning compressed from ten weeks to four.",
@@ -658,7 +658,7 @@ def build():
                   ["Managed Services", "Rooms monitored and supported after the install", "services/managed-services.html"]],
          "stats": []},
         HERO_LAYERED,
-        {"type": "detail", "id": "press-about", "eyebrow": "One company", "heading": "The room, the run and {{the show}}, under one roof",
+        {"type": "detail", "id": "press-about", "eyebrow": "One company", "heading": "The room, the run and the {{show}}, under one roof",
          "body": "Since 2026 the three business units share one CRM and one set of account teams. The person who learns your room during the design is the person who calls you about it after the install and before the event.",
          "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "2025 Integrator of the Year", "Offices in Pennsylvania, Florida, Texas and California"],
          "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team in the headquarters lobby", "image_w": 1920, "image_h": 781},
@@ -670,7 +670,7 @@ def build():
         {"type": "proofband", "id": "proofband-l", "dark": True, "eyebrow": "Longwood Reimagined", "heading": "One project, {{by the numbers}}.",
          "items": PROOF_LONGWOOD, "foot": "Figures from the Longwood Reimagined case study on imsts.com."},
         {"type": "journey", "id": "journey", "alt": True, "eyebrow": "One project, start to finish", "heading": "Follow Longwood Gardens from the brief to the {{opening}}",
-         "intro": "Click a stage. The Longwood Reimagined project, which won Commercial Integrator's Best Large Venue Project in 2025.", "receive_label": "What it took", "detail_eyebrow": "What happened",
+         "intro": "Click a stage. The Longwood Reimagined project, which won Commercial Integrator's Best Large Venue Project in 2025.", "receive_label": "In numbers", "detail_eyebrow": "What happened",
          "steps": [{"label": a, "when": b_, "summary": c, "title": d, "body": e, "receive": f} for a, b_, c, d, e, f in [
              ["Brief", "Stage 1", "About 30 rooms and spaces, one garden.", "A $250 million transformation of 17 acres", "AV for a garden that welcomes more than a million guests a year, including a glass conservatory, without spoiling a single sightline.", ["About 30 rooms and spaces", "32,000 square feet of glass in the West Conservatory"]],
              ["Design", "Stage 2", "Planned with the architects and engineers.", "Redundant networks, one control platform", "Redundant DSP networks and Crestron control, designed with JB&B, WEISS/MANFREDI, Reed Hilderbrand and Bancroft.", ["Redundant DSP networks", "Crestron control"]],
