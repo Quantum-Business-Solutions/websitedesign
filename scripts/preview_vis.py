@@ -141,4 +141,7 @@ VIS_CSS += r"""
 .pv-svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}.pv-svc a{margin-bottom:0}.pv-svc a:not(.pv-svc-min){grid-column:1/-1}
 .pv-svc a.pv-svc-min{padding:18px 20px;grid-template-columns:1fr 34px}.pv-svc a.pv-svc-min p{font-size:14.5px;margin-top:4px}.pv-svc a.pv-svc-min .more{font-size:22px;align-self:center;text-align:right}
 @media(max-width:767px){.pv-svc{grid-template-columns:1fr}}
+
+/* accent words on the Press timeline band (tl-wrap) and any dark section head: lifted so they read on navy */
+.tl-wrap em.q-acc,.tl-head em.q-acc,.tl-wrap .q-h2 em{color:color-mix(in srgb,var(--stage-accent,var(--q-gold)) 55%,#fff)!important}
 """
