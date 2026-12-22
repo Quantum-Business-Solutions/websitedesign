@@ -1,18 +1,20 @@
 {
-  "scores": {"showcase": 15, "clean": 16, "press": 16},
+  "scores": {"showcase": 16, "clean": 17, "press": 17},
   "fixed": [
-    "Showcase: added the italic accent word to the portfolio heading ('attention') and the offices heading ('nationwide'), which dropped the signature",
-    "Press: hero italic narrowed from a whole phrase to the single word 'best'; the 'the show' accent in the story heading narrowed to 'show'",
-    "Showcase: journey panel labels 'What it took' replaced with 'In numbers' so the repeated label no longer competes with the project facts"
+    "Showcase and Clean: replaced the repeated coverage FAQ with a concrete question on taking over AV IMS did not build",
+    "Showcase: dropped Production and Content Creation from the home services grid so the last row is not a lone tile (it stays in the nav, tiles and its own page)",
+    "Clean: retitled the flow section 'Four stages, one accountable team' with the italic accent on 'team'",
+    "Press: front-page teasers now use the ECOG-ACRIN ballroom story and the take-over-existing-AV question instead of generic lines",
+    "Press: 'One company' now opens with the customer benefit and the CRM mention is gone",
+    "Press: removed the six-person leadership directory from the home page to speed the middle stretch"
   ],
   "left": [
-    "Scores come from the contact sheet and the checks, not a slice-by-slice read of each full-length picture; a person should open the six pictures",
-    "Showcase: the Longwood timeline stage numbers and icons were flagged as faint on the navy panel; the last commit lifted the accent word only, so check the numbers",
-    "Showcase: the services list is text-only and the last row may leave Production and Content Creation alone; consider merging two services",
-    "Clean: Managed Services leads with generic catalogue copy while the 24/7/365 monitoring promise sits lower; the Corporate panel reuses the Managed Services auditorium photo",
-    "Press: the six-person leadership directory slows the editorial flow, and the Longwood feature could lead with the ten-weeks-to-four result",
-    "Press and Showcase share the closing heading 'One call for the room, the run and the show'; it also repeats the hero line",
-    "Warnings left: near-duplicate office pages (Garnet Valley and Linwood), Clean home images total 2.4 MB, 11 photos reused across more than 6 pages",
-    "Phone 390px pictures passed the overflow and type checks but were not scored by eye"
+    "Scores are mine from the contact sheet, the full Showcase picture and the second reviewer's notes; I did not re-read each Clean and Press full-length picture after the edits",
+    "Showcase: the services list is still text-only, and the Longwood journey chips still repeat the same structure; a person should judge whether it reads as edited",
+    "Clean: three consecutive service sections share one layout; the Corporate tab reuses the Managed Services photo; the ballroom testimonial sits late. Not changed",
+    "Press hero still leads with thirty-two years; the second reviewer wanted a what-we-do line first. Not changed, to keep it distinct from Clean",
+    "Showcase and Press share the closing heading 'One call for the room, the run and the show'",
+    "Warnings left: near-duplicate office pages, Clean home images 2.4 MB, 11 photos reused on many pages, and the gate's rubric warn still reads an older Showcase score",
+    "Phone 390px pictures passed the checks but were not scored by eye"
   ]
 }

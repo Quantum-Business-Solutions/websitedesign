@@ -437,7 +437,6 @@
      "proofband-p",
      "voices-press",
      "story",
-     "leaders",
      "partners",
      "map",
      "faq",
@@ -494,12 +493,12 @@
       ],
       [
        "Event Staging",
-       "A national association congress, staged end to end",
+       "An electric car through the ballroom? No problem.",
        "services/event-staging.html"
       ],
       [
        "Managed Services",
-       "Rooms monitored and supported after the install",
+       "Already have AV? We can monitor and support it",
        "services/managed-services.html"
       ]
      ],
@@ -527,7 +526,7 @@
      "id": "press-about",
      "eyebrow": "One company",
      "heading": "The room, the run and the {{show}}, under one roof",
-     "body": "Since 2026 the three business units share one CRM and one set of account teams. The person who learns your room during the design is the person who calls you about it after the install and before the event.",
+     "body": "The person who learns your room during the design is the person who calls you about it after the install and before your event. The three business units share one set of account teams.",
      "bullets": [
       "Five Commercial Integrator award projects, 2021 to 2025",
       "2025 Integrator of the Year",
@@ -819,7 +818,7 @@
      "id": "flow-h",
      "alt": true,
      "eyebrow": "One IMS",
-     "heading": "From the room, to the run, to the event",
+     "heading": "Four stages, one accountable {{team}}",
      "intro": "Click a stage. Systems Integration, Managed Services and Event Staging share customers, so each stage hands over to the same company.",
      "receive_label": "What you receive",
      "steps": [
@@ -965,11 +964,6 @@
        "Streaming Services",
        "Overflow session streaming, webcasting and video conferencing, for live and virtual attendees.",
        "services/streaming-services.html"
-      ],
-      [
-       "Production and Content Creation",
-       "Video, animation, projection mapping and 360 photospheres, from show openers to documentaries.",
-       "services/production-content-creation.html"
       ]
      ]
     },
@@ -1428,8 +1422,8 @@
        "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."
       ],
       [
-       "Do you work outside the Philadelphia area?",
-       "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."
+       "How does IMS take over an AV installation it did not build?",
+       "It starts with an assessment of the rooms you have. A person at IMS tells you honestly what it takes to bring them under Managed Services monitoring and support, and what, if anything, to fix first."
       ],
       [
        "Which certifications does IMS hold?",
@@ -7390,8 +7384,8 @@
        "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."
       ],
       [
-       "Do you work outside the Philadelphia area?",
-       "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."
+       "How does IMS take over an AV installation it did not build?",
+       "It starts with an assessment of the rooms you have. A person at IMS tells you honestly what it takes to bring them under Managed Services monitoring and support, and what, if anything, to fix first."
       ],
       [
        "Which certifications does IMS hold?",
