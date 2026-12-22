@@ -1,10 +1,9 @@
 {"scores": {"showcase": 16, "clean": 16, "press": 16},
- "fixed": ["Press operations section no longer reuses the copier photo; it uses the client's own team photograph (photo-12), alt text says only what it shows",
-  "Press timeline headline now 'From mimeographs to cybersecurity' (company-specific, accent word reads on the navy)",
-  "Earlier pass: Press timeline cut to four milestones, Press stats band has its own headline, Clean hero leads with the local claim, Clean 'More ways we help' fills its row"],
- "left": ["Press: still 2 signature modules (blueprint WARN); the team photo is not a picture of the staging floor, so a real photo of the El Paso operations floor from the client would be better",
-  "Press: stats band could lead with 25,000 square feet (second reviewer); not changed",
-  "Showcase: empty navy below the hero button, wheel labels repeated in the list beside it, and the second reviewer suggests featuring the Tabitha Burke review (dedicated support person); I kept the Cesar Echavarria review because it names the place and service. These need a template or owner decision",
-  "Showcase: Las Cruces number only in the footer; second reviewer suggests both numbers in the contact block; not changed",
-  "Clean: audience cards reuse the help-desk and security photographs from higher up; SPARK flow sits after the cybersecurity feature; stats band has straight edges. Second reviewer's suggestions to replace photos with graphics or reorder were not adopted",
-  "Scores are my own reading of the pictures; second reviewer scored showcase 16, clean 16, press 15. The gate still shows 2 WARN (blueprint, and a rubric warn that reads earlier scores). Template defects: preview notice bar off-centre, Press timeline years 12px on a phone"]}
+ "fixed": ["Showcase and Clean reliability headline now carries an accent word ('boring'), so the stat band has the signature treatment the other sections use",
+  "Earlier pass: Press operations photo swapped to the client's own team photograph; Press timeline headline made company-specific; Clean hero leads with the local claim"],
+ "left": ["Press: still 2 signature modules (blueprint WARN); the team photo is not the El Paso staging floor, so a real operations-floor photo from the client would be better",
+  "Showcase: empty navy below the hero button; wheel labels repeated in the list beside it; second reviewer suggests featuring the Tabitha Burke review, I kept the one that names place and service",
+  "Showcase: Las Cruces number only in footer and utility bar; second reviewer wants both numbers in the contact block (template decision)",
+  "Clean: audience cards reuse help-desk and security photographs; SPARK flow sits after the cybersecurity feature; second reviewer's icon/reorder suggestions not adopted",
+  "Press: second reviewer says the italic accent on the timeline headline is dim on navy and the timeline and stats band sit back to back; not changed, needs a template decision",
+  "Scores are my own reading of the contact sheet; I did not re-read every full-size page this pass. Second reviewer scored showcase 16, clean 15, press 15. Template defects: preview notice bar off-centre, Press timeline years 12px on a phone"]}

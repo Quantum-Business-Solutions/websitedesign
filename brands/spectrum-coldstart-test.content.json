@@ -547,7 +547,7 @@
      "id": "proofband",
      "dark": true,
      "eyebrow": "Local since 1903",
-     "heading": "A company this old has earned the right to be boring about reliability.",
+     "heading": "A company this old has earned the right to be {{boring}} about reliability.",
      "items": [
       {
        "n": "1903",
@@ -630,7 +630,7 @@
      "id": "proofband-l",
      "dark": true,
      "eyebrow": "Local since 1903",
-     "heading": "A company this old has earned the right to be boring about reliability.",
+     "heading": "A company this old has earned the right to be {{boring}} about reliability.",
      "items": [
       {
        "n": "1903",

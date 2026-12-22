@@ -8722,15 +8722,15 @@
    "WebPage": 25,
    "Article": 25,
    "Service": 5,
-   "ContactPage": 1,
-   "ItemList": 1,
-   "LocalBusiness": 1,
-   "City": 1,
-   "WebSite": 1,
-   "Blog": 1,
-   "BlogPosting": 1,
    "AboutPage": 1,
-   "PostalAddress": 1
+   "ContactPage": 1,
+   "BlogPosting": 1,
+   "PostalAddress": 1,
+   "City": 1,
+   "Blog": 1,
+   "LocalBusiness": 1,
+   "WebSite": 1,
+   "ItemList": 1
   },
   "by_type": {
    "company": {
