@@ -1,20 +1,17 @@
 {
-  "scores": {"showcase": 16, "clean": 17, "press": 17},
+  "scores": {"showcase": 17, "clean": 16, "press": 17},
   "fixed": [
-    "Showcase and Clean: replaced the repeated coverage FAQ with a concrete question on taking over AV IMS did not build",
-    "Showcase: dropped Production and Content Creation from the home services grid so the last row is not a lone tile (it stays in the nav, tiles and its own page)",
-    "Clean: retitled the flow section 'Four stages, one accountable team' with the italic accent on 'team'",
-    "Press: front-page teasers now use the ECOG-ACRIN ballroom story and the take-over-existing-AV question instead of generic lines",
-    "Press: 'One company' now opens with the customer benefit and the CRM mention is gone",
-    "Press: removed the six-person leadership directory from the home page to speed the middle stretch"
+    "All three: cut the italic accent to one word per headline (show, record, numbers, run, manager, help, standard, call, for, work), as both reviewers flagged phrases",
+    "Rebuilt and re-ran the gate: 82 pass, 3 warn, 0 fail"
   ],
   "left": [
-    "Scores are mine from the contact sheet, the full Showcase picture and the second reviewer's notes; I did not re-read each Clean and Press full-length picture after the edits",
-    "Showcase: the services list is still text-only, and the Longwood journey chips still repeat the same structure; a person should judge whether it reads as edited",
-    "Clean: three consecutive service sections share one layout; the Corporate tab reuses the Managed Services photo; the ballroom testimonial sits late. Not changed",
-    "Press hero still leads with thirty-two years; the second reviewer wanted a what-we-do line first. Not changed, to keep it distinct from Clean",
+    "Scores come from the contact sheet and the second reviewer's slices; I did not open each full-length 1280 and 390 picture",
+    "Showcase: services list is still text-only with repeated Learn more links; Longwood journey chips repeat 'In numbers' on chips with no numbers",
+    "Clean: three consecutive white service rows; Corporate tab reuses the Managed Services photo; three of the five 'More ways' cards have a label only",
+    "Press: five-card timeline repeats the 2025 Integrator of the Year claim already made in the masthead and stats; two FAQ items overlap on taking over existing AV",
+    "Showcase and Clean FAQs also have two overlapping takeover questions; the freed slot could ask who coordinates install and event",
     "Showcase and Press share the closing heading 'One call for the room, the run and the show'",
-    "Warnings left: near-duplicate office pages, Clean home images 2.4 MB, 11 photos reused on many pages, and the gate's rubric warn still reads an older Showcase score",
+    "Warnings left: near-duplicate office pages, Clean home images 2.4 MB, 11 photos reused on many pages",
     "Phone 390px pictures passed the checks but were not scored by eye"
   ]
 }

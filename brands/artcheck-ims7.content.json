@@ -508,7 +508,7 @@
      "type": "hero-layered",
      "id": "hero",
      "eyebrow": "Systems Integration. Managed Services. Event Staging.",
-     "heading": "The room. The run. {{The show.}}",
+     "heading": "The room. The run. The {{show.}}",
      "subhead": "Our success is defined by our clients' ability to look and sound their very best. IMS designs the room, keeps it running and stages the event, as one award-winning company.",
      "primary": {
       "label": "Talk to IMS",
@@ -560,7 +560,7 @@
      "id": "proofband",
      "dark": true,
      "eyebrow": "On the record",
-     "heading": "Thirty-two years, {{on the record}}.",
+     "heading": "Thirty-two years, on the {{record}}.",
      "items": [
       {
        "n": "1994",
@@ -594,7 +594,7 @@
      "id": "proofband-p",
      "dark": true,
      "eyebrow": "On the record",
-     "heading": "Thirty-two years, {{on the record}}.",
+     "heading": "Thirty-two years, on the {{record}}.",
      "items": [
       {
        "n": "2025",
@@ -622,7 +622,7 @@
      "id": "proofband-l",
      "dark": true,
      "eyebrow": "Longwood Reimagined",
-     "heading": "One project, {{by the numbers}}.",
+     "heading": "One project, by the {{numbers}}.",
      "items": [
       {
        "n": "$250M",
@@ -706,7 +706,7 @@
      "id": "doors",
      "dark": true,
      "eyebrow": "Whatever brought you here",
-     "heading": "Three doors in. Pick the one you {{came for}}.",
+     "heading": "Three doors in. Pick the one you came {{for}}.",
      "intro": "A room to build, an event to stage or a system to keep running: each has its own front door.",
      "items": [
       {
@@ -755,7 +755,7 @@
      "id": "feat-si",
      "flip": false,
      "eyebrow": "Systems Integration",
-     "heading": "Rooms your team {{can run}}",
+     "heading": "Rooms your team can {{run}}",
      "body": "Presentation, collaboration and communication rooms, designed and installed by one accountable team.",
      "bullets": [
       "Video conferencing, web conferencing and unified communication",
@@ -797,7 +797,7 @@
      "id": "feat-ev",
      "flip": false,
      "eyebrow": "Event Staging",
-     "heading": "Shows run by one {{production manager}}",
+     "heading": "Shows run by one production {{manager}}",
      "body": "Staging, audio visual and creative services for meetings and events of every size, with a dedicated production manager.",
      "bullets": [
       "A dedicated production manager and account representative for every customer",
@@ -971,7 +971,7 @@
      "type": "services",
      "id": "services-more",
      "alt": true,
-     "heading": "More ways {{IMS can help}}",
+     "heading": "More ways IMS can {{help}}",
      "intro": "The services that connect the rooms and the events.",
      "items": [
       [
@@ -1010,7 +1010,7 @@
      "type": "tabs",
      "id": "markets",
      "eyebrow": "Industries",
-     "heading": "Six markets, {{one standard}}",
+     "heading": "Six markets, one {{standard}}",
      "items": [
       {
        "label": "Corporate",
@@ -1205,7 +1205,7 @@
     {
      "type": "leadership",
      "id": "leaders",
-     "heading": "The people behind {{the work}}",
+     "heading": "The people behind the {{work}}",
      "intro": "Leadership, as listed on imsts.com.",
      "people": [
       [
@@ -1411,7 +1411,7 @@
     {
      "type": "faq",
      "id": "faq",
-     "heading": "Questions we get on the {{first call}}",
+     "heading": "Questions we get on the first {{call}}",
      "items": [
       [
        "Can IMS support AV we already have?",

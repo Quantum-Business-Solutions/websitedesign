@@ -531,7 +531,7 @@ HERO_CAPTIONS = ["Corporate general session, staged by IMS", "U.S. Squash nation
 HERO_STATS = [["1994", "Founded"], ["2025", "Integrator of the Year"], ["8x", "Inc. 5000"], ["5", "Offices, four states"]]
 
 HERO_LAYERED = {"type": "hero-layered", "id": "hero", "eyebrow": "Systems Integration. Managed Services. Event Staging.",
-                "heading": "The room.\u00a0The\u00a0run. {{The\u00a0show.}}",
+                "heading": "The room.\u00a0The\u00a0run. The\u00a0{{show.}}",
                 "subhead": "Our success is defined by our clients' ability to look and sound their very best. IMS designs the room, keeps it running and stages the event, as one award-winning company.",
                 "primary": {"label": "Talk to IMS", "href": "contact.html"},
                 "image": "assets/photo-5.jpg", "image_w": 1920, "image_h": 780,
@@ -557,7 +557,7 @@ AWARDS_SEC = {"type": "awards", "id": "awards", "alt": True, "eyebrow": "On the 
 SEAL = {"type": "seal", "id": "seal", "eyebrow": "What every IMS customer gets", "heading": "Not a slogan. A list you can check.",
         "intro": "Six commitments behind every room, every program and every show.", "items": SEAL_ITEMS}
 VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "An electric car through the {{ballroom}}? No problem.", "items": VOICES}
-HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the {{first call}}", "items": [
+HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the first {{call}}", "items": [
     ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
     ["How does IMS take over an AV installation it did not build?", "It starts with an assessment of the rooms you have. A person at IMS tells you honestly what it takes to bring them under Managed Services monitoring and support, and what, if anything, to fix first."],
@@ -626,7 +626,7 @@ def build():
     TILES = [[x[1], brief(x[3], 130), f"services/{x[0]}.html", {"avaas": "assets/svc-photo-12.jpg", "digital-signage-video-walls": "assets/detail-signage.jpg"}.get(x[0], x[4])] for x in SERVICES]
     _TILE_IMG = {"avaas": "assets/photo-12.jpg", "digital-signage-video-walls": "assets/photo-3.jpg", "virtual-events": "assets/photo-15.jpg", "streaming-services": "assets/photo-17.jpg", "production-content-creation": "assets/photo-4.jpg"}
     TILES_MORE = [[x[1], brief(x[3], 130), f"services/{x[0]}.html", _TILE_IMG[x[0]]] for x in SERVICES if x[0] in _TILE_IMG]
-    DOORS = {"type": "doors", "id": "doors", "dark": True, "eyebrow": "Whatever brought you here", "heading": "Three doors in. Pick the one you {{came for}}.",
+    DOORS = {"type": "doors", "id": "doors", "dark": True, "eyebrow": "Whatever brought you here", "heading": "Three doors in. Pick the one you came {{for}}.",
              "intro": "A room to build, an event to stage or a system to keep running: each has its own front door.",
              "items": [{"kicker": "Building a room", "title": "AV your team can run.", "image": "assets/svc-systems-integration.jpg", "alt": "A lobby lounge with large displays and a city mural, integrated by IMS",
                         "bullets": ["Design and installation under one contract", "Training for your team"], "href": "services/systems-integration.html", "cta": "See Systems Integration", "icon": "partner"},
@@ -663,11 +663,11 @@ def build():
          "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "2025 Integrator of the Year", "Offices in Pennsylvania, Florida, Texas and California"],
          "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team in the headquarters lobby", "image_w": 1920, "image_h": 781},
         {"type": "partners", "id": "partners", "caption": "Technology our certified field technicians design, install and support", "items": PARTNERS},
-        {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "On the record", "heading": "Thirty-two years, {{on the record}}.",
+        {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "On the record", "heading": "Thirty-two years, on the {{record}}.",
          "items": PROOF_ITEMS, "foot": "Figures from imsts.com."},
-        {"type": "proofband", "id": "proofband-p", "dark": True, "eyebrow": "On the record", "heading": "Thirty-two years, {{on the record}}.",
+        {"type": "proofband", "id": "proofband-p", "dark": True, "eyebrow": "On the record", "heading": "Thirty-two years, on the {{record}}.",
          "items": PROOF_ITEMS[1:], "foot": "Figures from imsts.com."},
-        {"type": "proofband", "id": "proofband-l", "dark": True, "eyebrow": "Longwood Reimagined", "heading": "One project, {{by the numbers}}.",
+        {"type": "proofband", "id": "proofband-l", "dark": True, "eyebrow": "Longwood Reimagined", "heading": "One project, by the {{numbers}}.",
          "items": PROOF_LONGWOOD, "foot": "Figures from the Longwood Reimagined case study on imsts.com."},
         {"type": "journey", "id": "journey", "alt": True, "eyebrow": "One project, start to finish", "heading": "Follow Longwood Gardens from the brief to the {{opening}}",
          "intro": "Click a stage. The Longwood Reimagined project, which won Commercial Integrator's Best Large Venue Project in 2025.", "receive_label": "In numbers", "detail_eyebrow": "What happened",
@@ -677,19 +677,19 @@ def build():
              ["Build", "Stage 3", "Racks built and tested at IMS.", "Built and programmed in house", "Every rack was built and tested at IMS and all programming was done in house, before anything went into the garden.", ["More than 4,800 hours on site and in the shop", "More than 100,000 feet of cable"]],
              ["Open", "Stage 4", "Commissioned in time for the season.", "Ready for A Longwood Christmas, 2024", "Commissioning was compressed from ten weeks to four, so the systems were ready for the opening.", ["Commissioning cut from ten weeks to four", "Read the full project"]]]]},
         DOORS,
-        _feat("feat-si", "systems-integration", "Rooms your team {{can run}}", "assets/photo-9.jpg", "Two wall displays in a meeting room, integrated by IMS", "See Systems Integration"),
+        _feat("feat-si", "systems-integration", "Rooms your team can {{run}}", "assets/photo-9.jpg", "Two wall displays in a meeting room, integrated by IMS", "See Systems Integration"),
         _feat("feat-ms", "managed-services", "Rooms that stay {{ready}}", "assets/photo-7.jpg", "A tiered conference theater with three large displays", "See Managed Services", True),
-        _feat("feat-ev", "event-staging", "Shows run by one {{production manager}}", "assets/photo-10.jpg", "A general session stage with three wide LED screens, staged by IMS", "See Event Staging"),
+        _feat("feat-ev", "event-staging", "Shows run by one production {{manager}}", "assets/photo-10.jpg", "A general session stage with three wide LED screens, staged by IMS", "See Event Staging"),
         dict(FLOW_HOME, id="flow-h", alt=True),
         {"type": "services", "id": "services", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": TILES},
         # Showcase already shows five project photographs, so its service list is text; Press keeps photo tiles with a distinct AV as a Service picture.
         {"type": "services", "id": "services-s", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": [t[:3] for t in TILES if "production-content" not in t[2]]},
-        {"type": "services", "id": "services-more", "alt": True, "heading": "More ways {{IMS can help}}", "intro": "The services that connect the rooms and the events.", "items": TILES_MORE},
-        {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "Six markets, {{one standard}}",
+        {"type": "services", "id": "services-more", "alt": True, "heading": "More ways IMS can {{help}}", "intro": "The services that connect the rooms and the events.", "items": TILES_MORE},
+        {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "Six markets, one {{standard}}",
          "items": [{"label": i[1], "title": i[1], "body": i[3], "bullets": i[5][:3], "image": i[2], "image_alt": i[1], "href": f"industries/{i[0]}.html", "link_label": f"{i[1]} page"} for i in INDUSTRIES]},
         {"type": "timeline", "id": "story", "eyebrow": "Since 1994", "heading": "From IMS, Inc. to {{One IMS}}", "intro": HISTORY["intro"], "items": HISTORY["items"]},
         WORK_HOME,
-        {"type": "leadership", "id": "leaders", "heading": "The people behind {{the work}}", "intro": "Leadership, as listed on imsts.com.", "people": [[n, r] for n, r in TEAM[:6]]},
+        {"type": "leadership", "id": "leaders", "heading": "The people behind the {{work}}", "intro": "Leadership, as listed on imsts.com.", "people": [[n, r] for n, r in TEAM[:6]]},
         {"type": "testimonials", "id": "voices-press", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "Customers, in their own {{words}}", "items": VOICES[:3]},
         SEAL, MAP, dict(VOICES_SEC, items=VOICES[:3]), dict(VOICES_SEC, id="voices-s", alt=False, items=VOICES[:3]), HOME_FAQ, CONTACT,
     ]})
