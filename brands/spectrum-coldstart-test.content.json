@@ -445,7 +445,7 @@
      "id": "hero-light",
      "layout": "split",
      "eyebrow": "El Paso and Las Cruces, since 1903",
-     "heading": "Local technology that {{keeps you moving}}.",
+     "heading": "Local technology that keeps you {{moving}}.",
      "subhead": "Managed IT, cybersecurity, cloud and print solutions built for today's business demands, by one local team.",
      "ribbon": [
       "Managed IT",
@@ -753,10 +753,10 @@
       "Parts and toner stocked locally",
       "Two El Paso offices and one in Las Cruces"
      ],
-     "image": "assets/photo-12.webp",
-     "image_alt": "Spectrum team members laughing together",
-     "image_w": 660,
-     "image_h": 460
+     "image": "assets/photo-6.webp",
+     "image_alt": "A Canon multifunction copier in a bright office, from Spectrum Technologies' own website",
+     "image_w": 1280,
+     "image_h": 714
     },
     {
      "type": "detail",
@@ -1007,7 +1007,7 @@
     {
      "type": "services",
      "id": "services",
-     "heading": "Six solutions, one team",
+     "heading": "Six solutions, one {{team}}",
      "intro": "Managed IT, cybersecurity, print and web.",
      "items": [
       [
@@ -1186,7 +1186,7 @@
      "items": [
       [
        "What does the free technology assessment cover?",
-       "A no-pressure review of your IT, security and print environment, so you know where you stand before you decide anything."
+       "A no-pressure review of your IT, security and print environment together, from the help desk to the copier fleet, by a team in El Paso and Las Cruces that can fix what it finds."
       ],
       [
        "Who handles service in Las Cruces?",

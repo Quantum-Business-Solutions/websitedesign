@@ -1,9 +1,22 @@
-{"scores": {"showcase": 16, "clean": 16, "press": 16},
- "fixed": ["Showcase and Clean reliability headline now carries an accent word ('boring'), so the stat band has the signature treatment the other sections use",
-  "Earlier pass: Press operations photo swapped to the client's own team photograph; Press timeline headline made company-specific; Clean hero leads with the local claim"],
- "left": ["Press: still 2 signature modules (blueprint WARN); the team photo is not the El Paso staging floor, so a real operations-floor photo from the client would be better",
-  "Showcase: empty navy below the hero button; wheel labels repeated in the list beside it; second reviewer suggests featuring the Tabitha Burke review, I kept the one that names place and service",
-  "Showcase: Las Cruces number only in footer and utility bar; second reviewer wants both numbers in the contact block (template decision)",
-  "Clean: audience cards reuse help-desk and security photographs; SPARK flow sits after the cybersecurity feature; second reviewer's icon/reorder suggestions not adopted",
-  "Press: second reviewer says the italic accent on the timeline headline is dim on navy and the timeline and stats band sit back to back; not changed, needs a template decision",
-  "Scores are my own reading of the contact sheet; I did not re-read every full-size page this pass. Second reviewer scored showcase 16, clean 15, press 15. Template defects: preview notice bar off-centre, Press timeline years 12px on a phone"]}
+{
+ "scores": {
+  "showcase": 16,
+  "clean": 16,
+  "press": 16
+ },
+ "fixed": [
+  "Press: the staged-and-stocked section no longer shows people laughing beside the 25,000 sq ft claim; it uses Spectrum's own copier photograph",
+  "Press: 'Six solutions, one team' now carries the blue italic accent word",
+  "Clean: hero accent cut from three italic words to the single word 'moving'",
+  "All directions: first FAQ answer rewritten around Spectrum's IT, security and print together across El Paso and Las Cruces"
+ ],
+ "left": [
+  "Gate: 84 pass, 0 fail, 1 warn (Press has 2 signature modules, blueprint wants 3; adding a third made Press too close to Clean)",
+  "Second reviewer scored lines 2 and 9 as 0 only because it had no phone or side-by-side images; I scored them from the contact sheet and phone shots (no sideways scroll, three layouts differ). Worth a human check on a real phone",
+  "Second reviewer calls the laughing-group photo generic stock; it is Spectrum's own culture photograph from their site, kept on the 'New to Spectrum' door in Showcase and Clean. Confirm reuse permission and whether the owner wants it there",
+  "Not changed: moving stats above the partner strip in Showcase, merging FAQ with contact, a 'Choose a service' form default, moving SPARK in Clean. These are template or layout calls",
+  "Clean 'More ways we help' tiles still reuse Managed IT and web photographs from the wheel and features",
+  "Known template defects: off-centre preview notice bar; Press timeline year labels at 12px on phone",
+  "Scores are my own reading of the pictures"
+ ]
+}
