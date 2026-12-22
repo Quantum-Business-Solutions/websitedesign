@@ -102,8 +102,6 @@ VIS_CSS += r"""
 """
 VIS_CSS += r"""
 /* a tile whose photograph already appeared on the page: a tight crop of another part of it */
-.cd-tile.cd-crop a img{transform:scale(1.8);transform-origin:var(--ox,50% 50%)}
-.cd-tile.cd-crop a:hover img{transform:scale(1.9)}
 """
 VIS_CSS += r"""
 .pp-num{padding-right:.1em}
@@ -123,4 +121,11 @@ VIS_CSS += r"""
 
 /* hero ends right under its button: no dead band above or below the copy (reviewer: empty navy area) */
 @media (min-width:768px){.q-section.pv-lh.pv-lh-art{min-height:0;padding-top:24px;padding-bottom:0}.pv-lh.pv-lh-art .q-container{padding-top:56px;padding-bottom:64px}}
+
+/* labelled photo placeholder: a mock-up slot for a client photograph, not a repeated picture */
+.ph-photo{position:absolute;inset:0;z-index:-2;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;padding:20px 22px;color:rgba(255,255,255,.8);background:radial-gradient(120% 90% at 85% 10%,color-mix(in srgb,var(--stage-accent,var(--q-gold)) 34%,transparent),transparent 60%),repeating-linear-gradient(135deg,rgba(255,255,255,.045) 0 2px,transparent 2px 14px),linear-gradient(160deg,color-mix(in srgb,var(--hero-bg,#0b1220) 78%,#fff 6%),var(--hero-bg,#0b1220))}
+.ph-photo svg{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-34px 0 0 -22px;opacity:.5}
+.ph-photo small{font:700 10.5px/1 var(--q-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--stage-accent,var(--q-gold))}
+.ph-photo em{font:500 13px/1.3 var(--q-sans);font-style:normal;max-width:30ch;opacity:.9}
+.pv-tl2 li .img .ph-photo{z-index:0;padding:14px}
 """

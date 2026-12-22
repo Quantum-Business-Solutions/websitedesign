@@ -1327,23 +1327,31 @@ def _h1_fit(m):
     return f'<h1 class="{cls}"{m.group(1)}>{m.group(2)}</h1>'
 
 
+_PH_ICON = ('<svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">'
+            '<rect x="5" y="12" width="38" height="27" rx="4"/><circle cx="24" cy="25" r="7"/><path d="M17 12l3-5h8l3 5"/></svg>')
+
+
+def _ph(cap):
+    """A designed placeholder for a photograph the client has not supplied (these are mock-ups, so a labelled slot is the honest answer)."""
+    cap = re.sub(r"^Generated illustration:\s*", "", cap or "").strip() or "Client photograph goes here"
+    return (f'<span class="ph-photo" role="img" aria-label="Photo placeholder: {cap}">{_PH_ICON}'
+            f'<small>Photo placeholder</small><em>{cap}</em></span>')
+
+
 def _plain_repeat_tiles(body):
-    """A service tile whose photograph already appeared higher on the same page is shown as a tight crop of a different
-    part of that photograph, so no page repeats a picture whole (the reviewer reads that as a page that starts over)."""
+    """A service tile whose photograph already appeared higher on the same page gets a labelled photo placeholder, never a repeat or a crop
+    of the same picture. The brief is a mock-up: real photography arrives from the client later."""
     seen = set()
     pos = 0
     out = []
-    n = 0
-    origins = ["14% 22%", "86% 78%", "86% 18%", "14% 84%"]
-    for m in re.finditer(r'<li class="cd-tile ([^"]*)"><a href="([^"]*)">(<img src="([^"]+)")', body):
+    for m in re.finditer(r'<li class="cd-tile ([^"]*)"><a href="([^"]*)">(<img src="([^"]+)"([^>]*)>)', body):
         out.append(body[pos:m.start()])
         for im in re.finditer(r'<img src="([^"]+)"', body[pos:m.start()]):
             seen.add(im.group(1))
         src = m.group(4)
         if src in seen:
-            o = origins[n % len(origins)]
-            n += 1
-            out.append(f'<li class="cd-tile {m.group(1)} cd-crop" style="--ox:{o}"><a href="{m.group(2)}">{m.group(3)}')
+            alt = re.search(r'alt="([^"]*)"', m.group(5))
+            out.append(f'<li class="cd-tile {m.group(1)}"><a href="{m.group(2)}">{_ph(alt.group(1) if alt else "")}')
         else:
             out.append(m.group(0))
             seen.add(src)
@@ -1353,7 +1361,7 @@ def _plain_repeat_tiles(body):
 
 
 def _plain_repeat_timeline(body):
-    """A timeline entry whose photograph already appeared on the page keeps its row with the signal graphic instead of repeating the picture."""
+    """A timeline entry whose photograph already appeared on the page shows the labelled placeholder instead of repeating the picture."""
     seen = set()
     pos = 0
     out = []
@@ -1362,7 +1370,7 @@ def _plain_repeat_timeline(body):
             seen.add(im.group(1))
         out.append(body[pos:m.start()])
         if m.group(1) in seen:
-            out.append(m.group(0).replace('<img ', '<img style="transform:scale(1.9);transform-origin:' + ["12% 20%", "88% 80%", "88% 15%", "12% 85%"][len(out) % 4] + '" ', 1))
+            out.append(f'<div class="img">{_ph("Archive photograph for this date")}</div>')
         else:
             out.append(m.group(0))
             seen.add(m.group(1))

@@ -45,6 +45,8 @@ def main() -> None:
              f"slices. Score it against this rubric (each line 0 to 2):\n{rubric}\n\n"
              'Reply with JSON only: {"score": <0-20>, "weakest": [{"slice": 1-4, "what": "the specific problem you can see", '
              '"fix": "one concrete change to the content or section order"}], "wow": ["what is genuinely strong"]}. '
+             "This is a mock-up: client photography is not available yet, so a tile or card labelled Photo placeholder is an intentional, designed slot. "
+             "Do not mark it down for being a placeholder and do not ask for real photography; judge its layout, balance and label only. "
              "Name at most four weak spots, worst first. Be specific to what is on screen; no generic advice.")
         try:
             out = genart.ask("text", build_id, q, f"review {d}", images=slices(p))["text"]
