@@ -128,6 +128,11 @@ overrides it). `brand.signature = "off"` turns the kit off for a client who disl
 - **The services show a hierarchy.** Lead with the three or four lead services as large tiles; the rest sit as a compact list under "More ways we help". Never eight equal rows with eight identical "Learn more" links.
 - **A second intro never restates the hero.** "One company" or "About" sections add a new fact (a number, a date, a project), never the hero sentence again.
 - **The strongest review is the biggest.** Size the quote that names a place, a service and a detail above the others; the generic one is cut.
+- **Home page length budget: nine sections at most per direction, counting the hero.** Every extra section is another place for a reviewer to find a fault. Cut the weakest section before adding one. Order is fixed per direction (the lists above); only content changes.
+- **A process sits beside its own service.** A managed-print process goes directly under the print service, never after an unrelated section. If it cannot sit there, leave it off the home page.
+- **The contact panel shows every office.** Every published phone number and city appears beside the form, not only the first.
+- **Intros and FAQs never repeat a headline.** The FAQ opens with a question the page has not answered, and a section lead never repeats the heading above it in other words.
+- **Closing and mid-page headings say what the client does.** "More ways we help" or "One call for the room, the run and the show" fit any company. Name the actual services or the actual place.
 - **Lighter hero, no dead space.** The hero photograph shows through (scrim is light on the right, text side only is dark) and the hero ends right under its button. Never leave a band of empty ground below the button.
 - **No commitment checklist, no restated facts.** A six-card "not a slogan, a list you can check" or any block repeating the founding date, local staff or contracts already shown is cut. Every sentence on the page is new information.
 - **One testimonial wall at most, three quotes.** The best, most specific quote opens it. Never five quotes in a row.
