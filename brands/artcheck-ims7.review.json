@@ -1,12 +1,24 @@
-{"scores": {"showcase": 16, "clean": 16, "press": 16},
- "fixed": ["Home FAQ: the two overlapping One IMS questions are now one 'What is One IMS?' row (second reviewer, Clean slice 4)",
+{
+ "scores": {
+  "showcase": 16,
+  "clean": 16,
+  "press": 16
+ },
+ "fixed": [
+  "Home FAQ: the two overlapping One IMS questions are now one 'What is One IMS?' row (second reviewer, Clean slice 4)",
   "Press 'One company' section no longer repeats the hero; it now says what the 2026 One IMS change means (shared CRM and account teams), taken from the timeline already on the page",
-  "Earlier pass: showcase testimonial heading accent word, last two portfolio captions, Press typographic timeline, one-line service descriptions"],
- "left": ["Showcase services are still eight text rows (gate WARN). A person should decide whether to nest the five specialist services under the three business units, as the second reviewer suggests",
+  "Earlier pass: showcase testimonial heading accent word, last two portfolio captions, Press typographic timeline, one-line service descriptions"
+ ],
+ "left": [
+  "Showcase services are still eight text rows (gate WARN). A person should decide whether to nest the five specialist services under the three business units, as the second reviewer suggests",
   "Second reviewer points not changed: Clean's three service sections repeat one layout and the Corporate tab reuses the Managed Services auditorium photo; Press leadership, technology list and offices arrive back to back; Press blue italic accents are faint on navy",
   "Showcase hero has a heavy blue wash over the photo (template-level, not changed here)",
   "A new FAQ row on 24/7/365 monitoring was tried and removed: the claims gate called it unsourced. Add it only with a source",
   "No Longwood, U.S. Squash or Whitney photography exists on imsts.com, so those cards use general IMS venue photos; request project photography and rights",
   "Leadership cards are initials only, no team photographs available; no stock faces used",
   "Scores are mine and rest on the contact sheet and the gate, not a fresh read of each full-size picture after this pass",
-  "Gate warns: Clean home images about 2.5 MB, image reuse across pages, near-duplicate location pages"]}
+  "Gate warns: Clean home images about 2.5 MB, image reuse across pages, near-duplicate location pages",
+  "Second pass: giving Showcase's eight services photographs (to clear the gate WARN) produced 'Photo placeholder' tiles and two type-floor FAILs, so it was reverted. Fix needs service photos for the tiles, or nesting the five specialist services under the three units",
+  "Showcase home images now total about 2.8 MB on the gate's last tile attempt; the shipped build is back to the earlier weight"
+ ]
+}
