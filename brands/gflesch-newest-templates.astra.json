@@ -1,46 +1,46 @@
 {
  "showcase": {
-  "score": 17,
+  "score": 18,
   "lines": {
    "1": 2,
    "2": 2,
    "3": 2,
    "4": 2,
-   "5": 2,
+   "5": 1,
    "6": 2,
-   "7": 1,
-   "8": 1,
+   "7": 2,
+   "8": 2,
    "9": 2,
    "10": 1
   },
   "weakest": [
    {
     "slice": 2,
-    "what": "The strongest independent endorsement, from the Chicago Cubs' VP of Technology, is buried below the entire eight-office directory. The early statistics are attributed only to Gordon Flesch's own website.",
-    "fix": "Move the Chicago Cubs quotation and its named attribution directly below the statistics band, before the services wheel."
+    "what": "The service wheel repeats all eight services in the adjacent list, and the labels for Output Management and Print Security nearly run together at the bottom of the wheel.",
+    "fix": "Shorten the wheel labels to category names such as 'Output Management' and 'Print Security', retaining the full service names in the adjacent list."
    },
    {
     "slice": 2,
-    "what": "The 'Already a customer' card contains a miniature website screenshot, complete with navigation and a chat widget. It looks like a screenshot of the mock-up rather than a useful illustration of customer support.",
-    "fix": "Replace the miniature homepage with a designed portal preview showing three specific actions: order supplies, request service and view invoices."
+    "what": "The headset portrait on the existing-customer card reads as generic call-centre stock imagery. It makes the support offer feel less local than the surrounding copy promises.",
+    "fix": "Replace the portrait with a designed support panel featuring the onsite service number, 866.680.2679, and a Client Portal shortcut."
    },
    {
     "slice": 1,
-    "what": "The lime highlight runs into the italic lettering in 'local' and 'regional'. The same heavy marker treatment recurs throughout the page, reducing the distinction between the accent word and its underline.",
-    "fix": "Replace the thick lime blocks with a fine offset underline that clears the letterforms, and reserve the italic treatment for one word per headline."
+    "what": "The first statistic reads '40,000 Customers, nearly', an awkward inversion that is especially conspicuous when the numbers stack on mobile.",
+    "fix": "Place 'Nearly' above the large 40,000 and use 'Customers across six states' beneath it."
    },
    {
     "slice": 3,
-    "what": "The closing 'Talk to your regional team' section repeats the free-assessment offer without the concrete details that make it worthwhile. Its left column feels particularly empty beside the tall form.",
-    "fix": "Bring the existing assessment details into this section: a 30-minute visit, usually at the customer's office, covering printers, security and IT infrastructure."
+    "what": "The closing headline 'Talk to your regional team' loses the specificity established by the eight-office directory, and the white lettering on the lime call button has noticeably weak contrast.",
+    "fix": "Lead with 'Book a 30-minute assessment at your office' and use navy lettering on the lime telephone button."
    }
   ],
   "wow": [
-   "The full-bleed photographic hero, the Clean direction's side-by-side composition and the Press direction's centered editorial cover are unmistakably different layouts, even with the logos covered.",
-   "The navy and lime statistics band has excellent contrast and a clear numerical hierarchy. The six-state footprint and independent Canon dealer ranking make the scale of the business immediately tangible.",
-   "The eight-segment services wheel gives Gordon Flesch a distinctive visual explanation of its one-partner proposition rather than another interchangeable service-card grid.",
-   "The regional map paired with eight named offices and street addresses makes the promise of local service credible.",
-   "The 390px layout preserves the complete hero headline, a generous assessment button and readable stacked statistics without visible horizontal overflow."
+   "The full-bleed corridor hero, left-aligned headline and lime italic 'technology' give Showcase an unmistakable composition, distinct from Clean's split layout and Press's centred editorial cover.",
+   "The navy statistics band makes the company's scale immediately legible, with excellent contrast and a clear source line.",
+   "Steven Inman's attributed Chicago Cubs endorsement is strong, recognisable customer proof placed early enough to establish trust.",
+   "The eight-office map and address directory make the regional positioning tangible rather than merely asserted.",
+   "The 390px layout preserves the complete hero headline, generous assessment button and centred brand rows without visible horizontal overflow or clipping."
   ]
  },
  "clean": {
@@ -59,75 +59,76 @@
   },
   "weakest": [
    {
-    "slice": 2,
-    "what": "Three cards in 'More ways we help' use screenshots of the company's website as backgrounds. Managed Voice Services visibly contains a second navigation bar and a 'Managed Print' headline. Leasing and Financing has unrelated assessment copy behind its title. These look like incorrectly assigned assets.",
-    "fix": "Replace the screenshot backgrounds on cards 03, 05 and 06 with service-specific imagery or deliberately labelled Photo placeholder tiles, keeping the existing six-card grid."
+    "slice": 1,
+    "what": "The Cubs testimonial is stranded in the left half of a wide section beneath a centred headline. The empty right half looks unfinished, and the quotation never explains how game-day printing was simplified.",
+    "fix": "Use the right column for the Cubs case-study results already shown in the Press direction, pairing the attributed quotation with concrete fleet and printing outcomes."
    },
    {
-    "slice": 1,
-    "what": "The Cubs testimonial sits alone in the left half of a wide section beneath a centred headline, leaving the entire right half conspicuously empty. The headline promises a game-day printing story that the quotation never explains.",
-    "fix": "Turn this into a single centred testimonial feature, with the quotation and attribution directly beneath a headline drawn from Steven Inman's actual endorsement."
+    "slice": 2,
+    "what": "The four 'More ways we help' cards lose the specificity of the Packers story. The smiling face on Managed Voice Services looks like stock photography, and the empty corridor on Managed IT and Security communicates nothing about the service.",
+    "fix": "Replace the generic image-led cards with four service panels that each name a specific GFC capability and the customer problem it solves."
    },
    {
     "slice": 3,
-    "what": "The Education panel spreads six industry tabs across the full width but leaves the selected content confined to the left half. The strongest detail, more than 4,000 educational institutions and school districts, is buried in a small paragraph beside a large blank area.",
-    "fix": "Move the 4,000-plus education figure into a prominent right-hand callout alongside the Education benefits and link."
+    "what": "The Education tab leaves most of the right side of the section empty. Its strongest fact, more than 4,000 educational institutions and school districts, is buried in small body copy above three generic bullets.",
+    "fix": "Make '4,000+' a prominent right-column education statistic opposite the service description and school-specific benefits."
    },
    {
-    "slice": 2,
-    "what": "The repeated blue italic and lime highlight treatment becomes heavy-handed. 'Any size of business' occupies almost an entire highlighted line, and the same treatment appears immediately below on the generic 'More ways we help' heading.",
-    "fix": "Rewrite the equipment headline as 'Copiers and printers, leased on your terms' with only 'leased' accented, and rename the following section 'Beyond managed print' with only 'Beyond' accented."
+    "slice": 1,
+    "what": "The lime underline intersects the descender of 'managed.' and the same heavy treatment extends across whole phrases such as 'game-day printing', weakening the intended single-word signature.",
+    "fix": "Restrict each headline accent to one meaningful word and lower the lime rule enough to clear its descenders."
    }
   ],
   "wow": [
-   "The three directions genuinely differ in composition: Clean uses a split photograph and headline, Showcase uses an immersive full-bleed photograph, and Press centres its editorial headline above a framed image.",
-   "The navy statistics band with oversized lime figures is the strongest visual moment. The customer count, longevity, Canon ranking and six-state footprint establish scale immediately.",
-   "The Packers four-step project walkthrough is distinctly Gordon Flesch. Delivery around the NFL schedule gives the process a memorable, client-specific detail.",
-   "The 390px layout preserves the complete hero headline, a comfortably sized assessment button, a well-proportioned photograph and an orderly dealer list. The statistics remain exceptionally legible when stacked.",
-   "The first screen communicates managed print, voice and IT, identifies the precise service territory and gives visitors one clear next action."
+   "The split-screen hero establishes the business, geography and assessment offer immediately. It is structurally distinct from Showcase's full-bleed photographic hero and Press's centred editorial composition.",
+   "The navy statistics band with oversized lime figures gives the page a strong visual anchor and makes the company's regional scale immediately legible.",
+   "The Packers walkthrough is genuinely client-specific. Delivery around the NFL schedule turns an otherwise ordinary implementation timeline into a memorable project story.",
+   "The 390px layout preserves headline legibility, generous assessment-button sizing and a clean photograph crop. The dealer names wrap neatly and the statistics remain readable without horizontal overflow.",
+   "The early quotation from the Chicago Cubs' named technology executive gives GFC considerably more credibility than a generic customer endorsement."
   ]
  },
  "press": {
-  "score": 15,
+  "score": 16,
   "lines": {
    "1": 2,
    "2": 2,
-   "3": 2,
+   "3": 1,
    "4": 1,
    "5": 1,
    "6": 2,
    "7": 1,
-   "8": 1,
+   "8": 2,
    "9": 2,
-   "10": 1
+   "10": 2
   },
   "weakest": [
    {
-    "slice": 1,
-    "what": "The services section promises eight services but shows only four, all related to print. Neither voice nor IT makes it into the grid, despite receiving equal billing in the hero.",
-    "fix": "Add a second four-card row using the remaining services already named in the footer, including Managed Voice Services and Managed IT and Security."
-   },
-   {
     "slice": 2,
-    "what": "The strongest customer proof, the Chicago Cubs case study, comes after the company history. Its headline strands 'moving' on a line by itself, and 'Fewer' and 'Badge' read like unfinished statistics.",
-    "fix": "Move the case study directly after services and lead with 'How the Cubs handle 200,000+ prints per machine each season at Wrigley Field.'"
+    "what": "The family-company photograph has a baked-in caption visibly cut off at both edges. The three bullets underneath repeat facts already stated elsewhere, making this look like a pasted press clipping rather than a finished editorial feature.",
+    "fix": "Crop out the embedded caption and replace the three bullets with a properly typeset caption identifying the team and the Conway Center award."
    },
    {
     "slice": 1,
-    "what": "The awards photograph in 'A family company that gives back' has an embedded caption visibly cut off at both edges. The accompanying bullets repeat information already stated elsewhere.",
-    "fix": "Replace the bullet list with a complete, readable caption identifying the people and the Conway Center award, and crop the embedded caption out of the photograph."
+    "what": "The hero, Cubs case study, services grid and family-company feature all sit on essentially the same cream ground. The first substantial change of ground arrives very late, at the statistics band.",
+    "fix": "Give the Cubs case study a contrasting white ground so it reads as a distinct editorial feature between the framed hero and photographic services grid."
    },
    {
-    "slice": 3,
-    "what": "The lime highlight cuts through the white italic 'regional team' lettering, reducing contrast precisely where the closing invitation should be clearest. The same heavy highlighting is repeated across entire phrases throughout the page.",
-    "fix": "Change the closing headline to 'Talk to your local GFC team' and accent only 'local' in solid lime italics without the overlapping highlight."
+    "slice": 1,
+    "what": "The Cubs headline strands \u2018moving\u2019 on its own line on both desktop and phone. It also misses the italic accent treatment used throughout the other major headlines.",
+    "fix": "Shorten the headline to \u2018How the Cubs cut their printer fleet\u2019 and italicize \u2018Cubs\u2019 to restore the editorial signature."
+   },
+   {
+    "slice": 1,
+    "what": "The lime marker runs into the italic lettering in the hero, particularly on the phone where \u2018print, voice and IT\u2019 becomes two highlighted lines. The same heavy treatment recurs on \u2018calls and runs on\u2019 and \u2018brands we sell\u2019.",
+    "fix": "Limit each headline to one italic accent word and position a thinner lime rule below its descenders."
    }
   ],
   "wow": [
-   "The centered editorial hero, framed photograph and warm paper ground give Press a genuinely different composition from Showcase's full-bleed photograph and Clean's split hero.",
-   "The navy statistics band has excellent visual hierarchy: the four lime figures are immediately readable and evenly distributed.",
-   "The Wrigley Field print volumes and attributed Steven Inman quotation are unusually specific, persuasive customer evidence.",
-   "The 390px layout preserves the editorial character without clipping the headline, squeezing the assessment button or compromising the service-card labels."
+   "The centered editorial hero, framed photograph and generous cream margins make Press unmistakably different from Showcase\u2019s full-bleed photograph and Clean\u2019s split hero, even without the logos.",
+   "The Wrigley Field case study is excellent early proof: a named Chicago Cubs technology executive, a direct quotation and specific operational details including 200,000+ prints per season.",
+   "The navy statistics band has strong contrast, four evenly distributed figures and a visible source statement.",
+   "The six photographic service tiles form a complete, confident grid with legible labels and a clear numbering system.",
+   "The 390px layout preserves the editorial hierarchy, keeps the photograph and headings inside the column and gives the primary assessment button a comfortable touch target."
   ]
  }
 }

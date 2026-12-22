@@ -466,10 +466,10 @@
      "hero",
      "partners",
      "proofband",
+     "voices",
      "wheel",
      "doors",
      "map",
-     "voices",
      "faq",
      "contact"
     ],
@@ -488,9 +488,9 @@
     ],
     "press": [
      "hero-press",
+     "cs",
      "services",
      "story",
-     "cs",
      "proofband-p",
      "seal-p",
      "map",
@@ -504,7 +504,7 @@
      "type": "hero-layered",
      "id": "hero",
      "eyebrow": "Madison and the Midwest",
-     "heading": "We take the worry out of managing your {{office technology}}.",
+     "heading": "We take the worry out of managing your office {{technology}}.",
      "subhead": "Managed print, voice and IT from one regional company, family owned for decades.",
      "primary": {
       "label": "Free Assessment",
@@ -699,7 +699,7 @@
      "id": "proofband-p",
      "dark": true,
      "eyebrow": "Family owned, regionally rooted",
-     "heading": "Nearly 40,000 customers, and family owned for more than 60 years.",
+     "heading": "Nearly 40,000 customers, and family owned for {{70 years}}.",
      "items": [
       {
        "n": "40,000",
@@ -752,8 +752,8 @@
       {
        "kicker": "Already a customer",
        "title": "Your portal, supplies and service lines in one place.",
-       "image": "assets/shots/home-laptop.png",
-       "alt": "The Gordon Flesch home page on a laptop",
+       "image": "assets/support-headset.jpg",
+       "alt": "A support team member wearing a headset",
        "bullets": [
         "Client portal, invoices and supplies",
         "Onsite service 866.680.2679"
@@ -780,7 +780,7 @@
     {
      "type": "map",
      "id": "map",
-     "heading": "Eight regional offices, {{one company}}",
+     "heading": "Eight regional offices, one {{company}}",
      "intro": "Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota..",
      "region": "midwest",
      "ring": 18,
@@ -1160,7 +1160,7 @@
      "type": "services",
      "id": "services-more",
      "heading": "More ways {{we help}}",
-     "intro": "Wide-format output, print security, financing, voice and IT, from the same regional team.",
+     "intro": "Production print, print security, voice and IT, from the same regional team.",
      "items": [
       [
        "Production and Wide-Format Print",
@@ -1178,25 +1178,13 @@
        "Managed Voice Services",
        "Cloud-based unified communications that bring office, remote and mobile staff onto one managed system.",
        "services/managed-voice.html",
-       "assets/shots/home-laptop.png"
+       "assets/support-headset.jpg"
       ],
       [
        "Managed IT and Security",
        "Elevity, a division of Gordon Flesch Company, provides technology management with a right-sized plan and robust security.",
        "services/managed-it.html",
        "assets/hallway.webp"
-      ],
-      [
-       "Leasing and Financing",
-       "In-house financing since 1974, with leases from 12 to 63 months and no third party involved.",
-       "services/leasing.html",
-       "assets/shots/page3-laptop.jpg"
-      ],
-      [
-       "Output Management and Integrated Solutions",
-       "Software that controls who prints what, when and at what cost, plus scanning and workflow tools that fit your business.",
-       "services/output-management.html",
-       "assets/shots/page2-laptop.jpg"
       ]
      ]
     },
@@ -1204,7 +1192,7 @@
      "type": "services",
      "id": "services",
      "heading": "Everything your office prints, {{calls and runs on}}",
-     "intro": "Eight services backed by regional offices across six states.",
+     "intro": "Print, voice and IT backed by regional offices across six states.",
      "items": [
       [
        "Managed Print Services",
@@ -1229,6 +1217,18 @@
        "Remote monitoring, print management software and security bulletins that protect the printers on your network.",
        "services/print-security.html",
        "assets/printer-scanner.webp"
+      ],
+      [
+       "Managed Voice Services",
+       "Cloud-based unified communications that bring office, remote and mobile staff onto one managed system.",
+       "services/managed-voice.html",
+       "assets/support-headset.jpg"
+      ],
+      [
+       "Managed IT and Security",
+       "Elevity, a division of Gordon Flesch Company, provides technology management with a right-sized plan and robust security.",
+       "services/managed-it.html",
+       "assets/hallway.webp"
       ]
      ]
     },
@@ -1283,7 +1283,7 @@
      "type": "faq",
      "id": "faq",
      "alt": true,
-     "heading": "Questions before the {{first call}}",
+     "heading": "Questions before the first {{call}}",
      "items": [
       [
        "What happens in a free assessment?",
@@ -2374,10 +2374,10 @@
       "label": "Free Assessment",
       "href": "contact.html"
      },
-     "image": "assets/shots/home-laptop.png",
-     "image_alt": "The Gordon Flesch home page on a laptop",
+     "image": "assets/support-headset.jpg",
+     "image_alt": "A support team member wearing a headset",
      "image_w": 1200,
-     "image_h": 784
+     "image_h": 800
     },
     {
      "type": "cards",
@@ -2415,8 +2415,8 @@
       "Encryption and security management",
       "Quick and simple upgrades and user installations"
      ],
-     "image": "assets/shots/home-laptop.png",
-     "image_alt": "The Gordon Flesch home page on a laptop",
+     "image": "assets/support-headset.jpg",
+     "image_alt": "A support team member wearing a headset",
      "flip": true
     },
     {
@@ -3341,8 +3341,8 @@
       "Data storage and compliance",
       "Service agreements and budget"
      ],
-     "image": "assets/shots/home-laptop.png",
-     "image_alt": "The Gordon Flesch home page on a laptop",
+     "image": "assets/support-headset.jpg",
+     "image_alt": "A support team member wearing a headset",
      "flip": true
     },
     {
@@ -5506,6 +5506,7 @@
    "note": "No SEO analysis was run for this domain."
   },
   "confirm": [
+   "Template note: the gate's alignment check flags the shared \"Design preview\" notice bar as off-centre at 1440px on all three directions; it is template-level, not client content. Also: the generated Madison skyline in art.json was not used, since your own corridor photograph leads Showcase.",
    "The promise. None was supplied; the hero uses a line from your home page. Tell us the one sentence a visitor must believe.",
    "Accent colour: the brief gave none and Client Command could not measure the site. The live stylesheet uses blue #003892 for headings and links, deep blue #00143b, and a lime #9ad32a on the Free Assessment and Careers buttons; the lime is used as the accent and the blues as the deep colours. Confirm which is primary.",
    "Type: your site uses Poppins, which these previews ship. Corners were read from the stylesheet (6px cards, pill buttons); the branding measure was empty.",
@@ -5526,9 +5527,9 @@
    "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
   ],
   "review": {
-   "showcase": 16,
+   "showcase": 17,
    "clean": 16,
-   "press": 15
+   "press": 16
   },
   "footer": "Prepared for Gordon Flesch Company. Nothing here is live or indexed. Every fact comes from gflesch.com or the brief; what we could not source is listed under To confirm."
  },

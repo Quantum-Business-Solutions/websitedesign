@@ -1,4 +1,9 @@
 {
- "hero": null,
+ "hero": {
+  "file": "assets/gen-hero.webp",
+  "w": 1536,
+  "h": 1024,
+  "alt": "Generated illustration: A wide panoramic view of Madison, Wisconsin, at dusk, with the illuminated State Capitol dome rising above the lakeside skyline and one continuous ribbon of confident blue light weaving between the buildings."
+ },
  "cutouts": []
 }

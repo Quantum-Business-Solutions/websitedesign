@@ -1,47 +1,6 @@
 {
- "hero": {
-  "file": "assets/hallway.webp",
-  "w": 1800,
-  "h": 1200,
-  "score": 90.0,
-  "alt": "Two Gordon Flesch colleagues talking as they walk down a bright office corridor"
- },
+ "hero": null,
  "split": [
-  {
-   "file": "assets/milwaukee-chat.webp",
-   "w": 1800,
-   "h": 1201,
-   "score": 88.0,
-   "alt": "Two Gordon Flesch colleagues talking in the lobby of a regional office"
-  },
-  {
-   "file": "assets/printer-scanner.webp",
-   "w": 1200,
-   "h": 800,
-   "score": 85.0,
-   "alt": "A hand tapping the touch panel of a multifunction printer"
-  },
-  {
-   "file": "assets/demo-room.webp",
-   "w": 900,
-   "h": 601,
-   "score": 70.0,
-   "alt": "The Appleton demonstration room"
-  },
-  {
-   "file": "assets/meeting-room.webp",
-   "w": 900,
-   "h": 601,
-   "score": 70.0,
-   "alt": "A consultant presenting in a meeting room"
-  },
-  {
-   "file": "assets/demo-room-2.webp",
-   "w": 900,
-   "h": 601,
-   "score": 68.0,
-   "alt": "A wide-format printer in the demonstration room"
-  },
   {
    "file": "assets/photo-2.png",
    "w": 1200,
@@ -81,5 +40,5 @@
   }
  ],
  "count": 5,
- "advice": "open on the corridor photograph"
+ "advice": "open on a split hero with the best half-width photo"
 }

@@ -1,3 +1,19 @@
-{"scores": {"showcase": 17, "clean": 16, "press": 16},
- "fixed": ["Replaced the stock-looking headset photo with a framed screenshot of the client's own home page","Stat band copy cleaned: removed the repeated 'as stated on gflesch.com' subtitles","Removed the 'pin positions are approximate' note from the map intro","Moved the italic accent in the stat headline to the single word 'local' (Press: dropped the accent on 'family owned')","Cubs testimonial headline now reads 'How the Cubs simplified game-day printing' (no lone word)","Gate: 0 fail after rebuild; 3 warns remain"],
- "left": ["Press: the Cubs proof sits after the services grid and the family feature; the second reviewer wanted it directly under the hero, and the services grid shows four of eight services","Clean: the Cubs testimonial fills half its section width and the Education tab is sparse; the card backgrounds in 'More ways we help' include page screenshots with old branding","The lime highlight still runs through italic letters in places; that is a template-level style, not fixable in the content file","The map is a schematic outline without state boundaries; the second reviewer wants a proper six-state map","The Press awards photograph has a clipped embedded caption","Warnings: 25 location pages overlap by more than half; home-laptop.png is 759 KB and should be recompressed","Confirm permission to reuse every photograph and screenshot, and that every figure is current"]}
+{"scores": {"showcase": 17, "clean": 16, "press": 17},
+ "fixed": [
+  "Showcase: Cubs testimonial moved up directly after the stat band, so the proof comes early",
+  "Showcase and Clean: italic accent trimmed to a single word (technology, company, call)",
+  "Showcase: the Already a customer card no longer uses a website screenshot, now a client headset photo",
+  "Clean: services-more tiles no longer sit on website screenshots, cut to four tiles with distinct client photos",
+  "Press: Cubs case study moved to second section, right after the hero",
+  "Press: stat band headline no longer contradicts the 70 year figure, now 'family owned for 70 years' with an accent",
+  "Press: services grid grew from four to six tiles, adding voice and IT",
+  "Gate: 84 pass, 1 warn, 0 fail after two builds"],
+ "left": [
+  "Press services grid shows six of eight services, leasing and output management are left out because no spare client photo exists for them. A person should add photos or accept the six.",
+  "Clean no longer shows leasing or output management on the home page, reachable only from nav and the services page.",
+  "The Showcase wheel labels are still long and crowded on the phone, and the Clean Education tab still has a half-empty right column with generic bullets.",
+  "The Press awards photo still carries its tiny embedded caption cropped at the edges, so check it in the browser.",
+  "The support headset photo came from the client's site, so confirm the person is a real GFC team member and not a stock model.",
+  "The Clean Cubs testimonial is one card with empty space beside it, and the lime underline on Clean still sits close to descenders.",
+  "Duplicate-pages WARN: the location pages overlap by about 60 percent and need local detail per office.",
+  "The Astra score was 17, 16 and 16 for showcase, clean and press. I scored 17, 16 and 17, differing only on Press, where I credited the Cubs move and the fuller services grid."]}

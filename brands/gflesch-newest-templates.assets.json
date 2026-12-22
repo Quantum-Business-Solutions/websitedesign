@@ -10,7 +10,7 @@
   "https://www.gflesch.com/case-studies",
   "https://www.gflesch.com/case-studies/managed-print-case-study-network-photography"
  ],
- "count": 37,
+ "count": 24,
  "has_logo": true,
  "has_photography": true,
  "assets": [
@@ -219,7 +219,7 @@
    "role": "photo",
    "width": 1200,
    "height": 617,
-   "bytes": 363839,
+   "bytes": 341804,
    "alt": "2026 ENX Magazine Elite Dealers award",
    "source": "https://www.gflesch.com/hubfs/eliteDealer_header%202026.png",
    "page": "https://gflesch.com/"
@@ -229,7 +229,7 @@
    "role": "hero",
    "width": 1200,
    "height": 630,
-   "bytes": 1207062,
+   "bytes": 1181486,
    "alt": "Representatives from GFC",
    "source": "https://www.gflesch.com/hubfs/GFC-milestone-award-for-70yos-1.png",
    "page": "https://gflesch.com/"
@@ -239,7 +239,7 @@
    "role": "photo",
    "width": 1200,
    "height": 630,
-   "bytes": 471591,
+   "bytes": 459434,
    "alt": "GFC",
    "source": "https://www.gflesch.com/hubfs/PressReleaseHeader_appleton-2.png",
    "page": "https://gflesch.com/"
@@ -249,7 +249,7 @@
    "role": "photo",
    "width": 1200,
    "height": 630,
-   "bytes": 414159,
+   "bytes": 401088,
    "alt": "Gordon Flesch Charitable Foundation 2026",
    "source": "https://www.gflesch.com/hubfs/PressReleaseHeader_indianapolis.png",
    "page": "https://gflesch.com/"
@@ -259,7 +259,7 @@
    "role": "screenshot",
    "width": 1200,
    "height": 784,
-   "bytes": 777513,
+   "bytes": 786125,
    "alt": "Business Technology Managed. | WI, IL, IN & OH | Gordon Flesch Company on gflesch.com, on a laptop (screenshot of the live page)",
    "source": "https://gflesch.com/",
    "page": "https://gflesch.com/",
@@ -270,7 +270,7 @@
    "role": "screenshot",
    "width": 320,
    "height": 640,
-   "bytes": 237689,
+   "bytes": 243052,
    "alt": "Business Technology Managed. | WI, IL, IN & OH | Gordon Flesch Company on gflesch.com, on a phone (screenshot of the live page)",
    "source": "https://gflesch.com/",
    "page": "https://gflesch.com/",
@@ -281,7 +281,7 @@
    "role": "screenshot",
    "width": 1200,
    "height": 784,
-   "bytes": 592657,
+   "bytes": 592267,
    "alt": "Business Integrated Solutions | Gordon Flesch Company on gflesch.com, on a laptop (screenshot of the live page)",
    "source": "https://www.gflesch.com/business-integrated-solutions",
    "page": "https://www.gflesch.com/business-integrated-solutions",
@@ -303,7 +303,7 @@
    "role": "screenshot",
    "width": 1200,
    "height": 784,
-   "bytes": 725977,
+   "bytes": 684016,
    "alt": "Business Technology Needs Assessment for Managed Print Services | Gordon Flesch Company on gflesch.com, on a laptop (screenshot of the live page)",
    "source": "https://www.gflesch.com/business-technology-needs-assessment-managed-print-services",
    "page": "https://www.gflesch.com/business-technology-needs-assessment-managed-print-services",
@@ -314,81 +314,11 @@
    "role": "screenshot",
    "width": 320,
    "height": 640,
-   "bytes": 184607,
+   "bytes": 177945,
    "alt": "Business Technology Needs Assessment for Managed Print Services | Gordon Flesch Company on gflesch.com, on a phone (screenshot of the live page)",
    "source": "https://www.gflesch.com/business-technology-needs-assessment-managed-print-services",
    "page": "https://www.gflesch.com/business-technology-needs-assessment-managed-print-services",
    "kind": "phone"
-  },
-  {
-   "file": "assets/hallway.webp",
-   "role": "photo",
-   "width": 1800,
-   "height": 1200,
-   "bytes": 0,
-   "alt": "corridor",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
-  },
-  {
-   "file": "assets/milwaukee-chat.webp",
-   "role": "photo",
-   "width": 1800,
-   "height": 1201,
-   "bytes": 0,
-   "alt": "lobby",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
-  },
-  {
-   "file": "assets/printer-scanner.webp",
-   "role": "photo",
-   "width": 1200,
-   "height": 800,
-   "bytes": 0,
-   "alt": "touch panel",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
-  },
-  {
-   "file": "assets/demo-room.webp",
-   "role": "photo",
-   "width": 900,
-   "height": 601,
-   "bytes": 0,
-   "alt": "demo room",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
-  },
-  {
-   "file": "assets/demo-room-2.webp",
-   "role": "photo",
-   "width": 900,
-   "height": 601,
-   "bytes": 0,
-   "alt": "wide format",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
-  },
-  {
-   "file": "assets/meeting-room.webp",
-   "role": "photo",
-   "width": 900,
-   "height": 601,
-   "bytes": 0,
-   "alt": "meeting room",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
-  },
-  {
-   "file": "assets/support-headset.jpg",
-   "role": "photo",
-   "width": 1200,
-   "height": 787,
-   "bytes": 0,
-   "alt": "support specialist",
-   "source": "https://www.gflesch.com/hubfs/GFC/Website/Images/",
-   "page": "https://gflesch.com/"
   }
  ],
  "has_screenshots": true

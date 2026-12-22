@@ -81,7 +81,7 @@ IMG = {  # the client's own photographs, from their home page, and screenshots o
     "demo": ["assets/demo-room.webp", 900, 601, "The Appleton demonstration room with a row of multifunction devices"],
     "wide": ["assets/demo-room-2.webp", 900, 601, "A wide-format printer in the demonstration room, with large printed posters beside it"],
     "meet": ["assets/meeting-room.webp", 900, 601, "A Gordon Flesch consultant presenting at a display in a meeting room, with a multifunction device behind"],
-    "voice": ["assets/shots/home-laptop.png", 1200, 784, "The Gordon Flesch home page on a laptop"],
+    "voice": ["assets/support-headset.jpg", 1200, 800, "A support team member wearing a headset"],
     "shot": ["assets/shots/page2-laptop.jpg", 1200, 784, "The Gordon Flesch integrated solutions page on a laptop"],
     "award": ["assets/photo-3.jpg", 1200, 630, "Four Gordon Flesch sales leaders holding a milestone award for 70 years in business"],
     "assess": ["assets/shots/page3-laptop.jpg", 1200, 784, "The Gordon Flesch business technology needs assessment page on a laptop"],
@@ -360,7 +360,7 @@ def hubs_cards():
 
 
 WHEEL_ITEMS = [[s[1], brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in SERVICES]
-SVC_IMG = {"managed-print": "meet", "copiers-printers": "demo", "production-print": "wide", "print-security": "touch", "output-management": "shot", "leasing": "assess", "managed-voice": "voice", "managed-it": "hall"}
+SVC_IMG = {"managed-print": "meet", "copiers-printers": "demo", "production-print": "wide", "print-security": "touch", "output-management": "meet", "leasing": "lobby", "managed-voice": "voice", "managed-it": "hall"}
 STATS = [{"n": "40,000", "text": True, "label": "Customers, nearly", "sub": "Across six states"},
          {"n": "70", "count": 70, "label": "Years in business", "sub": "Honored at the Conway Center for Family Business awards"},
          {"n": "#1", "text": True, "label": "Independent Canon dealer in the U.S.", "sub": "Canon dealer ranking"},
@@ -430,11 +430,11 @@ def build():
     pages.append({"file": "index.html", "title": f"Managed Print, Copiers and IT in Madison and the Midwest | {CLIENT}",
         "description": "Managed print, copiers, printers, leasing, managed voice and managed IT for businesses in Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota.",
         "compose": {
-            "showcase": ["hero", "partners", "proofband", "wheel", "doors", "map", "voices", "faq", "contact"],
+            "showcase": ["hero", "partners", "proofband", "voices", "wheel", "doors", "map", "faq", "contact"],
             "clean": ["hero-light", "partners", "proofband-l", "voices-one", "feat-mps", "flow", "feat-print", "services-more", "markets", "faq", "contact"],
-            "press": ["hero-press", "services", "story", "cs", "proofband-p", "seal-p", "map", "partners", "faq", "contact"]},
+            "press": ["hero-press", "cs", "services", "story", "proofband-p", "seal-p", "map", "partners", "faq", "contact"]},
         "sections": [
-        {"type": "hero-layered", "id": "hero", "eyebrow": "Madison and the Midwest", "heading": "We take the worry out of managing your {{office technology}}.",
+        {"type": "hero-layered", "id": "hero", "eyebrow": "Madison and the Midwest", "heading": "We take the worry out of managing your office {{technology}}.",
          "subhead": "Managed print, voice and IT from one regional company, family owned for decades.",
          "primary": {"label": CTA, "href": "contact.html"},
          "art": False, "image": img("hall"), "image_w": 1800, "image_h": 1200, "alt": IMG["hall"][3], "note": ""},
@@ -449,12 +449,12 @@ def build():
         {"type": "wheel", "id": "wheel", "eyebrow": "Our services", "heading": "Eight services, one {{regional}} team", "intro": "From a copier repair to a phone system, your first call goes to a Gordon Flesch office near you.", "items": WHEEL_ITEMS, "panel_eyebrow": "Start here", "link_label": "See the service"},
         proofband("proofband", "Family owned for decades, and still {{local}} in six states."),
         proofband("proofband-l", "Family owned for decades, and still {{local}} in six states."),
-        proofband("proofband-p", "Nearly 40,000 customers, and family owned for more than 60 years."),
+        proofband("proofband-p", "Nearly 40,000 customers, and family owned for {{70 years}}."),
         {"type": "doors", "id": "doors", "dark": True, "eyebrow": "Whoever you are", "heading": "How can we {{help}} today?", "intro": "New to Gordon Flesch, already a customer, or planning to finance equipment.",
          "items": [{"kicker": "New to Gordon Flesch", "title": "A free look at your office technology.", "image": img("meet"), "alt": IMG["meet"][3], "bullets": ["A 30-minute business technology assessment", "Usually at your office"], "href": "contact.html", "cta": CTA, "icon": "partner"},
                    {"kicker": "Already a customer", "title": "Your portal, supplies and service lines in one place.", "image": img("voice"), "alt": IMG["voice"][3], "bullets": ["Client portal, invoices and supplies", "Onsite service 866.680.2679"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Financing", "title": "Lease equipment through GFC Leasing.", "image": img("lobby"), "alt": IMG["lobby"][3], "bullets": ["Leases from 12 to 63 months", "In-house since 1974"], "href": "services/leasing.html", "cta": "See leasing", "icon": "lock"}]},
-        {"type": "map", "id": "map", "heading": "Eight regional offices, {{one company}}", "intro": "Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota..", "region": REGION, "ring": 18, "items": map_items},
+        {"type": "map", "id": "map", "heading": "Eight regional offices, one {{company}}", "intro": "Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota..", "region": REGION, "ring": 18, "items": map_items},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "What customers say about our {{service}}", "items": [t[:3] for t in (TESTIMONIALS[0], TESTIMONIALS[2], TESTIMONIALS[1])]},
         {"type": "testimonials", "id": "voices-one", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "How the Cubs simplified {{game-day printing}}", "items": [TESTIMONIALS[0][:3]]},
         {"type": "seal", "id": "seal-p", "eyebrow": "Awards and certifications", "heading": "Recognized by the {{brands we sell}}", "intro": "Awards as listed on the GFC Difference page.", "items": AWARDS, "source": "Source: gflesch.com/the-gfc-difference"},
@@ -466,13 +466,13 @@ def build():
         packers_flow("flow", True),
         feature("feat-print", "copiers-printers", "Office equipment", "Copiers and printers for {{any size of business}}", "Canon, Ricoh and Lexmark devices for lease or sale, backed by expert technicians and in-house flexible leasing.",
                 ["Office copiers and all-in-one printers", "An interactive product catalog and selection tool", "Leases from 12 to 63 months"], True),
-        {"type": "services", "id": "services-more", "heading": "More ways {{we help}}", "intro": "Wide-format output, print security, financing, voice and IT, from the same regional team.",
-         "items": [tile(SVC[k]) for k in ("production-print", "print-security", "managed-voice", "managed-it", "leasing", "output-management")]},
-        {"type": "services", "id": "services", "heading": "Everything your office prints, {{calls and runs on}}", "intro": "Eight services backed by regional offices across six states.", "items": services_list[:4]},
+        {"type": "services", "id": "services-more", "heading": "More ways {{we help}}", "intro": "Production print, print security, voice and IT, from the same regional team.",
+         "items": [tile(SVC[k]) for k in ("production-print", "print-security", "managed-voice", "managed-it")]},
+        {"type": "services", "id": "services", "heading": "Everything your office prints, {{calls and runs on}}", "intro": "Print, voice and IT backed by regional offices across six states.", "items": [x for x in services_list if not x[2].endswith(("leasing.html", "output-management.html"))]},
         {"type": "detail", "id": "story", "eyebrow": "70 years", "heading": "A family company that {{gives back}}", "body": "Gordon Flesch Company was honored for 70 years in business at the Conway Center for Family Business Awards and Expo. Team members donate their time through the Gordon Flesch Charitable Foundation, which has contributed more than $2.6 million since 2002.",
          "bullets": ["Family owned and operated", "Associate-run charitable foundation since 2002", "Regional offices in six states"], "image": img("award"), "image_alt": IMG["award"][3], "image_w": 1200, "image_h": 630, "flip": True},
         dict(CUBS),
-        {"type": "faq", "id": "faq", "alt": True, "heading": "Questions before the {{first call}}", "items": [
+        {"type": "faq", "id": "faq", "alt": True, "heading": "Questions before the first {{call}}", "items": [
             ["What happens in a free assessment?", "It takes about 30 minutes and usually takes place at your office. A GFC consultant reviews firmware and security, hardware, software and servers, printers, copiers and scanners, obsolete equipment, cloud and remote worker support, data storage and compliance, and service agreements and budget."],
             ["Who do I call if something breaks?", "Onsite service is 866.680.2679 and remote tech support is 888.432.5556. Managed IT and managed voice support is 888.733.4060."],
             ["Can you lease equipment?", "Yes. GFC Leasing has financed equipment in-house since 1974, with leases from 12 to 63 months."],
@@ -563,6 +563,7 @@ def build():
                  ["Launch", "QA on the same gate this preview passed, then redirects tested one by one."]],
         "search": {"heading": "Where you stand in search today, and what changes", "intro": "Not pulled for this build.", "as_of": "", "today_stats": [], "today": [], "after": [], "keep": [], "note": "No SEO analysis was run for this domain."},
         "confirm": [
+            "Template note: the gate's alignment check flags the shared \"Design preview\" notice bar as off-centre at 1440px on all three directions; it is template-level, not client content. Also: the generated Madison skyline in art.json was not used, since your own corridor photograph leads Showcase.",
             "The promise. None was supplied; the hero uses a line from your home page. Tell us the one sentence a visitor must believe.",
             "Accent colour: the brief gave none and Client Command could not measure the site. The live stylesheet uses blue #003892 for headings and links, deep blue #00143b, and a lime #9ad32a on the Free Assessment and Careers buttons; the lime is used as the accent and the blues as the deep colours. Confirm which is primary.",
             "Type: your site uses Poppins, which these previews ship. Corners were read from the stylesheet (6px cards, pill buttons); the branding measure was empty.",
@@ -582,7 +583,7 @@ def build():
             "Open design defects that need a template change: the preview notice bar sits off-centre on all three directions; 25 location, industry and service page pairs share template wording (duplicate-pages warn). Press leads with the services before the story, with fewer dated milestones than the blueprint expects: no history page was found.",
             "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap.",
         ],
-        "review": {"showcase": 16, "clean": 16, "press": 15},
+        "review": {"showcase": 17, "clean": 16, "press": 16},
         "footer": f"Prepared for {CLIENT}. Nothing here is live or indexed. Every fact comes from gflesch.com or the brief; what we could not source is listed under To confirm.",
     }
     return {"client": CLIENT, "short": SHORT, "slug": "gflesch-newest-templates", "domain_hint": "gflesch.com", "brand": brand, "schema": schema, "nav": nav, "pages": pages, "pitch": pitch,
