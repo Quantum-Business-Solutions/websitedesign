@@ -664,7 +664,7 @@
      "id": "proofband-p",
      "dark": true,
      "eyebrow": "Local since 1903",
-     "heading": "Local support for {{3,000+ customers}} across El Paso and Las Cruces.",
+     "heading": "Local support for 3,000+ {{customers}} across El Paso and Las Cruces.",
      "items": [
       {
        "n": "1903",
@@ -698,7 +698,7 @@
      "id": "doors-l",
      "dark": true,
      "eyebrow": "Whoever you are",
-     "heading": "Get a quote, get support or {{buy on contract}}.",
+     "heading": "Get a quote, get support or buy on {{contract}}.",
      "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
      "items": [
       {
@@ -746,7 +746,7 @@
      "type": "detail",
      "id": "mission",
      "eyebrow": "Local operations",
-     "heading": "Where your devices are {{staged and stocked}}",
+     "heading": "Where your devices are {{staged}} and stocked",
      "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.",
      "bullets": [
       "Devices configured before they reach your office",
@@ -762,7 +762,7 @@
      "type": "detail",
      "id": "feat-print",
      "eyebrow": "Print and document",
-     "heading": "Toner arrives {{before it runs out}}",
+     "heading": "Toner arrives {{before}} it runs out",
      "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
      "bullets": [
       "Toner delivered before the cartridge is empty",
@@ -922,7 +922,7 @@
      "id": "flow",
      "alt": false,
      "eyebrow": "The SPARK process",
-     "heading": "Scan, Plan, Adapt, Refine, {{Keep improving}}",
+     "heading": "Scan, Plan, Adapt, Refine, Keep {{improving}}",
      "intro": "How our managed print program runs. Click a step.",
      "receive_label": "What you receive",
      "steps": [
@@ -1112,7 +1112,7 @@
     {
      "type": "map",
      "id": "map",
-     "heading": "Three offices, {{one local team}}",
+     "heading": "Three offices, one {{local}} team",
      "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.",
      "region": "borderplex",
      "zoom": true,
@@ -1206,7 +1206,7 @@
      "type": "contact",
      "id": "contact",
      "dark": true,
-     "heading": "Talk to your {{local team}} next business day",
+     "heading": "Your {{local}} team calls back the next business day",
      "body": "Tell us about your office and an account executive will call you first thing next business day.",
      "options": [
       "Copiers & Printers",
@@ -5113,7 +5113,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Locations",
-     "heading": "Three offices, {{one local team}}.",
+     "heading": "Three offices, one {{local}} team.",
      "subhead": "Two in El Paso, one in Las Cruces. Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain.",
      "primary": {
       "label": "Talk to an Expert",

@@ -1,25 +1,20 @@
 {
- "scores": {
-  "showcase": 17,
-  "clean": 16,
-  "press": 16
- },
+ "scores": {"showcase": 17, "clean": 16, "press": 16},
  "fixed": [
-  "Showcase: hero accent cut to the single word 'office'; solutions heading accent cut to 'local'",
-  "Clean: 'More ways we help' intro rewritten around staging and tagging in El Paso and support in Las Cruces",
-  "Press: services heading now 'From copiers to cybersecurity, one El Paso team', with an intro tying it to the three local offices",
-  "Press: staged-and-stocked section uses Spectrum's own copier photograph, not the laughing group (earlier pass)",
-  "All directions: first FAQ answer rewritten around Spectrum's IT, security and print together (earlier pass)"
+  "Closing headline on all directions now 'Your local team calls back the next business day', italic on 'local' only",
+  "One italic word per heading: Clean doors ('contract'), print ('before'), SPARK ('improving'); Press stats ('customers'), staged section ('staged'), map ('local')",
+  "Earlier passes: hero and solutions accents cut to one word, Clean and Press services intros rewritten with Spectrum detail, first FAQ answer rewritten"
  ],
  "left": [
-  "Gate after the second pass: 84 pass, 0 fail, 1 warn (Press has 2 signature modules, blueprint wants 3; a third made Press too close to Clean)",
-  "Clean and Press heroes are both left-aligned split heroes with the El Paso image on the right; they differ mostly by type and ground. Second reviewer scored line 2 as 1 for both. A person should judge whether they are different enough",
-  "Sourced customer reviews sit late in Press (after the six service cards) and mid-page in Showcase; moving them earlier was not done (layout call)",
-  "Laughing-group photo on the 'New to Spectrum' card is Spectrum's own culture photograph from their site; second reviewer reads it as stock. Confirm reuse permission and whether the owner wants it there",
-  "Clean: SPARK flow follows cybersecurity rather than the print section; audience cards reuse help-desk and cybersecurity photographs",
-  "Showcase wheel and the list beside it repeat the six service names",
-  "Not re-viewed after the final rebuild: I changed copy only and checked it with the gate, not by looking at the new pictures",
+  "Gate: 84 pass, 0 fail, 1 warn (Press has 2 signature modules, blueprint wants 3; a third made Press too close to Clean)",
+  "Clean and Press heroes are both left-aligned split heroes with the El Paso image on the right; they differ mostly by type and ground. A person should judge if that is different enough (not changed, layout call)",
+  "Press: sourced customer reviews come after the six service cards; 4-date timeline sits right above the stat band and both lead with 1903",
+  "Press: staged-and-stocked section reuses the copier photograph from service 03; a labelled placeholder or new photo would be better",
+  "'New to Spectrum' card uses a laughing-group photo from Spectrum's site; second reviewer reads it as stock. Confirm reuse permission and whether the owner wants it there",
+  "Clean: SPARK flow sits after cybersecurity rather than next to the print section; audience cards reuse help-desk and security photos",
+  "Showcase: the service wheel and the list beside it repeat the six service names; hero eyebrow is low contrast over the city image on phone",
+  "Only the Showcase desktop picture was looked at after the final rebuild; Clean and Press changes were headline copy checked by the gate",
   "Known template defects: off-centre preview notice bar; Press timeline year labels at 12px on phone",
-  "Scores are my own reading of the pictures, not averaged with the second reviewer (17, 17, 16)"
+  "Scores are my own reading, not averaged with the second reviewer (17, 16, 16)"
  ]
 }

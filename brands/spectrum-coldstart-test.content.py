@@ -395,7 +395,7 @@ def location_page(loc):
 
 
 WHEEL_ITEMS = [[s[1], brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in SERVICES]
-SPARK = _flow("flow", "The SPARK process", "Scan, Plan, Adapt, Refine, {{Keep improving}}", "How our managed print program runs. Click a step.",
+SPARK = _flow("flow", "The SPARK process", "Scan, Plan, Adapt, Refine, Keep {{improving}}", "How our managed print program runs. Click a step.",
               SERVICE_MODULES["managed-print"][1]["steps"] and [(st["label"], st["when"], st["summary"], st["title"], st["body"], st["receive"]) for st in SERVICE_MODULES["managed-print"][1]["steps"]], alt=False)
 HOURS = "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain"
 FORM_OPTIONS = ["Copiers & Printers", "Managed Print", "Managed IT", "Cybersecurity", "Web & Automation", "Document Management", "AI", "Imaging & Asset Tagging", "Business Process Optimization", "Not sure yet"]
@@ -476,18 +476,18 @@ def build():
                    {"n": "3", "count": 3, "label": "Local offices", "sub": "Two in El Paso, one in Las Cruces"},
                    {"n": "25,000", "count": 25000, "label": "Square feet of local operations", "sub": "Where devices are staged and parts are stocked"}],
          "foot": "Figures as stated on the Spectrum website."},
-        {"type": "proofband", "id": "proofband-p", "dark": True, "eyebrow": "Local since 1903", "heading": "Local support for {{3,000+ customers}} across El Paso and Las Cruces.",
+        {"type": "proofband", "id": "proofband-p", "dark": True, "eyebrow": "Local since 1903", "heading": "Local support for 3,000+ {{customers}} across El Paso and Las Cruces.",
          "items": [{"n": "1903", "text": True, "label": "Founded in El Paso", "sub": "From the mimeograph to managed IT"},
                    {"n": "3,000+", "text": True, "label": "Customers", "sub": "Across El Paso and Las Cruces"},
                    {"n": "3", "count": 3, "label": "Local offices", "sub": "Two in El Paso, one in Las Cruces"},
                    {"n": "25,000", "count": 25000, "label": "Square feet of local operations", "sub": "Where devices are staged and parts are stocked"}],
          "foot": "Figures as stated on the Spectrum website."},
-        {"type": "doors", "id": "doors-l", "dark": True, "eyebrow": "Whoever you are", "heading": "Get a quote, get support or {{buy on contract}}.", "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
+        {"type": "doors", "id": "doors-l", "dark": True, "eyebrow": "Whoever you are", "heading": "Get a quote, get support or buy on {{contract}}.", "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
          "items": [{"kicker": "New to Spectrum", "title": "A no-pressure look at your technology.", "image": "assets/photo-12.webp", "alt": "Team members laughing together at Spectrum Technologies", "bullets": ["A free technology assessment", "IT, security and print in one conversation"], "href": "contact.html", "cta": "Talk to an Expert", "icon": "partner"},
                    {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/photo-3.webp", "alt": "Two Spectrum Technologies technicians working together at a help desk", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Public sector", "title": "Buy through a contract you already hold.", "image": "assets/photo-5.webp", "alt": "A security analyst reviewing alerts on two monitors", "bullets": ["Texas DIR and Region 19 contracts", "New Mexico and GSA contracts"], "href": "industries/government.html", "cta": "See public sector", "icon": "lock"}]},
-        {"type": "detail", "id": "mission", "eyebrow": "Local operations", "heading": "Where your devices are {{staged and stocked}}", "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.", "bullets": ["Devices configured before they reach your office", "Parts and toner stocked locally", "Two El Paso offices and one in Las Cruces"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office, from Spectrum Technologies' own website", "image_w": 1280, "image_h": 714},
-        {"type": "detail", "id": "feat-print", "eyebrow": "Print and document", "heading": "Toner arrives {{before it runs out}}", "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
+        {"type": "detail", "id": "mission", "eyebrow": "Local operations", "heading": "Where your devices are {{staged}} and stocked", "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.", "bullets": ["Devices configured before they reach your office", "Parts and toner stocked locally", "Two El Paso offices and one in Las Cruces"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office, from Spectrum Technologies' own website", "image_w": 1280, "image_h": 714},
+        {"type": "detail", "id": "feat-print", "eyebrow": "Print and document", "heading": "Toner arrives {{before}} it runs out", "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
          "bullets": ["Toner delivered before the cartridge is empty", "Page counts reported automatically", "One predictable cost per page"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office", "image_w": 1280, "image_h": 714,
          "cta": {"label": "See managed print", "href": "services/managed-print.html"}},
         {"type": "detail", "id": "feat-sec", "flip": True, "eyebrow": "Cybersecurity", "heading": "A local team {{watches}} for threats, even after five", "body": "Assess, prioritize, protect and keep watch: a local team monitors your systems and trains your people.",
@@ -501,7 +501,7 @@ def build():
         {"type": "services", "id": "services", "heading": "From copiers to cybersecurity, one El Paso {{team}}", "intro": "Six services, backed by three local offices in El Paso and Las Cruces.", "items": services_list},
         {"type": "timeline", "id": "story", "eyebrow": "Our story", "heading": "From mimeographs to {{cybersecurity}}", "intro": "Milestones from the Spectrum story.", "items": [TIMELINE[0], TIMELINE[1], TIMELINE[3], TIMELINE[6]]},
         {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "The leadership team at Spectrum.", "people": LEADERS},
-        {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
+        {"type": "map", "id": "map", "heading": "Three offices, one {{local}} team", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "What El Paso businesses say about our {{support}}", "items": [t[:3] for t in HOME_VOICES]},
         {"type": "faq", "id": "faq", "alt": True, "heading": "Questions from {{local}} businesses", "items": [
@@ -509,7 +509,7 @@ def build():
             ["Who handles service in Las Cruces?", "The Las Cruces office on Commerce Dr. has its own local team, and the help desk answers from El Paso or Las Cruces."],
             ["Can we buy through a public contract?", "Yes. Spectrum sells through Texas DIR, Region 19, New Mexico and GSA contracts."],
             ["Is there a quick way to check our exposure?", "The free outside-in security check on spectrumistechnology.com takes under a minute and needs no sign-up."]]},
-        {"type": "contact", "id": "contact", "dark": True, "heading": "Talk to your {{local team}} next business day", "body": "Tell us about your office and an account executive will call you first thing next business day.", "options": FORM_OPTIONS, "submit": "Talk to an Expert", "note": "A person calls back, not an autoresponder."},
+        {"type": "contact", "id": "contact", "dark": True, "heading": "Your {{local}} team calls back the next business day", "body": "Tell us about your office and an account executive will call you first thing next business day.", "options": FORM_OPTIONS, "submit": "Talk to an Expert", "note": "A person calls back, not an autoresponder."},
     ]})
     pages.append({"file": "services.html", "title": f"Solutions: Managed IT, Security, Print and Web | {CLIENT}", "description": "Managed IT, cybersecurity, copiers and managed print, imaging and asset tagging, and web and automation. One local team in El Paso and Las Cruces.",
         "sections": [
@@ -542,7 +542,7 @@ def build():
         LEADFORM]})
     pages.append({"file": "locations.html", "title": f"Locations in El Paso and Las Cruces | {CLIENT}", "description": "Two Spectrum offices in El Paso and one in Las Cruces, New Mexico. Addresses, phone numbers and hours.",
         "sections": [
-        {"type": "hero", "layout": "centered", "eyebrow": "Locations", "heading": "Three offices, {{one local team}}.", "subhead": f"Two in El Paso, one in Las Cruces. {HOURS}.", "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
+        {"type": "hero", "layout": "centered", "eyebrow": "Locations", "heading": "Three offices, one {{local}} team.", "subhead": f"Two in El Paso, one in Las Cruces. {HOURS}.", "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "map", "heading": "Where we are", "intro": "Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "locations", "alt": True, "detailed": True, "heading": "Addresses and phone", "intro": HOURS + ".", "items": [[l[1], l[2], l[3], l[4], l[5]] for l in LOCATIONS]},
