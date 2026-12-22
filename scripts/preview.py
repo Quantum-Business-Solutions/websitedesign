@@ -882,7 +882,7 @@ def r_contact(s, ctx):
     pick = f'<label for="f4">{E(s.get("pick_label", "What would you like to look at?"))}</label><select id="f4">{opts}</select>' if opts else ""
     return f'''{sec_open(s)} <div class="q-container pv-contact"><div><h2 class="q-h2">{E(s["heading"])}</h2><div class="q-lead" style="margin-top:20px">{E(s.get("body"))}</div>
 {reach}</div>
-<form class="q-form" onsubmit="return false"><label for="f1">Name</label><input id="f1" type="text" autocomplete="name"><label for="f2">Work email</label><input id="f2" type="email" autocomplete="email"><label for="f3">Phone</label><input id="f3" type="tel" autocomplete="tel">{pick}<input type="submit" class="hs-button" value="{E(s.get("submit", "Send"))}"><p class="pv-form-note">{E(s.get("note"))}</p></form></div></section>'''
+<form class="q-form" onsubmit="return false"><label for="f1">Name</label><input id="f1" type="text" autocomplete="name"><label for="f2">Work email</label><input id="f2" type="email" autocomplete="email"><label for="f3">Phone</label><input id="f3" type="tel" autocomplete="tel">{pick}<label for="f5">{E(s.get("msg_label", "Tell us about your project"))}</label><textarea id="f5" rows="4"></textarea><input type="submit" class="hs-button" value="{E(s.get("submit", "Send"))}"><p class="pv-form-note">{E(s.get("note"))}</p></form></div></section>'''
 
 
 def r_detail(s, ctx):
