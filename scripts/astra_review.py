@@ -43,7 +43,7 @@ def main() -> None:
             continue
         q = (f"You are a strict art director reviewing the {d} home page of a company website, shown top to bottom as four "
              f"slices. Score it against this rubric (each line 0 to 2):\n{rubric}\n\n"
-             'Reply with JSON only: {"score": <0-20>, "weakest": [{"slice": 1-4, "what": "the specific problem you can see", '
+             'Reply with JSON only: {"score": <0-20>, "lines": {"1": 0-2, "2": 0-2, "3": 0-2, "4": 0-2, "5": 0-2, "6": 0-2, "7": 0-2, "8": 0-2, "9": 0-2, "10": 0-2}, "weakest": [{"slice": 1-4, "what": "the specific problem you can see", '
              '"fix": "one concrete change to the content or section order"}], "wow": ["what is genuinely strong"]}. '
              "This is a mock-up: client photography is not available yet, so a tile or card labelled Photo placeholder is an intentional, designed slot. "
              "Do not mark it down for being a placeholder and do not ask for real photography; judge its layout, balance and label only. "
@@ -56,7 +56,7 @@ def main() -> None:
     if res:
         json.dump(res, open(os.path.join(ROOT, "brands", f"{slug}.astra.json"), "w"), indent=1)
         for d, r in res.items():
-            print(d, r.get("score"), "|", "; ".join(w.get("what", "")[:70] for w in r.get("weakest", [])[:2]))
+            print(d, r.get("score"), "lines", "".join(str(v) for k, v in sorted((r.get("lines") or {}).items(), key=lambda x: int(x[0]))), "|", "; ".join(w.get("what", "")[:70] for w in r.get("weakest", [])[:2]))
 
 
 if __name__ == "__main__":
