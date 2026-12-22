@@ -424,7 +424,7 @@ FLOW_SI = _flow("flow", "How a project runs", "From the first drawing to a syste
                  ["Install", "Stage 3", "Built by certified technicians.", "Integration and installation", "Certified field technicians install, program and commission every system, toward on-time delivery.", ["A commissioned, tested system", "As-built documentation"]],
                  ["Train", "Stage 4", "Your people learn it.", "Training and handover", "Your team learns the rooms before the first important meeting in them.", ["Hands-on training", "A clear handover"]],
                  ["Run", "Stage 5", "Managed Services keeps it ready.", "Managed Services", "IMS Managed Services monitors the rooms 24/7/365 and keeps them ready, with 4Sight reporting for leadership.", ["Monitoring and support", "Usage and health reporting"]]])
-FLOW_HOME = _flow("flow", "One IMS", "From the room, to the run, to the event",
+FLOW_HOME = _flow("flow", "One IMS", "Four stages, one accountable {{team}}",
                   "Click a stage. Systems Integration, Managed Services and Event Staging share customers, so each stage hands over to the same company.",
                   [["Design", "Systems Integration", "Goals first, then the design.", "Design and consulting", "Whether the project is a new facility, a refurbished space or an event, IMS starts from your goals and designs the technology, the set and the content together.", ["A design matched to your goals", "A single point of accountability"]],
                    ["Build", "Systems Integration", "Installed by the same company.", "Integration and installation", "Certified technicians install and commission the systems, working with your architect, general contractor and facilities team.", ["A commissioned system", "Training for your team"]],
@@ -560,7 +560,7 @@ VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "fe
 HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the {{first call}}", "items": [
     ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
-    ["Do you work outside the Philadelphia area?", "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."],
+    ["How does IMS take over an AV installation it did not build?", "It starts with an assessment of the rooms you have. A person at IMS tells you honestly what it takes to bring them under Managed Services monitoring and support, and what, if anything, to fix first."],
     ["Which certifications does IMS hold?", "AVIXA AV Provider of Excellence (APEx), InfoComm Diamond level certification and ISO/IEC 27001:2022, with field technicians certified across the major manufacturers."]]}
 CONTACT = {"type": "contact", "id": "contact", "heading": "One call for the room, the run and the {{show}}",
            "body": "Tell us about the room, the event or the program. One form reaches all three business units, and a person calls you back.",
@@ -639,7 +639,7 @@ def build():
                   "compose": {
                       "showcase": ["hero", "partners", "proofband", "work", "services-s", "journey", "voices-s", "map", "faq", "contact"],
                       "clean": ["hero-light", "partners", "proofband-l", "feat-si", "feat-ms", "feat-ev", "flow-h", "services-more", "markets", "voices", "faq", "contact"],
-                      "press": ["hero-press", "press-about", "services", "proofband-p", "voices-press", "story", "leaders", "partners", "map", "faq", "contact"]},
+                      "press": ["hero-press", "press-about", "services", "proofband-p", "voices-press", "story", "partners", "map", "faq", "contact"]},
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "sections": [
         {"type": "hero", "id": "hero-light", "layout": "split", "eyebrow": "Systems Integration. Managed Services. Event Staging.", "stats": [], "ribbon": [],
@@ -654,12 +654,12 @@ def build():
          "lead": {"kicker": "Best Large Venue Project, 2025", "title": "Longwood Reimagined, a $250M project", "body": "17 acres, more than 4,800 hours on site and in the shop, and commissioning compressed from ten weeks to four.",
                   "image": "assets/work-longwood.jpg", "alt": "A lobby lounge with large displays", "href": "work/longwood-reimagined.html", "label": "Read the project"},
          "side": [["Integration", "The Learning Stair LED wall at West Chester University", "work/west-chester-learning-stair.html"],
-                  ["Event Staging", "A national association congress, staged end to end", "services/event-staging.html"],
-                  ["Managed Services", "Rooms monitored and supported after the install", "services/managed-services.html"]],
+                  ["Event Staging", "An electric car through the ballroom? No problem.", "services/event-staging.html"],
+                  ["Managed Services", "Already have AV? We can monitor and support it", "services/managed-services.html"]],
          "stats": []},
         HERO_LAYERED,
         {"type": "detail", "id": "press-about", "eyebrow": "One company", "heading": "The room, the run and the {{show}}, under one roof",
-         "body": "Since 2026 the three business units share one CRM and one set of account teams. The person who learns your room during the design is the person who calls you about it after the install and before the event.",
+         "body": "The person who learns your room during the design is the person who calls you about it after the install and before your event. The three business units share one set of account teams.",
          "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "2025 Integrator of the Year", "Offices in Pennsylvania, Florida, Texas and California"],
          "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team in the headquarters lobby", "image_w": 1920, "image_h": 781},
         {"type": "partners", "id": "partners", "caption": "Technology our certified field technicians design, install and support", "items": PARTNERS},
@@ -683,7 +683,7 @@ def build():
         dict(FLOW_HOME, id="flow-h", alt=True),
         {"type": "services", "id": "services", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": TILES},
         # Showcase already shows five project photographs, so its service list is text; Press keeps photo tiles with a distinct AV as a Service picture.
-        {"type": "services", "id": "services-s", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": [t[:3] for t in TILES]},
+        {"type": "services", "id": "services-s", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": [t[:3] for t in TILES if "production-content" not in t[2]]},
         {"type": "services", "id": "services-more", "alt": True, "heading": "More ways {{IMS can help}}", "intro": "The services that connect the rooms and the events.", "items": TILES_MORE},
         {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "Six markets, {{one standard}}",
          "items": [{"label": i[1], "title": i[1], "body": i[3], "bullets": i[5][:3], "image": i[2], "image_alt": i[1], "href": f"industries/{i[0]}.html", "link_label": f"{i[1]} page"} for i in INDUSTRIES]},

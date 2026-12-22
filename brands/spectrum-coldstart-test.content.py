@@ -445,7 +445,7 @@ def build():
             "clean": ["hero-light", "partners", "proofband-l", "voices", "feat-print", "feat-sec", "flow", "services-more", "doors-l", "faq", "contact"],
             "press": ["hero-press", "services", "voices", "story", "proofband-p", "mission", "partners", "faq", "contact"]},
         "sections": [
-        {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office runs on}}.",
+        {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office}} runs on.",
          "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"},
          "art": False, "image": "assets/photo-1.webp", "image_w": 2560, "image_h": 1441, "alt": "The El Paso skyline at night, from Spectrum Technologies' own website",
@@ -459,7 +459,7 @@ def build():
          "subhead": "A lot has changed since the mimeograph, and our promise has not: the same El Paso company, helping businesses thrive since 1903.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Trusted technology partners", "items": PARTNERS},
-        {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, {{one local}} team", "intro": "From a copier repair to a cybersecurity incident, your first call goes to Spectrum in El Paso.", "items": WHEEL_ITEMS, "panel_eyebrow": "Start here", "link_label": "See the solution"},
+        {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, one {{local}} team", "intro": "From a copier repair to a cybersecurity incident, your first call goes to Spectrum in El Paso.", "items": WHEEL_ITEMS, "panel_eyebrow": "Start here", "link_label": "See the solution"},
         {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "Local since 1903", "heading": "A company this old has earned the right to be {{boring}} about reliability.",
          "items": [{"n": "1903", "text": True, "label": "Founded in El Paso", "sub": "From the mimeograph to managed IT"},
                    {"n": "3,000+", "text": True, "label": "Customers", "sub": "Across El Paso and Las Cruces"},
@@ -497,8 +497,8 @@ def build():
         {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "We know how your {{kind of office}} works",
          "items": [{"label": i[1], "title": i[1], "body": i[4][0][2], "bullets": [b[1] for b in i[4][1:4]], "image": INDUSTRY_IMG[i[0]], "image_alt": i[1], "href": f"industries/{i[0]}.html", "link_label": f"{i[1]} solutions"} for i in INDUSTRIES[:5]]},
         SPARK,
-        {"type": "services", "id": "services-more", "heading": "More ways {{we help}}", "intro": "From setting up employee devices to automating everyday office work.", "items": [x for x in services_list if x[2].split("/")[-1][:-5] in ("managed-it", "imaging-asset-tagging", "web-automation")]},
-        {"type": "services", "id": "services", "heading": "Six solutions, one {{team}}", "intro": "Managed IT, cybersecurity, print and web.", "items": services_list},
+        {"type": "services", "id": "services-more", "heading": "More ways {{we help}}", "intro": "From staging and tagging devices in El Paso to supporting employees across Las Cruces, one local team handles the work.", "items": [x for x in services_list if x[2].split("/")[-1][:-5] in ("managed-it", "imaging-asset-tagging", "web-automation")]},
+        {"type": "services", "id": "services", "heading": "From copiers to cybersecurity, one El Paso {{team}}", "intro": "Six services, backed by three local offices in El Paso and Las Cruces.", "items": services_list},
         {"type": "timeline", "id": "story", "eyebrow": "Our story", "heading": "From mimeographs to {{cybersecurity}}", "intro": "Milestones from the Spectrum story.", "items": [TIMELINE[0], TIMELINE[1], TIMELINE[3], TIMELINE[6]]},
         {"type": "leadership", "id": "leaders", "heading": "The people behind {{the promise}}", "intro": "The leadership team at Spectrum.", "people": LEADERS},
         {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
@@ -513,7 +513,7 @@ def build():
     ]})
     pages.append({"file": "services.html", "title": f"Solutions: Managed IT, Security, Print and Web | {CLIENT}", "description": "Managed IT, cybersecurity, copiers and managed print, imaging and asset tagging, and web and automation. One local team in El Paso and Las Cruces.",
         "sections": [
-        {"type": "hero", "layout": "centered", "eyebrow": "Solutions", "heading": "One partner for the technology your {{office runs on}}.", "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.", "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
+        {"type": "hero", "layout": "centered", "eyebrow": "Solutions", "heading": "One partner for the technology your {{office}} runs on.", "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.", "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Hover a segment", "intro": "Each solution has its own page.", "items": WHEEL_ITEMS, "panel_eyebrow": "Hover a segment", "link_label": "See the solution"},
         {"type": "resources", "alt": True, "heading": "The six solutions", "intro": "What changes, what is included, and the questions people ask.", "items": [[s[1], s[1], brief(s[3], 110), f"See {s[1]}", f"services/{s[0]}.html"] for s in SERVICES]},
         {"type": "faq", "heading": "Questions about our {{solutions}}", "items": [["Can we start with one solution?", "Yes. Spectrum is one partner for IT, security, print and web, and you can begin with the line that matters most."], ["Is there a free place to start?", "Yes. The free technology assessment is a no-pressure review of your IT, security and print environment."]]},

@@ -1,135 +1,135 @@
 {
  "showcase": {
-  "score": 13,
+  "score": 17,
   "lines": {
    "1": 2,
-   "2": 0,
+   "2": 2,
    "3": 2,
    "4": 2,
    "5": 1,
    "6": 2,
    "7": 1,
    "8": 2,
-   "9": 0,
+   "9": 2,
    "10": 1
   },
   "weakest": [
    {
     "slice": 2,
-    "what": "The three audience cards feel like a generic IT-provider template. The laughing group under New to Spectrum looks particularly stock-like, and the oversized outlined numbers compete with the photographs.",
-    "fix": "Replace the photographic strips with labelled, purpose-designed tiles showing Spectrum's assessment, customer portal and Texas DIR purchasing routes."
+    "what": "The smiling group in the 'New to Spectrum' card reads as generic stock photography and has no obvious connection to a technology assessment. It looks especially anonymous beside the Spectrum-branded help desk image.",
+    "fix": "Replace the group image with a designed assessment checklist showing the three areas Spectrum reviews: IT, security and print."
    },
    {
-    "slice": 4,
-    "what": "The closing contact section loses the regional specificity established in the hero. It offers only the El Paso number despite repeatedly promising a team in both cities, and leaves a large empty area beneath the button.",
-    "fix": "Add a compact two-office contact block beneath the introduction with separate El Paso and Las Cruces telephone links."
+    "slice": 2,
+    "what": "The 'Whoever you are / How can we help today?' introduction and 'A no-pressure look at your technology' headline sound interchangeable with any managed IT provider. The genuinely useful distinction between assessments, existing-customer support and public contracts is buried below.",
+    "fix": "Replace the introduction with 'One local team, three ways to get started' and lead the first card with 'Get your free IT, security and print assessment.'"
    },
    {
     "slice": 3,
-    "what": "The testimonials and FAQ occupy consecutive pale sections with almost identical centred headlines and curved dividers. The second divider separates two nearly identical grounds rather than creating a meaningful transition.",
-    "fix": "Give the FAQ a white ground and remove the redundant curved divider between it and the testimonials."
+    "what": "The closing headline italicises both 'local' and 'team', breaking the single-word accent established by 'office', 'boring' and 'support'.",
+    "fix": "Set the headline as 'Talk to your local team next business day' with only 'local' italicised in blue."
    },
    {
     "slice": 1,
-    "what": "The hero italicises the entire phrase 'office runs on' rather than a single accent word. The same treatment spreads to 'one local' and 'local team' farther down the page.",
-    "fix": "Restrict the hero accent to 'office' and use 'local' alone as the accent in the services and contact headlines."
+    "what": "The blue 'El Paso and Las Cruces, since 1903' eyebrow gets lost against the historic buildings and skyline, weakening the most distinctive fact in the hero.",
+    "fix": "Move the location and founding date onto a small solid navy backing with lighter blue lettering."
    }
   ],
   "wow": [
-   "The historic street scene merging into the contemporary El Paso skyline beneath Spectrum's multicoloured sweep gives the hero a genuinely company-specific identity.",
-   "The line 'A company this old has earned the right to be boring about reliability' turns the 1903 founding date into a memorable commercial argument.",
-   "The six-segment service wheel makes the single-partner proposition tangible and gives the page a distinctive visual centrepiece.",
-   "The four blue statistics are immediately legible, locally specific and accompanied by a visible source attribution."
-  ],
-  "evidence_note": "Only the four desktop slices were received. The 390px phone image and the two alternative-direction images are absent. Lines 2 and 9 are unverified, not observed failures; their zeroes are provisional. The assessed lines score 13/16, with a possible total of 17/20 once the missing images are reviewed."
+   "The panoramic transition from historic El Paso to the illuminated modern skyline, crossed by Spectrum's multicolour arc, gives the hero a recognisable identity that the other two directions do not share.",
+   "'A company this old has earned the right to be boring about reliability' is memorable, confident copy that earns its place above the four sourced figures.",
+   "The six-segment solutions wheel makes the one-partner proposition tangible rather than presenting another interchangeable service-card grid.",
+   "The 390px view retains the hero's hierarchy, a generously sized primary button, centred partner logos and readable stacked statistics without visible horizontal overflow.",
+   "The curved transitions, alternating dark and light sections and restrained blue accents give a long page a coherent visual rhythm."
+  ]
  },
  "clean": {
-  "score": 14,
+  "score": 16,
   "lines": {
    "1": 2,
-   "2": 0,
+   "2": 1,
    "3": 2,
    "4": 2,
    "5": 1,
    "6": 2,
    "7": 1,
    "8": 2,
-   "9": 0,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 2,
+    "what": "The SPARK process interrupts the service sequence. After cybersecurity, the page unexpectedly returns to managed print. The five generic verbs, repeated initials and explanatory panel make this feel like a template component rather than a reason to choose Spectrum.",
+    "fix": "Move SPARK directly beneath managed print and lead with the concrete deliverable: \u201cKnow what every printer in your office costs per page.\u201d"
+   },
+   {
+    "slice": 1,
+    "what": "Clean and Press share essentially the same split hero: left-aligned headline, supporting copy and button beside the same rectangular skyline image. Showcase is structurally distinct, but the other two rely heavily on typography and colour for differentiation.",
+    "fix": "Give Clean a centred headline and CTA above a wide panoramic treatment of the historic-to-modern El Paso image, keeping the service strip immediately below."
+   },
+   {
+    "slice": 3,
+    "what": "The audience cards recycle the managed IT and cybersecurity photographs from slice 2. The smiling group on the new-customer card looks like generic stock imagery, and none of these images is identified as a stand-in.",
+    "fix": "Replace the three repeated or generic photographs with compact, purpose-specific panels featuring the free assessment, local support numbers and eligible purchasing contracts."
+   },
+   {
+    "slice": 2,
+    "what": "The italic accent expands from a single word into whole phrases such as \u201cKeep improving,\u201d \u201cwe help\u201d and \u201cbuy on contract.\u201d This weakens the otherwise disciplined headline signature established by \u201cmoving\u201d and \u201cboring.\u201d",
+    "fix": "Restrict the blue italic treatment to \u201cimproving,\u201d \u201chelp\u201d and \u201ccontract\u201d in those three headlines."
+   }
+  ],
+  "wow": [
+   "The historic El Paso street merging into the modern skyline through Spectrum\u2019s coloured sweep gives the hero a genuinely local, recognisable visual identity.",
+   "\u201cA company this old has earned the right to be boring about reliability\u201d is the strongest copy on the page. The 1903 founding date and four prominent blue statistics substantiate it immediately.",
+   "The early Google reviews are attributed to named customers, and the asymmetric testimonial layout gives the strongest quotation appropriate prominence.",
+   "\u201cToner arrives before it runs out\u201d translates managed print into an understandable customer benefit, reinforced by the detail about parts stocked in El Paso.",
+   "The 390px layout preserves the headline, generously sized primary button, complete hero image and readable stacked statistics without visible horizontal overflow or clipped headings.",
+   "The public-sector purchasing routes and separate El Paso and Las Cruces support numbers make the lower page useful to actual Spectrum customers rather than merely decorative."
+  ]
+ },
+ "press": {
+  "score": 15,
+  "lines": {
+   "1": 2,
+   "2": 1,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "6": 2,
+   "7": 1,
+   "8": 1,
+   "9": 2,
    "10": 2
   },
   "weakest": [
    {
-    "slice": 3,
-    "what": "The audience cards recycle the Managed IT and cybersecurity photographs already used above. The cybersecurity workstation is particularly unconvincing as an illustration of public-sector purchasing.",
-    "fix": "Replace the three audience photographs with distinct, labelled illustration tiles for assessment, customer support and contract purchasing."
-   },
-   {
-    "slice": 2,
-    "what": "The managed-print SPARK process appears after cybersecurity, interrupting the service narrative and forcing visitors back into print.",
-    "fix": "Move the SPARK process directly beneath 'Toner arrives before it runs out', before cybersecurity."
-   },
-   {
-    "slice": 2,
-    "what": "The signature italic emphasis expands to 'before it runs out' and 'Keep improving', rather than consistently picking out one accent word.",
-    "fix": "Rewrite the print headline as 'Never run out of toner' and italicise only 'toner'; emphasise only 'improving' in the SPARK headline."
+    "slice": 1,
+    "what": "Press and Clean share essentially the same opening composition: left-aligned headline, paragraph and button beside the same rectangular El Paso artwork. Showcase is distinctly different, but Press relies heavily on typography and cream paper to distinguish itself from Clean.",
+    "fix": "Give Press an editorial front-page composition: run the headline across the full width above a wide panoramic El Paso image, with the introduction and CTA in a narrow accompanying column."
    },
    {
     "slice": 1,
-    "what": "The supplied images end at the desktop footer in slice 4. The phone capture and alternative direction covers are not visible, so lines 2 and 9 are unverified. Their zeroes indicate withheld points, not observed design failures.",
-    "fix": "Include the 390px capture and both alternative opening screens in the review set before recording a final build score."
+    "what": "The first named customer endorsement arrives only after all six service tiles. On the phone that means scrolling through six consecutive photographs before encountering independent proof. The three Google reviews also compete for attention.",
+    "fix": "Move Cesar Echavarria's attributed Google review into a compact pull quote immediately below the hero and remove the separate three-review section."
+   },
+   {
+    "slice": 2,
+    "what": "The local operations feature repeats the exact copier photograph from service tile 03. It illustrates a product rather than the distinctive claim about 25,000 square feet of local staging and parts storage.",
+    "fix": "Replace the repeated copier image with a deliberately labelled Photo placeholder for the El Paso staging and parts facility, retaining the framed editorial treatment."
+   },
+   {
+    "slice": 2,
+    "what": "The stat-band heading breaks El Paso across two lines, repeats the 3,000+ figure immediately below and italicises an entire two-part phrase. The mobile services heading also strands 'cybersecurity,' on its own line.",
+    "fix": "Shorten the stat heading to 'Local support, by the numbers' with only 'local' italicised, and change the services heading to 'Six services, one El Paso team' to improve the mobile wrap."
    }
   ],
   "wow": [
-   "The historic-to-modern El Paso panorama connected by Spectrum's coloured light trail makes the hero recognisably theirs.",
-   "The 'earned the right to be boring about reliability' headline gives the company a memorable voice, backed immediately by four legible, sourced figures.",
-   "The early partner logos and named Google reviews establish credibility before the longer service explanations.",
-   "The print section turns a technical service into a tangible customer benefit, reinforced by the detail about parts stocked in El Paso.",
-   "The three audience routes are genuinely useful, particularly the explicit Texas DIR, Region 19, New Mexico and GSA contract references.",
-   "The visible desktop page earns 14 of 16 assessable points. Its strongest sections feel specific enough for the owner to show customers proudly."
-  ]
- },
- "press": {
-  "score": 13,
-  "lines": {
-   "1": 2,
-   "2": 0,
-   "3": 2,
-   "4": 2,
-   "5": 1,
-   "6": 2,
-   "7": 1,
-   "8": 2,
-   "9": 0,
-   "10": 1
-  },
-  "weakest": [
-   {
-    "slice": 1,
-    "what": "Only the four desktop slices are visible in the supplied images. The phone and alternative directions cannot be inspected; lines 2 and 9 are unverified zeros, not observed design failures.",
-    "fix": "Include the 390px capture and both alternative first screens in the review set before recording the final build score."
-   },
-   {
-    "slice": 3,
-    "what": "The local operations section repeats the copier photograph from the services grid. A generic office copier does not illustrate Spectrum's distinctive 25,000-square-foot staging and parts operation.",
-    "fix": "Replace the repeated copier panel with a labelled staging and inventory photo placeholder, captioned with the El Paso facility's size and purpose."
-   },
-   {
-    "slice": 1,
-    "what": "Several service tiles look like interchangeable stock imagery, particularly the hand collecting paper and the person facing a code editor. They weaken the specificity established by the Spectrum-branded Managed IT tile.",
-    "fix": "Give those tiles client-specific captions describing local print fleet support and web automation work rather than relying on category names alone."
-   },
-   {
-    "slice": 2,
-    "what": "The timeline and numbers band run together as two consecutive dark sections, repeating 1903 and the company's history. The numbers headline also repeats the 3,000+ figure immediately below it.",
-    "fix": "Move the numbers band directly beneath the hero as early evidence of local scale, and retain the historical timeline after the customer reviews."
-   }
-  ],
-  "wow": [
-   "The opening headline makes the location and three core services immediately clear. The historic-to-modern El Paso composite gives the 1903 claim a memorable visual identity.",
-   "The six-service grid is exceptionally orderly, with two complete rows, consistent image proportions and readable numbered labels.",
-   "The named Google reviews establish credible customer proof early, and the asymmetric testimonial layout feels editorial rather than mechanical.",
-   "The mimeograph-to-cybersecurity timeline tells a genuinely distinctive company story, especially the specific 1911 distributorship milestone.",
-   "The large blue figures are legible against navy, and the local office count and operations footprint make Spectrum's scale tangible."
+   "The historic-to-modern El Paso panorama, 1903 dateline and mimeograph opening give Spectrum a recognisable local identity rather than a generic technology-provider pitch.",
+   "The six numbered service tiles form a complete, disciplined three-by-two desktop grid and translate into a clean, unclipped phone column with legible labels.",
+   "The 1911 Fred Norton and A.B. Dick distributor detail makes the company timeline unusually credible and memorable.",
+   "The bright blue operational figures read clearly against navy, and the source note is visible.",
+   "The phone hero preserves the full headline, generous margins and a thumb-sized primary action without sacrificing the framed artwork."
   ]
  }
 }
