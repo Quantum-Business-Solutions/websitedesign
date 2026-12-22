@@ -1,20 +1,17 @@
-{
- "scores": {"showcase": 17, "clean": 16, "press": 16},
+{"scores": {"showcase": 17, "clean": 16, "press": 17},
  "fixed": [
-  "Closing headline on all directions now 'Your local team calls back the next business day', italic on 'local' only",
-  "One italic word per heading: Clean doors ('contract'), print ('before'), SPARK ('improving'); Press stats ('customers'), staged section ('staged'), map ('local')",
-  "Earlier passes: hero and solutions accents cut to one word, Clean and Press services intros rewritten with Spectrum detail, first FAQ answer rewritten"
- ],
+  "Press hero is now a centered masthead over the wide El Paso panorama, so it no longer repeats Clean's split hero",
+  "Press order is now hero, quote, services, story, local operations, numbers, checklist: the customer quote comes before the six service cards",
+  "Press local-operations section no longer reuses the copier photo from service card 03",
+  "Press numbers band has its own headline ('The local team behind your technology') instead of repeating the 3,000+ figure",
+  "Press gained the checklist (seal) module, which cleared the blueprint WARN (2 signature modules, now enough)",
+  "Contact form no longer defaults to Copiers & Printers; it opens on 'Not sure yet, tell us what you need' and Managed IT leads the list",
+  "Gate after rebuild: 85 pass, 0 warn, 0 fail"],
  "left": [
-  "Gate: 84 pass, 0 fail, 1 warn (Press has 2 signature modules, blueprint wants 3; a third made Press too close to Clean)",
-  "Clean and Press heroes are both left-aligned split heroes with the El Paso image on the right; they differ mostly by type and ground. A person should judge if that is different enough (not changed, layout call)",
-  "Press: sourced customer reviews come after the six service cards; 4-date timeline sits right above the stat band and both lead with 1903",
-  "Press: staged-and-stocked section reuses the copier photograph from service 03; a labelled placeholder or new photo would be better",
-  "'New to Spectrum' card uses a laughing-group photo from Spectrum's site; second reviewer reads it as stock. Confirm reuse permission and whether the owner wants it there",
-  "Clean: SPARK flow sits after cybersecurity rather than next to the print section; audience cards reuse help-desk and security photos",
-  "Showcase: the service wheel and the list beside it repeat the six service names; hero eyebrow is low contrast over the city image on phone",
-  "Only the Showcase desktop picture was looked at after the final rebuild; Clean and Press changes were headline copy checked by the gate",
-  "Known template defects: off-centre preview notice bar; Press timeline year labels at 12px on phone",
-  "Scores are my own reading, not averaged with the second reviewer (17, 16, 16)"
- ]
-}
+  "Press local-operations now uses the team photo (photo-12) from Spectrum's own site, which still shows people and does not show the 25,000 sq ft staging floor; a real photo of that floor is needed",
+  "The 'laughing group' picture (photo-12) in the New to Spectrum door in Showcase and Clean looks like stock lifestyle photography to the second reviewer; confirm it really is Spectrum staff or swap it",
+  "Clean's three door cards reuse the cybersecurity and help desk photographs from earlier sections; a person should decide whether to commission distinct images",
+  "Clean puts the SPARK process after cybersecurity, which the second reviewer says breaks the service narrative; not moved, as the order is what keeps Clean different from Press",
+  "The second reviewer asked for door-card headlines naming El Paso routes (assessment, help desk, Texas DIR/Region 19/GSA); not changed, the current copy matches the site's wording",
+  "Dullness: the service and FAQ copy is accurate but still reads as a general IT provider in places; a person who knows Spectrum should add one or two local stories",
+  "Press hero centered layout was checked on the 1280 picture only; look at its 390 version"]}

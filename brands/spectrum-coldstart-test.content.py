@@ -398,7 +398,7 @@ WHEEL_ITEMS = [[s[1], brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in 
 SPARK = _flow("flow", "The SPARK process", "Scan, Plan, Adapt, Refine, Keep {{improving}}", "How our managed print program runs. Click a step.",
               SERVICE_MODULES["managed-print"][1]["steps"] and [(st["label"], st["when"], st["summary"], st["title"], st["body"], st["receive"]) for st in SERVICE_MODULES["managed-print"][1]["steps"]], alt=False)
 HOURS = "Monday to Friday, 8:00 a.m. to 5:00 p.m. Mountain"
-FORM_OPTIONS = ["Copiers & Printers", "Managed Print", "Managed IT", "Cybersecurity", "Web & Automation", "Document Management", "AI", "Imaging & Asset Tagging", "Business Process Optimization", "Not sure yet"]
+FORM_OPTIONS = ["Not sure yet, tell us what you need", "Managed IT", "Cybersecurity", "Copiers & Printers", "Managed Print", "Web & Automation", "Document Management", "AI", "Imaging & Asset Tagging", "Business Process Optimization"]
 
 
 def build():
@@ -443,7 +443,7 @@ def build():
         "compose": {
             "showcase": ["hero", "partners", "proofband", "wheel", "doors", "voices", "faq", "contact"],
             "clean": ["hero-light", "partners", "proofband-l", "voices", "feat-print", "feat-sec", "flow", "services-more", "doors-l", "faq", "contact"],
-            "press": ["hero-press", "services", "voices", "story", "proofband-p", "mission", "partners", "faq", "contact"]},
+            "press": ["hero-press", "voices", "services", "story", "mission", "proofband-p", "seal", "partners", "faq", "contact"]},
         "sections": [
         {"type": "hero-layered", "id": "hero", "eyebrow": "El Paso and Las Cruces, since 1903", "heading": "One partner for the technology your {{office}} runs on.",
          "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
@@ -455,7 +455,7 @@ def build():
          "ribbon": ["Managed IT", "Cybersecurity", "Print and document", "Web and automation"],
          "primary": {"label": "Talk to an Expert", "href": "contact.html"},
          "image": "assets/photo-1.webp", "image_alt": "The El Paso skyline at night, from Spectrum Technologies' own website", "image_w": 2560, "image_h": 1441},
-        {"type": "hero", "id": "hero-press", "layout": "split", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "El Paso's local team for {{IT, security}} and print.",
+        {"type": "hero", "id": "hero-press", "layout": "centered", "image": "assets/photo-2.webp", "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night", "image_w": 1920, "image_h": 1081, "eyebrow": "Since 1903", "heading": "El Paso's local team for {{IT, security}} and print.",
          "subhead": "A lot has changed since the mimeograph, and our promise has not: the same El Paso company, helping businesses thrive since 1903.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Trusted technology partners", "items": PARTNERS},
@@ -476,7 +476,7 @@ def build():
                    {"n": "3", "count": 3, "label": "Local offices", "sub": "Two in El Paso, one in Las Cruces"},
                    {"n": "25,000", "count": 25000, "label": "Square feet of local operations", "sub": "Where devices are staged and parts are stocked"}],
          "foot": "Figures as stated on the Spectrum website."},
-        {"type": "proofband", "id": "proofband-p", "dark": True, "eyebrow": "Local since 1903", "heading": "Local support for 3,000+ {{customers}} across El Paso and Las Cruces.",
+        {"type": "proofband", "id": "proofband-p", "dark": True, "eyebrow": "Local since 1903", "heading": "The local team behind your {{technology}}.",
          "items": [{"n": "1903", "text": True, "label": "Founded in El Paso", "sub": "From the mimeograph to managed IT"},
                    {"n": "3,000+", "text": True, "label": "Customers", "sub": "Across El Paso and Las Cruces"},
                    {"n": "3", "count": 3, "label": "Local offices", "sub": "Two in El Paso, one in Las Cruces"},
@@ -486,7 +486,7 @@ def build():
          "items": [{"kicker": "New to Spectrum", "title": "A no-pressure look at your technology.", "image": "assets/photo-12.webp", "alt": "Team members laughing together at Spectrum Technologies", "bullets": ["A free technology assessment", "IT, security and print in one conversation"], "href": "contact.html", "cta": "Talk to an Expert", "icon": "partner"},
                    {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/photo-3.webp", "alt": "Two Spectrum Technologies technicians working together at a help desk", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Public sector", "title": "Buy through a contract you already hold.", "image": "assets/photo-5.webp", "alt": "A security analyst reviewing alerts on two monitors", "bullets": ["Texas DIR and Region 19 contracts", "New Mexico and GSA contracts"], "href": "industries/government.html", "cta": "See public sector", "icon": "lock"}]},
-        {"type": "detail", "id": "mission", "eyebrow": "Local operations", "heading": "Where your devices are {{staged}} and stocked", "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.", "bullets": ["Devices configured before they reach your office", "Parts and toner stocked locally", "Two El Paso offices and one in Las Cruces"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office, from Spectrum Technologies' own website", "image_w": 1280, "image_h": 714},
+        {"type": "detail", "id": "mission", "eyebrow": "Local operations", "heading": "Where your devices are {{staged}} and stocked", "body": "Spectrum runs 25,000 square feet of local operations in El Paso, where devices are staged and parts are stocked, so the people who answer your call are minutes away from the equipment.", "bullets": ["Devices configured before they reach your office", "Parts and toner stocked locally", "Two El Paso offices and one in Las Cruces"], "image": "assets/photo-12.webp", "image_alt": "Team members laughing together, from Spectrum Technologies' own website", "image_w": 660, "image_h": 460},
         {"type": "detail", "id": "feat-print", "eyebrow": "Print and document", "heading": "Toner arrives {{before}} it runs out", "body": "Canon, Sharp and HP devices, monitored and serviced by our own technicians with parts stocked in El Paso.",
          "bullets": ["Toner delivered before the cartridge is empty", "Page counts reported automatically", "One predictable cost per page"], "image": "assets/photo-6.webp", "image_alt": "A Canon multifunction copier in a bright office", "image_w": 1280, "image_h": 714,
          "cta": {"label": "See managed print", "href": "services/managed-print.html"}},

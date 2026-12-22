@@ -412,11 +412,12 @@
     ],
     "press": [
      "hero-press",
-     "services",
      "voices",
+     "services",
      "story",
-     "proofband-p",
      "mission",
+     "proofband-p",
+     "seal",
      "partners",
      "faq",
      "contact"
@@ -465,7 +466,7 @@
     {
      "type": "hero",
      "id": "hero-press",
-     "layout": "split",
+     "layout": "centered",
      "image": "assets/photo-2.webp",
      "image_alt": "El Paso in black and white from the early 1900s, fading into the city skyline at night",
      "image_w": 1920,
@@ -664,7 +665,7 @@
      "id": "proofband-p",
      "dark": true,
      "eyebrow": "Local since 1903",
-     "heading": "Local support for 3,000+ {{customers}} across El Paso and Las Cruces.",
+     "heading": "The local team behind your {{technology}}.",
      "items": [
       {
        "n": "1903",
@@ -753,10 +754,10 @@
       "Parts and toner stocked locally",
       "Two El Paso offices and one in Las Cruces"
      ],
-     "image": "assets/photo-6.webp",
-     "image_alt": "A Canon multifunction copier in a bright office, from Spectrum Technologies' own website",
-     "image_w": 1280,
-     "image_h": 714
+     "image": "assets/photo-12.webp",
+     "image_alt": "Team members laughing together, from Spectrum Technologies' own website",
+     "image_w": 660,
+     "image_h": 460
     },
     {
      "type": "detail",
@@ -1209,16 +1210,16 @@
      "heading": "Your {{local}} team calls back the next business day",
      "body": "Tell us about your office and an account executive will call you first thing next business day.",
      "options": [
-      "Copiers & Printers",
-      "Managed Print",
+      "Not sure yet, tell us what you need",
       "Managed IT",
       "Cybersecurity",
+      "Copiers & Printers",
+      "Managed Print",
       "Web & Automation",
       "Document Management",
       "AI",
       "Imaging & Asset Tagging",
-      "Business Process Optimization",
-      "Not sure yet"
+      "Business Process Optimization"
      ],
      "submit": "Talk to an Expert",
      "note": "A person calls back, not an autoresponder."
@@ -5423,16 +5424,16 @@
      "heading": "Let's get you a quote",
      "body": "An account executive will call you first thing next business day.",
      "options": [
-      "Copiers & Printers",
-      "Managed Print",
+      "Not sure yet, tell us what you need",
       "Managed IT",
       "Cybersecurity",
+      "Copiers & Printers",
+      "Managed Print",
       "Web & Automation",
       "Document Management",
       "AI",
       "Imaging & Asset Tagging",
-      "Business Process Optimization",
-      "Not sure yet"
+      "Business Process Optimization"
      ],
      "submit": "Have Sales Call Me",
      "note": "A person calls back, not an autoresponder."
