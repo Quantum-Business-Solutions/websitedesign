@@ -198,6 +198,16 @@ jobs:
           python3 scripts/claim_sources.py "$SLUG" || true
           python3 scripts/directions_qa.py "$SLUG" || echo "The gate found FAILs; they are listed on the build in Client Command"
 
+      # Score the pages as they now are, after the review's fixes, so the numbers on the build describe what was uploaded
+      # and not the page before the fixes. This overwrites brands/<slug>.astra.json with the final read.
+      - name: Score the finished pages
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: |
+          python3 scripts/astra_review.py "$SLUG" || true
+          python3 scripts/directions_qa.py "$SLUG" || true
+
       - name: Upload into Client Command
         env:
           SLUG: ${{ steps.brief.outputs.slug }}

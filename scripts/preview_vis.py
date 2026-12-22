@@ -134,6 +134,6 @@ VIS_CSS += r"""
 /* empty 3D stack no longer stretches the hero; accent words on dark bands are lifted toward white so they stay readable */
 .pv-lh .stack:not(:has(*)){display:none}.pv-lh .stack:not(:has(*))~*{display:none}
 .pv-lh:has(.stack:not(:has(*))) .q-container{grid-template-columns:minmax(0,720px)}
-.lf-dark .q-h1 em.q-acc,.lf-dark .q-h2 em.q-acc,.lf-dark h3 em.q-acc,.pv-dark .q-h2 em.q-acc,.pv-lh .q-h1 em.q-acc,.pv-lh .q-h2 em.q-acc,.pp-proof .q-h2 em.q-acc,.mo-stats .q-h2 em.q-acc,.q-section[class*="dark"] .q-h2 em.q-acc,.pv-contact em.q-acc{color:color-mix(in srgb,var(--stage-accent,var(--q-gold)) 55%,#fff)}
+.lf-dark .q-h1 em.q-acc,.lf-dark .q-h2 em.q-acc,.lf-dark h3 em.q-acc,.pv-dark .q-h2 em.q-acc,.pv-lh .q-h1 em.q-acc,.pv-lh .q-h2 em.q-acc,.pp-proof .q-h2 em.q-acc,.mo-stats .q-h2 em.q-acc,.q-section[class*="dark"] .q-h2 em.q-acc,.pv-contact em.q-acc,.pv-tl2 em.q-acc,.pv-tl2 .q-h2 em,.pv-tl2 h2 em{color:color-mix(in srgb,var(--stage-accent,var(--q-gold)) 55%,#fff)}
 .pv-lh .bg img,.pv-lh .bg video{opacity:.86}
 """
