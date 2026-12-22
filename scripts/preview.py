@@ -818,8 +818,10 @@ def r_services(s, ctx):
             return preview_cd._tiles(tiles, ctx)
         except Exception:  # noqa: BLE001
             pass
+    # six or more text rows: the first three lead as full rows, the rest sit as a compact two-column list with an arrow, never a column of identical links
+    lead_n = 3 if len(s["items"]) > 5 else len(s["items"])
     rows = "".join(
-        f'<a href="{E(ctx["L"](href))}"><div class="num" aria-hidden="true" data-folio="{i:02d}"></div><div><h3>{E(t)}</h3><p>{E(b)}</p></div><div class="more">Learn more</div></a>'
+        f'<a{" class=pv-svc-min" if i > lead_n else ""} href="{E(ctx["L"](href))}"><div class="num" aria-hidden="true" data-folio="{i:02d}"></div><div><h3>{E(t)}</h3><p>{E(b)}</p></div><div class="more">{"Learn more" if i <= lead_n else "&rarr;"}</div></a>'
         for i, (t, b, href, *_img) in enumerate(s["items"], 1))
     return f'{sec_open(s)} <div class="q-container"><div class="pv-split"><h2 class="q-h2">{E(s["heading"])}</h2><p>{E(s.get("intro"))}</p></div><div class="pv-svc">{rows}</div></div></section>'
 

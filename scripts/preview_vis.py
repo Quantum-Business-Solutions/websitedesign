@@ -136,4 +136,9 @@ VIS_CSS += r"""
 .pv-lh:has(.stack:not(:has(*))) .q-container{grid-template-columns:minmax(0,720px)}
 .lf-dark .q-h1 em.q-acc,.lf-dark .q-h2 em.q-acc,.lf-dark h3 em.q-acc,.pv-dark .q-h2 em.q-acc,.pv-lh .q-h1 em.q-acc,.pv-lh .q-h2 em.q-acc,.pp-proof .q-h2 em.q-acc,.mo-stats .q-h2 em.q-acc,.q-section[class*="dark"] .q-h2 em.q-acc,.pv-contact em.q-acc,.pv-tl2 em.q-acc,.pv-tl2 .q-h2 em,.pv-tl2 h2 em{color:color-mix(in srgb,var(--stage-accent,var(--q-gold)) 55%,#fff)}
 .pv-lh .bg img,.pv-lh .bg video{opacity:.86}
+
+/* service rows beyond the first three: compact pairs, one arrow each */
+.pv-svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px}.pv-svc a{margin-bottom:0}.pv-svc a:not(.pv-svc-min){grid-column:1/-1}
+.pv-svc a.pv-svc-min{padding:18px 20px;grid-template-columns:1fr 34px}.pv-svc a.pv-svc-min p{font-size:14.5px;margin-top:4px}.pv-svc a.pv-svc-min .more{font-size:22px;align-self:center;text-align:right}
+@media(max-width:767px){.pv-svc{grid-template-columns:1fr}}
 """
