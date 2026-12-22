@@ -499,8 +499,8 @@
      "type": "wheel",
      "id": "wheel",
      "eyebrow": "Our solutions",
-     "heading": "Six services, {{one El Paso}} support team",
-     "intro": "Managed IT, security, print, imaging and web, each with its own page.",
+     "heading": "Six services, {{one local}} team",
+     "intro": "From a copier repair to a cybersecurity incident, your first call goes to Spectrum in El Paso.",
      "items": [
       [
        "Managed IT",
@@ -539,7 +539,7 @@
        "Web & Automation"
       ]
      ],
-     "panel_eyebrow": "Pick a segment",
+     "panel_eyebrow": "Start here",
      "link_label": "See the solution"
     },
     {
@@ -581,8 +581,8 @@
      "id": "doors",
      "dark": true,
      "eyebrow": "Whoever you are",
-     "heading": "Three doors in. Pick the one you came for.",
-     "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
+     "heading": "How can we {{help}} today?",
+     "intro": "New to Spectrum, already a customer, or buying through a public-sector contract.",
      "items": [
       {
        "kicker": "New to Spectrum",
@@ -1174,7 +1174,7 @@
      "type": "faq",
      "id": "faq",
      "alt": true,
-     "heading": "Questions we get on the first call",
+     "heading": "Questions from {{local}} businesses",
      "items": [
       [
        "What does the free technology assessment cover?",
@@ -1332,7 +1332,7 @@
     },
     {
      "type": "faq",
-     "heading": "Questions about our solutions",
+     "heading": "Questions about our {{solutions}}",
      "items": [
       [
        "Can we start with one solution?",
@@ -5652,11 +5652,11 @@
    "Claims taken from your own pages: around-the-clock monitoring, toner shipped before it runs out, parts stocked locally. They are listed in the claims register with sources.",
    "The search baseline predates your rebuilt live site (new title and headline). Re-measure before using it with the client.",
    "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions; the Press timeline year labels render at 12px on a phone (type-floor warn).",
-   "House-recipe pass on 17 Dec 2026: the commitment checklist, the three-pin map, the reused-photo industry tabs and the initials-only leaders block were cut from the home pages. Press now has fewer signature modules than the blueprint expects (adding the process flow made it too close to Clean). The rubric scores below are carried over from the earlier review and were not re-scored.",
+   "House-recipe pass on 17 Dec 2026: the commitment checklist, the three-pin map, the reused-photo industry tabs and the initials-only leaders block were cut from the home pages. Press now has fewer signature modules than the blueprint expects (adding the process flow made it too close to Clean). Scores are from the review pass in brands/spectrum-coldstart-test.review.json (my own reading of the pictures).",
    "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
   ],
   "review": {
-   "showcase": 15,
+   "showcase": 16,
    "clean": 15,
    "press": 15
   },

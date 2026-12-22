@@ -459,14 +459,14 @@ def build():
          "subhead": "A lot has changed since the mimeograph, and our promise has not: the same El Paso company, helping businesses thrive since 1903.",
          "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Trusted technology partners", "items": PARTNERS},
-        {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, {{one El Paso}} support team", "intro": "Managed IT, security, print, imaging and web, each with its own page.", "items": WHEEL_ITEMS, "panel_eyebrow": "Pick a segment", "link_label": "See the solution"},
+        {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Six services, {{one local}} team", "intro": "From a copier repair to a cybersecurity incident, your first call goes to Spectrum in El Paso.", "items": WHEEL_ITEMS, "panel_eyebrow": "Start here", "link_label": "See the solution"},
         {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "Local since 1903", "heading": "A company this old has earned the right to be boring about reliability.",
          "items": [{"n": "1903", "text": True, "label": "Founded in El Paso", "sub": "From the mimeograph to managed IT"},
                    {"n": "3,000+", "text": True, "label": "Customers", "sub": "Across El Paso and Las Cruces"},
                    {"n": "3", "count": 3, "label": "Local offices", "sub": "Two in El Paso, one in Las Cruces"},
                    {"n": "25,000", "count": 25000, "label": "Square feet of local operations", "sub": "Where devices are staged and parts are stocked"}],
          "foot": "Figures as stated on the Spectrum website."},
-        {"type": "doors", "id": "doors", "dark": True, "eyebrow": "Whoever you are", "heading": "Three doors in. Pick the one you came for.", "intro": "New buyers, current customers and public-sector teams each get a front door with the answers they ask for first.",
+        {"type": "doors", "id": "doors", "dark": True, "eyebrow": "Whoever you are", "heading": "How can we {{help}} today?", "intro": "New to Spectrum, already a customer, or buying through a public-sector contract.",
          "items": [{"kicker": "New to Spectrum", "title": "A no-pressure look at your technology.", "image": "assets/photo-12.webp", "alt": "Team members laughing together at Spectrum Technologies", "bullets": ["A free technology assessment", "IT, security and print in one conversation"], "href": "contact.html", "cta": "Talk to an Expert", "icon": "partner"},
                    {"kicker": "Already a customer", "title": "Your portal and the help desk, one click away.", "image": "assets/photo-3.webp", "alt": "Two Spectrum Technologies technicians working together at a help desk", "bullets": ["Customer portal sign-in", f"El Paso {PHONE}, Las Cruces {PHONE_LC}"], "href": "support.html", "cta": "Get support", "icon": "support"},
                    {"kicker": "Public sector", "title": "Buy through a contract you already hold.", "image": "assets/photo-4.webp", "alt": "A security analyst reviewing alerts on two monitors", "bullets": ["Texas DIR and Region 19 contracts", "New Mexico and GSA contracts"], "href": "industries/government.html", "cta": "See public sector", "icon": "lock"}]},
@@ -498,7 +498,7 @@ def build():
         {"type": "map", "id": "map", "heading": "Three offices, {{one local team}}", "intro": "Two in El Paso and one in Las Cruces. Pin positions are approximate.", "region": REGION, "zoom": True, "ring": 18,
          "items": [{"name": f"{l[1]}, {l[2].split(' ', 1)[1]}", "lon": l[7], "lat": l[8], "href": f"locations/{l[0]}.html", "sub": f"{l[2]}, {l[3]}", "hq": i == 0, "link": "Office page", "label_dy": [22, -12, 4][i], "ring": False} for i, l in enumerate(LOCATIONS)]},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What our customers say", "heading": "What El Paso businesses say about our {{support}}", "items": [t[:3] for t in HOME_VOICES]},
-        {"type": "faq", "id": "faq", "alt": True, "heading": "Questions we get on the first call", "items": [
+        {"type": "faq", "id": "faq", "alt": True, "heading": "Questions from {{local}} businesses", "items": [
             ["What does the free technology assessment cover?", "A no-pressure review of your IT, security and print environment, so you know where you stand before you decide anything."],
             ["Who handles service in Las Cruces?", "The Las Cruces office on Commerce Dr. has its own local team, and the help desk answers from El Paso or Las Cruces."],
             ["Can we buy through a public contract?", "Yes. Spectrum sells through Texas DIR, Region 19, New Mexico and GSA contracts."],
@@ -510,7 +510,7 @@ def build():
         {"type": "hero", "layout": "centered", "eyebrow": "Solutions", "heading": "One partner for the technology your {{office runs on}}.", "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.", "primary": {"label": "Talk to an Expert", "href": "contact.html"}},
         {"type": "wheel", "id": "wheel", "eyebrow": "Our solutions", "heading": "Hover a segment", "intro": "Each solution has its own page.", "items": WHEEL_ITEMS, "panel_eyebrow": "Hover a segment", "link_label": "See the solution"},
         {"type": "resources", "alt": True, "heading": "The six solutions", "intro": "What changes, what is included, and the questions people ask.", "items": [[s[1], s[1], brief(s[3], 110), f"See {s[1]}", f"services/{s[0]}.html"] for s in SERVICES]},
-        {"type": "faq", "heading": "Questions about our solutions", "items": [["Can we start with one solution?", "Yes. Spectrum is one partner for IT, security, print and web, and you can begin with the line that matters most."], ["Is there a free place to start?", "Yes. The free technology assessment is a no-pressure review of your IT, security and print environment."]]},
+        {"type": "faq", "heading": "Questions about our {{solutions}}", "items": [["Can we start with one solution?", "Yes. Spectrum is one partner for IT, security, print and web, and you can begin with the line that matters most."], ["Is there a free place to start?", "Yes. The free technology assessment is a no-pressure review of your IT, security and print environment."]]},
         LEADFORM]})
     for s in SERVICES:
         pages.append(service_page(*s))
@@ -603,10 +603,10 @@ def build():
             "Claims taken from your own pages: around-the-clock monitoring, toner shipped before it runs out, parts stocked locally. They are listed in the claims register with sources.",
             "The search baseline predates your rebuilt live site (new title and headline). Re-measure before using it with the client.",
             "Open design defects that need a template change, not a content change: the preview notice bar sits off-centre on all three directions; the Press timeline year labels render at 12px on a phone (type-floor warn).",
-            "House-recipe pass on 17 Dec 2026: the commitment checklist, the three-pin map, the reused-photo industry tabs and the initials-only leaders block were cut from the home pages. Press now has fewer signature modules than the blueprint expects (adding the process flow made it too close to Clean). The rubric scores below are carried over from the earlier review and were not re-scored.",
+            "House-recipe pass on 17 Dec 2026: the commitment checklist, the three-pin map, the reused-photo industry tabs and the initials-only leaders block were cut from the home pages. Press now has fewer signature modules than the blueprint expects (adding the process flow made it too close to Clean). Scores are from the review pass in brands/spectrum-coldstart-test.review.json (my own reading of the pictures).",
             "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap.",
         ],
-        "review": {"showcase": 15, "clean": 15, "press": 15},
+        "review": {"showcase": 16, "clean": 15, "press": 15},
         "footer": "Prepared for Spectrum Technologies as an internal test. Nothing here is live or indexed. Every fact comes from spectrumistechnology.com or the brief; what we could not source is listed under To confirm.",
     }
     return {"client": CLIENT, "short": SHORT, "slug": "spectrum-coldstart-test", "domain_hint": "spectrumistechnology.com", "brand": brand, "schema": schema, "nav": nav, "pages": pages, "pitch": pitch,

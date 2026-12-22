@@ -1,10 +1,9 @@
 {"scores": {"showcase": 16, "clean": 15, "press": 15},
- "fixed": ["Home reviews section showed one Google review beside an empty half on all three directions; it now carries three real reviews (Echavarria, Burke, Reyes) in the feature layout",
-           "Replaced the generic 'In a customer's own words' heading with 'What El Paso businesses say about our {{support}}', which adds an accent word and drops the repeated eyebrow"],
- "left": ["Press home uses only 2 signature modules (gate WARN, not changed)",
-          "Astra: showcase hero has a large empty navy band under the button; not shortened (a layout change, not a content change)",
-          "Astra: clean hero headline 'Business technology that keeps you moving' is generic; the 1903 story is stronger, but the headline was not changed",
-          "Astra: audience-card photos repeat across sections (Managed IT, cybersecurity); only the manifest's images are available, and a person should supply distinct ones",
-          "Astra: press local-operations section reuses the showroom copier photo; it needs a real photo of the El Paso staging floor from the client",
-          "Astra: SPARK print process sits after cybersecurity on clean; order not changed",
-          "Scores are my own reading of the pictures. The gate's rubric WARN still lists showcase at 15 from the earlier pass; the rebuild was checked by eye only for showcase"]}
+ "fixed": ["Showcase wheel intro rewritten without mock-up wording ('each with its own page', 'Pick a segment'); heading now carries the italic accent 'local'",
+  "Showcase doors headline changed from navigation talk to 'How can we help today?' with accent word",
+  "FAQ headlines on home now carry an italic accent word (local, solutions)"],
+ "left": ["Clean: two card grids in the middle repeat the help-desk and cybersecurity photographs; the SPARK flow sits right after cybersecurity and runs a long white stretch; hero headline is generic",
+  "Press: only 2 signature modules on the home page; operations section reuses the copier photo (a labelled Photo placeholder would be better); the 8-card timeline is heavy and could be four milestones",
+  "Showcase: hero has a long empty navy stretch below the button, and three reviews could become one attributed review; both need a template or layout change",
+  "Preview notice bar sits off-centre and Press timeline years are 12px on a phone (template defects)",
+  "Second reviewer scored showcase 15, clean 16, press 15; I scored the clean page lower because of the repeated photographs. I did not rebuild-verify the new scores after the copy edits beyond the gate (0 fail)."]}
