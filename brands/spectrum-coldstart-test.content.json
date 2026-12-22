@@ -427,7 +427,7 @@
      "type": "hero-layered",
      "id": "hero",
      "eyebrow": "El Paso and Las Cruces, since 1903",
-     "heading": "One partner for the technology your {{office runs on}}.",
+     "heading": "One partner for the technology your {{office}} runs on.",
      "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
      "primary": {
       "label": "Talk to an Expert",
@@ -499,7 +499,7 @@
      "type": "wheel",
      "id": "wheel",
      "eyebrow": "Our solutions",
-     "heading": "Six services, {{one local}} team",
+     "heading": "Six services, one {{local}} team",
      "intro": "From a copier repair to a cybersecurity incident, your first call goes to Spectrum in El Paso.",
      "items": [
       [
@@ -982,7 +982,7 @@
      "type": "services",
      "id": "services-more",
      "heading": "More ways {{we help}}",
-     "intro": "From setting up employee devices to automating everyday office work.",
+     "intro": "From staging and tagging devices in El Paso to supporting employees across Las Cruces, one local team handles the work.",
      "items": [
       [
        "Managed IT",
@@ -1007,8 +1007,8 @@
     {
      "type": "services",
      "id": "services",
-     "heading": "Six solutions, one {{team}}",
-     "intro": "Managed IT, cybersecurity, print and web.",
+     "heading": "From copiers to cybersecurity, one El Paso {{team}}",
+     "intro": "Six services, backed by three local offices in El Paso and Las Cruces.",
      "items": [
       [
        "Managed IT",
@@ -1234,7 +1234,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions",
-     "heading": "One partner for the technology your {{office runs on}}.",
+     "heading": "One partner for the technology your {{office}} runs on.",
      "subhead": "Managed IT, cybersecurity, print and web, delivered by one local team.",
      "primary": {
       "label": "Talk to an Expert",
