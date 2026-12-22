@@ -558,11 +558,11 @@ SEAL = {"type": "seal", "id": "seal", "eyebrow": "What every IMS customer gets",
         "intro": "Six commitments behind every room, every program and every show.", "items": SEAL_ITEMS}
 VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "An electric car through the {{ballroom}}? No problem.", "items": VOICES}
 HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the first {{call}}", "items": [
-    ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
+    ["Can IMS support AV we already have, or take over an installation it did not build?", "Yes. It starts with an assessment of the rooms you have. A person at IMS tells you honestly what it takes to bring them under Managed Services monitoring and support, and what, if anything, to fix first. Call 610-361-1870."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
-    ["How does IMS take over an AV installation it did not build?", "It starts with an assessment of the rooms you have. A person at IMS tells you honestly what it takes to bring them under Managed Services monitoring and support, and what, if anything, to fix first."],
+    ["Who looks after my event on the day?", "Event Staging puts a production manager on site, with the LED screens and show control for the room. Because the three business units share one set of account teams, the people who know your rooms are the people you already talk to."],
     ["Which certifications does IMS hold?", "AVIXA AV Provider of Excellence (APEx), InfoComm Diamond level certification and ISO/IEC 27001:2022, with field technicians certified across the major manufacturers."]]}
-CONTACT = {"type": "contact", "id": "contact", "heading": "One call for the room, the run and the {{show}}",
+CONTACT = {"type": "contact", "id": "contact", "heading": "Tell us the room, the stage or the system you {{need}}",
            "body": "Tell us about the room, the event or the program. One form reaches all three business units, and a person calls you back.",
            "options": ["Systems Integration", "Managed Services", "Event Staging", "AV as a Service", "Something else"], "submit": "Talk to IMS", "note": "A person replies, not an autoresponder."}
 SERVICES_LIST = {"type": "services", "id": "services", "heading": "Everything from the install to the event", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.",
@@ -660,7 +660,7 @@ def build():
         HERO_LAYERED,
         {"type": "detail", "id": "press-about", "eyebrow": "One company", "heading": "The room, the run and the {{show}}, under one roof",
          "body": "The person who learns your room during the design is the person who calls you about it after the install and before your event. The three business units share one set of account teams.",
-         "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "2025 Integrator of the Year", "Offices in Pennsylvania, Florida, Texas and California"],
+         "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "Design, support and staging from one team", "Offices in Pennsylvania, Florida, Texas and California"],
          "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team in the headquarters lobby", "image_w": 1920, "image_h": 781},
         {"type": "partners", "id": "partners", "caption": "Technology our certified field technicians design, install and support", "items": PARTNERS},
         {"type": "proofband", "id": "proofband", "dark": True, "eyebrow": "On the record", "heading": "Thirty-two years, on the {{record}}.",
@@ -670,7 +670,7 @@ def build():
         {"type": "proofband", "id": "proofband-l", "dark": True, "eyebrow": "Longwood Reimagined", "heading": "One project, by the {{numbers}}.",
          "items": PROOF_LONGWOOD, "foot": "Figures from the Longwood Reimagined case study on imsts.com."},
         {"type": "journey", "id": "journey", "alt": True, "eyebrow": "One project, start to finish", "heading": "Follow Longwood Gardens from the brief to the {{opening}}",
-         "intro": "Click a stage. The Longwood Reimagined project, which won Commercial Integrator's Best Large Venue Project in 2025.", "receive_label": "In numbers", "detail_eyebrow": "What happened",
+         "intro": "Click a stage. The Longwood Reimagined project, which won Commercial Integrator's Best Large Venue Project in 2025.", "receive_label": "What it took", "detail_eyebrow": "What happened",
          "steps": [{"label": a, "when": b_, "summary": c, "title": d, "body": e, "receive": f} for a, b_, c, d, e, f in [
              ["Brief", "Stage 1", "About 30 rooms and spaces, one garden.", "A $250 million transformation of 17 acres", "AV for a garden that welcomes more than a million guests a year, including a glass conservatory, without spoiling a single sightline.", ["About 30 rooms and spaces", "32,000 square feet of glass in the West Conservatory"]],
              ["Design", "Stage 2", "Planned with the architects and engineers.", "Redundant networks, one control platform", "Redundant DSP networks and Crestron control, designed with JB&B, WEISS/MANFREDI, Reed Hilderbrand and Bancroft.", ["Redundant DSP networks", "Crestron control"]],

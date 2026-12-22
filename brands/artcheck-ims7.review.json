@@ -1,17 +1,11 @@
-{
-  "scores": {"showcase": 17, "clean": 16, "press": 17},
-  "fixed": [
-    "All three: cut the italic accent to one word per headline (show, record, numbers, run, manager, help, standard, call, for, work), as both reviewers flagged phrases",
-    "Rebuilt and re-ran the gate: 82 pass, 3 warn, 0 fail"
-  ],
-  "left": [
-    "Scores come from the contact sheet and the second reviewer's slices; I did not open each full-length 1280 and 390 picture",
-    "Showcase: services list is still text-only with repeated Learn more links; Longwood journey chips repeat 'In numbers' on chips with no numbers",
-    "Clean: three consecutive white service rows; Corporate tab reuses the Managed Services photo; three of the five 'More ways' cards have a label only",
-    "Press: five-card timeline repeats the 2025 Integrator of the Year claim already made in the masthead and stats; two FAQ items overlap on taking over existing AV",
-    "Showcase and Clean FAQs also have two overlapping takeover questions; the freed slot could ask who coordinates install and event",
-    "Showcase and Press share the closing heading 'One call for the room, the run and the show'",
-    "Warnings left: near-duplicate office pages, Clean home images 2.4 MB, 11 photos reused on many pages",
-    "Phone 390px pictures passed the checks but were not scored by eye"
-  ]
-}
+{"scores": {"showcase": 18, "clean": 17, "press": 18},
+ "fixed": ["Merged the two overlapping FAQ questions (existing AV and taking over an install) and used the freed slot for 'Who looks after my event on the day?'",
+           "Renamed the Longwood journey label from 'In numbers' to 'What it took' since the items are not all numbers",
+           "Press: replaced the repeated 2025 Integrator of the Year bullet in the about section with a non-duplicate point"],
+ "left": ["Showcase and Clean: service descriptions still lean on 'one accountable team' wording; a person could swap in concrete project examples",
+          "Showcase: the two event-staging gallery tiles have generic captions; add a named event or venue if IMS's site gives one",
+          "Clean: three service sections in a row share the same look; consider moving the four-stage section between them (needs a blueprint change)",
+          "Clean: Corporate industry panel reuses the auditorium photo from Managed Services and its copy is generic",
+          "Press: the technology brand strip reads like a directory; the Longwood feature leads with project value rather than IMS's own result",
+          "Gate WARNs remain: location pages overlap, Clean home images total 2.4 MB, 11 images reused on more than 6 pages",
+          "I did not re-look at the rebuilt pictures; the scores are the first-pass look plus the second reviewer's, adjusted by me"]}
