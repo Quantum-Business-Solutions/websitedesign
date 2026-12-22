@@ -90,10 +90,15 @@ def cmd_scaffold(build_id: str) -> None:
             "--domain", b["domain"], "--repo", f"../out-{b['slug']}", "--base-url", b["base_url"],
             "--city-tag", b.get("city_tag") or (cities[0] if cities else ""), "--cities", ",".join(cities)]
     print("$", " ".join(args), file=sys.stderr)
-    subprocess.run(args, cwd=ROOT, check=True)
+    subprocess.run(args, cwd=ROOT, check=True, timeout=300)
     # The client's own logo, photographs and partner marks, fetched deterministically so the authoring step does not spend turns on curl.
     # A failure here never stops the build: the build falls back to labelled stand-ins.
-    subprocess.run([sys.executable, os.path.join(HERE, "fetch_assets.py"), b["slug"], "--domain", b["domain"]], cwd=ROOT, check=False)
+    # A hard wall-clock budget: a large site or a slow-dripping host must cost minutes, never hold the build for half an hour.
+    for script, extra, budget in (("fetch_assets.py", ["--domain", b["domain"]], 420),):
+        try:
+            subprocess.run([sys.executable, os.path.join(HERE, script), b["slug"], *extra], cwd=ROOT, check=False, timeout=budget)
+        except subprocess.TimeoutExpired:
+            print(f"{script} stopped after {budget}s; carrying on with what it fetched", file=sys.stderr)
     # Real screenshots of the client's own pages, framed as laptop and phone, for every module that wants "the product".
     # Needs node and Playwright (the workflow installs both); a failure never stops the build.
     try:
@@ -101,7 +106,10 @@ def cmd_scaffold(build_id: str) -> None:
     except Exception as e:  # noqa: BLE001
         print("screenshots skipped:", e, file=sys.stderr)
     # Rank the photographs so the author opens on the right hero (see brands/<slug>.photos.json).
-    subprocess.run([sys.executable, os.path.join(HERE, "rank_photos.py"), b["slug"]], cwd=ROOT, check=False)
+    try:
+        subprocess.run([sys.executable, os.path.join(HERE, "rank_photos.py"), b["slug"]], cwd=ROOT, check=False, timeout=180)
+    except subprocess.TimeoutExpired:
+        print("rank_photos stopped after 180s", file=sys.stderr)
     # A client built before has a build.json pointing at a Vercel project. This build serves from Client Command.
     bj = os.path.join(ROOT, "brands", f"{b['slug']}.build.json")
     cfg = json.load(open(bj, encoding="utf-8"))
