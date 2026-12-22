@@ -415,7 +415,7 @@
      "services",
      "voices",
      "story",
-     "proofband-l",
+     "proofband-p",
      "mission",
      "partners",
      "faq",
@@ -445,7 +445,7 @@
      "id": "hero-light",
      "layout": "split",
      "eyebrow": "El Paso and Las Cruces, since 1903",
-     "heading": "Business technology that {{keeps you moving}}.",
+     "heading": "Local technology that {{keeps you moving}}.",
      "subhead": "Managed IT, cybersecurity, cloud and print solutions built for today's business demands, by one local team.",
      "ribbon": [
       "Managed IT",
@@ -631,6 +631,40 @@
      "dark": true,
      "eyebrow": "Local since 1903",
      "heading": "A company this old has earned the right to be boring about reliability.",
+     "items": [
+      {
+       "n": "1903",
+       "text": true,
+       "label": "Founded in El Paso",
+       "sub": "From the mimeograph to managed IT"
+      },
+      {
+       "n": "3,000+",
+       "text": true,
+       "label": "Customers",
+       "sub": "Across El Paso and Las Cruces"
+      },
+      {
+       "n": "3",
+       "count": 3,
+       "label": "Local offices",
+       "sub": "Two in El Paso, one in Las Cruces"
+      },
+      {
+       "n": "25,000",
+       "count": 25000,
+       "label": "Square feet of local operations",
+       "sub": "Where devices are staged and parts are stocked"
+      }
+     ],
+     "foot": "Figures as stated on the Spectrum website."
+    },
+    {
+     "type": "proofband",
+     "id": "proofband-p",
+     "dark": true,
+     "eyebrow": "Local since 1903",
+     "heading": "Local support for {{3,000+ customers}} across El Paso and Las Cruces.",
      "items": [
       {
        "n": "1903",
@@ -948,19 +982,13 @@
      "type": "services",
      "id": "services-more",
      "heading": "More ways {{we help}}",
-     "intro": "Managed IT, managed print, device imaging and web, each with its own team and its own page.",
+     "intro": "From setting up employee devices to automating everyday office work.",
      "items": [
       [
        "Managed IT",
        "Help desk, monitoring, Microsoft 365, security and senior engineering from a local team.",
        "services/managed-it.html",
        "assets/photo-3.webp"
-      ],
-      [
-       "Managed Print Services",
-       "We monitor every printer, deliver toner before you run out and fix what breaks, for one predictable cost per page.",
-       "services/managed-print.html",
-       "assets/mps-1-1200.jpg"
       ],
       [
        "Imaging & Asset Tagging",
@@ -1038,34 +1066,14 @@
        "Fred Norton, Sr. signs on as the local authorized distributor for the A.B. Dick mimeograph machine."
       ],
       [
-       "1958",
-       "A.B. Dick Products of El Paso",
-       "The business takes the name A.B. Dick Products of El Paso."
-      ],
-      [
        "1970",
        "The first office copiers",
        "Office copiers join the line."
       ],
       [
-       "2013",
-       "Kyle Elliott named President and CEO",
-       "Kyle Elliott becomes President and CEO."
-      ],
-      [
-       "2017",
-       "Web Services division",
-       "The Web Services division is established."
-      ],
-      [
        "2019",
        "Cybersecurity division",
        "The Cybersecurity division is established."
-      ],
-      [
-       "2026",
-       "AI services introduced",
-       "AI services join the line."
       ]
      ]
     },
