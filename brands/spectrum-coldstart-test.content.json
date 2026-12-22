@@ -753,10 +753,10 @@
       "Parts and toner stocked locally",
       "Two El Paso offices and one in Las Cruces"
      ],
-     "image": "assets/photo-6.webp",
-     "image_alt": "A Canon multifunction copier in a bright office",
-     "image_w": 1280,
-     "image_h": 714
+     "image": "assets/photo-12.webp",
+     "image_alt": "Spectrum team members laughing together",
+     "image_w": 660,
+     "image_h": 460
     },
     {
      "type": "detail",
@@ -1052,7 +1052,7 @@
      "type": "timeline",
      "id": "story",
      "eyebrow": "Our story",
-     "heading": "A legacy of {{innovation}} in El Paso",
+     "heading": "From mimeographs to {{cybersecurity}}",
      "intro": "Milestones from the Spectrum story.",
      "items": [
       [
