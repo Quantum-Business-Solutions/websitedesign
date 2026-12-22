@@ -359,9 +359,9 @@ def hubs_cards():
     return [[HUB_STATE[h[0]], f"{h[1]} (regional office), {h[4]}"] for h in HUBS]
 
 
-WHEEL_ITEMS = [[s[1], brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in SERVICES]
+WHEEL_ITEMS = [[s[1].replace(' and Integrated Solutions','').replace('Copiers and Printers','Copiers'), brief(s[3], 140), f"services/{s[0]}.html", s[1]] for s in SERVICES]
 SVC_IMG = {"managed-print": "meet", "copiers-printers": "demo", "production-print": "wide", "print-security": "touch", "output-management": "meet", "leasing": "lobby", "managed-voice": "voice", "managed-it": "hall"}
-STATS = [{"n": "40,000", "text": True, "label": "Customers, nearly", "sub": "Across six states"},
+STATS = [{"n": "40,000", "text": True, "label": "Customers served, nearly", "sub": "Across six states"},
          {"n": "70", "count": 70, "label": "Years in business", "sub": "Honored at the Conway Center for Family Business awards"},
          {"n": "#1", "text": True, "label": "Independent Canon dealer in the U.S.", "sub": "Canon dealer ranking"},
          {"n": "6", "count": 6, "label": "States", "sub": "Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota"}]
@@ -442,7 +442,7 @@ def build():
          "subhead": "Managed print, voice and IT for offices in Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota.",
          "primary": {"label": CTA, "href": "contact.html"},
          "image": img("lobby"), "image_alt": IMG["lobby"][3], "image_w": 1800, "image_h": 1201},
-        {"type": "hero", "id": "hero-press", "layout": "centered", "image": img("lobby"), "image_alt": IMG["lobby"][3], "image_w": 1800, "image_h": 1201, "eyebrow": "Family owned and operated", "heading": "The Midwest's independent partner for {{print, voice and IT}}.",
+        {"type": "hero", "id": "hero-press", "layout": "centered", "image": img("lobby"), "image_alt": IMG["lobby"][3], "image_w": 1800, "image_h": 1201, "eyebrow": "Family owned and operated", "heading": "The Midwest's {{independent}} partner for print, voice and IT.",
          "subhead": "Nearly 40,000 customers rely on Gordon Flesch Company, with regional offices in six states.",
          "primary": {"label": CTA, "href": "contact.html"}},
         {"type": "partners", "id": "partners", "caption": "Authorized dealer for leading brands", "items": PARTNERS},
@@ -468,7 +468,7 @@ def build():
                 ["Office copiers and all-in-one printers", "An interactive product catalog and selection tool", "Leases from 12 to 63 months"], True),
         {"type": "services", "id": "services-more", "heading": "More ways {{we help}}", "intro": "Production print, print security, voice and IT, from the same regional team.",
          "items": [tile(SVC[k]) for k in ("production-print", "print-security", "managed-voice", "managed-it")]},
-        {"type": "services", "id": "services", "heading": "Everything your office prints, {{calls and runs on}}", "intro": "Print, voice and IT backed by regional offices across six states.", "items": [x for x in services_list if not x[2].endswith(("leasing.html", "output-management.html"))]},
+        {"type": "services", "id": "services", "heading": "Everything your office prints, calls and {{runs on}}", "intro": "Print, voice and IT backed by regional offices across six states.", "items": [x for x in services_list if not x[2].endswith(("leasing.html", "output-management.html"))]},
         {"type": "detail", "id": "story", "eyebrow": "70 years", "heading": "A family company that {{gives back}}", "body": "Gordon Flesch Company was honored for 70 years in business at the Conway Center for Family Business Awards and Expo. Team members donate their time through the Gordon Flesch Charitable Foundation, which has contributed more than $2.6 million since 2002.",
          "bullets": ["Family owned and operated", "Associate-run charitable foundation since 2002", "Regional offices in six states"], "image": img("award"), "image_alt": IMG["award"][3], "image_w": 1200, "image_h": 630, "flip": True},
         dict(CUBS),

@@ -1,19 +1,3 @@
-{"scores": {"showcase": 17, "clean": 16, "press": 17},
- "fixed": [
-  "Showcase: Cubs testimonial moved up directly after the stat band, so the proof comes early",
-  "Showcase and Clean: italic accent trimmed to a single word (technology, company, call)",
-  "Showcase: the Already a customer card no longer uses a website screenshot, now a client headset photo",
-  "Clean: services-more tiles no longer sit on website screenshots, cut to four tiles with distinct client photos",
-  "Press: Cubs case study moved to second section, right after the hero",
-  "Press: stat band headline no longer contradicts the 70 year figure, now 'family owned for 70 years' with an accent",
-  "Press: services grid grew from four to six tiles, adding voice and IT",
-  "Gate: 84 pass, 1 warn, 0 fail after two builds"],
- "left": [
-  "Press services grid shows six of eight services, leasing and output management are left out because no spare client photo exists for them. A person should add photos or accept the six.",
-  "Clean no longer shows leasing or output management on the home page, reachable only from nav and the services page.",
-  "The Showcase wheel labels are still long and crowded on the phone, and the Clean Education tab still has a half-empty right column with generic bullets.",
-  "The Press awards photo still carries its tiny embedded caption cropped at the edges, so check it in the browser.",
-  "The support headset photo came from the client's site, so confirm the person is a real GFC team member and not a stock model.",
-  "The Clean Cubs testimonial is one card with empty space beside it, and the lime underline on Clean still sits close to descenders.",
-  "Duplicate-pages WARN: the location pages overlap by about 60 percent and need local detail per office.",
-  "The Astra score was 17, 16 and 16 for showcase, clean and press. I scored 17, 16 and 17, differing only on Press, where I credited the Cubs move and the fuller services grid."]}
+{"scores":{"showcase":17,"clean":17,"press":16},
+"fixed":["Stat label reworded to 'Customers served, nearly' so the large phone stat no longer reads inverted","Press hero accent narrowed to the single word 'independent'","Press services headline accent narrowed to 'runs on'","Service wheel labels shortened (Output Management, Copiers) so wedges do not collide"],
+"left":["Gate warn: 25 location pages overlap by more than half (Madison/Milwaukee 0.6); location pages need their own detail","Clean: Education panel fills half its section, and the Cubs headline promises more than the quote delivers (needs a factual intro from the case study)","Clean: four 'More ways we help' cards use generic stock imagery (smiling portrait, empty corridor); Showcase's headset portrait reads as stock","Press: awards photo has a caption baked into its edge; hero, Cubs and services share one cream ground; Cubs heading may still strand a word","Showcase: regional map is an unlabelled polygon without state boundaries","Clean utility bar may print the phone number twice (header, not in content file)","Second reviewer (astra) scores were 17, 17, 16; mine match after one pass but the second-pass visual re-check was not done, so confirm the edits in the pictures"]}

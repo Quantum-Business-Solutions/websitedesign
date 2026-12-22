@@ -542,7 +542,7 @@
      "image_w": 1800,
      "image_h": 1201,
      "eyebrow": "Family owned and operated",
-     "heading": "The Midwest's independent partner for {{print, voice and IT}}.",
+     "heading": "The Midwest's {{independent}} partner for print, voice and IT.",
      "subhead": "Nearly 40,000 customers rely on Gordon Flesch Company, with regional offices in six states.",
      "primary": {
       "label": "Free Assessment",
@@ -599,7 +599,7 @@
        "Print Security"
       ],
       [
-       "Output Management and Integrated Solutions",
+       "Output Management",
        "Software that controls who prints what, when and at what cost, plus scanning and workflow tools that fit your business.",
        "services/output-management.html",
        "Output Management and Integrated Solutions"
@@ -636,7 +636,7 @@
       {
        "n": "40,000",
        "text": true,
-       "label": "Customers, nearly",
+       "label": "Customers served, nearly",
        "sub": "Across six states"
       },
       {
@@ -670,7 +670,7 @@
       {
        "n": "40,000",
        "text": true,
-       "label": "Customers, nearly",
+       "label": "Customers served, nearly",
        "sub": "Across six states"
       },
       {
@@ -704,7 +704,7 @@
       {
        "n": "40,000",
        "text": true,
-       "label": "Customers, nearly",
+       "label": "Customers served, nearly",
        "sub": "Across six states"
       },
       {
@@ -1191,7 +1191,7 @@
     {
      "type": "services",
      "id": "services",
-     "heading": "Everything your office prints, {{calls and runs on}}",
+     "heading": "Everything your office prints, calls and {{runs on}}",
      "intro": "Print, voice and IT backed by regional offices across six states.",
      "items": [
       [
@@ -1373,7 +1373,7 @@
        "Print Security"
       ],
       [
-       "Output Management and Integrated Solutions",
+       "Output Management",
        "Software that controls who prints what, when and at what cost, plus scanning and workflow tools that fit your business.",
        "services/output-management.html",
        "Output Management and Integrated Solutions"
