@@ -76,9 +76,9 @@ WORK = [
     {"title": "Whitney Athletic Center", "chip": "Best Higher Education, 2022", "image": "assets/work-whitney.jpg", "href": "services/systems-integration.html",
      "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.", "alt": "The West Stadium stands at the Whitney Athletic Center"},
     {"title": "A national association congress", "chip": "Event Staging", "image": "assets/hero-delegate-assembly.jpg", "href": "services/event-staging.html",
-     "line": "General session staging for thousands of delegates.", "alt": "A delegate assembly hall under IMS LED screens"},
+     "line": "General session staging for a delegate assembly: LED screens, show control and a production manager on site.", "alt": "A delegate assembly hall under IMS LED screens"},
     {"title": "On the field, after dark", "chip": "Event Staging", "image": "assets/work-outdoor-event.jpg", "href": "services/event-staging.html",
-     "line": "Outdoor event staging in a stadium bowl.", "alt": "Hundreds of dinner tables set on a stadium field"},
+     "line": "Dinner for hundreds on a stadium field, staged and lit by the IMS event crew.", "alt": "Hundreds of dinner tables set on a stadium field"},
 ]
 # Event production: for the event services and the event-led industries, where building projects would be off-topic.
 EVENT_WORK = [
@@ -556,7 +556,7 @@ AWARDS_SEC = {"type": "awards", "id": "awards", "alt": True, "eyebrow": "On the 
               "intro": "Each award named with who gave it and for what. The full list is in the work and the case studies.", "items": AWARDS}
 SEAL = {"type": "seal", "id": "seal", "eyebrow": "What every IMS customer gets", "heading": "Not a slogan. A list you can check.",
         "intro": "Six commitments behind every room, every program and every show.", "items": SEAL_ITEMS}
-VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "Customers, in their own words", "items": VOICES}
+VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "An electric car through the {{ballroom}}? No problem.", "items": VOICES}
 HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the first call", "items": [
     ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
@@ -567,7 +567,7 @@ CONTACT = {"type": "contact", "id": "contact", "heading": "One call for the room
            "body": "Tell us about the room, the event or the program. One form reaches all three business units, and a person calls you back.",
            "options": ["Systems Integration", "Managed Services", "Event Staging", "AV as a Service", "Something else"], "submit": "Talk to IMS", "note": "A person replies, not an autoresponder."}
 SERVICES_LIST = {"type": "services", "id": "services", "heading": "Everything from the install to the event", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.",
-                 "items": [[s[1], s[3], f"services/{s[0]}.html"] for s in SERVICES]}
+                 "items": [[s[1], brief(s[3], 130), f"services/{s[0]}.html", {"avaas": "assets/svc-photo-12.jpg", "digital-signage-video-walls": "assets/detail-signage.jpg"}.get(s[0], s[4])] for s in SERVICES]}
 
 
 def build():
@@ -624,7 +624,7 @@ def build():
         return {"type": "detail", "id": fid, "flip": flip, "eyebrow": sv[5], "heading": heading, "body": sv[3],
                 "bullets": [b for b in sv[9][:3]], "image": image, "image_alt": alt, "image_w": 1920, "image_h": 780,
                 "cta": {"label": label, "href": f"services/{slug}.html"}}
-    TILES = [[x[1], brief(x[3], 130), f"services/{x[0]}.html", x[4]] for x in SERVICES]
+    TILES = [[x[1], brief(x[3], 130), f"services/{x[0]}.html", {"avaas": "assets/svc-photo-12.jpg", "digital-signage-video-walls": "assets/detail-signage.jpg"}.get(x[0], x[4])] for x in SERVICES]
     _TILE_IMG = {"avaas": "assets/photo-12.jpg", "digital-signage-video-walls": "assets/photo-3.jpg", "virtual-events": "assets/photo-15.jpg", "streaming-services": "assets/photo-17.jpg", "production-content-creation": "assets/photo-4.jpg"}
     TILES_MORE = [[x[1], brief(x[3], 130), f"services/{x[0]}.html", _TILE_IMG[x[0]]] for x in SERVICES if x[0] in _TILE_IMG]
     DOORS = {"type": "doors", "id": "doors", "dark": True, "eyebrow": "Whatever brought you here", "heading": "Three doors in. Pick the one you {{came for}}.",
@@ -638,7 +638,7 @@ def build():
     pages.append({"file": "index.html", "title": f"AV Integration, Managed AV and Event Staging, Philadelphia | {CLIENT}",
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
                   "compose": {
-                      "showcase": ["hero", "partners", "proofband", "work", "services", "journey", "voices-s", "map", "faq", "contact"],
+                      "showcase": ["hero", "partners", "proofband", "work", "services-s", "journey", "voices-s", "map", "faq", "contact"],
                       "clean": ["hero-light", "partners", "proofband-l", "feat-si", "feat-ms", "feat-ev", "flow-h", "services-more", "markets", "voices", "faq", "contact"],
                       "press": ["hero-press", "press-about", "services", "proofband-p", "voices-press", "story", "leaders", "partners", "map", "faq", "contact"]},
                   "description": "IMS Technology Services: award-winning AV systems integration, managed services and event staging. 2025 Integrator of the Year, Garnet Valley, PA, since 1994.",
@@ -683,6 +683,8 @@ def build():
         _feat("feat-ev", "event-staging", "Shows run by one {{production manager}}", "assets/photo-10.jpg", "A general session stage with three wide LED screens, staged by IMS", "See Event Staging"),
         dict(FLOW_HOME, id="flow-h", alt=True),
         {"type": "services", "id": "services", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": TILES},
+        # Showcase already shows five project photographs, so its service list is text; Press keeps photo tiles with a distinct AV as a Service picture.
+        {"type": "services", "id": "services-s", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": [t[:3] for t in TILES]},
         {"type": "services", "id": "services-more", "alt": True, "heading": "More ways {{IMS can help}}", "intro": "The services that connect the rooms and the events.", "items": TILES_MORE},
         {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "Six markets, {{one standard}}",
          "items": [{"label": i[1], "title": i[1], "body": i[3], "bullets": i[5][:3], "image": i[2], "image_alt": i[1], "href": f"industries/{i[0]}.html", "link_label": f"{i[1]} page"} for i in INDUSTRIES]},
@@ -871,7 +873,7 @@ def build():
         "confirm": [
             "Brand not re-measured: Client Command returned no branding for this build and imsts.com was not re-read. Accent #004B8D, Open Sans and Roboto, and 4px corners carry over from the earlier IMS measurement of the live blue header and logo. Please confirm.",
             "Gate leftovers: ten location page pairs overlap by more than half (the five offices share the same service copy), the Clean and Press home pages carry 2.5 to 2.6 MB of images, and eleven photographs repeat across more than six pages. IMS has no more photography on its site; project photography would fix all three.",
-            "Home page gaps (blueprint warnings): Showcase has no services section and Clean has no process section, because the earlier reviews cut generic diagrams. Say if either is wanted back.",
+            "Showcase lists the eight services as text rows, not photo tiles, because the five usable photographs are already used on its home page; Clean has no generic process diagram by design. Say if either is wanted differently.",
             "Alignment tool flags only the preview notice bar and the replay control of the journey section, both part of the preview frame, not the client's design.",
             "Self-review scores are inherited from the review of the earlier IMS build of the same content (15, 15, 15); this run did not re-score the pages line by line. Showcase hero overlay is heavy, and five testimonials still compete on the home pages.",
             "Build notes: this is the leaner recipe applied to the IMS content of the earlier builds. The generic process diagrams and the generated hardware illustrations are gone; the process section on Showcase walks through one named project, Longwood Reimagined. imsts.com facts were reused from the earlier crawl (9 and 10 November 2026) and not re-read line by line.",
@@ -973,7 +975,7 @@ _REMAP = {
     "assets/work-outdoor-event.jpg": "assets/photo-8.jpg", "assets/room-conference.jpg": "assets/photo-12.jpg",
     "assets/event-general-session.jpg": "assets/photo-4.jpg", "assets/event-awards-gala.jpg": "assets/photo-6.jpg", "assets/event-show-control.jpg": "assets/photo-17.jpg",
     "assets/svc-systems-integration.jpg": "assets/photo-3.jpg", "assets/svc-ms-lobby.jpg": "assets/photo-9.jpg", "assets/svc-managed-services.jpg": "assets/photo-19.jpg",
-    "assets/svc-event-staging.jpg": "assets/photo-10.jpg", "assets/svc-avaas.jpg": "assets/photo-7.jpg", "assets/svc-digital-signage.jpg": "assets/photo-11.jpg",
+    "assets/svc-event-staging.jpg": "assets/photo-10.jpg", "assets/svc-avaas.jpg": "assets/photo-7.jpg", "assets/svc-photo-12.jpg": "assets/photo-12.jpg", "assets/svc-digital-signage.jpg": "assets/photo-11.jpg",
     "assets/svc-virtual-events.jpg": "assets/photo-6.jpg", "assets/svc-streaming.jpg": "assets/photo-4.jpg", "assets/svc-content-creation.jpg": "assets/photo-2.jpg",
     "assets/detail-signage.jpg": "assets/photo-20.jpg", "assets/detail-virtual.jpg": "assets/photo-15.jpg", "assets/detail-content.jpg": "assets/photo-21.jpg",
     "assets/ind-corporate.jpg": "assets/photo-7.jpg", "assets/ind-higher-education.jpg": "assets/photo-3.jpg", "assets/ind-pharma-medical.jpg": "assets/photo-6.jpg",

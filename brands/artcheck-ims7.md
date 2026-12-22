@@ -2,7 +2,7 @@
 
 - **slug:** artcheck-ims7
 - **current site:** https://imsts.com (www.imsts.com)
-- **brief:** brands/artcheck-ims7.brief.json (Client Command build 3ac35775)
+- **brief:** brands/artcheck-ims7.brief.json (Client Command build 42175190)
 
 ## The promise
 

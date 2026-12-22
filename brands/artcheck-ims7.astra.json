@@ -1,98 +1,98 @@
 {
  "showcase": {
-  "score": 15,
+  "score": 16,
   "weakest": [
    {
     "slice": 2,
-    "what": "The flagship Longwood Gardens award card shows a corporate-looking lounge with a colourful skyline mural. Nothing in the photograph suggests a botanical garden or the extraordinary conservatory described later. The same photograph reappears under Digital Signage and Video Walls.",
-    "fix": "Replace the lead photograph with a verified Longwood Reimagined installation image showing how IMS integrated AV into the garden architecture."
-   },
-   {
-    "slice": 2,
-    "what": "Two consecutive photographic card grids make the services section feel like a repeat of the portfolio. The largest Systems Integration tile is dominated by a beige wall, doorway and railing rather than the installed technology.",
-    "fix": "Replace the eight-tile services mosaic with three equally weighted business-unit panels, each showing a distinct installation or production and listing its related services underneath."
+    "what": "The services section promises three business units but delivers eight equally weighted rows with eight identical LEARN MORE links. It turns the strongest stretch of project photography into a long, generic directory.",
+    "fix": "Organise the section around three prominent entries\u2014Systems Integration, Managed Services and Event Staging\u2014and nest the five specialist services beneath their relevant business units."
    },
    {
     "slice": 3,
-    "what": "The Longwood case study turns a $250 million transformation into four nearly identical dark text panels. The stage labels are barely visible, and the strongest outcome, commissioning in four weeks instead of ten, is buried at the bottom.",
-    "fix": "Lead the case study with the four-week commissioning result and a large finished-project photograph, then condense the four stages into a supporting timeline."
+    "what": "The Longwood Gardens timeline has excellent material buried in four nearly identical, text-heavy panels. The repeated WHAT IT TOOK labels and pills duplicate information, while the dark blue stage numbers nearly disappear against the navy background.",
+    "fix": "Condense each stage to one challenge, one IMS decision and one prominent result, making the reduction from ten weeks to four the visual payoff."
    },
    {
-    "slice": 1,
-    "what": "The heavy blue wash obscures the U.S. Open Squash installation, particularly across the lower half of the hero. The photograph has considerably more impact when it reappears in the portfolio.",
-    "fix": "Use a left-weighted gradient behind the headline and restore the venue's original lighting and colour across the right half."
+    "slice": 2,
+    "what": "The final two portfolio tiles, 'A national association congress' and 'On the field, after dark', lose the specificity established by the five named, award-winning installations above them.",
+    "fix": "Replace both captions with concrete descriptions of what IMS staged, identifying the venue or event where permitted and the production scope delivered."
+   },
+   {
+    "slice": 3,
+    "what": "The distinctive italic headline treatment disappears through the testimonials and locations sections, just as the page settles into successive pale backgrounds. 'Customers, in their own words' is particularly generic beside the memorable electric-car anecdote.",
+    "fix": "Replace the testimonial heading with 'An electric car through the ballroom? No problem.' and give 'ballroom' the signature blue italic treatment."
    }
   ],
   "wow": [
-   "\u201cThe room. The run. The show.\u201d is a memorable, ownable expression of IMS's three business units. Its return in the closing contact section gives the page a satisfying finish.",
-   "The early statistics band is exceptionally clear: four balanced columns, legible blue figures, named awards and an explicit source.",
-   "The award-winning project mosaic establishes genuine credibility through named venues, award categories and years rather than generic capability claims.",
-   "The ECOG-ACRIN testimonial about getting an electric car through a ballroom is wonderfully specific evidence of the team's resourcefulness.",
-   "The curved dividers, restrained blue accents and alternating dark and light grounds give the long page a coherent visual identity."
+   "The stadium hero and 'The room. The run. The show.' give IMS a memorable positioning that connects its three businesses, and the closing contact section brings that idea back convincingly.",
+   "The asymmetric, fully occupied project mosaic feels like a genuine portfolio rather than a template gallery. Longwood Gardens earns its larger footprint.",
+   "The early statistics band establishes credibility with specific dates, named award organisations and a visible source rather than vague claims.",
+   "The Longwood Gardens case study contains unusually strong client-specific evidence: 100,000 feet of cable, 4,800 hours of work and commissioning compressed from ten weeks to four.",
+   "The attributed testimonial about getting an electric car through a ballroom communicates practical event expertise better than any generic customer-service promise."
   ]
  },
  "clean": {
-  "score": 15,
+  "score": 16,
   "weakest": [
    {
     "slice": 2,
-    "what": "The three service sections repeat the same white background, headline, short paragraph, blue button and photograph with bullets underneath. Alternating sides does little to disguise the repetition, and the bullets leave large pockets of empty space opposite them.",
-    "fix": "Move each service's bullets into its text column above the button, so the copy and photograph occupy comparable heights and the three sections become substantially shorter."
+    "what": "The One IMS timeline repeats the three service sections immediately above it. \u201cFrom the room, to the run, to the event\u201d is awkward, and the default Design panel offers generic promises rather than showing why the handoff matters.",
+    "fix": "Replace the generic timeline copy with a single worked example following one meeting room from design through installation, monitoring and its first live event."
    },
    {
     "slice": 3,
-    "what": "The Corporate tab repeats the exact rainbow-seating auditorium photograph from Managed Services. The copy promises annual meetings, product launches and town halls, but the photograph shows an empty lecture theatre.",
-    "fix": "Replace the repeated photograph with an IMS corporate event showing a presenter, audience and working stage."
+    "what": "The Corporate industry panel reuses the exact rainbow-seat auditorium photograph from Managed Services. Its opening sentence and first bullet also repeat annual meetings and product launches.",
+    "fix": "Replace the Corporate panel with a compact example of how IMS supports a multisite corporate town hall, using the existing host-site production and remote-site support details."
    },
    {
     "slice": 2,
-    "what": "The One IMS section repeats the hero's proposition in awkward language: 'From the room, to the run, to the event.' The four-stage diagram then spends valuable space explaining generic steps such as 'Goals first, then the design.'",
-    "fix": "Retitle it 'One team from installation to show day' and use the four stages to explain how IMS carries room specifications, monitoring and production knowledge from one team to the next."
+    "what": "The Managed Services and Event Staging sections put their detailed bullet lists underneath the photographs, leaving conspicuous empty space beneath the buttons. Across three consecutive service sections, the imbalance becomes predictable.",
+    "fix": "Move each capability list into its corresponding text column above the button, keeping the photograph as the clean opposing column."
    },
    {
-    "slice": 1,
-    "what": "The Longwood band gives $250M the greatest visual prominence, although 'Project value' does not distinguish the overall development budget from IMS's contribution. The more persuasive achievement, commissioning in four weeks rather than ten, is relegated to the final column.",
-    "fix": "Lead with '4 weeks to commission, down from 10', follow with the 4,800 hours, and explicitly label $250M as the total Longwood Reimagined project value."
+    "slice": 3,
+    "what": "The five additional-service cards have inconsistent information density: the top three show titles alone, while the bottom two include descriptions. The tiny dark-blue numbers are almost invisible against the photographs.",
+    "fix": "Give all five cards a single short explanatory line and remove the decorative numbering."
    }
   ],
   "wow": [
-   "The opening headline makes the connection between installed AV, ongoing support and live production immediately understandable. The IMS-branded arena photograph makes that promise credible.",
-   "The Longwood Reimagined band is a strong visual interruption, with legible blue figures on navy and an explicit case-study source.",
-   "The five additional service photographs form a deliberate three-over-two grid with no orphan card.",
-   "The ECOG-ACRIN testimonial about rolling an electric car through a ballroom is memorable, specific evidence of how IMS handles unexpected production demands.",
-   "The final contact section brings all three business units back to one phone number and one short form, reinforcing the company's central selling point."
+   "The hero immediately explains the unusual combination of AV installation, ongoing support and event staging. The IMS-branded convention hall makes that promise credible.",
+   "The Longwood Reimagined band is the strongest section on the page. The dark ground, oversized blue figures and explicit case-study attribution establish scale and credibility early.",
+   "The three-plus-two photographic service grid fills both rows deliberately, avoiding the orphan-card problem.",
+   "The ECOG-ACRIN testimonial about getting an electric car through a ballroom is wonderfully specific. It demonstrates the team's resourcefulness more convincingly than another marketing claim.",
+   "The closing contact section brings the three business units back together with a clear promise that a person will respond. It feels like a natural conclusion to the opening proposition."
   ]
  },
  "press": {
-  "score": 15,
+  "score": 16,
   "weakest": [
    {
     "slice": 3,
-    "what": "Three of the five timeline cards show identical glowing blue dots instead of historical imagery. The 1994 founding, 2021 U.S. Squash award and 2026 certification look like unfinished placeholders.",
-    "fix": "Replace the five image panels with a consistent typographic timeline, featuring the founders' names, the U.S. Squash project and the ISO/IEC certification as the respective milestones."
+    "what": "The leadership directory, technology name list and office directory arrive consecutively. The page stops telling a story and starts reading like an internal company handbook.",
+    "fix": "Move the six leadership cards to the About page and place the technology list directly beneath the services mosaic."
    },
    {
     "slice": 1,
-    "what": "The opening gives the most space to a broad promise about rooms and stages, while the $250M Longwood project is illustrated by a small, unremarkable interior photograph that also appears in the services grid. The strongest evidence of IMS's capabilities feels secondary.",
-    "fix": "Lead with a large, verified Longwood installation photograph and its ten-to-four-week commissioning result alongside the headline and a single Talk to IMS button."
+    "what": "The 'One company' paragraph almost verbatim repeats the hero explanation about designing the room, keeping it running and staging the event. The second section adds little beyond the team photograph.",
+    "fix": "Replace the repeated paragraph with the concrete One IMS change mentioned in the timeline: three business units, one CRM and one set of account teams."
    },
    {
     "slice": 3,
-    "what": "The people behind the work section presents six identical initials badges rather than people. Followed immediately by a plain list of technology brands, it makes the middle of the page feel like a directory.",
-    "fix": "Replace the initials cards with a single captioned leadership photograph identifying the six executives and their responsibilities."
+    "what": "The timeline switches from the restrained editorial treatment to five glowing, rounded dashboard cards. The small, grey descriptions are difficult to scan, and the blue italic 'One IMS' nearly disappears against navy.",
+    "fix": "Reduce each milestone to its year and one short achievement, remove the card backgrounds and use the brighter blue from the statistics for the italic headline."
    },
    {
-    "slice": 1,
-    "what": "The One Company section repeats the hero's explanation of designing, maintaining and staging rooms almost verbatim, then repeats the 2025 award already announced above the hero.",
-    "fix": "Rewrite this section around a documented IMS project that demonstrates the handoff from installation to managed support or event production, retaining the authentic team photograph."
+    "slice": 4,
+    "what": "The contact form asks visitors to describe their room, event or program but only provides contact fields and a service dropdown. There is nowhere to describe the actual project.",
+    "fix": "Add a short optional 'Tell us about your room or event' text area immediately above the submit button."
    }
   ],
   "wow": [
-   "The cream ground, newspaper-style hairlines, serif headlines and blue italic accents give the opening a credible editorial identity rather than a conventional AV contractor appearance.",
-   "The asymmetric services mosaic is particularly strong: real installations and saturated stage lighting demonstrate the breadth of the business, and every grid position is occupied.",
-   "The dark statistics band delivers a decisive change of pace, with prominent figures, readable supporting detail and an explicit source.",
-   "The ECOG-ACRIN testimonial about getting an electric car through a ballroom is wonderfully specific, memorable evidence of how IMS handles unexpected production demands.",
-   "The five-office map and corresponding street addresses make the nationwide support claim tangible."
+   "The opening masthead, fine rules, warm paper ground and blue serif italics give IMS a distinctive editorial identity rather than a conventional AV contractor homepage.",
+   "The Longwood Reimagined feature earns its prominent position with a named project, $250M scale, 4,800 hours and commissioning compressed from ten weeks to four.",
+   "The asymmetric services mosaic fills its grid cleanly and makes the breadth of IMS's work immediately visible.",
+   "The dark statistics band provides a strong change of pace, with legible figures and explicit attribution.",
+   "The customer story about moving an electric car through a ballroom during setup is unusually memorable, credible evidence of what the staging team actually handles."
   ]
  }
 }
