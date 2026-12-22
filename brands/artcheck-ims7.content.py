@@ -560,7 +560,6 @@ VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "fe
 HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the first call", "items": [
     ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
-    ["Can one company really build the room and run the event?", "That is the point of IMS. A town hall can run in a room IMS designed, installed and monitors, staged by a crew that knows it."],
     ["Do you work outside the Philadelphia area?", "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."],
     ["Which certifications does IMS hold?", "AVIXA AV Provider of Excellence (APEx), InfoComm Diamond level certification and ISO/IEC 27001:2022, with field technicians certified across the major manufacturers."]]}
 CONTACT = {"type": "contact", "id": "contact", "heading": "One call for the room, the run and the {{show}}",
@@ -660,7 +659,7 @@ def build():
          "stats": []},
         HERO_LAYERED,
         {"type": "detail", "id": "press-about", "eyebrow": "One company", "heading": "The room, the run and {{the show}}, under one roof",
-         "body": "IMS designs and installs the room, keeps it running after the install and stages the event in it. Systems Integration, Managed Services and Event Staging are three business units of one company, headquartered in Garnet Valley, Pennsylvania.",
+         "body": "Since 2026 the three business units share one CRM and one set of account teams. The person who learns your room during the design is the person who calls you about it after the install and before the event.",
          "bullets": ["Five Commercial Integrator award projects, 2021 to 2025", "2025 Integrator of the Year", "Offices in Pennsylvania, Florida, Texas and California"],
          "image": "assets/team-integrator-of-year.jpg", "image_alt": "The IMS team in the headquarters lobby", "image_w": 1920, "image_h": 781},
         {"type": "partners", "id": "partners", "caption": "Technology our certified field technicians design, install and support", "items": PARTNERS},

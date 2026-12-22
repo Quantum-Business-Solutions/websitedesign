@@ -15,7 +15,7 @@ Not supplied in the brief. Unconfirmed: the home page's own line, "Our success i
 
 ## Brand
 
-- Client Command returned no measured branding; imsts.com answered this run with a bot challenge and was not read (assets and facts reused from earlier IMS builds). Accent #004B8D read from the live blue header bar and the logo; deep #00315C; tint #EEF3F8.
+- Client Command returned no measured branding; imsts.com home page answered (HTTP 200) on this run, but the build reuses the facts and assets read in earlier IMS builds; no page was re-read line by line. Accent #004B8D read from the live blue header bar and the logo; deep #00315C; tint #EEF3F8.
 - Fonts: Open Sans headings, Roboto body (live stylesheet). Press uses Playfair Display (house type).
 - Corners: 4px cards and buttons (live theme mixes 0, 3, 4 and a pill). The live theme also carries a gold #ECAE3D, not used.
 - Logo: assets/logo-1.png (IMS_Logo.png, 140px wide, dark type on a light header, so chrome is light).
