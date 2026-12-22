@@ -75,10 +75,10 @@ WORK = [
      "line": "A two-story direct-view LED wall of 264 panels, 23 by 24 feet.", "alt": "A two-story LED wall above the dining hall at West Chester University"},
     {"title": "Whitney Athletic Center", "chip": "Best Higher Education, 2022", "image": "assets/work-whitney.jpg", "href": "services/systems-integration.html",
      "line": "90,000 square feet of athletic, academic and game-day space, with a new press box.", "alt": "The West Stadium stands at the Whitney Athletic Center"},
-    {"title": "A national association congress", "chip": "Event Staging", "image": "assets/hero-delegate-assembly.jpg", "href": "services/event-staging.html",
+    {"title": "Delegate assembly, national conference", "chip": "Event Staging", "image": "assets/hero-delegate-assembly.jpg", "href": "services/event-staging.html",
      "line": "General session staging for a delegate assembly: LED screens, show control and a production manager on site.", "alt": "A delegate assembly hall under IMS LED screens"},
-    {"title": "On the field, after dark", "chip": "Event Staging", "image": "assets/work-outdoor-event.jpg", "href": "services/event-staging.html",
-     "line": "Dinner for hundreds on a stadium field, staged and lit by the IMS event crew.", "alt": "Hundreds of dinner tables set on a stadium field"},
+    {"title": "Dinner for hundreds on a stadium field", "chip": "Event Staging", "image": "assets/work-outdoor-event.jpg", "href": "services/event-staging.html",
+     "line": "An outdoor dinner staged and lit by the IMS event crew, with the tables, power and show control built on the field itself.", "alt": "Hundreds of dinner tables set on a stadium field"},
 ]
 # Event production: for the event services and the event-led industries, where building projects would be off-topic.
 EVENT_WORK = [
@@ -557,7 +557,7 @@ AWARDS_SEC = {"type": "awards", "id": "awards", "alt": True, "eyebrow": "On the 
 SEAL = {"type": "seal", "id": "seal", "eyebrow": "What every IMS customer gets", "heading": "Not a slogan. A list you can check.",
         "intro": "Six commitments behind every room, every program and every show.", "items": SEAL_ITEMS}
 VOICES_SEC = {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "An electric car through the {{ballroom}}? No problem.", "items": VOICES}
-HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the first call", "items": [
+HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the {{first call}}", "items": [
     ["Can IMS support AV we already have?", "Yes. Managed Services monitors and supports installed rooms, and a person at IMS will tell you honestly what it takes to bring an existing room under management. Call 610-361-1870."],
     ["What is One IMS?", "IMS is one company with three business units, Systems Integration, Managed Services and Event Staging, serving shared customers from one set of account teams."],
     ["Do you work outside the Philadelphia area?", "Yes. Five offices across Pennsylvania, Florida, Texas and California serve customers in the northeast and nationally, and Event Staging travels to the room."],
