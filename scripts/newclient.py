@@ -139,6 +139,14 @@ Nothing here is live or indexed. No form submits anywhere. No analytics.
     if not a.no_fetch:
         urls = sitemap_urls(a.domain)
         print(f"sitemap: {len(urls)} URLs")
+        # A large site (hundreds of blog posts) must cost minutes, not half an hour. Keep the pages that make a site (shallow paths
+        # first), at most 20 articles, at most 120 pages in all. The rest are left out of the audit, not out of the site.
+        def depth(u):
+            return u.split("://", 1)[-1].strip("/").count("/")
+        article = lambda u: any(k in u.lower() for k in ("/blog/", "/news/", "/articles/", "/resources/", "/insights/", "/learning", "/post/"))
+        core = sorted((u for u in urls if not article(u)), key=depth)
+        urls = core[:100] + [u for u in urls if article(u)][:20]
+        print(f"audit set: {len(urls)} URLs (capped)")
         if urls:
             uf = os.path.join(B, f"{a.slug}.urls.txt")
             open(uf, "w").write("\n".join(urls) + "\n")
