@@ -146,6 +146,9 @@ VIS_CSS += r"""
 .tl-wrap em.q-acc,.tl-head em.q-acc,.tl-wrap .q-h2 em{color:color-mix(in srgb,var(--stage-accent,var(--q-gold)) 55%,#fff)!important}
 
 /* the marker under accent words: thinner everywhere, and never on dark bands where the lifted word and the marker are both light */
-em.q-acc{background-image:linear-gradient(transparent 80%,var(--q-gold,currentColor) 80%)!important;background-image:linear-gradient(transparent 80%,color-mix(in srgb,var(--stage-accent,var(--q-gold)) 70%,transparent) 80%)!important}
+em.q-acc{background-image:linear-gradient(transparent 90%,var(--q-gold,currentColor) 90%)!important;background-image:linear-gradient(transparent 90%,color-mix(in srgb,var(--stage-accent,var(--q-gold)) 80%,transparent) 90%)!important}
 .lf-dark em.q-acc,.pv-dark em.q-acc,.pv-lh em.q-acc,.pp-proof em.q-acc,.mo-stats em.q-acc,.q-section[class*="dark"] em.q-acc,.pv-contact em.q-acc,.pv-tl2 em.q-acc,.tl-wrap em.q-acc,.tl-head em.q-acc{background-image:none!important}
+
+/* a feature quote with no other quotes beside it centres instead of leaving the right half empty */
+.pv-tst-feature:has(.pv-tst-letters:empty){grid-template-columns:minmax(0,860px)!important;justify-content:center}.pv-tst-feature .pv-tst-letters:empty{display:none}
 """
