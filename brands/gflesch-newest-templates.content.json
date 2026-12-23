@@ -906,7 +906,7 @@
      "alt": true,
      "layout": "feature",
      "eyebrow": "What customers say",
-     "heading": "How the Cubs simplified {{game-day printing}}",
+     "heading": "What the Cubs say about {{GFC service}}",
      "items": [
       [
        "GFC is the Managed Print expert. That's why I know I can rely on them. They are 100% dialed in and take care of the details.",
@@ -1139,7 +1139,7 @@
      "type": "detail",
      "id": "feat-print",
      "eyebrow": "Office equipment",
-     "heading": "Copiers and printers for {{any size of business}}",
+     "heading": "Copiers and printers with {{12 to 63 month}} leases",
      "body": "Canon, Ricoh and Lexmark devices for lease or sale, backed by expert technicians and in-house flexible leasing.",
      "bullets": [
       "Office copiers and all-in-one printers",
@@ -1253,13 +1253,13 @@
      "type": "casestudy",
      "id": "cs",
      "eyebrow": "Managed print case study, Wrigley Field",
-     "heading": "The Chicago Cubs {{trimmed the fleet}} and kept game day moving",
+     "heading": "How the Cubs keep {{game-day printing}} moving",
      "quote": "GFC is the Managed Print expert. That's why I know I can rely on them. They are 100% dialed in and take care of the details.",
      "attribution": "Steven Inman, Vice President of Technology, Chicago Cubs",
      "metrics": [
       [
        "Fleet",
-       "Fewer",
+       "Smaller",
        "small standalone devices replaced by shared multifunction printers"
       ],
       [
@@ -1269,7 +1269,7 @@
       ],
       [
        "Release",
-       "Badge",
+       "Badge scan",
        "jobs held in a digital queue until staff scan to print"
       ],
       [
@@ -3540,13 +3540,13 @@
      "type": "casestudy",
      "id": "cs-cubs",
      "eyebrow": "Managed print case study, Wrigley Field",
-     "heading": "The Chicago Cubs {{trimmed the fleet}} and kept game day moving",
+     "heading": "How the Cubs keep {{game-day printing}} moving",
      "quote": "GFC is the Managed Print expert. That's why I know I can rely on them. They are 100% dialed in and take care of the details.",
      "attribution": "Steven Inman, Vice President of Technology, Chicago Cubs",
      "metrics": [
       [
        "Fleet",
-       "Fewer",
+       "Smaller",
        "small standalone devices replaced by shared multifunction printers"
       ],
       [
@@ -3556,7 +3556,7 @@
       ],
       [
        "Release",
-       "Badge",
+       "Badge scan",
        "jobs held in a digital queue until staff scan to print"
       ],
       [
@@ -5507,6 +5507,7 @@
   },
   "confirm": [
    "Template note: the gate's alignment check flags the shared \"Design preview\" notice bar as off-centre at 1440px on all three directions; it is template-level, not client content. Also: the generated Madison skyline in art.json was not used, since your own corridor photograph leads Showcase.",
+   "Photography gate warning: Clean and Press both open on the Milwaukee lobby photograph (the client has too few own photographs to give each direction a different first screen without placeholder tiles lower down). Swap one hero when more photographs arrive. Also, 25 location pages overlap by more than half because the client publishes little office-specific text; send office details to differentiate them.",
    "The promise. None was supplied; the hero uses a line from your home page. Tell us the one sentence a visitor must believe.",
    "Accent colour: the brief gave none and Client Command could not measure the site. The live stylesheet uses blue #003892 for headings and links, deep blue #00143b, and a lime #9ad32a on the Free Assessment and Careers buttons; the lime is used as the accent and the blues as the deep colours. Confirm which is primary.",
    "Type: your site uses Poppins, which these previews ship. Corners were read from the stylesheet (6px cards, pill buttons); the branding measure was empty.",

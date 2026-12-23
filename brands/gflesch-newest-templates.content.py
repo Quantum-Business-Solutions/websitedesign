@@ -148,10 +148,10 @@ def packers_flow(fid="flow", alt=False):
     return _flow(fid, PACKERS_FLOW[1], PACKERS_FLOW[2], PACKERS_FLOW[3], PACKERS_STEPS, "What it included", alt)
 
 
-CUBS = {"type": "casestudy", "id": "cs", "eyebrow": "Managed print case study, Wrigley Field", "heading": "The Chicago Cubs {{trimmed the fleet}} and kept game day moving",
+CUBS = {"type": "casestudy", "id": "cs", "eyebrow": "Managed print case study, Wrigley Field", "heading": "How the Cubs keep {{game-day printing}} moving",
         "quote": TESTIMONIALS[0][0], "attribution": "Steven Inman, Vice President of Technology, Chicago Cubs",
-        "metrics": [["Fleet", "Fewer", "small standalone devices replaced by shared multifunction printers"], ["Output", "200,000+", "prints per season on each of the Home Base and Media Relations machines"],
-                    ["Release", "Badge", "jobs held in a digital queue until staff scan to print"], ["Areas", "4", "everyday office, game notes, shared areas and the press box"]]}
+        "metrics": [["Fleet", "Smaller", "small standalone devices replaced by shared multifunction printers"], ["Output", "200,000+", "prints per season on each of the Home Base and Media Relations machines"],
+                    ["Release", "Badge scan", "jobs held in a digital queue until staff scan to print"], ["Areas", "4", "everyday office, game notes, shared areas and the press box"]]}
 
 # slug, nav label, short, one-line, image key, eyebrow, heading, subhead, benefits [[t,b]], included [..], faq [[q,a]]
 SERVICES = [
@@ -456,7 +456,7 @@ def build():
                    {"kicker": "Financing", "title": "Lease equipment through GFC Leasing.", "image": img("lobby"), "alt": IMG["lobby"][3], "bullets": ["Leases from 12 to 63 months", "In-house since 1974"], "href": "services/leasing.html", "cta": "See leasing", "icon": "lock"}]},
         {"type": "map", "id": "map", "heading": "Eight regional offices, one {{company}}", "intro": "Wisconsin, Illinois, Indiana, Iowa, Ohio and South Dakota..", "region": REGION, "ring": 18, "items": map_items},
         {"type": "testimonials", "id": "voices", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "What customers say about our {{service}}", "items": [t[:3] for t in (TESTIMONIALS[0], TESTIMONIALS[2], TESTIMONIALS[1])]},
-        {"type": "testimonials", "id": "voices-one", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "How the Cubs simplified {{game-day printing}}", "items": [TESTIMONIALS[0][:3]]},
+        {"type": "testimonials", "id": "voices-one", "alt": True, "layout": "feature", "eyebrow": "What customers say", "heading": "What the Cubs say about {{GFC service}}", "items": [TESTIMONIALS[0][:3]]},
         {"type": "seal", "id": "seal-p", "eyebrow": "Awards and certifications", "heading": "Recognized by the {{brands we sell}}", "intro": "Awards as listed on the GFC Difference page.", "items": AWARDS, "source": "Source: gflesch.com/the-gfc-difference"},
         {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "We know how your {{kind of office}} works",
          "items": [{"label": i[1], "title": i[1], "body": i[3], "bullets": [b[0] for b in i[4][:3]], "href": f"industries/{i[0]}.html", "link_label": f"{i[1]} solutions"} for i in INDUSTRIES]},
@@ -464,7 +464,7 @@ def build():
         feature("feat-mps", "managed-print", "Managed print", "Hassle-free print management, {{run for you}}", "GFC removes the stress of updating, maintaining or repairing your printers so your team can get back to what it does best.",
                 ["Supplies replenished and preventive check-ups", "Predictable fixed monthly payments", "Security updates and follow-me printing"]),
         packers_flow("flow", True),
-        feature("feat-print", "copiers-printers", "Office equipment", "Copiers and printers for {{any size of business}}", "Canon, Ricoh and Lexmark devices for lease or sale, backed by expert technicians and in-house flexible leasing.",
+        feature("feat-print", "copiers-printers", "Office equipment", "Copiers and printers with {{12 to 63 month}} leases", "Canon, Ricoh and Lexmark devices for lease or sale, backed by expert technicians and in-house flexible leasing.",
                 ["Office copiers and all-in-one printers", "An interactive product catalog and selection tool", "Leases from 12 to 63 months"], True),
         {"type": "services", "id": "services-more", "heading": "More ways {{we help}}", "intro": "Production print, print security, voice and IT, from the same regional team.",
          "items": [tile(SVC[k]) for k in ("production-print", "print-security", "managed-voice", "managed-it")]},
@@ -564,7 +564,8 @@ def build():
         "search": {"heading": "Where you stand in search today, and what changes", "intro": "Not pulled for this build.", "as_of": "", "today_stats": [], "today": [], "after": [], "keep": [], "note": "No SEO analysis was run for this domain."},
         "confirm": [
             "Template note: the gate's alignment check flags the shared \"Design preview\" notice bar as off-centre at 1440px on all three directions; it is template-level, not client content. Also: the generated Madison skyline in art.json was not used, since your own corridor photograph leads Showcase.",
-            "The promise. None was supplied; the hero uses a line from your home page. Tell us the one sentence a visitor must believe.",
+            "Photography gate warning: Clean and Press both open on the Milwaukee lobby photograph (the client has too few own photographs to give each direction a different first screen without placeholder tiles lower down). Swap one hero when more photographs arrive. Also, 25 location pages overlap by more than half because the client publishes little office-specific text; send office details to differentiate them.",
+        "The promise. None was supplied; the hero uses a line from your home page. Tell us the one sentence a visitor must believe.",
             "Accent colour: the brief gave none and Client Command could not measure the site. The live stylesheet uses blue #003892 for headings and links, deep blue #00143b, and a lime #9ad32a on the Free Assessment and Careers buttons; the lime is used as the accent and the blues as the deep colours. Confirm which is primary.",
             "Type: your site uses Poppins, which these previews ship. Corners were read from the stylesheet (6px cards, pill buttons); the branding measure was empty.",
             "Photography: the corridor, lobby, touch panel, demo room, wide-format and meeting room images are from your own home page. Several are 900px wide and may need larger originals. Confirm permission to reuse every photograph. The support card now uses a framed page screenshot in place of a stock-looking headset photo. Four others are press-release graphics with text.",

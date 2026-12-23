@@ -1,91 +1,91 @@
 {
  "showcase": {
-  "score": 17,
+  "score": 18,
   "lines": {
    "1": 2,
    "2": 2,
    "3": 2,
-   "4": 1,
-   "5": 1,
+   "4": 2,
+   "5": 2,
    "6": 2,
    "7": 2,
-   "8": 2,
+   "8": 1,
    "9": 2,
    "10": 1
   },
   "weakest": [
    {
-    "slice": 2,
-    "what": "The eight-service wheel is overcrowded. The bottom labels for Output Management and Integrated Solutions and Print Security run together, and the adjacent list repeats the same information.",
-    "fix": "Shorten the wheel labels to service names such as 'Output Management' and 'Print Security', retaining the full descriptions in the adjacent service panel."
-   },
-   {
-    "slice": 2,
-    "what": "The smiling headset operator in the existing-customer card reads as generic call-centre stock imagery, unlike the more distinctive office photography surrounding it.",
-    "fix": "Replace the headset portrait with a labelled Client Portal preview showing the supplies, invoices and service-request options described in the card."
-   },
-   {
     "slice": 1,
-    "what": "The first statistic reads '40,000 Customers served, nearly', leaving the qualification stranded on its own line on both desktop and phone.",
-    "fix": "Place 'Nearly' above the numeral and use 'Customers served' as the caption below it."
+    "what": "The Chicago Cubs endorsement is the most distinctive customer proof on the page, but it sits under the generic heading \u201cWhat customers say about our service\u201d alongside two more testimonials. The strongest story gets diluted.",
+    "fix": "Make the Cubs endorsement the single featured proof, with a headline about managing game-day printing at Wrigley Field, and move the other two testimonials to the case studies page."
+   },
+   {
+    "slice": 2,
+    "what": "The eight-service wheel repeats the adjacent eight-item list, and several wedge labels are cramped. \u201cOutput Management and Integrated Solutions\u201d is particularly difficult to scan.",
+    "fix": "Shorten the wheel labels to service categories and reserve the full service names for the adjacent list."
    },
    {
     "slice": 3,
-    "what": "The closing 'Talk to your regional team' section loses the specificity established by the office directory and leaves a large empty area beneath the phone button.",
-    "fix": "Replace the generic introductory copy with a compact assessment summary covering the 30-minute visit, the equipment reviewed and the local consultant who responds."
+    "what": "All eight office addresses appear again beside the assessment form shortly after the full regional map and office directory. The repetition makes the closing section feel like a second directory rather than an invitation to talk.",
+    "fix": "Replace the repeated address grid with one \u201cFind your nearest GFC office\u201d link back to the regional map and a short explanation of who responds to assessment requests."
+   },
+   {
+    "slice": 1,
+    "what": "The utility navigation displays 800.333.5905 twice consecutively, once with \u201cCall\u201d and once in bold.",
+    "fix": "Keep a single bold \u201cCall 800.333.5905\u201d link."
    }
   ],
   "wow": [
-   "The full-bleed photographic hero, Clean's side-by-side composition and Press's centred editorial composition are unmistakably different even with the logos covered.",
-   "The navy-to-lime contrast gives the statistics immediate impact, and the restrained curves, hairlines and italic accents create a consistent visual signature.",
-   "The attributed Chicago Cubs endorsement is credible, memorable proof placed early enough to influence the visit.",
-   "The three customer pathways have aligned buttons and genuinely useful details, especially the 12-to-63-month leasing terms and in-house financing since 1974.",
-   "The 390px layout preserves the complete hero headline, a generous assessment button and readable statistics without visible horizontal overflow.",
-   "The eight-office directory makes the regional positioning tangible. This is a page the owner could confidently show customers."
+   "The full-bleed corridor hero gives Showcase a genuinely different composition from Clean\u2019s split layout and Press\u2019s centered editorial cover. All three are distinguishable without their logos.",
+   "The lime figures against the deep navy statistics band make nearly 40,000 customers, 70 years and the Canon ranking immediately legible. The named states give the regional claim substance.",
+   "The curved lime hairline, italic emphasis and alternating light and dark grounds create a consistent visual identity across a long page without interfering with the typography.",
+   "The three customer-path cards distinguish assessment, existing-customer support and GFC Leasing with useful specifics, including the 30-minute assessment and in-house financing since 1974.",
+   "The 390px view preserves the complete hero headline, a generous assessment button, centered dealer names and readable statistics without visible horizontal overflow."
   ]
  },
  "clean": {
-  "score": 16,
+  "score": 18,
   "lines": {
    "1": 2,
    "2": 2,
    "3": 2,
-   "4": 1,
-   "5": 1,
+   "4": 2,
+   "5": 2,
    "6": 2,
-   "7": 1,
-   "8": 2,
+   "7": 2,
+   "8": 1,
    "9": 2,
    "10": 1
   },
   "weakest": [
    {
-    "slice": 3,
-    "what": "The Education tab leaves the entire right half of its content area vacant. The strongest industry-specific fact, more than 4,000 educational institutions and school districts, is buried in a small paragraph.",
-    "fix": "Move the 4,000+ figure into a prominent right-hand stat panel opposite the Education description and benefits."
-   },
-   {
     "slice": 2,
-    "what": "The 'More ways we help' cards feel like a generic technology-services template. The smiling face for Managed Voice and empty glass corridor for Managed IT communicate little about what GFC actually delivers.",
-    "fix": "Replace the generic portrait and corridor with service-specific equipment or interface imagery, and give each card a concrete GFC service detail beneath its title."
+    "what": "The Packers walkthrough repeats the same information three times: the step summary, the expanded description and the 'What it included' bullets. The genuinely distinctive detail about delivering around the NFL schedule is buried in step three.",
+    "fix": "Lead the expanded panel with the NFL scheduling constraint and explain how GFC phased equipment deliveries around it. Remove the repetitive checklist."
    },
    {
     "slice": 1,
-    "what": "The first statistic reads '40,000 Customers served, nearly', leaving the qualifier stranded on its own line and making the number sound awkward and potentially misleading.",
-    "fix": "Place 'Nearly' above the 40,000 figure and use 'Customers served' as the complete caption below it."
+    "what": "The stat band's source, 'Figures as stated on the Gordon Flesch Company website,' is too broad to substantiate the prominent #1 independent Canon dealer claim. The accompanying 'Canon dealer ranking' caption adds no verifiable detail.",
+    "fix": "Replace the generic ranking caption with a linked, dated attribution to the specific ranking, or remove the #1 claim until confirmed."
    },
    {
-    "slice": 2,
-    "what": "The italic underline treatment stretches across entire phrases such as 'any size of business' and 'came together', weakening the intended single-word signature. The lime rules also sit very close to descending letters.",
-    "fix": "Restrict the italic underline to one emphasis word per headline and increase its offset so descenders clear the rule."
+    "slice": 1,
+    "what": "'Hassle-free print management, run for you' and the paragraph about getting back to what your team does best could belong to almost any managed print provider. The useful service details are relegated to bullets beneath the photograph.",
+    "fix": "Lead with 'Fixed monthly payments. Supplies replenished. Printers maintained.' and use the supporting copy to explain GFC's preventive checks and follow-me printing."
+   },
+   {
+    "slice": 1,
+    "what": "The desktop utility bar displays 800.333.5905 twice in immediate succession, making the otherwise restrained header look unfinished.",
+    "fix": "Keep one labelled 'Call 800.333.5905' link and remove the duplicate number."
    }
   ],
   "wow": [
-   "The clean split-screen hero, Showcase's full-bleed photographic hero and Press's centred editorial composition are genuinely distinguishable without their logos.",
-   "The navy statistics band with oversized lime figures gives the page a memorable visual anchor and remains legible in the stacked phone layout.",
-   "The named Chicago Cubs testimonial and Green Bay Packers rollout timeline give GFC unusually strong regional credibility. The Packers delivery schedule tied to the NFL season is particularly distinctive.",
-   "The 390px presentation preserves the headline hierarchy, comfortable assessment button and neatly centred dealer list without visible horizontal clipping.",
-   "The alternating service layouts, testimonial, timeline and photographic card row sustain visual rhythm across a long homepage."
+   "The three directions genuinely differ in composition: Clean uses a split hero, Showcase overlays a full-width photograph, and Press centres an editorial headline above a framed photograph.",
+   "The navy statistics band with oversized lime figures creates a strong visual interruption and makes the company's regional scale immediately understandable.",
+   "The named Chicago Cubs testimonial and Green Bay Packers project give the page a distinctly Midwestern identity that competitors cannot simply borrow.",
+   "The 390px layout preserves the headline hierarchy, provides a comfortably sized assessment button and centres the incomplete final row of dealer names without visible clipping.",
+   "The labelled Managed Voice and Education placeholders are deliberately composed, appropriately sized and consistent with the visual identity.",
+   "The final contact section earns its 'regional team' headline by displaying eight actual office locations alongside the assessment form."
   ]
  },
  "press": {
@@ -93,43 +93,43 @@
   "lines": {
    "1": 2,
    "2": 2,
-   "3": 2,
-   "4": 1,
+   "3": 1,
+   "4": 2,
    "5": 1,
    "6": 2,
-   "7": 2,
+   "7": 1,
    "8": 2,
    "9": 2,
-   "10": 1
+   "10": 2
   },
   "weakest": [
    {
-    "slice": 2,
-    "what": "The awards photograph has a caption embedded in the image that is visibly cut off at both edges. It makes the family-company feature look carelessly repurposed.",
-    "fix": "Crop out the embedded caption and set the names as a properly wrapped editorial caption beneath the photograph."
-   },
-   {
-    "slice": 2,
-    "what": "The eight awards cards repeat near-identical circular badges and mostly 2023 listings. Immediately after the statistics band, this feels like a credentials inventory rather than a compelling reason to choose GFC.",
-    "fix": "Condense the grid into one row of four distinctions, prioritizing the ten consecutive Canon awards, Lexmark recognition, Ricoh certification and 2026 ENX listing."
+    "slice": 1,
+    "what": "The wide desktop hero photograph cuts through both men's heads. The phone version shows how much better the same photograph works with both faces intact.",
+    "fix": "Reposition the desktop crop toward the top of the source image so both heads have breathing room above them."
    },
    {
     "slice": 1,
-    "what": "The Cubs headline leaves 'moving' stranded on its own line on both desktop and phone. The first and third result cards also promote the vague words 'Fewer' and 'Badge' as if they were comparable to numerical results.",
-    "fix": "Retitle the feature 'How the Cubs simplified game-day printing' and give the two qualitative cards meaningful labels such as 'Smaller fleet' and 'Badge release'."
+    "what": "The lime underline beneath \u201cindependent\u201d collides with the following headline line, particularly over \u201cvoice and IT.\u201d The signature detail compromises the most important typography on the page.",
+    "fix": "Increase the hero headline's line spacing and pull the underline closer to the italic word so it clears the next line on desktop and phone."
    },
    {
-    "slice": 1,
-    "what": "The Managed Voice Services headset portrait and blurred Print Security scene feel like generic technology advertising alongside the much more distinctive GFC and Cubs material.",
-    "fix": "Give each service tile a short, concrete outcome drawn from the page, starting with 'Release print jobs with a staff badge' for Print Security."
+    "slice": 3,
+    "what": "The contact section repeats all eight office addresses immediately after the regional directory, making the closing conversion section feel like a second directory.",
+    "fix": "Replace the repeated address grid with a single \u201cFind your nearest office\u201d link back to the regional map and directory."
+   },
+   {
+    "slice": 2,
+    "what": "The awards cards, supplementary awards list, regional directory and subsequent authorized-dealer list create a long run of small, list-heavy content on nearly identical cream backgrounds.",
+    "fix": "Move the authorized-dealer list directly beneath the awards cards and consolidate the supplementary awards into one link to the GFC Difference page."
    }
   ],
   "wow": [
-   "The centered editorial hero, framed photograph and warm paper ground give Press a genuinely different composition from Showcase's full-bleed image and Clean's split hero.",
-   "The Wrigley Field case study appears immediately after the hero. Steven Inman's attributed quotation and the 200,000-plus seasonal print figure make the company's capabilities tangible.",
-   "The lime figures against the deep navy statistics band are exceptionally legible and provide a strong visual change of pace.",
-   "The 390px layout preserves the editorial character, keeps the headline and photograph within the column, and gives the primary assessment button a comfortable touch target.",
-   "The regional office directory, named cities and individual addresses substantiate the Midwest positioning rather than leaving it as a marketing claim."
+   "The centered editorial headline, double hairline, framed photograph and italic caption establish a genuinely distinct Press direction, unlike Showcase's full-bleed overlay or Clean's split-screen layout.",
+   "The Wrigley Field case study earns its prominent position. Steven Inman's attributed quotation, 200,000-plus seasonal print volume and badge-release detail make the managed-print proposition tangible.",
+   "The navy statistics band delivers excellent contrast and a clear numerical hierarchy, with the six-state footprint and independent Canon dealer ranking giving it company-specific substance.",
+   "The 390px layout preserves the editorial character without clipping the headline or crowding the assessment button. The case-study cards stack cleanly.",
+   "The six-service grid is complete and balanced, and the explicitly labelled Managed Voice Services placeholder fits the established tile treatment."
   ]
  }
 }
