@@ -183,7 +183,13 @@ def cmd_finish(build_id: str, slug: str, out_dir: str, zip_path: str) -> None:
         summary["pages" if os.path.splitext(rel)[1].lower() in {".html", ".htm"} else "assets"] += 1
     try:
         cfg = json.load(open(os.path.join(ROOT, "brands", f"{slug}.build.json"), encoding="utf-8"))
-        summary["themes"], summary["recommend"], summary["roles"] = cfg.get("themes"), cfg.get("recommend"), cfg.get("roles")
+        summary["themes"], summary["recommend"], summary["roles"] = cfg.get("themes"), None, cfg.get("roles")
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        # the art director's marks out of 20 for each direction (scripts/astra_review.py), shown on the build row
+        ar = json.load(open(os.path.join(ROOT, "brands", f"{slug}.astra.json"), encoding="utf-8"))
+        summary["rubric"] = {k: v.get("score") for k, v in ar.items() if isinstance(v, dict) and v.get("score") is not None}
     except Exception:  # noqa: BLE001
         pass
     try:
