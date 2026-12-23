@@ -130,7 +130,7 @@
      [
       "Information",
       "Indianapolis IT Support",
-      "Help desk, remote and on-site support, with a 24 hour response from the Customer Care Center.",
+      "Help desk, remote and on-site support, with a Customer Care Center that responds right away.",
       "Open the page",
       "services/it-support.html"
      ]
@@ -581,7 +581,7 @@
     "alt": false,
     "eyebrow": "Information",
     "heading": "Before you run it",
-    "body": "Plan about five minutes. VAF's page lists two requirements: Active Directory, and a Windows 7 or higher machine, 32 or 64 bit. As VAF's page puts it, just download the install and run it.",
+    "body": "VAF's page lists two requirements: Active Directory, and a Windows 7 or higher machine, 32 or 64 bit. As VAF's page puts it, just download the install and run it.",
     "bullets": []
    },
    {
@@ -1298,7 +1298,7 @@
     "alt": false,
     "eyebrow": "Information",
     "heading": "Support Hours",
-    "body": "Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST, and responds within 24 hours. Call (317) 634-2913, toll-free (800) 467-7474, or email itsupport@vanausdall.com.",
+    "body": "Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST, and responds right away. Call (317) 634-2913, toll-free (800) 467-7474, or email itsupport@vanausdall.com.",
     "bullets": []
    },
    {
@@ -1346,7 +1346,7 @@
      ],
      [
       "What are the support hours?",
-      "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST and responds within 24 hours."
+      "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST and responds right away."
      ],
      [
       "How do I contact IT support?",
@@ -2529,93 +2529,39 @@
     "type": "detail",
     "alt": false,
     "eyebrow": "Communication",
-    "heading": "Integrated Speech Recognition",
-    "body": "Both front-end (client) and back-end (server) speech recognition can be combined and deployed in many different scenarios to suit individual requirements. Both combinations also retain all the workflow management features that make Winscribe so powerful. Authors can review their own reports before and/or after they are transcribed, or have them reviewed by others.",
+    "heading": "Voice processing, digital dictation and speech recognition",
+    "body": "Van Ausdall & Farrar’s Voice Processing, Digital Dictation and Speech Recognition technology solutions date back to 1914. So it’s safe to say we have the region’s most experienced team, delivering automation with advanced technological features such as voice speech system recognition, automated distribution and report workflows that address fast ROI and drive down total cost of ownership. Our goal is to implement a front-end solution that helps you address the bottom-line benefit.",
     "bullets": []
    },
    {
     "type": "detail",
     "alt": true,
     "eyebrow": "Communication",
-    "heading": "Client-side Speech Recognition",
-    "body": "Using Winscribe to process speech recognition locally allows authors to:",
-    "bullets": [
-     "Access and correct text immediately for on-the-spot sign-off and printing or emailing of reports",
-     "Review and complete reports online, even when transcriptionists are not available",
-     "Watch the recognition happen, or hide it until they wish to review it",
-     "Choose not to use recognition, so the dictation goes to manual typing",
-     "Format text as they dictate or use voice commands to edit",
-     "Make spoken changes and additions anywhere in the document",
-     "Use recognition offline and synchronize with the server later",
-     "Mark each report as corrected, partially corrected or uncorrected"
-    ]
+    "heading": "",
+    "body": "For the first 70 years of our history, we serviced the healthcare and legal industries exclusively. Today, we continue to design HIPAA-compliant solutions for healthcare companies, hospitals and specialty care facilities as well as sole proprietor and enterprise law firms. In addition, professionals in law enforcement, court room recording and automatic business meeting transcription seek our complete line of enterprise class voice recognition and text technology solutions. Our long standing relationships with well-known manufacturers like M*Modal, SpeechMotion, Winscribe, Dragon Speak, Olympus, Philips and VIQ Solutions help make our speech voice processing and speech recognition system solutions 112 years above the rest.",
+    "bullets": []
    },
    {
     "type": "detail",
     "alt": false,
     "eyebrow": "Communication",
-    "heading": "Server-side Speech Recognition",
-    "body": "The server-side solution is highly scalable. It runs on any size site, from one dictation server to several, and recognition is processed centrally before reports go to transcriptionists or back to the author.",
-    "bullets": [
-     "Authors require no extra training",
-     "Recognition integrates into your Winscribe solution",
-     "Transcription is handled in one place by professional transcriptionists",
-     "Large reports can be batch worked on a server and corrected internally or externally",
-     "Minimal impact on client PC performance, so no expensive upgrades to client hardware",
-     "Authors can use the wide range of input devices that work with Winscribe"
-    ]
+    "heading": "",
+    "body": "The artistry of voice processing and words recognition are a very detailed discipline of creating documentation suitable for sophisticated information technology management systems and designed to deliver automatic correction based on voice recognition. Using templates customized for different industries, our voice processing solutions compute electronic medical records (EMR) and other highly regulated documents with state-of-the-art precision.",
+    "bullets": []
    },
    {
     "type": "detail",
     "alt": true,
     "eyebrow": "Communication",
-    "heading": "Features that raise recognition rates",
+    "heading": "Our services include",
     "body": "",
     "bullets": [
-     "Over 300,000 active words in the dictionary",
-     "Vocabularies in US, UK, Australian, Indian and SE Asian English, German, Spanish, French, Italian, Dutch and more",
-     "Text to audio synchronization, with words in the text linked to words in the audio",
-     "Acoustic models refined for each individual author",
-     "Personal dictionaries authors can add to, train and manage",
-     "Macros that insert a commonly repeated block of text from one word or sentence",
-     "Microsoft Word templates that format corrected text and link to the job type",
-     "160 words per minute recognition rate",
-     "Scalable to over 120 million lines of recognized text per author"
-    ]
-   },
-   {
-    "type": "faq",
-    "alt": true,
-    "heading": "Questions about Winscribe speech recognition",
-    "items": [
-     [
-      "What is Winscribe speech recognition?",
-      "It is speech recognition built into the Winscribe dictation system. It can run on the author's PC, on a server after dictation, or both together."
-     ],
-     [
-      "What is the difference between front-end and server-side recognition?",
-      "Front-end recognition runs on each author's PC, so the author can view and edit the text as they dictate. Server-side recognition runs after the dictation is finished and sends reports to a transcriptionist or back to the author."
-     ],
-     [
-      "Do authors need training for server-side recognition?",
-      "No extra training is required for server-side recognition. Authors dictate as before."
-     ],
-     [
-      "Can authors use recognition offline?",
-      "Yes. With client-side recognition they can work offline and synchronize with the server later."
-     ],
-     [
-      "How large is the vocabulary?",
-      "More than 300,000 active words, with vocabularies in US, UK, Australian and Indian English, German, Spanish, French, Italian, Dutch and more."
-     ],
-     [
-      "What if there is no transcriptionist available?",
-      "Authors can review and complete reports online themselves, and can mark them corrected, partially corrected or uncorrected."
-     ],
-     [
-      "Who has VAF served with dictation?",
-      "VAF says its dictation, voice processing and speech recognition work goes back to 1914. For its first 70 years it served healthcare and legal exclusively."
-     ]
+     "SpeechMotion",
+     "Dictation",
+     "Voice Recognition",
+     "Court Recording",
+     "Voice Capture",
+     "Voice Workflow"
     ]
    },
    {
@@ -2848,7 +2794,7 @@
      [
       "Process",
       "Document Management",
-      "Forms processing, content management, scanning and finishing from one team.",
+      "Forms processing, content management and scanning from one team.",
       "Open the page",
       "services/document-management.html"
      ]
@@ -3172,7 +3118,7 @@
     "alt": false,
     "eyebrow": "After the clips",
     "heading": "Where to turn when a clip does not answer it",
-    "body": "If a clip does not cover your question, existing customers can use the Customer Care Center, where the Customer Care Center responds within 24 hours, Monday through Friday, 7:00am to 5:00pm. Your VAF project manager can also pass on a suggestion for a new video.",
+    "body": "If a clip does not cover your question, existing customers can use the Customer Care Center, where the Customer Care Center responds right away, Monday through Friday, 7:00am to 5:00pm. Your VAF project manager can also pass on a suggestion for a new video.",
     "bullets": [
      "Request support through the Customer Care Center",
      "Ask your VAF project manager for a new clip",
@@ -3974,7 +3920,7 @@
      ],
      [
       "Which software does VAF use?",
-      "VAF's page refers to its industry-leading software partners. See its document management pages for OnBase, Square 9 Smart Search and Kofax."
+      "VAF's page refers to its industry-leading software partners. See its document management pages for OnBase and Square 9 Smart Search."
      ]
     ]
    },
@@ -4455,8 +4401,8 @@
   ]
  },
  "services/automated-forms-processing.html": {
-  "title": "Automated Forms Processing with Kofax | VAF Indiana",
-  "description": "Kofax intelligent capture and exchange from VAF: capture, classify, extract and route forms and documents into your existing business applications.",
+  "title": "Automated Forms Processing | VAF Indiana",
+  "description": "Intelligent capture and exchange from VAF: capture, classify, extract and route forms and documents into your existing business applications.",
   "sections": [
    {
     "type": "hero",
@@ -4482,7 +4428,7 @@
     "alt": false,
     "eyebrow": "Process",
     "heading": "From paper and email to your applications",
-    "body": "Forms processing means taking documents in any format, reading them and sending the data into the systems that run the business. VAF provides Kofax software for capture and exchange, working directly with existing applications and IT platforms.",
+    "body": "Forms processing means taking documents in any format, reading them and sending the data into the systems that run the business. VAF provides software for capture and exchange, working directly with existing applications and IT platforms.",
     "bullets": []
    },
    {
@@ -4490,15 +4436,15 @@
     "alt": true,
     "eyebrow": "Process",
     "heading": "Intelligent Capture & Exchange",
-    "body": "Van Ausdall & Farrar is proud to provide Indiana with Kofax’s Intelligent Capture & Exchange products. These products allow you to work directly with your existing business applications and IT platforms to automate the capture and exchange of documents and information. Kofax solutions, products and technologies improve the speed, cost, accuracy and efficiency of your business processes and transactions by enabling your organization to exchange information automatically with anyone, anywhere, in any format.",
+    "body": "Van Ausdall & Farrar is proud to provide Indiana with Intelligent Capture & Exchange products. These products allow you to work directly with your existing business applications and IT platforms to automate the capture and exchange of documents and information. These solutions, products and technologies improve the speed, cost, accuracy and efficiency of your business processes and transactions by enabling your organization to exchange information automatically with anyone, anywhere, in any format.",
     "bullets": []
    },
    {
     "type": "detail",
     "alt": false,
     "eyebrow": "Process",
-    "heading": "Kofax Capture",
-    "body": "Kofax Capture, formerly Ascent Capture, accelerates business processes by collecting documents and forms, transforming them into accurate, retrievable information, and delivering it all into your business applications and databases.",
+    "heading": "Intelligent Capture",
+    "body": "Intelligent Capture, formerly Ascent Capture, accelerates business processes by collecting documents and forms, transforming them into accurate, retrievable information, and delivering it all into your business applications and databases.",
     "bullets": []
    },
    {
@@ -4506,7 +4452,7 @@
     "alt": true,
     "eyebrow": "Process",
     "heading": "Ascent Xtrata Pro",
-    "body": "Ascent Xtrata Pro adds comprehensive document classification and data extraction to Kofax Capture. It automates document processing work that was done manually, cutting costs while speeding the flow and improving accuracy.",
+    "body": "Ascent Xtrata Pro adds comprehensive document classification and data extraction to Intelligent Capture. It automates document processing work that was done manually, cutting costs while speeding the flow and improving accuracy.",
     "bullets": []
    },
    {
@@ -4514,15 +4460,15 @@
     "alt": false,
     "eyebrow": "Process",
     "heading": "INDICIUS",
-    "body": "INDICIUS is a suite of customizable software modules that intelligently automates the classification, sorting and separation of paper and electronic documents, and the extraction and validation of information they contain. It can extend the capabilities of Kofax Capture or function as a stand-alone application.",
+    "body": "INDICIUS is a suite of customizable software modules that intelligently automates the classification, sorting and separation of paper and electronic documents, and the extraction and validation of information they contain. It can extend the capabilities of Intelligent Capture or function as a stand-alone application.",
     "bullets": []
    },
    {
     "type": "detail",
     "alt": true,
     "eyebrow": "Process",
-    "heading": "Kofax Communication Server",
-    "body": "The Kofax Communication Server, formerly TOPCALL Communication Server, coordinates and performs the automated exchange of information by integrating inbound and outbound communication channels. It links virtually any device such as MFPs and phone systems, media types like email, fax, SMS, MMS, voicemail and telex, and applications such as SAP, IBM Web Sphere MQ and Kofax Capture products. Organizations can exchange information in the formats most appropriate for their customers and partners, enable intelligent routing and trace information for compliance purposes.",
+    "heading": "Communication Server",
+    "body": "The Communication Server, formerly TOPCALL Communication Server, coordinates and performs the automated exchange of information by integrating inbound and outbound communication channels. It links virtually any device such as MFPs and phone systems, media types like email, fax, SMS, MMS, voicemail and telex, and applications such as SAP, IBM Web Sphere MQ and Intelligent Capture products. Organizations can exchange information in the formats most appropriate for their customers and partners, enable intelligent routing and trace information for compliance purposes.",
     "bullets": []
    },
    {
@@ -4530,7 +4476,7 @@
     "alt": false,
     "eyebrow": "Process",
     "heading": "Front-end and image tools",
-    "body": "Kofax also supplies software that sits at the point of entry into a workflow.",
+    "body": "The same product family also includes software that sits at the point of entry into a workflow.",
     "bullets": [
      "Document Exchange Server: document-driven process automation that captures documents in any format and routes them to the systems that drive key processes",
      "Document Scan Server: scans documents at the point of entry, with secure scanner connectivity and centralized management",
@@ -4548,19 +4494,19 @@
      ],
      [
       "Which software does VAF use?",
-      "Kofax Intelligent Capture and Exchange products, including Kofax Capture, Ascent Xtrata Pro, INDICIUS and the Kofax Communication Server."
+      "Intelligent Capture and Exchange products, including Intelligent Capture, Ascent Xtrata Pro, INDICIUS and the Communication Server."
      ],
      [
-      "What does Kofax Capture do?",
+      "What does Intelligent Capture do?",
       "It collects documents and forms, turns them into accurate, retrievable information and delivers the data into your business applications and databases."
      ],
      [
       "What does INDICIUS add?",
-      "It is a suite of modules that automates classification, sorting and separation of paper and electronic documents, and extraction and validation of the information in them. It can extend Kofax Capture or run on its own."
+      "It is a suite of modules that automates classification, sorting and separation of paper and electronic documents, and extraction and validation of the information in them. It can extend Intelligent Capture or run on its own."
      ],
      [
       "Can it handle fax, email and text messages?",
-      "The Kofax Communication Server links MFPs and phone systems with media types such as email, fax, SMS, MMS, voicemail and telex, and applications such as SAP and IBM WebSphere MQ."
+      "The Communication Server links MFPs and phone systems with media types such as email, fax, SMS, MMS, voicemail and telex, and applications such as SAP and IBM WebSphere MQ."
      ],
      [
       "Why does image quality matter?",
@@ -4584,7 +4530,7 @@
      [
       "Process",
       "Document Management",
-      "Forms processing, content management, scanning and finishing from one team.",
+      "Forms processing, content management and scanning from one team.",
       "Open the page",
       "services/document-management.html"
      ],
@@ -4979,8 +4925,7 @@
     "bullets": [
      "See open roles on the careers page",
      "Watch the careers film",
-     "Read how VAF started in 1914",
-     "Take the virtual site visit"
+     "Read how VAF started in 1914"
     ]
    },
    {
@@ -5040,13 +4985,6 @@
      ],
      [
       "Company",
-      "Virtual Site Visit",
-      "A short video tour of VAF for visitors who cannot stop by.",
-      "Open the page",
-      "virtualsitevisit.html"
-     ],
-     [
-      "Company",
       "Locations",
       "Indianapolis, Fort Wayne and Evansville offices.",
       "Open the page",
@@ -5066,7 +5004,7 @@
  },
  "downloads.html": {
   "title": "Driver and Documentation Downloads | Van Ausdall & Farrar",
-  "description": "Links to manufacturer driver pages, manuals and self-paced training for Ricoh, Canon, HP, scanners and phone systems, from Van Ausdall & Farrar.",
+  "description": "Links to manufacturer driver pages, manuals and self-paced training for Canon, HP, scanners and phone systems, from Van Ausdall & Farrar.",
   "sections": [
    {
     "type": "hero",
@@ -5102,8 +5040,6 @@
     "heading": "Copier & Printer Services",
     "body": "",
     "bullets": [
-     "Ricoh drivers, specifications and “how to” self-help",
-     "Online interactive Ricoh training",
      "Canon drivers and specifications",
      "HP drivers and product manuals"
     ]
@@ -5152,7 +5088,7 @@
     "alt": true,
     "eyebrow": "Still stuck",
     "heading": "When a download is not enough",
-    "body": "Existing customers can use the Customer Care Center to request support, order supplies or reach IT support. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours.",
+    "body": "Existing customers can use the Customer Care Center to request support, order supplies or reach IT support. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away.",
     "bullets": [
      "Request support from the Customer Care Center",
      "Watch the Mitel Connect training clips",
@@ -5165,10 +5101,6 @@
     "alt": true,
     "heading": "Questions about driver and documentation downloads",
     "items": [
-     [
-      "Where can I find Ricoh drivers?",
-      "This page links Ricoh drivers, specifications and how-to self-help, plus online interactive Ricoh training."
-     ],
      [
       "Where can I find Canon and HP drivers?",
       "This page links Canon drivers and specifications and HP drivers and product manuals."
@@ -5319,7 +5251,7 @@
      ],
      [
       "RingCentral",
-      "Customer Delivery Partner Certified."
+      "Certified Delivery Partner."
      ],
      [
       "8x8",
@@ -5339,7 +5271,7 @@
     "items": [
      [
       "Canon",
-      "imageRUNNER ADVANCE copiers and multifunction printers."
+      "imageFORCE copiers and multifunction printers."
      ],
      [
       "Kyocera",
@@ -5373,10 +5305,6 @@
       "Smart Search document management."
      ],
      [
-      "Kofax",
-      "Intelligent capture and exchange for automated forms processing."
-     ],
-     [
       "OPEX, Fujitsu and Canon",
       "Production scanners for the Document Conversion Center."
      ]
@@ -5401,7 +5329,7 @@
      ],
      [
       "Which partners does VAF use for document management?",
-      "OnBase by Hyland, Square 9 Smart Search and Kofax for capture and forms, with OPEX, Fujitsu and Canon production scanners for the Document Conversion Center."
+      "OnBase by Hyland and Square 9 Smart Search, with intelligent capture for forms, with OPEX, Fujitsu and Canon production scanners for the Document Conversion Center."
      ],
      [
       "How does VAF choose its partners?",
@@ -5443,7 +5371,7 @@
      [
       "Process",
       "Document Management",
-      "Forms processing, content management, scanning and finishing from one team.",
+      "Forms processing, content management and scanning from one team.",
       "Open the page",
       "services/document-management.html"
      ]
@@ -5766,186 +5694,9 @@
    }
   ]
  },
- "virtualsitevisit.html": {
-  "title": "Virtual Site Visit | Van Ausdall & Farrar Indiana",
-  "description": "Tour Van Ausdall & Farrar online: a customer's view, VAF's technical capabilities, a technology consultant and a story about its people.",
-  "sections": [
-   {
-    "type": "hero",
-    "layout": "centered",
-    "eyebrow": "About",
-    "heading": "Van Ausdall & Farrar Virtual Site Visit",
-    "subhead": "We know it’s difficult for you to come see our facility today, so we put this page together to make sure you’re able to visit us. Van Ausdall & Farrar is a great company with wonderful people that all work with a common daily purpose.",
-    "primary": {
-     "label": "Schedule a consultation",
-     "href": "contact.html"
-    },
-    "secondary": {
-     "label": "Take the assessment",
-     "href": "technology-strength-assessment.html"
-    },
-    "image": "assets/gen-hq-1200.jpg",
-    "image_alt": "Virtual Site Visit for Indiana",
-    "image_w": 1200,
-    "image_h": 800
-   },
-   {
-    "type": "detail",
-    "alt": false,
-    "eyebrow": "About",
-    "heading": "Welcome to Van Ausdall & Farrar for your Virtual Site Visit!",
-    "body": "We’ve put together some content below for you to look at. It’ll take just a few minutes of your day. Let’s start with one of our customers giving you a quick tour. Next up we’d like you to learn a little about our technical capabilities. Our company is full our smart people that are certified in our four major disciplines; Print, Information, Communication and Process. One of the most important investments we can make in your business is to provide great technology consultants that can help you craft solutions to help you grow and compete. They’re your partner and help you focus on your core business by looking out for you. Here’s a technology consultant to tell you how we can help assess your business needs.",
-    "bullets": []
-   },
-   {
-    "type": "video",
-    "id": "vsv-customer",
-    "alt": true,
-    "eyebrow": "A customer's quick tour",
-    "heading": "A customer gives you a quick tour",
-    "intro": "",
-    "youtube": "-uSpPFjVJs0",
-    "title": "Tim Hornung Testimonial",
-    "caption": "VAF's own video, from vanausdall.com"
-   },
-   {
-    "type": "video",
-    "id": "vsv-capabilities",
-    "alt": false,
-    "eyebrow": "Our technical capabilities",
-    "heading": "Smart people, certified in four disciplines",
-    "intro": "Our company is full of smart people certified in our four major disciplines: print, information, communication and process.",
-    "youtube": "niFVn-yapBk",
-    "title": "Van Ausdall & Farrar - Cybersecurity Solutions",
-    "caption": "VAF's own video, from vanausdall.com"
-   },
-   {
-    "type": "video",
-    "id": "vsv-assessment",
-    "alt": true,
-    "eyebrow": "Your business needs",
-    "heading": "How we assess your business needs",
-    "intro": "A technology consultant explains how we can help assess your business needs.",
-    "youtube": "XrueLsFUbeE",
-    "title": "Van Ausdall & Farrar - Technology Strength Assessment",
-    "caption": "VAF's own video, from vanausdall.com"
-   },
-   {
-    "type": "video",
-    "id": "vsv-people",
-    "alt": false,
-    "eyebrow": "Our people",
-    "heading": "A quick story about our people",
-    "intro": "The important people who take care of your investments every day stay with us for a long time.",
-    "youtube": "v9Nn__N-kQA",
-    "title": "Working at Van Ausdall & Farrar",
-    "caption": "VAF's own video, from vanausdall.com"
-   },
-   {
-    "type": "detail",
-    "alt": true,
-    "eyebrow": "What you will see",
-    "heading": "Four short videos",
-    "body": "The visit takes only a few minutes. It is built from four videos in a sensible order.",
-    "bullets": [
-     "A customer gives a quick tour",
-     "VAF's technical capabilities across Print, Information, Communication and Process",
-     "A technology consultant explains how VAF assesses your business needs",
-     "A short story about VAF's people and why they stay"
-    ]
-   },
-   {
-    "type": "faq",
-    "alt": true,
-    "heading": "Questions about the virtual site visit",
-    "items": [
-     [
-      "What is the virtual site visit?",
-      "It is a short online tour of Van Ausdall & Farrar for people who cannot visit in person. It uses four videos."
-     ],
-     [
-      "How long does it take?",
-      "Just a few minutes."
-     ],
-     [
-      "What will I see?",
-      "A customer's quick tour, VAF's technical capabilities, a technology consultant discussing how VAF assesses your needs and a story about VAF's people."
-     ],
-     [
-      "What are VAF's four disciplines?",
-      "Print, Information, Communication and Process. VAF's staff are certified in each."
-     ],
-     [
-      "Where is VAF headquartered?",
-      "At 6430 E 75th Street in Indianapolis, with offices in Fort Wayne and Evansville."
-     ],
-     [
-      "How long has VAF been in business?",
-      "Since 1914. VAF says the importance of that history is that the people who care for your investments stay with the company for a long time."
-     ]
-    ]
-   },
-   {
-    "type": "resources",
-    "alt": true,
-    "heading": "Keep exploring VAF",
-    "intro": "Pages that go further than the tour.",
-    "items": [
-     [
-      "Company",
-      "About Van Ausdall & Farrar",
-      "Since 1914, privately owned in Indianapolis.",
-      "Open the page",
-      "about.html"
-     ],
-     [
-      "Company",
-      "Careers at VAF",
-      "Open roles and what it is like to work at VAF.",
-      "Open the page",
-      "careers.html"
-     ],
-     [
-      "Company",
-      "Locations",
-      "Indianapolis, Fort Wayne and Evansville offices.",
-      "Open the page",
-      "locations.html"
-     ],
-     [
-      "Company",
-      "Case Studies",
-      "Customer results with numbers, from Tippecanoe to Johnson Memorial.",
-      "Open the page",
-      "case-studies.html"
-     ]
-    ]
-   },
-   {
-    "type": "detail",
-    "alt": true,
-    "eyebrow": "Visit in person",
-    "heading": "Where to find us",
-    "body": "The Indianapolis headquarters is at 6430 E 75th Street, Indianapolis, IN 46250, a 57,000 square foot building that opened in 2006 and houses the secure Document Conversion Center. VAF also has offices in Fort Wayne and Evansville.",
-    "bullets": [
-     "Call (317) 634-2913 to arrange a visit",
-     "Toll-free (800) 467-7474",
-     "Open Monday through Friday, 7:00am to 5:00pm"
-    ]
-   },
-   {
-    "type": "leadform",
-    "id": "consult",
-    "heading": "Prefer to talk it through?",
-    "body": "Ask a technology consultant about your needs, or arrange an in-person visit.",
-    "submit": "Talk to a consultant",
-    "note": "A person in VAF's Indianapolis office replies. Phone (317) 634-2913."
-   }
-  ]
- },
  "services/print-management-software.html": {
   "title": "Print Security and Accounting Software | VAF",
-  "description": "Print management software for Indiana offices: follow-me printing, mobile print, print accounting and cost control from Ricoh, Canon, PaperCut and more.",
+  "description": "Print management software for Indiana offices: follow-me printing, mobile print, print accounting and cost control from Canon, PaperCut and more.",
   "sections": [
    {
     "type": "hero",
@@ -6026,7 +5777,6 @@
     "heading": "Follow-me printing",
     "body": "",
     "bullets": [
-     "Ricoh FlexRelease CX Cloud Print Service",
      "PaperCut print management software",
      "Nuance Output Manager",
      "uniFLOW SMB"
@@ -6039,7 +5789,6 @@
     "heading": "Mobile print and tracking",
     "body": "",
     "bullets": [
-     "Ricoh FlexRelease CX",
      "PaperCut NG Professional client billing",
      "Nuance AutoStore",
      "uniFLOW Secure Mobile",
@@ -6053,7 +5802,6 @@
     "heading": "Print accounting",
     "body": "",
     "bullets": [
-     "Ricoh Device Manager NX",
      "PaperCut print management",
      "Nuance Output Manager",
      "uniFLOW Output Manager",
@@ -6067,7 +5815,6 @@
     "heading": "Print cost containment and security",
     "body": "",
     "bullets": [
-     "Ricoh Enhanced Lock Print NX",
      "Nuance Output Manager",
      "uniFLOW Output Manager",
      "Canon Universal Login Manager",
@@ -6095,7 +5842,6 @@
     "body": "Print management software works best alongside a managed fleet. VAF's free print assessment maps your devices, volumes and costs first, then the right software goes on top of the right devices.",
     "bullets": [
      "Start with the free print assessment",
-     "Match software to your Ricoh, Canon, Kyocera or HP fleet",
      "Add capture and workflow where paper still enters your processes",
      "Review reports regularly with your VAF team"
     ]
@@ -6111,19 +5857,19 @@
      ],
      [
       "What is follow-me printing?",
-      "Follow-me printing holds a print job until the sender authenticates at a device. VAF lists Ricoh FlexRelease CX Cloud Print Service, PaperCut, Nuance Output Manager and uniFLOW SMB among its follow-me solutions."
+      "Follow-me printing holds a print job until the sender authenticates at a device. VAF lists PaperCut, Nuance Output Manager and uniFLOW SMB among its follow-me solutions."
      ],
      [
       "Can it track printing costs by user or client?",
-      "Yes. VAF lists print accounting tools such as Ricoh Device Manager NX, PaperCut, Nuance Output Manager, uniFLOW Output Manager and Canon Advance Tracker."
+      "Yes. VAF lists print accounting tools such as PaperCut, Nuance Output Manager, uniFLOW Output Manager and Canon Advance Tracker."
      ],
      [
       "Does it support printing from phones?",
-      "VAF lists mobile print and tracking solutions including Ricoh FlexRelease CX, uniFLOW Secure Mobile and the Canon Mobile Print App."
+      "VAF lists mobile print and tracking solutions including uniFLOW Secure Mobile and the Canon Mobile Print App."
      ],
      [
       "Can it help secure documents on the printer?",
-      "VAF lists cost containment and security tools such as Ricoh Enhanced Lock Print NX, Canon Universal Login Manager and PaperCut."
+      "VAF lists cost containment and security tools such as Canon Universal Login Manager and PaperCut."
      ],
      [
       "Can print software also capture and route documents?",
@@ -7081,7 +6827,7 @@
     "layout": "split",
     "eyebrow": "Service and repair",
     "heading": "When the copier stops, <em>work stops</em>. We move.",
-    "subhead": "Certified field service technicians are on the road across Indianapolis and central Indiana every day. Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours. Remote diagnostics fix many problems without a visit at all.",
+    "subhead": "Certified field service technicians are on the road across the state of Indiana every day. Our Customer Care Center responds right away, Monday through Friday, 7:00am to 5:00pm, and a technician arrives onsite in an average of 4 hours. Remote diagnostics fix many problems without a visit at all.",
     "primary": {
      "label": "Schedule a consultation",
      "href": "contact.html"
@@ -7148,7 +6894,7 @@
     "items": [
      [
       "How fast does VAF respond to a copier service request?",
-      "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm and responds within 24 hours, with same-day service for most metro calls."
+      "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm and responds right away, with onsite response in an average of 4 hours."
      ],
      [
       "Can a copier problem be fixed without a visit?",
@@ -8700,7 +8446,7 @@
      [
       "Information",
       "Indianapolis IT Support",
-      "Help desk, remote and on-site support, with a 24 hour response from the Customer Care Center.",
+      "Help desk, remote and on-site support, with a Customer Care Center that responds right away.",
       "Open the page",
       "services/it-support.html"
      ],
@@ -9649,7 +9395,7 @@
      [
       "Information",
       "Indianapolis IT Support",
-      "Help desk, remote and on-site support, with a 24 hour response from the Customer Care Center.",
+      "Help desk, remote and on-site support, with a Customer Care Center that responds right away.",
       "Open the page",
       "services/it-support.html"
      ]
@@ -9949,7 +9695,7 @@
      ],
      [
       "Security",
-      "2D bar code",
+      "2D barcode",
       "Document security on print and mail"
      ]
     ]
@@ -10373,13 +10119,6 @@
      ],
      [
       "Company",
-      "Virtual Site Visit",
-      "A short video tour of VAF for visitors who cannot stop by.",
-      "Open the page",
-      "virtualsitevisit.html"
-     ],
-     [
-      "Company",
       "Locations",
       "Indianapolis, Fort Wayne and Evansville offices.",
       "Open the page",
@@ -10428,10 +10167,11 @@
     "alt": true,
     "eyebrow": "What happens next",
     "heading": "Send the form, and here is what happens",
-    "body": "A person from the Indianapolis office reads it the same business day and calls to set a time; there is no autoresponder and no sales sequence. If the question is about an existing device or agreement, it is routed to the Customer Care Center, which answers within 24 hours and dispatches a certified technician locally. If it is a new need, a technology advisor, whose average tenure with the company is fifteen years, walks the Technology Strength Assessment with you: your devices, contracts, phones and workflows, then a written roadmap of what to eliminate, optimize and leverage. You keep the roadmap either way.",
+    "body": "A person from the Indianapolis office reads it the same business day and calls to set a time; there is no autoresponder and no sales sequence. If the question is about an existing device or agreement, it is routed to the Customer Care Center, which responds right away and dispatches a certified technician locally. Service calls get an onsite response in an average of 4 hours anywhere in Indiana. If it is a new need, a technology advisor, whose average tenure with the company is fifteen years, walks the Technology Strength Assessment with you: your devices, contracts, phones and workflows, then a written roadmap of what to eliminate, optimize and leverage. You keep the roadmap either way.",
     "bullets": [
-     "Same-day reply from a named person in Indianapolis",
-     "Service requests answered within 24 hours",
+     "Reply from a named person in Indianapolis",
+     "Customer Care responds right away",
+     "Onsite response in an average of 4 hours",
      "Assessment first, quote second",
      "Offices in Indianapolis, Fort Wayne and Evansville; the fleet covers the state"
     ]
@@ -10451,7 +10191,7 @@
      ],
      [
       "How fast do you respond?",
-      "Requests are processed and answered within 24 hours. Most metro-area copier calls are same day."
+      "Customer Care responds right away. Onsite response for copier calls anywhere in Indiana is an average of 4 hours."
      ],
      [
       "I am not sure what I need. Where do I start?",
@@ -10514,8 +10254,8 @@
      ],
      [
       "Fort Wayne",
-      "1241 N Wells Street",
-      "Fort Wayne, IN 46808",
+      "Serving northeast Indiana",
+      "Fort Wayne, IN",
       "(260) 432-1547",
       "tel:2604321547"
      ],
@@ -10537,7 +10277,7 @@
     "layout": "centered",
     "eyebrow": "Customer Care Center",
     "heading": "Already a customer? <em>This is the fast lane.</em>",
-    "subhead": "Have a problem or concern? Our Customer Care Center serves our entire customer base, processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours.",
+    "subhead": "Have a problem or concern? Our Customer Care Center serves our entire customer base, processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away.",
     "primary": {
      "label": "Request support",
      "href": "#request"
@@ -10582,7 +10322,7 @@
     "heading": "Request support",
     "body": "Tell us the equipment and what it is doing. Certified technicians service Canon, Kyocera and HP across Indianapolis and the state, and remote diagnostics resolve many issues without a visit.",
     "bullets": [
-     "Same-day service for most Indianapolis metro calls",
+     "Onsite response in an average of 4 hours",
      "25 points of inspection on every visit",
      "Email support@vanausdall.com or call (317) 634-2913, toll-free (800) 467-7474, fax (317) 638-1843"
     ],
@@ -10651,8 +10391,8 @@
      ],
      [
       "Fort Wayne",
-      "1241 N Wells Street",
-      "Fort Wayne, IN 46808",
+      "Serving northeast Indiana",
+      "Fort Wayne, IN",
       "(260) 432-1547",
       "tel:2604321547"
      ],
@@ -10683,7 +10423,7 @@
     "items": [
      [
       "What response time can we expect?",
-      "The Customer Care Center responds within 24 hours of receipt, with same-day service for most metro-area copier calls. Ask for the terms of your agreement in writing."
+      "Customer Care responds right away, and onsite response for copier calls anywhere in Indiana is an average of 4 hours. Ask for the terms of your agreement in writing."
      ],
      [
       "Do you service equipment you did not sell?",
@@ -10699,7 +10439,7 @@
      ],
      [
       "Where do I find drivers and manuals?",
-      "VAF's downloads page links manufacturer driver and documentation pages for Ricoh, Canon, HP, scanners and phone systems."
+      "VAF's downloads page links manufacturer driver and documentation pages for Canon, HP, scanners and phone systems."
      ]
     ]
    },
@@ -10726,7 +10466,7 @@
      [
       "Information",
       "Indianapolis IT Support",
-      "Help desk, remote and on-site support, with a 24 hour response from the Customer Care Center.",
+      "Help desk, remote and on-site support, with a Customer Care Center that responds right away.",
       "Open the page",
       "services/it-support.html"
      ],

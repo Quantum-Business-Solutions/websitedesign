@@ -96,7 +96,8 @@ def apply(content):
                 new = TABLE["slugs"][old]
                 pg["file"] = f"case-studies/{new}.html"
                 if new in TABLE.get("titles", {}): pg["title"] = TABLE["titles"][new]
-    return content
+    import vaf_case_polish          # the final review's proofreading of the case studies, after the names are replaced
+    return vaf_case_polish.apply(content)
 
 
 def review():

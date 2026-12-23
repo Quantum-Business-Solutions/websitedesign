@@ -6,7 +6,7 @@
         "layout": "centered",
         "eyebrow": "Case studies",
         "heading": "Cost savings and outcomes, <em>on the record</em>.",
-        "subhead": "Eighteen Indiana organizations, by industry, each with the number they measured."
+        "subhead": "Seventeen Indiana organizations, by industry, each with the number they measured."
       },
       {
         "type": "stats",
@@ -35,7 +35,7 @@
         "id": "results",
         "alt": false,
         "eyebrow": "Results on the record",
-        "heading": "Eighteen Indiana organizations, by industry",
+        "heading": "Seventeen Indiana organizations, by industry",
         "intro": "Each one describes the customer and the number. Filter by industry or open any story.",
         "items": [
           {
@@ -136,15 +136,6 @@
             "blurb": "Ellinger Riggs Insurance needed dependable, scalable communications technology to keep their customers on the line and seamlessly expand to.",
             "logo": "case/logo-ellinger-riggs.png",
             "href": "case-studies/ellinger-riggs.html"
-          },
-          {
-            "industry": "Healthcare",
-            "customer": "Gailey Eye Clinic",
-            "metric": "",
-            "metric_label": "",
-            "blurb": "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that.",
-            "logo": "case/logo-gailey-eye-clinic.png",
-            "href": "case-studies/gailey-eye-clinic.html"
           },
           {
             "industry": "Manufacturing and logistics",

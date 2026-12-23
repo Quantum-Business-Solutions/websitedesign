@@ -21,8 +21,8 @@ Old URL,New URL,Type,Reason
 /case-studies/city-of-bloomington,/case-studies/city-utility-data,301,Mapped to the rebuilt page
 /case-studies/echo-engineering,/case-studies/engineering-firm-infrastructure,301,Mapped to the rebuilt page
 /case-studies/ellinger-riggs,/case-studies/insurance-agency-communications,301,Mapped to the rebuilt page
-/case-studies/gailey-eye-clinic,/case-studies/eye-care-practice-cloud,301,Mapped to the rebuilt page
-/case-studies/johnson-memorial-hospital,/case-studies/community-hospital-patient-records,301,Mapped to the rebuilt page
+/case-studies/gailey-eye-clinic,/case-studies,301,Mapped to the rebuilt page
+/case-studies/johnson-memorial-hospital,/case-studies/regional-hospital-patient-records,301,Mapped to the rebuilt page
 /case-studies/mid-city,/case-studies/supply-company-private-line,301,Mapped to the rebuilt page
 /case-studies/phalen-leadership-academy,/case-studies/school-network-remote-learning-print,301,Mapped to the rebuilt page
 /case-studies/pools-of-fun,/case-studies/retailer-managed-it,301,Mapped to the rebuilt page
@@ -202,3 +202,4 @@ https://vanausdall.com/*,https://www.vanausdall.com/$1,301,Bare domain to www (d
 /blog/records-management-vs-information-governance---whats-the-difference,/blog/records-management-vs-information-governance-whats-the-difference,301,HubSpot collapses double hyphens in blog slugs
 /blog/van-ausdall--farrar-hosts-super-event,/blog/van-ausdall-farrar-hosts-super-event,301,HubSpot collapses double hyphens in blog slugs
 /blog/copier-service--supply-portal-now-available-for-customers,/blog/copier-service-supply-portal-now-available-for-customers,301,HubSpot collapses double hyphens in blog slugs
+/virtualsitevisit,/about,301,Page removed in the final review

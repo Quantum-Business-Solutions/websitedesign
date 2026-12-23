@@ -11,7 +11,7 @@
 .vf-art__stand{margin:20px auto 0;max-width:640px}
 .vf-art__meta{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:20px 0 0;font-size:14px;color:var(--fg-muted)}
 .vf-art__meta b{color:var(--fg);font-weight:600}
-.vf-art__meta span+span::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:var(--fg-muted);margin-right:16px;vertical-align:middle}
+.vf-art__dot{color:var(--fg-muted)}
 .vf-art__hero{max-width:1000px;margin:40px auto 0;aspect-ratio:16/9;border-radius:calc(var(--radius) + 6px);overflow:hidden;border:1px solid var(--border);background:var(--bg-alt)}
 .vf-art__hero img{width:100%;height:100%;object-fit:cover;display:block}
 .vf-art__layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px;align-items:start}

@@ -69,7 +69,7 @@
      "https://www.vanausdall.com/communication/customer-training-videos"
     ]
    ],
-   "note": "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours."
+   "note": "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away."
   },
   "social": {
    "linkedin": "https://www.linkedin.com/company/van-ausdall-&-farrar",
@@ -737,7 +737,7 @@
        "when": "Ongoing",
        "summary": "24/7, from Indianapolis.",
        "title": "We monitor 24/7",
-       "body": "Proactive monitoring, predictive maintenance and fast local repair keep you running. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours.",
+       "body": "Proactive monitoring, predictive maintenance and fast local repair keep you running. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away.",
        "receive": [
         "Alerts handled before they become tickets",
         "Supplies before they run out",
@@ -782,7 +782,7 @@
       [
        "24 hr",
        "Response from the Customer Care Center",
-       "Requests processed Monday through Friday, 7:00am to 5:00pm, and answered within 24 hours."
+       "Requests processed Monday through Friday, 7:00am to 5:00pm, and Customer Care responds right away."
       ],
       [
        "57,000",
@@ -1026,7 +1026,6 @@
       "Beck's Hybrids",
       "Shiel Sexton",
       "Bowen Engineering",
-      "Gailey Eye Clinic",
       "Town of Bargersville",
       "Mid-City Supply",
       "Phalen Leadership Academy",
@@ -1190,7 +1189,7 @@
       {
        "label": "State and local government",
        "title": "State and local government",
-       "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D bar code document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
+       "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D barcode document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
        "bullets": [
         "On-site facilities management with full-time VAF personnel",
         "Print and mail security for billing and records",
@@ -1227,7 +1226,7 @@
        "lon": -85.145,
        "lat": 41.089,
        "href": "locations/fort-wayne.html",
-       "sub": "1241 N Wells Street",
+       "sub": "(260) 432-1547",
        "label_dx": -96,
        "label_dy": -10
       },
@@ -1271,7 +1270,7 @@
       [
        "1987",
        "Copiers",
-       "VAF enters the copier business."
+       "Entered the copier business."
       ],
       [
        "1994",
@@ -1286,12 +1285,12 @@
       [
        "2015",
        "Document Conversion Center",
-       "VAF opens the Document Conversion Center."
+       "Opened the Document Conversion Center."
       ],
       [
        "2016",
        "Print Fulfillment Center",
-       "VAF opens the Print Fulfillment Center."
+       "Opened the Print Fulfillment Center."
       ],
       [
        "Today",
@@ -1473,7 +1472,7 @@
       ],
       [
        "How fast do you respond?",
-       "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours. Our average response time for copier calls anywhere in Indiana is under 4 hours. Managed IT is monitored 24/7."
+       "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away. Onsite response for copier calls anywhere in Indiana is an average of 4 hours. Managed IT is monitored 24/7."
       ],
       [
        "Do you serve outside Indianapolis?",
@@ -3449,7 +3448,7 @@
      "type": "hero",
      "layout": "split",
      "eyebrow": "Copier sales, lease, rental and service",
-     "heading": "The right copier, backed by service that <em>answers within 24 hours</em>.",
+     "heading": "The right copier, backed by service that <em>responds right away</em>.",
      "subhead": "From a single multifunction printer for a startup to a fleet of production copiers across multiple locations, we help you choose the right equipment: Canon, Kyocera and HP, with local sales, service and support since 1914.",
      "primary": {
       "label": "Schedule a consultation",
@@ -3536,7 +3535,7 @@
        "when": "Ongoing",
        "summary": "One Customer Care Center.",
        "title": "Supported for the life of the equipment",
-       "body": "Request service by phone, email or website. The Customer Care Center responds within 24 hours, and technicians perform a 25-point inspection on every visit.",
+       "body": "Request service by phone, email or website. The Customer Care Center responds right away, and technicians perform a 25-point inspection on every visit.",
        "receive": [
         "Onsite response in an average of 4 hours",
         "Remote diagnostics",
@@ -3890,56 +3889,6 @@
      "flip": true
     },
     {
-     "type": "comparison",
-     "heading": "Lease, rent or buy?",
-     "intro": "The assessment prices all three for your real volume. Here is how they usually compare.",
-     "columns": [
-      {
-       "label": "Lease",
-       "recommended": true
-      },
-      {
-       "label": "Rent"
-      },
-      {
-       "label": "Buy"
-      }
-     ],
-     "rows": [
-      [
-       "Best for",
-       "Steady volume, a fleet kept current",
-       "Peaks, projects, construction trailers",
-       "Stable volume, long device life"
-      ],
-      [
-       "Term",
-       "Fixed, with an upgrade at the end",
-       "Month to month",
-       "None"
-      ],
-      [
-       "Up-front cost",
-       "Low",
-       "Low",
-       "Highest"
-      ],
-      [
-       "Lifetime cost",
-       "Moderate",
-       "Highest per month",
-       "Lowest if the device runs for years"
-      ],
-      [
-       "Service and toner",
-       "Can be included in one rate",
-       "Usually included",
-       "Add a service agreement"
-      ]
-     ],
-     "note": "Terms and rates are set after the assessment. Nothing here is a quote."
-    },
-    {
      "type": "casestudy",
      "eyebrow": "Case study",
      "heading": "New print and copier fleet reduced overall equipment count and provided $1M in savings.",
@@ -4029,7 +3978,7 @@
      "@id": "https://www.vanausdall.com/services/copier-service#service",
      "name": "Copier service and repair",
      "serviceType": "Copier service and repair",
-     "description": "Certified field service technicians are on the road across Indianapolis and central Indiana every day. Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours. Remote diagnostics fix many problems without a visit at all.",
+     "description": "Certified field service technicians are on the road across Indianapolis and central Indiana every day. Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away. Remote diagnostics fix many problems without a visit at all.",
      "provider": {
       "@id": "https://www.vanausdall.com/#organization"
      },
@@ -4075,7 +4024,7 @@
      "layout": "split",
      "eyebrow": "Service and repair",
      "heading": "When the copier stops, <em>work stops</em>. We move.",
-     "subhead": "Certified field service technicians are on the road across Indianapolis and central Indiana every day. Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours. Remote diagnostics fix many problems without a visit at all.",
+     "subhead": "Certified field service technicians are on the road across Indianapolis and central Indiana every day. Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away. Remote diagnostics fix many problems without a visit at all.",
      "primary": {
       "label": "Schedule a consultation",
       "href": "contact.html"
@@ -4146,7 +4095,7 @@
      "items": [
       [
        "How fast can you repair my copier?",
-       "Our Indianapolis-based technicians provide same-day service for most metro-area calls, with remote diagnostics resolving many issues without a visit."
+       "Our Indianapolis-based technicians arrive onsite in an average of 4 hours, with remote diagnostics resolving many issues without a visit."
       ],
       [
        "What copier brands do you service?",
@@ -4642,10 +4591,6 @@
       [
        "Document scanning",
        "Workgroup, low-volume and high-volume scanners for any size document, in color or black and white."
-      ],
-      [
-       "Document finishing",
-       "Pro-Bind thermal binding equipment and supplies for professional documents every time."
       ]
      ]
     },
@@ -4682,7 +4627,7 @@
       ],
       [
        "Security",
-       "2D bar code",
+       "2D barcode",
        "Document security on print and mail"
       ]
      ]
@@ -4956,7 +4901,7 @@
      "steps": [
       {
        "label": "Pickup",
-       "when": "Day 1",
+       "when": "",
        "summary": "A box ID and a signature.",
        "title": "Pickup and staging",
        "body": "A unique box identifier is assigned to each container, logged into a manifest and tracked throughout. Chain of custody is signed by the records custodian and the VAF representative.",
@@ -4968,7 +4913,7 @@
       },
       {
        "label": "Prep",
-       "when": "Week 1",
+       "when": "",
        "summary": "Staples out, separators in.",
        "title": "Document prep",
        "body": "Binding elements removed, separator sheets placed to mark document boundaries, small pages taped to carrier sheets.",
@@ -4980,7 +4925,7 @@
       },
       {
        "label": "Image",
-       "when": "Weeks 1 to N",
+       "when": "",
        "summary": "Production scanning.",
        "title": "Document imaging",
        "body": "Every page imaged on production scanning equipment inside the closed conversion network.",
@@ -4992,7 +4937,7 @@
       },
       {
        "label": "Reassemble",
-       "when": "Same week",
+       "when": "",
        "summary": "Back to original condition.",
        "title": "Reassembly and reconstruction",
        "body": "Staples and clips replaced, separators removed, documents back in folders and containers, separator counts validated.",
@@ -5004,7 +4949,7 @@
       },
       {
        "label": "Verify",
-       "when": "Same week",
+       "when": "",
        "summary": "Page for page.",
        "title": "Imaging QC",
        "body": "A page-for-page quality control process ensures every page was captured at the highest quality.",
@@ -5016,7 +4961,7 @@
       },
       {
        "label": "Index",
-       "when": "Weeks 2 to N",
+       "when": "",
        "summary": "Keyed or captured.",
        "title": "Indexing",
        "body": "Index fields keyed or digitally captured from every image, to the statement of work.",
@@ -5028,7 +4973,7 @@
       },
       {
        "label": "Deliver",
-       "when": "Final week",
+       "when": "",
        "summary": "Tested, encrypted, certified.",
        "title": "Deliverable creation and QC",
        "body": "TIF, PDF or searchable PDF, tested for corruption and validated against box and batch logs. Delivered on encrypted media or by secure transfer. Certificate of destruction if the paper is destroyed.",
@@ -5538,7 +5483,7 @@
       {
        "label": "State and local government",
        "title": "State and local government",
-       "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D bar code document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
+       "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D barcode document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
        "bullets": [
         "On-site facilities management with full-time VAF personnel",
         "Print and mail security for billing and records",
@@ -5630,7 +5575,7 @@
       ],
       [
        "Do you have references in my industry?",
-       "Eighteen published case studies, from Tippecanoe School Corporation to STAR Financial Bank and Johnson Memorial Health. Each industry page lists its own."
+       "Seventeen published case studies, from Tippecanoe School Corporation to STAR Financial Bank and Johnson Memorial Health. Each industry page lists its own."
       ]
      ]
     },
@@ -5721,7 +5666,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for education",
-     "body": "Every education engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Districts and schools print more than almost any organization their size, across more buildings, with an IT staff stretched thin.",
+     "body": "Every education engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Districts and schools print more than almost any organization their size, across more buildings, with an IT staff stretched thin.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -5918,7 +5863,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for engineering and construction",
-     "body": "Every engineering and construction engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Firms that run projects from trailers and site offices need phones, print and IT that travel with the work.",
+     "body": "Every engineering and construction engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Firms that run projects from trailers and site offices need phones, print and IT that travel with the work.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -6085,7 +6030,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for financial services",
-     "body": "Every financial services engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. When STAR Financial Bank needed a new print strategy, VAF removed expired leases, negotiated new contracts on upgraded equipment across the state, and implemented a print platform that cut waste and raised security.",
+     "body": "Every financial services engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. When STAR Financial Bank needed a new print strategy, VAF removed expired leases, negotiated new contracts on upgraded equipment across the state, and implemented a print platform that cut waste and raised security.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -6263,7 +6208,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for healthcare",
-     "body": "Every healthcare engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Print needs that keep growing, records that must stay confidential, and communications that cannot fail when a patient needs urgent care.",
+     "body": "Every healthcare engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Print needs that keep growing, records that must stay confidential, and communications that cannot fail when a patient needs urgent care.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -6315,13 +6260,6 @@
       ],
       [
        "Healthcare",
-       "Gailey Eye Clinic",
-       "Van Ausdall offers Gailey expertise and time savings where it matters most.",
-       "Read the case study",
-       "case-studies/gailey-eye-clinic.html"
-      ],
-      [
-       "Healthcare",
        "Aspire",
        "Improved hardware solutions yield more security and big savings for Aspire.",
        "Read the case study",
@@ -6357,7 +6295,7 @@
       ],
       [
        "Which healthcare customers work with Van Ausdall & Farrar?",
-       "Johnson Memorial Health, Gailey Eye Clinic, Aspire are on the record in our published case studies, with the numbers."
+       "Johnson Memorial Health, Aspire are on the record in our published case studies, with the numbers."
       ],
       [
        "What is included for healthcare?",
@@ -6460,7 +6398,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for insurance",
-     "body": "Every insurance engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Agencies run on documents, phone calls and the systems that connect them.",
+     "body": "Every insurance engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Agencies run on documents, phone calls and the systems that connect them.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -6613,7 +6551,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for manufacturing and logistics",
-     "body": "Every manufacturing and logistics engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Plants and warehouses need print where the work happens, networks that reach the floor, and documents that move without a paper chase.",
+     "body": "Every manufacturing and logistics engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Plants and warehouses need print where the work happens, networks that reach the floor, and documents that move without a paper chase.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -6780,7 +6718,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for real estate",
-     "body": "Every real estate engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Brokerages and property managers live on their phones and their documents.",
+     "body": "Every real estate engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Brokerages and property managers live on their phones and their documents.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -6892,7 +6830,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -6969,7 +6907,7 @@
      "type": "detail",
      "eyebrow": "What we set up",
      "heading": "Built for how state and local government runs",
-     "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D bar code document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
+     "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D barcode document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
      "bullets": [
       "On-site facilities management with full-time VAF personnel",
       "Print and mail security for billing and records",
@@ -6982,7 +6920,7 @@
      "alt": true,
      "eyebrow": "The first ninety days",
      "heading": "What changes first for state and local government",
-     "body": "Every state and local government engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center, answered within 24 hours, with a 25-point inspection on every service call. Cities, towns and utilities need billing, records and communications that constituents can trust.",
+     "body": "Every state and local government engagement begins with the same three steps. First, the Technology Strength Assessment maps every device, contract, phone line and workflow you have today, so nothing is bought until it is understood. Second, the assessment produces a written roadmap sorted into eliminate, optimize and leverage, with the savings and the risks named. Third, the roadmap becomes one agreement: copiers, print, IT, phones and document services under one Customer Care Center that responds right away, with a 25-point inspection on every service call. Cities, towns and utilities need billing, records and communications that constituents can trust.",
      "bullets": [
       "Week one: the assessment and a device-by-device inventory",
       "Weeks two to four: the roadmap, priced, with owners",
@@ -7010,7 +6948,7 @@
       ],
       [
        "Security",
-       "2D bar code",
+       "2D barcode",
        "Document security on print and mail"
       ]
      ]
@@ -7067,7 +7005,7 @@
      "items": [
       [
        "What does Van Ausdall & Farrar do for state and local government organizations?",
-       "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D bar code document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management."
+       "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D barcode document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management."
       ],
       [
        "Which state and local government customers work with Van Ausdall & Farrar?",
@@ -7100,7 +7038,7 @@
   {
    "file": "case-studies.html",
    "title": "Case Studies Across Indiana | Van Ausdall & Farrar",
-   "description": "Eighteen published case studies: a school corporation that saved $1M, a bank that cut print costs 70%, a hospital that scanned 1.5 million files in 90 days.",
+   "description": "Seventeen published case studies: a school corporation that saved $1M, a bank that cut print costs 70%, a hospital that scanned 1.5 million files in 90 days.",
    "crumbs": [
     [
      "Home",
@@ -7117,7 +7055,7 @@
      "layout": "centered",
      "eyebrow": "Case studies",
      "heading": "Cost savings and outcomes, <em>on the record</em>.",
-     "subhead": "Eighteen Indiana organizations, by industry, each with the number they measured."
+     "subhead": "Seventeen Indiana organizations, by industry, each with the number they measured."
     },
     {
      "type": "stats",
@@ -7208,13 +7146,6 @@
        "Anderson's technology refresh provides cost savings and new solutions to constituents.",
        "Read the case study",
        "case-studies/city-of-anderson.html"
-      ],
-      [
-       "Healthcare",
-       "Gailey Eye Clinic",
-       "Van Ausdall offers Gailey expertise and time savings where it matters most.",
-       "PDF on vanausdall.com",
-       "https://www.vanausdall.com/case-studies/gailey-eye-clinic"
       ],
       [
        "Healthcare",
@@ -7385,13 +7316,6 @@
        "Ellinger Riggs Insurance needed dependable, scalable communications technology to keep their customers on the line and seamlessly expand to.",
        "Read the case study",
        "case-studies/ellinger-riggs.html"
-      ],
-      [
-       "Case study",
-       "Gailey Eye Clinic",
-       "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that.",
-       "Read the case study",
-       "case-studies/gailey-eye-clinic.html"
       ],
       [
        "Case study",
@@ -7881,7 +7805,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -8135,7 +8059,7 @@
        "id": "the-strategy",
        "title": "The strategy",
        "paras": [
-        "The City co-authored a scope of work with Van Ausdall. A priority in Van Ausdall's Facilities Management program was a sustainable print strategy to meet print and mail security concerns. With on-site, full-time Van Ausdall personnel in place, the team implemented a print and billing technology refresh, postal optimization, 2D bar code document security, and groundwork for GIS in communications. Van Ausdall also streamlined purchasing and recovered significant costs, so the city funneled all departmental purchasing through its FM site manager.",
+        "The City co-authored a scope of work with Van Ausdall. A priority in Van Ausdall's Facilities Management program was a sustainable print strategy to meet print and mail security concerns. With on-site, full-time Van Ausdall personnel in place, the team implemented a print and billing technology refresh, postal optimization, 2D barcode document security, and groundwork for GIS in communications. Van Ausdall also streamlined purchasing and recovered significant costs, so the city funneled all departmental purchasing through its FM site manager.",
         "callout:On site, full time|Facilities Management means VAF people inside the customer's building, not a truck that visits."
        ]
       },
@@ -8173,7 +8097,7 @@
       ],
       [
        "Security",
-       "2D bar code",
+       "2D barcode",
        "Document security on print and mail"
       ]
      ]
@@ -8344,7 +8268,7 @@
        "when": "Ongoing",
        "summary": "24/7, from Indianapolis.",
        "title": "We monitor 24/7",
-       "body": "Proactive monitoring, predictive maintenance and fast local repair keep you running. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours.",
+       "body": "Proactive monitoring, predictive maintenance and fast local repair keep you running. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away.",
        "receive": [
         "Alerts handled before they become tickets",
         "Supplies before they run out",
@@ -8709,7 +8633,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -8959,7 +8883,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -9199,7 +9123,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     }
    ]
@@ -9289,7 +9213,7 @@
       [
        "1987",
        "Copiers",
-       "VAF enters the copier business."
+       "Entered the copier business."
       ],
       [
        "1994",
@@ -9304,12 +9228,12 @@
       [
        "2015",
        "Document Conversion Center",
-       "VAF opens the Document Conversion Center."
+       "Opened the Document Conversion Center."
       ],
       [
        "2016",
        "Print Fulfillment Center",
-       "VAF opens the Print Fulfillment Center."
+       "Opened the Print Fulfillment Center."
       ],
       [
        "Today",
@@ -9431,7 +9355,7 @@
      "items": [
       [
        "Who owns Van Ausdall & Farrar?",
-       "Van Ausdall & Farrar, Inc. is privately owned and operated in Indianapolis. Eric von Grimmenstein, who joined in 1977, has been president since 1994."
+       "Privately owned and operated in Indianapolis. Eric von Grimmenstein, who joined in 1977, is Chairman."
       ],
       [
        "How long has Van Ausdall & Farrar been in business?",
@@ -9522,13 +9446,6 @@
        "This Policy contains sections with terms used by the European legislature for the adoption of the General Data Protection Regulation.",
        "Open the page",
        "policies/van-ausdall-farrar-customer-care-app-privacy-policy.html"
-      ],
-      [
-       "About",
-       "Virtual Site Visit for Indiana",
-       "We know it’s difficult for you to come see our facility today, so we put this page together to make sure you’re able to visit us.",
-       "Open the page",
-       "virtualsitevisit.html"
       ]
      ]
     },
@@ -9637,7 +9554,7 @@
       ],
       [
        "RingCentral",
-       "Customer Delivery Partner Certified."
+       "Certified Delivery Partner."
       ],
       [
        "8x8",
@@ -9657,7 +9574,7 @@
      "items": [
       [
        "Canon",
-       "imageRUNNER ADVANCE copiers and multifunction printers."
+       "imageFORCE copiers and multifunction printers."
       ],
       [
        "Kyocera",
@@ -9689,10 +9606,6 @@
       [
        "Square 9",
        "Smart Search document management."
-      ],
-      [
-       "Kofax",
-       "Intelligent capture and exchange for automated forms processing."
       ],
       [
        "OPEX, Fujitsu and Canon",
@@ -9846,7 +9759,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -10099,7 +10012,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -10133,7 +10046,7 @@
      "layout": "centered",
      "eyebrow": "Customer Care Center",
      "heading": "Already a customer? <em>This is the fast lane.</em>",
-     "subhead": "Have a problem or concern? Our Customer Care Center serves our entire customer base, processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours.",
+     "subhead": "Have a problem or concern? Our Customer Care Center serves our entire customer base, processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away.",
      "primary": {
       "label": "Request support",
       "href": "#request"
@@ -10178,7 +10091,7 @@
      "heading": "Request support",
      "body": "Tell us the equipment and what it is doing. Certified technicians service Canon, Kyocera and HP across Indianapolis and the state, and remote diagnostics resolve many issues without a visit.",
      "bullets": [
-      "Same-day service for most Indianapolis metro calls",
+      "Onsite response in an average of 4 hours",
       "25 points of inspection on every visit",
       "Email support@vanausdall.com or call (317) 634-2913, toll-free (800) 467-7474, fax (317) 638-1843"
      ],
@@ -10247,8 +10160,8 @@
       ],
       [
        "Fort Wayne",
-       "1241 N Wells Street",
-       "Fort Wayne, IN 46808",
+       "Serving northeast Indiana",
+       "Fort Wayne, IN",
        "(260) 432-1547",
        "tel:2604321547"
       ],
@@ -10284,7 +10197,7 @@
      "items": [
       [
        "What response time can we expect?",
-       "The Customer Care Center responds within 24 hours of receipt, with same-day service for most metro-area copier calls. Ask for the terms of your agreement in writing."
+       "Customer Care responds right away, and onsite response for copier calls anywhere in Indiana is an average of 4 hours. Ask for the terms of your agreement in writing."
       ],
       [
        "Do you service equipment you did not sell?",
@@ -10423,7 +10336,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     }
    ]
@@ -10478,7 +10391,7 @@
        "lon": -85.145,
        "lat": 41.089,
        "href": "locations/fort-wayne.html",
-       "sub": "1241 N Wells Street",
+       "sub": "(260) 432-1547",
        "label_dx": -96,
        "label_dy": -10
       },
@@ -10508,8 +10421,8 @@
       ],
       [
        "Fort Wayne",
-       "1241 N Wells Street",
-       "Fort Wayne, IN 46808",
+       "Serving northeast Indiana",
+       "Fort Wayne, IN",
        "(260) 432-1547",
        "tel:2604321547"
       ],
@@ -11005,7 +10918,7 @@
       ],
       [
        "How fast can you get a technician to us?",
-       "Same-day service for most metro-area calls, with remote diagnostics resolving many issues without a visit. The Customer Care Center responds within 24 hours."
+       "Onsite response is an average of 4 hours anywhere in Indiana, with remote diagnostics resolving many issues without a visit. The Customer Care Center responds right away."
       ],
       [
        "Can we lease a copier locally?",
@@ -11125,7 +11038,6 @@
       "addressLocality": "Fort Wayne",
       "addressRegion": "IN",
       "addressCountry": "US",
-      "streetAddress": "1241 N Wells Street",
       "postalCode": "46808"
      },
      "geo": {
@@ -11214,12 +11126,12 @@
     {
      "type": "locations",
      "heading": "Visit or call the Fort Wayne office",
-     "intro": "Call the office for hours. 1241 N Wells Street, Fort Wayne, IN 46808.",
+     "intro": "Call the office for hours.",
      "items": [
       [
        "Fort Wayne",
-       "1241 N Wells Street",
-       "Fort Wayne, IN 46808",
+       "Serving northeast Indiana",
+       "Fort Wayne, IN",
        "(260) 432-1547",
        "tel:2604321547"
       ]
@@ -11252,7 +11164,7 @@
       ],
       [
        "How fast can you get a technician to us?",
-       "Same-day service for most metro-area calls, with remote diagnostics resolving many issues without a visit. The Customer Care Center responds within 24 hours."
+       "Onsite response is an average of 4 hours anywhere in Indiana, with remote diagnostics resolving many issues without a visit. The Customer Care Center responds right away."
       ],
       [
        "Can we lease a copier locally?",
@@ -11547,7 +11459,7 @@
       ],
       [
        "How fast can you get a technician to us?",
-       "Same-day service for most metro-area calls, with remote diagnostics resolving many issues without a visit. The Customer Care Center responds within 24 hours."
+       "Onsite response is an average of 4 hours anywhere in Indiana, with remote diagnostics resolving many issues without a visit. The Customer Care Center responds right away."
       ],
       [
        "Can we lease a copier locally?",
@@ -11651,8 +11563,8 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "News and insights",
-     "heading": "What we tell customers <em>before they ask</em>",
-     "subhead": "Guides from the people who install and service the systems. No jargon, no vendor pitch."
+     "heading": "Insights from Van Ausdall & Farrar",
+     "subhead": "Practical guidance on managed IT, cybersecurity, cloud, business phone systems, print, and document management for Indianapolis businesses."
     },
     {
      "type": "related",
@@ -11887,7 +11799,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -12948,7 +12860,7 @@
       ],
       [
        "What if a device fails in week two?",
-       "Under agreement the response is same day, and The technician is certified."
+       "Under agreement the onsite response is an average of 4 hours, and the technician is certified."
       ],
       [
        "How much does it cost?",
@@ -13024,7 +12936,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -13226,7 +13138,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -13490,7 +13402,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -13691,7 +13603,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -13892,7 +13804,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -13951,10 +13863,10 @@
      "alt": true,
      "eyebrow": "What happens next",
      "heading": "Send the form, and here is what happens",
-     "body": "A person from the Indianapolis office reads it the same business day and calls to set a time; there is no autoresponder and no sales sequence. If the question is about an existing device or agreement, it is routed to the Customer Care Center, which answers within 24 hours and dispatches a certified technician locally. If it is a new need, a technology advisor, whose average tenure with the company is fifteen years, walks the Technology Strength Assessment with you: your devices, contracts, phones and workflows, then a written roadmap of what to eliminate, optimize and leverage. You keep the roadmap either way.",
+     "body": "A person from the Indianapolis office reads it the same business day and calls to set a time; there is no autoresponder and no sales sequence. If the question is about an existing device or agreement, it is routed to the Customer Care Center, which responds right away and dispatches a certified technician locally. Service calls get an onsite response in an average of 4 hours anywhere in Indiana. If it is a new need, a technology advisor, whose average tenure with the company is fifteen years, walks the Technology Strength Assessment with you: your devices, contracts, phones and workflows, then a written roadmap of what to eliminate, optimize and leverage. You keep the roadmap either way.",
      "bullets": [
-      "Same-day reply from a named person in Indianapolis",
-      "Service requests answered within 24 hours",
+      "Reply from a named person in Indianapolis",
+      "Customer Care responds right away",
       "Assessment first, quote second",
       "Offices in Indianapolis, Fort Wayne and Evansville; the fleet covers the state"
      ]
@@ -13990,7 +13902,7 @@
       ],
       [
        "How fast do you respond?",
-       "Requests are processed and answered within 24 hours. Most metro-area copier calls are same day."
+       "Customer Care responds right away. Onsite response for copier calls anywhere in Indiana is an average of 4 hours."
       ],
       [
        "I am not sure what I need. Where do I start?",
@@ -14121,7 +14033,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -14139,8 +14051,8 @@
       ],
       [
        "Fort Wayne",
-       "1241 N Wells Street",
-       "Fort Wayne, IN 46808",
+       "Serving northeast Indiana",
+       "Fort Wayne, IN",
        "(260) 432-1547",
        "tel:2604321547"
       ],
@@ -14206,15 +14118,15 @@
      "alt": true,
      "eyebrow": "Process",
      "heading": "Intelligent Capture & Exchange",
-     "body": "Van Ausdall & Farrar is proud to provide Indiana with Kofax’s Intelligent Capture & Exchange products. These products allow you to work directly with your existing business applications and IT platforms to automate the capture and exchange of documents and information. Kofax solutions, products and technologies improve the speed, cost, accuracy and efficiency of your business processes and transactions by enabling your organization to exchange information automatically with anyone, anywhere, in any format.",
+     "body": "Van Ausdall & Farrar is proud to provide Indiana with Intelligent Capture & Exchange products. These products allow you to work directly with your existing business applications and IT platforms to automate the capture and exchange of documents and information. These solutions, products and technologies improve the speed, cost, accuracy and efficiency of your business processes and transactions by enabling your organization to exchange information automatically with anyone, anywhere, in any format.",
      "bullets": []
     },
     {
      "type": "detail",
      "alt": false,
      "eyebrow": "Process",
-     "heading": "Kofax Capture",
-     "body": "Kofax Capture, formerly Ascent Capture, accelerates business processes by collecting documents and forms, transforming them into accurate, retrievable information, and delivering it all into your business applications and databases.",
+     "heading": "Intelligent Capture",
+     "body": "Intelligent Capture, formerly Ascent Capture, accelerates business processes by collecting documents and forms, transforming them into accurate, retrievable information, and delivering it all into your business applications and databases.",
      "bullets": []
     },
     {
@@ -14222,7 +14134,7 @@
      "alt": true,
      "eyebrow": "Process",
      "heading": "Ascent Atrata Pro",
-     "body": "Ascent Xtrata Pro enhances the power of Kofax Capture by adding comprehensive document classification and data extraction capabilities. It automates document processing functions previously done manually, cutting costs while speeding the flow and improving the accuracy of information throughout an organization.",
+     "body": "Ascent Xtrata Pro enhances the power of Intelligent Capture by adding comprehensive document classification and data extraction capabilities. It automates document processing functions previously done manually, cutting costs while speeding the flow and improving the accuracy of information throughout an organization.",
      "bullets": []
     },
     {
@@ -14230,15 +14142,15 @@
      "alt": false,
      "eyebrow": "Process",
      "heading": "INDICIUS",
-     "body": "INDICIUS is a suite of customizable software modules that intelligently automates the classification, sorting and separation of paper and electronic documents, and the extraction and validation of information they contain. It can extend the capabilities of Kofax Capture or function as a stand-alone application.",
+     "body": "INDICIUS is a suite of customizable software modules that intelligently automates the classification, sorting and separation of paper and electronic documents, and the extraction and validation of information they contain. It can extend the capabilities of Intelligent Capture or function as a stand-alone application.",
      "bullets": []
     },
     {
      "type": "detail",
      "alt": true,
      "eyebrow": "Process",
-     "heading": "Kofax Communication Server",
-     "body": "The Kofax Communication Server, formerly TOPCALL Communication Server, coordinates and performs the automated exchange of information by integrating inbound and outbound communication channels. It links virtually any device such as MFPs and phone systems, media types like email, fax, SMS, MMS, voicemail and telex, and applications such as SAP, IBM Web Sphere MQ and Kofax Capture products. Organizations can exchange information in the formats most appropriate for their customers and partners, enable intelligent routing and trace information for compliance purposes.",
+     "heading": "Communication Server",
+     "body": "The Communication Server, formerly TOPCALL Communication Server, coordinates and performs the automated exchange of information by integrating inbound and outbound communication channels. It links virtually any device such as MFPs and phone systems, media types like email, fax, SMS, MMS, voicemail and telex, and applications such as SAP, IBM Web Sphere MQ and Intelligent Capture products. Organizations can exchange information in the formats most appropriate for their customers and partners, enable intelligent routing and trace information for compliance purposes.",
      "bullets": []
     },
     {
@@ -14248,7 +14160,7 @@
      "items": [
       [
        "What is Automated Forms Processing?",
-       "Van Ausdall & Farrar is proud to provide Indiana with Kofax’s Intelligent Capture & Exchange products. These products allow you to work directly with your existing business applications and IT platforms to automate the capture and exchange of documents and information."
+       "Van Ausdall & Farrar is proud to provide Indiana with Intelligent Capture & Exchange products. These products allow you to work directly with your existing business applications and IT platforms to automate the capture and exchange of documents and information."
       ],
       [
        "Who is Automated Forms Processing for?",
@@ -14545,7 +14457,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -14558,7 +14470,7 @@
      "items": [
       [
        "What is Employee Benefits?",
-       "Employee Benefits is one of Van Ausdall & Farrar's services, delivered under one agreement with one Customer Care Center, answered within 24 hours. Medical (PPO & HDHP offerings). Dental. Vision."
+       "Employee Benefits is one of Van Ausdall & Farrar's services, delivered under one agreement with one Customer Care Center that responds right away. Medical (PPO & HDHP offerings). Dental. Vision."
       ],
       [
        "Who is Employee Benefits for?",
@@ -14697,7 +14609,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -14803,7 +14715,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -14828,7 +14740,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -15031,7 +14943,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -15256,7 +15168,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -15481,7 +15393,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -15706,7 +15618,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -15859,7 +15771,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -15884,7 +15796,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -16236,7 +16148,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -16560,7 +16472,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -16753,7 +16665,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -17009,7 +16921,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -17317,134 +17229,6 @@
    "one": "Ellinger Riggs Insurance needed dependable, scalable communications technology to keep their customers on the line and seamlessly expand to."
   },
   {
-   "file": "case-studies/gailey-eye-clinic.html",
-   "title": "Gailey Eye Clinic, Indiana | Van Ausdall & Farrar",
-   "description": "Managed Service Provider, Van Ausdall & Farrar technology case study. Read the full case study.",
-   "crumbs": [
-    [
-     "Home",
-     "index.html"
-    ],
-    [
-     "Case studies",
-     "case-studies.html"
-    ],
-    [
-     "Gailey Eye Clinic",
-     "case-studies/gailey-eye-clinic.html"
-    ]
-   ],
-   "sections": [
-    {
-     "type": "article",
-     "category": "Case study",
-     "crumb_label": "Case studies",
-     "crumb_href": "case-studies.html",
-     "heading": "Gailey Eye Clinic",
-     "standfirst": "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that in-house staff couldn’t complete.",
-     "image": "assets/team-1200.jpg",
-     "image_alt": "Gailey Eye Clinic case study",
-     "date_label": "Case study",
-     "read": "2 min read",
-     "chapters": [
-      {
-       "id": "c0",
-       "title": "Overview",
-       "paras": [
-        "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that in-house staff couldn’t complete. Van Ausdall & Farrar was able to complete the projects while minimizing the direct impact to employees across all locations."
-       ]
-      },
-      {
-       "id": "c1",
-       "title": "The Company",
-       "paras": [
-        "Gailey Eye Clinic is a 23-location vision care practice serving Central Indiana. The company began in 1941, when Dr. Gailey opened the first clinic in Bloomington, Illinois. Each location is linked via a wide area network that allows for secure voice and data connectivity to the main location in Bloomington, as well as their data center in Carmel, Indiana. When Gailey’s IT leadership needed to find another hosting company for their server, they called Van Ausdall & Farrar."
-       ]
-      },
-      {
-       "id": "c2",
-       "title": "The Objective",
-       "paras": [
-        "Gailey was introduced to Van Ausdall & Farrar in early 2017 by a trusted business partner that knew of Van Ausdall’s growing reputation as a first-class Managed Service Provider. Gailey needed a location to host their servers and a business partner that could provide technical leadership to her small IT staff. They also were looking for improved continuity of service and someone that could provide project leadership for the numerous technology initiatives across the organization. Van Ausdall & Farrar’s first objective was to work with Gailey to understand their technology stack and document it meticulously. After they understood Gailey’s systems and requirements, Van Ausdall put together a custom plan for onboarding their services and migrating the client’s servers."
-       ]
-      },
-      {
-       "id": "c3",
-       "title": "The Strategy",
-       "paras": [
-        "Van Ausdall met with Gailey’s IT infrastructure manager several times to review the project plan before on boarding started. The migration would take time and effort, because Gailey had a large amount of data that needed to be moved from the old data center to the new one. After Van Ausdall quickly got up-to-speed and Gailey’s systems were successfully moved to the new data center, Gailey found that their servers ran better than before.",
-        "Van Ausdall putmonitors and alerts in place to more proactively manage the server environment. Van Ausdall also implemented software that automatically generates a ticket if a problem is reported. In addition, they implemented system-wide patch management and security software for Gailey."
-       ]
-      },
-      {
-       "id": "c4",
-       "title": "The Results",
-       "paras": [
-        "Gailey’s ability to rely on Van Ausdall meant more time for in-house staff to work on important internal initiatives. This helped Gailey Eye Clinic devote more time to doing what they do best: serving patients."
-       ]
-      }
-     ],
-     "author": {
-      "name": "Van Ausdall & Farrar",
-      "role": "Published case study, vanausdall.com"
-     }
-    },
-    {
-     "type": "faq",
-     "alt": true,
-     "heading": "Questions about Gailey Eye Clinic",
-     "items": [
-      [
-       "What did Gailey Eye Clinic achieve with Van Ausdall & Farrar?",
-       "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that in-house staff couldn’t complete. Van Ausdall & Farrar was able to complete the projects while minimizing the direct impact to employees across all locations."
-      ],
-      [
-       "Which services did Gailey Eye Clinic use?",
-       "Services from across Van Ausdall & Farrar, under one agreement."
-      ],
-      [
-       "Can we get results like these?",
-       "Every engagement starts with the free Technology Strength Assessment. A specialist maps your devices, contracts and workflows and shows where the savings are before you commit."
-      ],
-      [
-       "How much does it cost?",
-       "Most engagements start with the free Technology Strength Assessment, then a specialist walks the results with you and writes a roadmap of what to eliminate, optimize and leverage. The quote follows the assessment, so you see the recommendation before the price."
-      ]
-     ]
-    },
-    {
-     "type": "leadform",
-     "id": "consult",
-     "heading": "Start with the Technology Strength Assessment",
-     "body": "A specialist walks it with you.",
-     "submit": "Schedule my consultation",
-     "note": "A person from the Indianapolis office replies, not an autoresponder. Or call (317) 634-2913."
-    }
-   ],
-   "schema": [
-    {
-     "@context": "https://schema.org",
-     "@type": "Article",
-     "headline": "Gailey Eye Clinic",
-     "description": "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that in-house staff couldn’t complete.",
-     "author": {
-      "@type": "Organization",
-      "name": "Van Ausdall & Farrar, Inc."
-     },
-     "publisher": {
-      "@type": "Organization",
-      "name": "Van Ausdall & Farrar, Inc."
-     },
-     "about": "Gailey Eye Clinic"
-    }
-   ],
-   "migrated_from": "/case-studies/gailey-eye-clinic",
-   "ptype": "case study",
-   "pillar": "",
-   "name": "Gailey Eye Clinic",
-   "one": "Gailey Eye Clinic needed a partner who could help them find a co-host solution and complete various software and hardware initiatives that."
-  },
-  {
    "file": "case-studies/mid-city.html",
    "title": "Mid City, Indiana | Van Ausdall & Farrar",
    "description": "SD-WAN & Forti Gate Firewall, Van Ausdall & Farrar technology case study. Read the full case study.",
@@ -17729,7 +17513,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -18048,7 +17832,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -18469,7 +18253,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -18482,7 +18266,7 @@
      "items": [
       [
        "What is Cloud Voice & Text?",
-       "Cloud Voice & Text is one of Van Ausdall & Farrar's information services, delivered under one agreement with one Customer Care Center, answered within 24 hours. Dictation Solutions/Systems. Front End. Back End- M*Modal, Speech Motion."
+       "Cloud Voice & Text is one of Van Ausdall & Farrar's information services, delivered under one agreement with one Customer Care Center that responds right away. Dictation Solutions/Systems. Front End. Back End- M*Modal, Speech Motion."
       ],
       [
        "Who is Cloud Voice & Text for?",
@@ -18731,7 +18515,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -18756,7 +18540,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -18959,7 +18743,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -19176,7 +18960,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -19381,7 +19165,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -19406,7 +19190,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -19620,7 +19404,7 @@
      "heading": "The Van Ausdall & Farrar Difference",
      "body": "Through our partnerships with Ring Central, Mitel, and 8X8, we create truly connected and integrated business telephone solutions providing phone systems, voice mail, unified messaging, chat, video conferencing and collaboration, Voice over IP (VoIP) Calling and advanced contact center solutions into one, simple to manage platform. Our computer dispatched, vendor certified service fleet covers the entire state of Indiana and well beyond. In fact, more than 20% of our new system deployments are outside the state of Indiana. Moreover, we are extremely proud of that fact that the average tenure of our unified communications technical staff is over 14 years with the company. Ongoing training and creating the opportunity for advancement is a keystone of our service and support program. Highlights include:",
      "bullets": [
-      "Ring Central Customer Delivery Partner Certified",
+      "Ring Central Certified Delivery Partner",
       "Ring Central Sales Professionals",
       "Ring Central Ignite Certified",
       "Ring Central Administrator Certified",
@@ -20001,7 +19785,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -20236,7 +20020,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -20471,7 +20255,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -20719,7 +20503,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -20960,7 +20744,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -21465,7 +21249,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -21875,7 +21659,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -22118,7 +21902,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -22131,7 +21915,7 @@
      "items": [
       [
        "What is About?",
-       "About is one of Van Ausdall & Farrar's services, delivered under one agreement with one Customer Care Center, answered within 24 hours. Empowering Your Team: The Crucial Role of Security Awareness Training in Modern Business. Safeguarding Your Business: Why Security Awareness Training is Your Best Defense in 2025. Empowering Your Workforce - The Importance of Security Awareness Training."
+       "About is one of Van Ausdall & Farrar's services, delivered under one agreement with one Customer Care Center that responds right away. Empowering Your Team: The Crucial Role of Security Awareness Training in Modern Business. Safeguarding Your Business: Why Security Awareness Training is Your Best Defense in 2025. Empowering Your Workforce - The Importance of Security Awareness Training."
       ],
       [
        "Who is About for?",
@@ -22270,7 +22054,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -22416,7 +22200,7 @@
       ],
       [
        "How fast is copier repair in Indianapolis?",
-       "Our Indianapolis-based technicians provide same-day service for most metro-area calls, with remote diagnostics resolving many issues without a visit."
+       "Our Indianapolis-based technicians arrive onsite in an average of 4 hours, with remote diagnostics resolving many issues without a visit."
       ],
       [
        "What copier and printer brands do you service?",
@@ -23080,7 +22864,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -23337,7 +23121,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -23565,8 +23349,6 @@
      "heading": "Copier & Printer Services",
      "body": "",
      "bullets": [
-      "Ricoh drivers, specifications and “how to” self-help",
-      "Online interactive Ricoh training",
       "Canon drivers and specifications",
       "HP drivers and product manuals"
      ]
@@ -23618,7 +23400,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -23631,7 +23413,7 @@
      "items": [
       [
        "What is Software Drivers and Documentation Downloads?",
-       "Software Drivers and Documentation Downloads is one of Van Ausdall & Farrar's services, delivered under one agreement with one Customer Care Center, answered within 24 hours. Ricoh drivers, specifications and “how to” self-help. Online interactive Ricoh training. Canon drivers and specifications."
+       "Software Drivers and Documentation Downloads is one of Van Ausdall & Farrar's services, delivered under one agreement with one Customer Care Center that responds right away. Canon drivers and specifications."
       ],
       [
        "Who is Software Drivers and Documentation Downloads for?",
@@ -23770,7 +23552,7 @@
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
+      "One Customer Care Center that responds right away"
      ]
     },
     {
@@ -23903,7 +23685,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -23916,7 +23698,7 @@
      "items": [
       [
        "What is Enterprise Digital Dictation?",
-       "Enterprise Digital Dictation is one of Van Ausdall & Farrar's communication services, delivered under one agreement with one Customer Care Center, answered within 24 hours. Authorized Solutions Partner for:. Winscribe. Phillips."
+       "Enterprise Digital Dictation is one of Van Ausdall & Farrar's communication services, delivered under one agreement with one Customer Care Center that responds right away. Authorized Solutions Partner for:. Winscribe. Phillips."
       ],
       [
        "Who is Enterprise Digital Dictation for?",
@@ -24150,7 +23932,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -24411,7 +24193,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -24566,7 +24348,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -24710,7 +24492,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -24852,7 +24634,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -24986,7 +24768,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -25011,7 +24793,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -25137,7 +24919,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -25162,7 +24944,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -25373,7 +25155,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -25630,7 +25412,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -25891,7 +25673,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -25997,7 +25779,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -26022,7 +25804,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -26281,7 +26063,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -26513,7 +26295,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -26754,7 +26536,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -27016,7 +26798,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -27041,7 +26823,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -27267,7 +27049,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -27884,7 +27666,7 @@
      "type": "hero",
      "layout": "centered",
      "eyebrow": "Solutions: Communication",
-     "heading": "Scan Documents with your i Phone",
+     "heading": "Scan Documents with your iPhone",
      "subhead": "As many of us are working from home these days, sooner or later you’ll find the need to scan a document and send it to someone at another location (I’m guessing most of you do not have fax machines in your house).",
      "primary": {
       "label": "Schedule a consultation",
@@ -27904,7 +27686,7 @@
      "alt": false,
      "eyebrow": "Communication",
      "heading": "About Scan Documents with Your iPhone",
-     "body": "This thirty-year veteran of the information technology field finds himself learning much from young people these days. Yesterday was no different. I was home after work no more than 15 minutes, about to show my 18 year old daughter my blog post about Audio Conferencing, when I happened to take interest in what she was doing. As you might have guessed by now, she was scanning many pages of homework with her i Phone and about to upload it to her teacher. Needless to say, I became dis-interested with my now seemingly boring blog post, and instead, more curious about the application she was utilizing. “No big deal dad, we do this stuff all the time!”",
+     "body": "This thirty-year veteran of the information technology field finds himself learning much from young people these days. Yesterday was no different. I was home after work no more than 15 minutes, about to show my 18 year old daughter my blog post about Audio Conferencing, when I happened to take interest in what she was doing. As you might have guessed by now, she was scanning many pages of homework with her iPhone and about to upload it to her teacher. Needless to say, I became dis-interested with my now seemingly boring blog post, and instead, more curious about the application she was utilizing. “No big deal dad, we do this stuff all the time!”",
      "bullets": []
     },
     {
@@ -27912,7 +27694,7 @@
      "alt": true,
      "eyebrow": "Communication",
      "heading": "How to Use Apple’s Notes App to Scan Multi-Page PDFs",
-     "body": "Here’s a link to a sample document that I scanned using the Notes App. The total time starting with accessing the scanning app, until the three page PDF showed up in my Dropbox folder on my desktop computer was 28 seconds! You can also use the Files app on i Phone to create a somewhat similar scanned document. I hope this helps!",
+     "body": "Here’s a link to a sample document that I scanned using the Notes App. The total time starting with accessing the scanning app, until the three page PDF showed up in my Dropbox folder on my desktop computer was 28 seconds! You can also use the Files app on iPhone to create a somewhat similar scanned document. I hope this helps!",
      "bullets": [
       "Create a new Note by touching the note button in the lower-right corner of your screen. You should see a camera icon close to the middle of the screen. Touch the camera icon.",
       "Next, select “Scan Documents”. Be ready with your pages because the scanning will happen quickly.",
@@ -28153,7 +27935,7 @@
      "alt": false,
      "eyebrow": "Information",
      "heading": "Support Hours",
-     "body": "Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST, and responds within 24 hours. Call (317) 634-2913, toll-free (800) 467-7474, or email itsupport@vanausdall.com.",
+     "body": "Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST, and responds right away. Call (317) 634-2913, toll-free (800) 467-7474, or email itsupport@vanausdall.com.",
      "bullets": []
     },
     {
@@ -28184,7 +27966,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -28197,7 +27979,7 @@
      "items": [
       [
        "What is Indianapolis IT Support?",
-       "Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST, and responds within 24 hours. Call (317) 634-2913, toll-free (800) 467-7474, or email itsupport@vanausdall.com."
+       "Our Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm EST, and responds right away. Call (317) 634-2913, toll-free (800) 467-7474, or email itsupport@vanausdall.com."
       ],
       [
        "Who is Indianapolis IT Support for?",
@@ -28438,7 +28220,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -28581,7 +28363,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -28838,7 +28620,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -28992,7 +28774,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -29133,7 +28915,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -29389,7 +29171,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -29651,7 +29433,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -29676,7 +29458,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -29887,7 +29669,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -30099,7 +29881,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -30124,7 +29906,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -30376,7 +30158,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -30496,7 +30278,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -30509,7 +30291,7 @@
      "items": [
       [
        "What is Local & Wide Area Network Infrastructure?",
-       "Local & Wide Area Network Infrastructure is one of Van Ausdall & Farrar's information services, delivered under one agreement with one Customer Care Center, answered within 24 hours. Layer 2/3 Managed Switches Line speeds up to 10 GE. Virtual Chassis for Large Deployments. QoS for VoIP Deployments."
+       "Local & Wide Area Network Infrastructure is one of Van Ausdall & Farrar's information services, delivered under one agreement with one Customer Care Center that responds right away. Layer 2/3 Managed Switches Line speeds up to 10 GE. Virtual Chassis for Large Deployments. QoS for VoIP Deployments."
       ],
       [
        "Who is Local & Wide Area Network Infrastructure for?",
@@ -31002,7 +30784,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -31264,7 +31046,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -31289,7 +31071,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -32554,7 +32336,6 @@
      "heading": "Follow Me Printing Solutions",
      "body": "",
      "bullets": [
-      "Ricoh- Flex Release CX Cloud Print Service",
       "Paper Cut- Print Management Software",
       "Nuance- Output Manager",
       "uniFLOW- SMB"
@@ -32580,7 +32361,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Copiers, printers, managed print and production print. Canon, Kyocera and HP, serviced by certified local technicians. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -32831,7 +32612,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Copiers, printers, managed print and production print. Canon, Kyocera and HP, serviced by certified local technicians. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -33886,7 +33667,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -34147,7 +33928,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -34404,7 +34185,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -34542,7 +34323,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -34797,7 +34578,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -35040,7 +34821,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Document management, document scanning, business process and AI consulting. The paper out, the workflow in. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -35570,7 +35351,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -35595,7 +35376,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -35819,7 +35600,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -36051,7 +35832,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -36158,7 +35939,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -36183,7 +35964,7 @@
       ],
       [
        "Who supports us after installation?",
-       "One Customer Care Center, answered within 24 hours, with certified technicians dispatched locally."
+       "One Customer Care Center that responds right away, with certified technicians dispatched locally."
       ]
      ]
     },
@@ -36564,7 +36345,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Managed IT, cybersecurity, cloud, backup and continuity. A vCIO, 24/7 monitoring and a security operations center, from one team. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -36824,7 +36605,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Business phone systems, unified communications and contact center, in the telecom business since 1983 with over 4,000 systems deployed. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -37115,230 +36896,6 @@
    "pillar": "",
    "name": "Van Ausdall & Farrar Customer Care App Privacy Policy",
    "one": "This Policy contains sections with terms used by the European legislature for the adoption of the General Data Protection Regulation."
-  },
-  {
-   "file": "virtualsitevisit.html",
-   "title": "Virtual Site Visit for Indiana",
-   "description": "We know it’s difficult for you to come see our facility today, so we put this page together to make sure you’re able to visit us.",
-   "crumbs": [
-    [
-     "Home",
-     "index.html"
-    ],
-    [
-     "About",
-     "about.html"
-    ],
-    [
-     "Virtual Site Visit for Indiana",
-     "virtualsitevisit.html"
-    ]
-   ],
-   "sections": [
-    {
-     "type": "hero",
-     "layout": "centered",
-     "eyebrow": "About",
-     "heading": "Van Ausdall & Farrar Virtual Site Visit",
-     "subhead": "We know it’s difficult for you to come see our facility today, so we put this page together to make sure you’re able to visit us. Van Ausdall & Farrar is a great company with wonderful people that all work with a common daily purpose.",
-     "primary": {
-      "label": "Schedule a consultation",
-      "href": "contact.html"
-     },
-     "secondary": {
-      "label": "Take the assessment",
-      "href": "technology-strength-assessment.html"
-     },
-     "image": "assets/gen-hq-1200.jpg",
-     "image_alt": "Virtual Site Visit for Indiana",
-     "image_w": 1200,
-     "image_h": 800
-    },
-    {
-     "type": "detail",
-     "alt": false,
-     "eyebrow": "About",
-     "heading": "Welcome to Van Ausdall & Farrar for your Virtual Site Visit!",
-     "body": "We’ve put together some content below for you to look at. It’ll take just a few minutes of your day. Let’s start with one of our customers giving you a quick tour. Next up we’d like you to learn a little about our technical capabilities. Our company is full our smart people that are certified in our four major disciplines; Print, Information, Communication and Process. One of the most important investments we can make in your business is to provide great technology consultants that can help you craft solutions to help you grow and compete. They’re your partner and help you focus on your core business by looking out for you. Here’s a technology consultant to tell you how we can help assess your business needs.",
-     "bullets": []
-    },
-    {
-     "type": "detail",
-     "alt": true,
-     "eyebrow": "One agreement",
-     "heading": "How it fits with the rest of Van Ausdall & Farrar",
-     "body": "Van Ausdall & Farrar has served Indiana since 1914 with four pillars under one roof: information, communication, print and process. One agreement, one Customer Care Center, one account team for every device and every service.",
-     "bullets": [
-      "One Customer Care Center, answered within 24 hours",
-      "Serving Indiana since 1914",
-      "NPS 95.6, audited by CEO Juice",
-      "SOC 2 certified"
-     ]
-    },
-    {
-     "type": "faq",
-     "alt": true,
-     "heading": "Questions about Virtual Site Visit for Indiana",
-     "items": [
-      [
-       "What is Virtual Site Visit for Indiana?",
-       "We’ve put together some content below for you to look at. It’ll take just a few minutes of your day. Let’s start with one of our customers giving you a quick tour."
-      ],
-      [
-       "Who is Virtual Site Visit for Indiana for?",
-       "Businesses, schools, hospitals and municipalities across Indiana and the Midwest that want technology from one local partner rather than several vendors."
-      ],
-      [
-       "How much does Virtual Site Visit for Indiana cost?",
-       "It depends on scope, so we do not publish a single price. The free Technology Strength Assessment produces a written recommendation and a quote with no obligation."
-      ],
-      [
-       "Where is Virtual Site Visit for Indiana available?",
-       "Indianapolis, Fort Wayne, Evansville and every town between; the service fleet covers all of Indiana and customers throughout the Midwest are served from Indianapolis. Call (317) 634-2913."
-      ]
-     ]
-    },
-    {
-     "type": "resources",
-     "alt": true,
-     "heading": "Where to go next",
-     "intro": "The twelve solutions, each with its own page, FAQ and specialist.",
-     "items": [
-      [
-       "Solutions",
-       "Managed IT Services Indianapolis",
-       "",
-       "Open the page",
-       "services/managed-it.html"
-      ],
-      [
-       "Solutions",
-       "Managed Cybersecurity",
-       "Assessments, monitoring and response from a team that has seen it all.",
-       "Open the page",
-       "services/cybersecurity.html"
-      ],
-      [
-       "Solutions",
-       "Cloud Services in Indianapolis",
-       "Cloud migration, infrastructure as a service, and backup and disaster recovery.",
-       "Open the page",
-       "services/cloud.html"
-      ],
-      [
-       "Solutions",
-       "Backup and Recovery",
-       "Business continuity starts with that question.",
-       "Open the page",
-       "services/business-continuity.html"
-      ],
-      [
-       "Solutions",
-       "Business Phone Systems Indianapolis",
-       "",
-       "Open the page",
-       "services/business-phone-systems.html"
-      ],
-      [
-       "Solutions",
-       "Copier Sales and Lease",
-       "",
-       "Open the page",
-       "services/copiers.html"
-      ]
-     ]
-    },
-    {
-     "type": "resources",
-     "heading": "Industries we serve",
-     "intro": "Each industry runs its office technology differently. These pages say what changes for each and who is on the record.",
-     "items": [
-      [
-       "Industry",
-       "Education",
-       "Schools are tasked with developing the brightest minds, and many still run on technology from another era.",
-       "How we set it up",
-       "industries/education.html"
-      ],
-      [
-       "Industry",
-       "Engineering and construction",
-       "Field operations need technology that is flexible, efficient and cost-effective, and most of it was never designed for a job site.",
-       "How we set it up",
-       "industries/engineering-construction.html"
-      ],
-      [
-       "Industry",
-       "Financial services",
-       "Banks and credit unions inherit expired leases, scattered vendors and print they cannot see. The fix starts with the assessment.",
-       "How we set it up",
-       "industries/financial-services.html"
-      ],
-      [
-       "Industry",
-       "Healthcare",
-       "Reliable, protected information is patient safety. VAF has worked in and around healthcare since 1914.",
-       "How we set it up",
-       "industries/healthcare.html"
-      ],
-      [
-       "Industry",
-       "Insurance",
-       "In an industry this competitive, solid business technology is the edge, and eliminating the unnecessary technology is half of it.",
-       "How we set it up",
-       "industries/insurance.html"
-      ],
-      [
-       "Industry",
-       "Manufacturing and logistics",
-       "Manufacturing has advanced light years in how it communicates, stores information and manages processes. The technology has to keep up.",
-       "How we set it up",
-       "industries/manufacturing-logistics.html"
-      ],
-      [
-       "Industry",
-       "Real estate",
-       "The industry moved online, and the technology behind a brokerage has to keep up with the buyers who did.",
-       "How we set it up",
-       "industries/real-estate.html"
-      ],
-      [
-       "Industry",
-       "State and local government",
-       "Out-of-date technology that is impossible to manage is a service problem for constituents.",
-       "How we set it up",
-       "industries/government.html"
-      ]
-     ]
-    },
-    {
-     "type": "detail",
-     "alt": true,
-     "eyebrow": "Why VAF",
-     "heading": "What every Van Ausdall & Farrar customer gets",
-     "body": "One of Indiana's largest independently owned office technology providers, privately owned in Indianapolis since 1914. A Net Promoter Score of 95.6, collected and audited by CEO Juice, an independent company, against a US average of 10. SOC 2 certification for the way we protect customer data. In the telecom business since 1983, with more than 4,000 systems deployed. Technology advisors whose average tenure with the company is fifteen years, so the person who sold the system is still here when it needs attention.",
-     "bullets": [
-      "Serving Indiana since 1914",
-      "NPS 95.6, audited by CEO Juice",
-      "SOC 2 certified",
-      "One Customer Care Center, answered within 24 hours"
-     ]
-    },
-    {
-     "type": "leadform",
-     "id": "consult",
-     "heading": "Start with the Technology Strength Assessment",
-     "body": "A specialist walks it with you.",
-     "submit": "Schedule my consultation",
-     "note": "A person from the Indianapolis office replies, not an autoresponder. Or call (317) 634-2913."
-    }
-   ],
-   "schema": [],
-   "migrated_from": "/virtualsitevisit",
-   "ptype": "company",
-   "pillar": "",
-   "name": "Virtual Site Visit for Indiana",
-   "one": "We know it’s difficult for you to come see our facility today, so we put this page together to make sure you’re able to visit us."
   },
   {
    "file": "services/voice-data-circuits.html",
@@ -37702,7 +37259,7 @@
      "heading": "How it fits with the rest of Van Ausdall & Farrar",
      "body": "Copiers, printers, managed print and production print. Canon, Kyocera and HP, serviced by certified local technicians. Every VAF service is delivered under one agreement with one Customer Care Center, so the copier technician, the network engineer and the phone specialist answer to the same account team.",
      "bullets": [
-      "One Customer Care Center, answered within 24 hours",
+      "One Customer Care Center that responds right away",
       "Serving Indiana since 1914",
       "NPS 95.6, audited by CEO Juice",
       "SOC 2 certified"
@@ -40966,7 +40523,7 @@
       "title": "Business Phone Systems in Evansville | Van Ausdall & Farrar",
       "title_len": 59,
       "city": true,
-      "meta": "Business Phone Systems in Evansville, IN | Mitel, 8x8 in Indiana. IT support, managed services, and business technology solutions. Learn more. Learn more.",
+      "meta": "Business Phone Systems in Evansville, IN | Mitel, 8x8, Elevate in Indiana. IT support, managed services, and business technology solutions. Learn more. Learn more.",
       "meta_len": 154,
       "h1": "Business Phone Systems in Evansville, IN",
       "h1_count": 1,
@@ -44707,7 +44264,7 @@
       "title": "Copier Service & Support Requests | Van Ausdall & Farrar",
       "title_len": 56,
       "city": false,
-      "meta": "Request copier service, repair or supplies in Indiana. Customer Care Center responds within 24 hours. Call (317) 634-2913.",
+      "meta": "Request copier service, repair or supplies in Indiana. Customer Care Center responds right away. Call (317) 634-2913.",
       "meta_len": 122,
       "h1": "Support",
       "h1_count": 1,
@@ -51203,7 +50760,7 @@
       "/case-studies/city-of-bloomington": "case-studies/city-of-bloomington.html",
       "/case-studies/echo-engineering": "case-studies/echo-engineering.html",
       "/case-studies/ellinger-riggs": "case-studies/ellinger-riggs.html",
-      "/case-studies/gailey-eye-clinic": "case-studies/gailey-eye-clinic.html",
+      "/case-studies/gailey-eye-clinic": "case-studies.html",
       "/case-studies/johnson-memorial-hospital": "case-studies/johnson-memorial-hospital.html",
       "/case-studies/mid-city": "case-studies/mid-city.html",
       "/case-studies/phalen-leadership-academy": "case-studies/phalen-leadership-academy.html",
@@ -51336,7 +50893,7 @@
       "/transcription-services": "services/transcription-services.html",
       "/vaf-auto-support": "support.html",
       "/van-ausdall-farrar-customer-care-app-privacy-policy": "policies/van-ausdall-farrar-customer-care-app-privacy-policy.html",
-      "/virtualsitevisit": "virtualsitevisit.html",
+      "/virtualsitevisit": "about.html",
       "/voice-data-circuits": "services/voice-data-circuits.html",
       "/voice-processing": "services/voice-processing.html",
       "/voice-recognition": "services/voice-recognition.html",
@@ -51480,7 +51037,7 @@
   "confirm": [
    "The Evansville office. Your contact and support pages list a phone number but no street address. We built the page with the phone and the region; send the address or tell us it is a service point.",
    "Hours. Indianapolis states 7:00am to 5:00pm; Fort Wayne and Evansville do not. The office pages say call for hours until you confirm.",
-   "The response commitment. Your copier pages say same-day service for most metro-area calls and a 24-hour response from the Customer Care Center. We printed both exactly as written; tell us if you want them tightened or removed.",
+   "The response commitment. Your copier pages say onsite response in an average of 4 hours and a 24-hour response from the Customer Care Center. We printed both exactly as written; tell us if you want them tightened or removed.",
    "Copier brands. The home and copier pages name Canon, Kyocera and HP; the partners page adds Brother and Zebra. We used all six on the partners page and the four on the copier pages.",
    "The founding line. The customer comments page says trusted since 1974; everything else says 1914. We used 1914 everywhere.",
    "The 112 years. Your history page states it as a number, which goes stale every January. We wrote since 1914 instead.",
@@ -51533,7 +51090,7 @@
     "/case-studies/city-of-bloomington": "case-studies/city-of-bloomington.html",
     "/case-studies/echo-engineering": "case-studies/echo-engineering.html",
     "/case-studies/ellinger-riggs": "case-studies/ellinger-riggs.html",
-    "/case-studies/gailey-eye-clinic": "case-studies/gailey-eye-clinic.html",
+    "/case-studies/gailey-eye-clinic": "case-studies.html",
     "/case-studies/johnson-memorial-hospital": "case-studies/johnson-memorial-hospital.html",
     "/case-studies/mid-city": "case-studies/mid-city.html",
     "/case-studies/phalen-leadership-academy": "case-studies/phalen-leadership-academy.html",
@@ -51666,7 +51223,7 @@
     "/transcription-services": "services/transcription-services.html",
     "/vaf-auto-support": "support.html",
     "/van-ausdall-farrar-customer-care-app-privacy-policy": "policies/van-ausdall-farrar-customer-care-app-privacy-policy.html",
-    "/virtualsitevisit": "virtualsitevisit.html",
+    "/virtualsitevisit": "about.html",
     "/voice-data-circuits": "services/voice-data-circuits.html",
     "/voice-processing": "services/voice-processing.html",
     "/voice-recognition": "services/voice-recognition.html",

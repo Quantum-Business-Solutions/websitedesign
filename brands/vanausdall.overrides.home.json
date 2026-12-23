@@ -202,7 +202,7 @@
             "when": "Ongoing",
             "summary": "24/7, from Indianapolis.",
             "title": "We monitor 24/7",
-            "body": "Proactive monitoring, predictive maintenance and fast local repair keep you running. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours.",
+            "body": "Proactive monitoring, predictive maintenance and fast local repair keep you running. The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away.",
             "receive": [
               "Alerts handled before they become tickets",
               "Supplies before they run out",
@@ -247,7 +247,7 @@
           [
             "24 hr",
             "Response from the Customer Care Center",
-            "Requests processed Monday through Friday, 7:00am to 5:00pm, and answered within 24 hours."
+            "Requests processed Monday through Friday, 7:00am to 5:00pm, and Customer Care responds right away."
           ],
           [
             "57,000",
@@ -491,7 +491,6 @@
           "Beck's Hybrids",
           "Shiel Sexton",
           "Bowen Engineering",
-          "Gailey Eye Clinic",
           "Town of Bargersville",
           "Mid-City Supply",
           "Phalen Leadership Academy",
@@ -655,7 +654,7 @@
           {
             "label": "State and local government",
             "title": "State and local government",
-            "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D bar code document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
+            "body": "Cities, towns and utilities need billing, records and communications that constituents can trust. For the City of Anderson, VAF's on-site Facilities Management program refreshed print and billing technology, added 2D barcode document security and postal optimization, and streamlined purchasing, for over $40,000 in annual savings. A large utility department and an Indiana town run on VAF content management.",
             "bullets": [
               "On-site facilities management with full-time VAF personnel",
               "Print and mail security for billing and records",
@@ -736,7 +735,7 @@
           [
             "1987",
             "Copiers",
-            "VAF enters the copier business."
+            "Entered the copier business."
           ],
           [
             "1994",
@@ -751,12 +750,12 @@
           [
             "2015",
             "Document Conversion Center",
-            "VAF opens the Document Conversion Center."
+            "Opened the Document Conversion Center."
           ],
           [
             "2016",
             "Print Fulfillment Center",
-            "VAF opens the Print Fulfillment Center."
+            "Opened the Print Fulfillment Center."
           ],
           [
             "Today",
@@ -870,7 +869,7 @@
           ],
           [
             "How fast do you respond?",
-            "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds within 24 hours. Our average response time for copier calls anywhere in Indiana is under 4 hours. Managed IT is monitored 24/7."
+            "The Customer Care Center processes requests Monday through Friday, 7:00am to 5:00pm, and responds right away. Onsite response for copier calls anywhere in Indiana is an average of 4 hours. Managed IT is monitored 24/7."
           ],
           [
             "Do you serve outside Indianapolis?",
@@ -1108,7 +1107,7 @@
         "heading": "What is slowing your office down?",
         "intro": "Pick the one that sounds most like Monday morning.",
         "link_label": "See how we fix it",
-        "foot_label": "Not sure? Take the assessment",
+        "foot_label": "Not sure? Take the assessment.",
         "foot_href": "technology-strength-assessment.html",
         "items": [
           {

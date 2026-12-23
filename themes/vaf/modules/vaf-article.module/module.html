@@ -8,7 +8,7 @@
       <div class="q-eyebrow vf-art__eyebrow">{{ module.category }}</div>
       <h1 class="q-h1 vf-art__h1">{{ module.heading }}</h1>
       {% if module.standfirst %}<p class="q-lead vf-art__stand">{{ module.standfirst }}</p>{% endif %}
-      <p class="vf-art__meta"><span><b>{{ module.author_name }}</b></span>{% if module.date_label %}<span>{{ module.date_label }}</span>{% endif %}{% if module.read_time %}<span>{{ module.read_time }}</span>{% endif %}</p>
+      <p class="vf-art__meta"><span><b>{{ module.author_name }}</b></span>{% if module.date_label %}<span class="vf-art__dot" aria-hidden="true">&middot;</span><span>{{ module.date_label }}</span>{% endif %}{% if module.read_time %}<span class="vf-art__dot" aria-hidden="true">&middot;</span><span>{{ module.read_time }}</span>{% endif %}</p>
     </header>
     {% if module.hero_image.src %}
     <div class="vf-art__hero"><img src="{{ module.hero_image.src }}" alt="{{ module.hero_image.alt }}" width="1200" height="675" fetchpriority="high" decoding="async"></div>

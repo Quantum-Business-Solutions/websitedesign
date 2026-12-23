@@ -3,7 +3,7 @@
     "sections": [
       {
         "type": "hero",
-        "layout": "split",
+        "layout": "centered",
         "eyebrow": "About VAF",
         "heading": "Helping customers succeed <em>since 1914</em>.",
         "subhead": "In 1914, Van Ausdall & Farrar was chosen as a distributor for the Thomas Edison Company. Today it is one of the largest privately owned office solutions companies in Indiana, with a 57,000-square-foot headquarters in Indianapolis and a long-standing tradition of partnering with the most respected manufacturers in the industry.",
@@ -14,11 +14,7 @@
         "secondary": {
           "label": "Careers",
           "href": "careers.html"
-        },
-        "image": "assets/gen-hq-1200.jpg",
-        "image_alt": "A modern two-story headquarters building with a service van outside",
-        "image_w": 1200,
-        "image_h": 800
+        }
       },
       {
         "type": "stats",
@@ -71,7 +67,7 @@
           [
             "1987",
             "Copiers",
-            "VAF enters the copier business."
+            "Entered the copier business."
           ],
           [
             "1994",
@@ -86,12 +82,12 @@
           [
             "2015",
             "Document Conversion Center",
-            "VAF opens the Document Conversion Center."
+            "Opened the Document Conversion Center."
           ],
           [
             "2016",
             "Print Fulfillment Center",
-            "VAF opens the Print Fulfillment Center."
+            "Opened the Print Fulfillment Center."
           ],
           [
             "Today",
@@ -114,10 +110,6 @@
           [
             "Vision",
             "To implement technology to improve the human experience."
-          ],
-          [
-            "Measured, not claimed",
-            "Our Net Promoter Score is collected and audited by CEO Juice, an independent company whose process we do not control. It is 95.6. The average US company scores 10, and anything above 70 is World Class."
           ]
         ]
       },
@@ -127,113 +119,21 @@
         "eyebrow": "Why VAF",
         "heading": "Experience you will profit from",
         "body": "More than a century in business, through two world wars, two pandemics and a few bad Colts teams. We know how to evolve and adapt to disruptive technology when we recognize it. We only support the industry-recognized leaders in each area we serve, including Gartner Magic Quadrant leaders like Fortinet, Sophos, 8x8 and RingCentral, and we fully support every product we recommend with our own local team.",
-        "bullets": [
-          "Vsecure IT staff with over 250 years of combined IT experience and CISSP personnel on staff",
-          "In the telecom business since 1983 with over 4,000 systems deployed and a dedicated engineering staff",
-          "Fortinet Engaged Advanced Partner with NSE-7 certified engineers and the first SD-WAN Specialization in the Great Lakes region",
-          "Average tenure of IT and UC sales staff of 15 years, with over 150 years of industry experience"
-        ],
+        "bullets": [],
         "image": "assets/engineers-1200.jpg",
         "image_alt": "Two engineers at work in a data center",
         "flip": true
-      },
-      {
-        "type": "proof",
-        "id": "nps",
-        "alt": true,
-        "eyebrow": "Measured, not claimed",
-        "value": "95.6",
-        "text": "Net Promoter Score, collected and audited by CEO Juice from VAF customers after every service call. World Class, above 70, every year since 2019. Costco scores 79. The average US company scores 10.",
-        "source": "CEO Juice is an independent company with an audited process; the numbers cannot be changed even if a customer scored us low in error."
-      },
-      {
-        "type": "leadership",
-        "id": "leadership",
-        "heading": "Leadership",
-        "intro": "Eric von Grimmenstein grew up in the business. After graduating from Purdue University he began as a sales representative in 1977 and became president in 1994.",
-        "people": [
-          [
-            "Eric von Grimmenstein",
-            "President"
-          ],
-          [
-            "Steven Sigmon",
-            "Director of IT"
-          ]
-        ],
-        "orgs_intro": "VAF's mission includes a positive impact on the community: paid volunteer hours for employees, and charity initiatives coordinated with customers like the City of Anderson.",
-        "orgs": [
-          "Women's shelter fundraising",
-          "Shop with a cop programs",
-          "Paid volunteer hours",
-          "Sourcewell cooperative purchasing for public and non-profit customers"
-        ],
-        "photos": {
-          "Eric von Grimmenstein": "team/eric-von-grimmenstein.jpg"
-        }
       },
       {
         "type": "video",
         "id": "film",
         "eyebrow": "Life at VAF",
         "heading": "What it is like to work here",
-        "intro": "Filmed with VAF people in Indianapolis.",
+        "intro": "",
         "youtube": "i-q4U5SnvaM",
         "poster": "assets/careers-1200.jpg",
         "title": "What it's like to work at Van Ausdall & Farrar",
-        "caption": "VAF's own film, from the careers page"
-      },
-      {
-        "type": "testimonials",
-        "alt": true,
-        "heading": "Real customer comments",
-        "items": [
-          [
-            "He was incredibly efficient and personable, answering all of my questions thoroughly and thoughtfully. He also laughed at my jokes, which is always appreciated.",
-            "Elaine",
-            "After-service survey, June 2026"
-          ],
-          [
-            "He went above and beyond to ask and answer questions so we both were on the same page with the problem and ultimately the solution. He explained what we at the office needed to do differently to prevent this situation in the future as well.",
-            "Elaine",
-            "After-service survey, June 2026"
-          ],
-          [
-            "The guy is totally awesome. He has been working on our equipment for at least 12 years and I would not want anyone else.",
-            "Teresa",
-            "After-service survey, May 2026"
-          ],
-          [
-            "He took the time to explain to me what he fixed. He answered all of my questions.",
-            "Amy",
-            "After-service survey, May 2026"
-          ],
-          [
-            "We always look forward to Jerome coming. He is kind and professional. We always know our problem will be resolved.",
-            "Stacy",
-            "After-service survey, May 2026"
-          ],
-          [
-            "Brent is amazing. Always there when we need him and he is very knowledgeable and helpful. It is a pleasure to work with him.",
-            "Megan",
-            "After-service survey, April 2026"
-          ],
-          [
-            "You guys give us top tier support and we thank you greatly.",
-            "Megan",
-            "After-service survey, April 2026"
-          ],
-          [
-            "Mike is awesome, knowledgeable, and friendly.",
-            "Denise",
-            "After-service survey, February 2026"
-          ],
-          [
-            "He did a great job, and was very communicative prior to his arrival.",
-            "Rick",
-            "After-service survey, October 2025"
-          ]
-        ]
+        "caption": ""
       },
       {
         "type": "npswidget",
@@ -250,7 +150,7 @@
         "items": [
           [
             "Who owns Van Ausdall & Farrar?",
-            "Van Ausdall & Farrar, Inc. is privately owned and operated in Indianapolis. Eric von Grimmenstein, who joined in 1977, has been president since 1994."
+            "Privately owned and operated in Indianapolis. Eric von Grimmenstein, who joined in 1977, is Chairman."
           ],
           [
             "How long has Van Ausdall & Farrar been in business?",
@@ -275,7 +175,7 @@
           [
             "Company",
             "Case studies",
-            "Eighteen Indiana organizations, each with the number they measured.",
+            "Seventeen Indiana organizations, each with the number they measured.",
             "Read the results",
             "case-studies.html"
           ],
@@ -306,13 +206,6 @@
             "Classes customized to your business so employees get the most from their technology.",
             "See training",
             "training.html"
-          ],
-          [
-            "Customers",
-            "Virtual site visit",
-            "We know it is difficult to come see our facility, so we put this page together to let you visit.",
-            "Visit virtually",
-            "virtualsitevisit.html"
           ]
         ]
       },
