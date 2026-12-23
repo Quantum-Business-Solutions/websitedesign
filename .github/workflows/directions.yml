@@ -197,6 +197,7 @@ jobs:
           python3 scripts/build.py "$SLUG" --shots
           python3 scripts/claim_sources.py "$SLUG" || true
           python3 scripts/directions_qa.py "$SLUG" || echo "The gate found FAILs; they are listed on the build in Client Command"
+          node scripts/qa_clip.mjs "../out-$SLUG" || echo "Some text is clipped at a window size; see the lines above"
 
       # Score the pages as they now are, after the review's fixes, so the numbers on the build describe what was uploaded
       # and not the page before the fixes. This overwrites brands/<slug>.astra.json with the final read.

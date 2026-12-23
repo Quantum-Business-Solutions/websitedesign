@@ -151,4 +151,10 @@ em.q-acc{background-image:linear-gradient(transparent 90%,var(--q-gold,currentCo
 
 /* a feature quote with no other quotes beside it centres instead of leaving the right half empty */
 .pv-tst-feature:has(.pv-tst-letters:empty){grid-template-columns:minmax(0,860px)!important;justify-content:center}.pv-tst-feature .pv-tst-letters:empty{display:none}
+
+/* statistic figures size from their own column, not the window, so wide monitors never clip them */
+.pp-pr{container-type:inline-size;min-width:0}
+@supports (font-size:1cqw){.pp-num.t{font-size:clamp(36px,22cqw,126px)}.pp-num:not(.t){font-size:clamp(56px,34cqw,224px)}}
+@media(max-width:760px){@supports (font-size:1cqw){.pp-num.t{font-size:clamp(60px,19vw,100px)}.pp-num:not(.t){font-size:clamp(96px,32vw,150px)}}}
+
 """
