@@ -351,6 +351,32 @@ if('IntersectionObserver' in window){{new IntersectionObserver(function(es){{es.
 <div class="stack{" has3d" if three else ""}">{three}{ca}{cb}</div></div>{js}</section>'''
 
 
+def _wheel_short(title):
+    """A wheel segment holds a service name, not a sentence: past 30 characters the label keeps the part before its last "and"."""
+    t = str(title).strip()
+    if len(t) > 30 and " and " in t:
+        head = t.rsplit(" and ", 1)[0].strip(" ,")
+        if len(head) >= 8:
+            return head
+    return t
+
+
+def _wheel_lines(label, width=16):
+    """Wrap a segment label to short lines (three at most) so two neighbours at the foot of the wheel never run together."""
+    lines, cur = [], ""
+    for w in str(label).split():
+        if cur and len(cur) + 1 + len(w) > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        lines.append(cur)
+    if len(lines) > 3:
+        lines = lines[:2] + [" ".join(lines[2:])]
+    return lines
+
+
 def _wheel(s, ctx):
     """Services wheel: N segments, each a link; hover or focus swaps the panel beside it. Segments lift toward the pointer."""
     E, L = ctx["E"], ctx["L"]
@@ -377,13 +403,12 @@ def _wheel(s, ctx):
         _nr = r_out - 18 + 7 * _h
         nx, ny = cx + _nr * math.cos(am), cy + _nr * math.sin(am)
         dx, dy = 9 * math.cos(am), 9 * math.sin(am)
-        short = it[3] if len(it) > 3 else it[0]
-        words = short.split()
-        lines = [" ".join(words[:2]), " ".join(words[2:])] if len(words) > 2 else [short]
+        short = it[3] if len(it) > 3 else _wheel_short(it[0])
+        lines = _wheel_lines(short, 14 if n >= 7 else 16)
         tspans = "".join(f'<tspan x="{lx:.1f}" dy="{"0" if k == 0 else "1.2em"}">{E(t)}</tspan>' for k, t in enumerate(lines) if t)
         segs.append(f'<a href="{E(L(it[2]))}" data-i="{i}" aria-label="{E(it[0])}"><g class="segg" style="--dx:{dx:.1f}px;--dy:{dy:.1f}px"><path class="seg" d="{d}"/>'
                     f'<text class="num" x="{nx:.1f}" y="{ny + 4:.1f}" text-anchor="middle">{i + 1:02d}</text>'
-                    f'<text class="lab" x="{lx:.1f}" y="{ly + 4 - (6 if len(lines) > 1 else 0):.1f}" text-anchor="middle">{tspans}</text></g></a>')
+                    f'<text class="lab" x="{lx:.1f}" y="{ly + 4 - 7.5 * (len(lines) - 1):.1f}" text-anchor="middle">{tspans}</text></g></a>')
         labels.append(f'<li><a href="{E(L(it[2]))}" data-i="{i}"><i></i>{E(it[0])}</a></li>')
         ticks.append(f'<line x1="{cx + (r_in - 14) * math.cos(am):.1f}" y1="{cy + (r_in - 14) * math.sin(am):.1f}" x2="{cx + (r_in - 6) * math.cos(am):.1f}" y2="{cy + (r_in - 6) * math.sin(am):.1f}"/>')
     hub_t = E(s.get("hub", ctx.get("client_short", "One")))
@@ -453,10 +478,23 @@ def _fleet(s, ctx):
 def _seal(s, ctx):
     """Commitments strip: badge marks with the things every customer gets. Sourced lines only."""
     E = ctx["E"]
-    items = "".join(f'<div class="item"><div class="badge" aria-hidden="true"><b>{E(m)}</b></div><div><h3>{E(t)}</h3><p>{E(d)}</p></div></div>' for m, t, d in s["items"])
+    # more than four awards from repeating issuers read as a credentials inventory: four lead as cards (one per issuer first), the rest sit in one ledger line
+    lead, rest = list(s["items"]), []
+    marks = [str(it[0]) for it in lead]
+    repeated = len(set(marks)) < len(marks) and all(len(str(it[2])) <= 64 for it in lead)   # issuers repeat: an awards wall, not a strip of figures
+    if len(lead) > 4 and repeated and not s.get("all"):
+        seen, first, later = set(), [], []
+        for it in lead:
+            (later if it[0] in seen else first).append(it)
+            seen.add(it[0])
+        order = first + later
+        lead, rest = order[:4], order[4:]
+    items = "".join(f'<div class="item"><div class="badge" aria-hidden="true"><b>{E(m)}</b></div><div><h3>{E(t)}</h3><p>{E(d)}</p></div></div>' for m, t, d in lead)
+    if rest:
+        items += '<ul class="more" aria-label="More distinctions">' + "".join(f'<li><b>{E(m)}</b> {E(t)}<span>{E(str(d).rstrip("."))}</span></li>' for m, t, d in rest) + '</ul>'
     src = f'<p class="src">{E(s["source"])}</p>' if s.get("source") else ""
     head = f'<div class="pv-center"><div class="q-eyebrow">{E(s.get("eyebrow", ""))}</div><h2 class="q-h2" style="margin-top:22px;max-width:760px">{E(s["heading"])}</h2>{f"<p class=q-lead style=max-width:640px;margin:16px_auto_0>{E(s[chr(105)+chr(110)+chr(116)+chr(114)+chr(111)])}</p>".replace("_", " ") if s.get("intro") else ""}</div>'
-    n = len(s["items"])
+    n = len(lead)
     cols = 3 if n % 3 == 0 and n % 4 else 4  # never an orphan row (design/guardrails.md, the card-grid rule)
     return f'{ctx["sec_open"](s)} <div class="q-container">{head}<div class="pv-seal" style="--cols:{cols}">{items}{src}</div></div></section>'
 

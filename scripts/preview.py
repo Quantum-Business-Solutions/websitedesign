@@ -881,6 +881,11 @@ def r_contact(s, ctx):
     mail = (f'<a href="mailto:{E(brand["email"])}" style="font-size:15px;color:var(--fg-muted);min-height:44px;display:inline-flex;align-items:center">{E(brand["email"])}</a>'
             if brand.get("email") else "")
     reach = f'<div style="margin-top:28px;display:flex;flex-direction:column;gap:14px">{call}{mail}</div>' if call or mail else ""
+    # the closing panel names every office the client publishes, so the column beside the form is never an empty ground
+    offs = [o for o in (s.get("offices") or []) if o.get("name")][:8]
+    if offs:
+        rows = "".join(f'<li><a href="{E(ctx["L"](o.get("href") or "#"))}"><b>{E(o["name"])}</b>' + (f'<span>{E(o["sub"])}</span>' if o.get("sub") else "") + '</a></li>' for o in offs)
+        reach += f'<div class="pv-offices"><p class="k">{E(s.get("offices_label") or ("Our office" if len(offs) == 1 else "Our offices"))}</p><ul data-n="{len(offs)}">{rows}</ul></div>'
     pick = f'<label for="f4">{E(s.get("pick_label", "What would you like to look at?"))}</label><select id="f4">{opts}</select>' if opts else ""
     return f'''{sec_open(s)} <div class="q-container pv-contact"><div><h2 class="q-h2">{E(s["heading"])}</h2><div class="q-lead" style="margin-top:20px">{E(s.get("body"))}</div>
 {reach}</div>
@@ -1424,6 +1429,10 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
         v = (sec.pop("variants", None) or {}).get(dslug)
         if v:
             sec.update(v)
+        if sec.get("type") == "contact" and "offices" not in sec:
+            _mp = next((x for x in page["sections"] if x.get("type") == "map" and x.get("items")), None)
+            if _mp:
+                sec["offices"] = [{"name": i.get("name"), "sub": i.get("sub"), "href": i.get("href")} for i in _mp["items"] if isinstance(i, dict)]
         secs.append(sec)
     comp = (page.get("compose") or {}).get(dslug)
     if comp:
@@ -1441,6 +1450,7 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
     body = _plain_repeat_timeline(body)
     body = re.sub(r'<h1 class="q-h1"([^>]*)>(.*?)</h1>', _h1_fit, body, flags=re.S)
     body = preview_signature.convert_markers(body)
+    body = preview_vis.finish(body, dslug=dslug, out_dir=out_dir, up=up, slug=content.get("slug") or "", tok=tok, home=page["file"] == "index.html")
     wow = preview_wow.uses(secs)   # the opt-in sections bring their own CSS and JS, and only to pages that use them
     if not b.get("email"):
         body = re.sub(r'<a href="mailto:"[^>]*></a>', "", body)

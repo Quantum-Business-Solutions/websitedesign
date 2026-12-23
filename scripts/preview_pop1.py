@@ -21,6 +21,7 @@ Rules: no em or en dashes (E() rewrites any that slip in), nothing under 13px, 4
 from __future__ import annotations
 
 import json
+import re
 
 POP1_CSS = r"""
 /* ===== pop1: shared head ===== */
@@ -421,16 +422,25 @@ def _newsfeat(s, ctx):
     return f'{ctx["sec_open"](s, "pp-nf-sec")}<div class="q-container">{head}<div class="pp-nf">{cards[0]}<div class="pp-nf-side">{side}</div></div></div></section>'
 
 
+_PR_QUAL = re.compile(r"^(.{3,}?),\s*(nearly|almost|about|over|more than|up to|approximately|at least)\s*$", re.I)
+
+
 def _proof(s, ctx):
     E = ctx["E"]
     items = []
     # one numeral size per band: if any figure is long ("3,000+"), every figure uses the smaller size so none towers over its neighbours
     allt = any(it.get("text") or len(str(it["n"])) > 4 for it in s["items"])
-    for it in s["items"]:
+    # a qualifier trailing the caption ("Customers served, nearly") strands one word under the figure: it moves above the numeral
+    quals = [_PR_QUAL.match(str(it.get("label") or "")) for it in s["items"]]
+    for it, qm in zip(s["items"], quals):
         cnt = f' data-count="{int(it["count"])}"' if it.get("count") else ""
         t = " t" if allt else ""
         sub = f'<span class="s">{E(it["sub"])}</span>' if it.get("sub") else ""
-        items.append(f'<li class="pp-pr"><span class="pp-num{t}"{cnt}>{E(it["n"])}</span><b>{E(it["label"])}</b>{sub}</li>')
+        label = qm.group(1).strip() if qm else it["label"]
+        q = ""
+        if any(quals):
+            q = f'<span class="pp-q">{E(qm.group(2).strip().capitalize())}</span>' if qm else '<span class="pp-q" aria-hidden="true">&nbsp;</span>'
+        items.append(f'<li class="pp-pr">{q}<span class="pp-num{t}"{cnt}>{E(it["n"])}</span><b>{E(label)}</b>{sub}</li>')
     foot = f'<p class="pp-pr-foot"><span>{E(s["foot"])}</span></p>' if s.get("foot") else ""
     return f'{ctx["sec_open"](s, "pp-proof")}<div class="q-container">{_hd(s, ctx)}<ul class="pp-pr-grid" style="--pn:{min(max(len(items), 2), 4)}">{"".join(items)}</ul>{foot}</div></section>'
 

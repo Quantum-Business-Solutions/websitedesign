@@ -11,7 +11,7 @@ line. Fix every 0. Fix a 1 when it is cheap. Do at most two fix passes, then shi
 | 2 | The three differ | Cover the logos and you can still tell the three apart by layout, not only by colour and font |
 | 3 | Rhythm | Sections alternate ground and density. No three plain text blocks in a row |
 | 4 | Balance | Every grid fills its rows or centres its last row. No orphan card, no lone word in a heading |
-| 5 | Imagery | No broken image, no empty frame, no stock face. Generated stand-ins are labelled |
+| 5 | Imagery | No broken image, no empty frame, no stock face (headset, smiling at a desk), no caption baked into a picture and cut off. Generated stand-ins and photo placeholders are labelled |
 | 6 | Numbers | The stat band is in the brief's colour when the brief names one, and reads on its ground |
 | 7 | Signature | The hairline, the curved divider (Showcase and dark directions) and one italic accent word per key headline are present and do not touch text |
 | 8 | Proof | One proof per page, placed early, sourced |

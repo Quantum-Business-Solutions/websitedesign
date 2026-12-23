@@ -406,6 +406,54 @@ def main(argv=None):
     own = [k for k in use if "library" not in k]
     g.add("WARN", "own-imagery", "no client photography on any page; the preview is all stand-in imagery") if not own and plist else g.ok("own-imagery")
 
+    # ---- 6b. photographs that cost points on every scored review: generic people (headset, smiling at a desk, stock library), a caption
+    # baked into the picture and cut off by its frame, and two directions that open on the same photograph
+    try:
+        sys.path.insert(0, HERE)
+        import preview_vis as _pv
+        _man = _pv._manifest(slug)
+        _faces, _swapped, _baked, _cropped, _first = [], 0, [], 0, {}
+        for _dd in ("showcase", "clean", "press"):
+            _hp = os.path.join(out, _dd, "index.html")
+            if not os.path.isfile(_hp):
+                continue
+            _ht = open(_hp, encoding="utf-8", errors="ignore").read()
+            _ht = _ht[_ht.find("<main"):] if "<main" in _ht else _ht
+            for _k, _im in enumerate(re.findall(r"<img\b[^>]*>", _ht)):
+                _sm = re.search(r'\bsrc="([^"]+)"', _im)
+                if not _sm or "assets/" not in _sm.group(1):
+                    continue
+                _rel = _sm.group(1)[_sm.group(1).index("assets/"):]
+                if "data-ph=" in _im:
+                    _swapped += 1
+                    continue
+                if _rel.lower().endswith(".svg") or re.search(r"assets/(partners|shots|ph)/|/logo|/badge", _rel):
+                    continue
+                _first.setdefault(_dd, _rel)
+                _alt = re.search(r'\balt="([^"]*)"', _im)
+                if _pv.stock_people(_rel, _alt.group(1) if _alt else "", _man.get(_rel, "")):
+                    _faces.append(f"{_dd}: {_rel}")
+                if "-nocap." in _rel:
+                    _cropped += 1
+                elif _pv.caption_band(os.path.join(out, _rel)):
+                    _baked.append(f"{_dd}: {_rel}")
+        if _faces:
+            g.add("WARN", "stock-faces", f"{len(_faces)} photographs read as generic people (headset, smiling, at a desk) and still show: {', '.join(_faces[:3])}. Use the client's own work or a labelled placeholder", _faces[0])
+        else:
+            g.ok("stock-faces", f"no generic people photographs on the home pages ({_swapped} swapped for labelled placeholders)")
+        if _baked:
+            g.add("WARN", "baked-caption", f"{len(_baked)} photographs carry a caption inside the picture that a frame will cut off: {', '.join(_baked[:3])}", _baked[0])
+        else:
+            g.ok("baked-caption", f"no caption baked into a photograph ({_cropped} cropped clean)")
+        if _first.get("clean") and _first.get("clean") == _first.get("press"):
+            g.add("WARN", "first-screen-photo", f"Clean and Press open on the same photograph ({_first['clean']}); give each direction its own, ranked in photos.json")
+        elif _first.get("showcase") and _first.get("showcase") in (_first.get("clean"), _first.get("press")):
+            g.add("WARN", "first-screen-photo", f"Showcase shares its opening photograph ({_first['showcase']}) with another direction")
+        else:
+            g.ok("first-screen-photo", "each direction opens on its own photograph")
+    except Exception as _e:   # the check never stops a gate run
+        g.add("WARN", "stock-faces", f"the photograph checks did not run: {_e}")
+
     # ---- 7. brand fidelity, against what Client Command measured at dispatch (brief.branding) when it did
     if branding.get("colors"):
         want = (branding["colors"].get("primary") or branding["colors"].get("accent") or "").lower()
