@@ -227,6 +227,11 @@ PAGE = {
         ("for each of the customer’s sites", "for each of the retailer’s sites"),
         ("works consistently with a multi-location retailer to help with day-to-day management of the devices at their sites", "works consistently with the retailer to help with day-to-day management of the devices at its sites"),
     ],
+    "insurance-agency-communications": [
+        ("After opening its first office in Noblesville, the agency", "After opening its first office, the agency"),
+        ("After opening their first office in Noblesville, the agency", "After opening its first office, the agency"),
+        ("After opening their first office in Noblesville, an insurance agency began", "After opening its first office, the agency began"),
+    ],
     "construction-firm-print": [
         ('wasn’t meeting their needs, they engaged', 'wasn’t meeting its needs, it engaged'),
         ('That’s why they reached out', 'That’s why it reached out'),
@@ -287,7 +292,7 @@ RESULT = {
     "city-facilities-management": "Over $40,000 in annual savings, stronger print and mail document security, and purchasing streamlined through fewer vendors.",
     "healthcare-provider-secure-cloud": "Van Ausdall & Farrar addressed the provider’s security vulnerabilities, renegotiated its hardware contracts and saved it over $300,000, while replacing outdated equipment.",
     "seed-company-print-upgrade": "More savings and better print turnaround times from a complete in-house print center, plus further process automation identified through the assessment.",
-    "global-manufacturer-print-fleet": "By moving print in-house, the company cut printer and supply costs and simplified the coordination of multiple vendors, with Van Ausdall & Farrar as its sole point of contact for copiers, printers and marketing fulfillment.",
+    "global-manufacturer-print-fleet": "By moving print in-house, the company saved an average of 38%, over $100,000 a year, on print costs, cut supply costs and simplified the coordination of multiple vendors, with Van Ausdall & Farrar as its sole point of contact for copiers, printers and marketing fulfillment.",
     "general-contractor-technology": "A rental program that replaced costly leases, with wins in flexibility, security and managing growth over four years.",
     "city-utility-data": "Greater efficiency: requests are made online and tracked in a document management system, with improved response time and fewer data errors.",
     "engineering-firm-infrastructure": "A new hyper-converged infrastructure with faster processing times and fewer system crashes, easier to manage and more cost-effective than the legacy system it replaced.",
@@ -295,7 +300,7 @@ RESULT = {
     "supply-company-private-line": "Drastic savings in monthly carrier service fees, with more control over its own network, improved analytics and a more survivable network overall.",
     "school-network-remote-learning-print": "The network received all of its printed course materials over the weekend and sent its scholars home with what they needed to keep learning.",
     "retailer-managed-it": "A firewall and wireless upgrade at every site with no downtime, remote and onsite support, monitored firewalls, and servers moved to the cloud with managed patching.",
-    "construction-firm-print": "A new fleet from another manufacturer, an improved lease contract, lower maintenance costs and less downtime, and an onsite support specialist.",
+    "construction-firm-print": "A 15% saving over its previous contract, a lease cut from 60 to 48 months, a new fleet from another manufacturer, less downtime, and an onsite support specialist.",
     "town-data-collection": "A quality content management platform that can be expanded to meet more needs, a first online form for residents, and potential for other town departments.",
     "school-corporation-hr-records": "The project finished within six months and significantly under budget, with over 500,000 employee documents digitized, indexed and kept confidential, freeing office space for the HR department.",
 }
@@ -338,6 +343,16 @@ def _paras_without_dangling(pg):
             ch["paras"] = [p for p in ch.get("paras", []) if not (isinstance(p, str) and p.rstrip().endswith("…"))]
 
 
+def _results(new_paras):
+    """CASE-08 / CASE-16: VAF's own published Results (vanausdall.com case study and PDF), restored in place of the dangling "Thanks to…" sentence. Names removed; numbers are VAF's."""
+    def op(pg):
+        for s in _sections(pg):
+            for ch in s.get("chapters", []):
+                if ch.get("title", "").lower() == "the results":
+                    ch["paras"] = list(new_paras) + [p for p in ch.get("paras", []) if p not in new_paras]
+    return op
+
+
 def _engineering(pg):
     """CASE-11: the Problem section held the solution text twice; it now states the problem, and the Solution says it once."""
     for s in _sections(pg):
@@ -371,7 +386,14 @@ def _fleet_metrics(pg):
                 m[1] = "10+ to 1"
 
 
-OPS = {"engineering-firm-infrastructure": [_engineering], "community-bank-cost-savings": [_bank_metrics],
+OPS = {"global-manufacturer-print-fleet": [_results([
+            "Thanks to Van Ausdall & Farrar’s new in-house print and facilities management system, the company saved an average of 38%, over $100,000 per year, on print costs alone.",
+            "It also gets higher quality and greater efficiency from dealing with one reputable vendor instead of relying on several to get the job done."])],
+       "construction-firm-print": [_results([
+            "Thanks to Van Ausdall & Farrar’s lease negotiation and new processes and equipment, the firm saved 15% over its previous contract.",
+            "The lease length was reduced from 60 months to 48 months, which gives the firm more flexibility to upgrade as needed.",
+            "An onsite resource from Van Ausdall & Farrar reduced service calls and downtime, which streamlined the whole process."])],
+       "engineering-firm-infrastructure": [_engineering], "community-bank-cost-savings": [_bank_metrics],
        "regional-hospital-patient-records": [_hospital_metrics], "school-corporation-fleet-consolidation": [_fleet_metrics]}
 
 _USED = set()
