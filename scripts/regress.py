@@ -27,6 +27,7 @@ LINE = re.compile(r"^\s+(PASS|WARN|FAIL)\s+(\S+)\s*(.*)$")
 def run(slug: str) -> dict:
     r = subprocess.run([sys.executable, "scripts/build.py", slug, "--no-content"], cwd=ROOT, capture_output=True, text=True) if "--gate-only" not in sys.argv else subprocess.CompletedProcess([], 0)
     if r.returncode:
+        print("   build failed:\n" + "\n".join(((r.stderr or "") + (r.stdout or "")).strip().splitlines()[-8:]), flush=True)
         return {"_build": "FAIL"}
     g = subprocess.run([sys.executable, "scripts/directions_qa.py", slug], cwd=ROOT, capture_output=True, text=True)
     res = {}
