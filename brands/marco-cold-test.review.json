@@ -1,0 +1,18 @@
+{"scores": {"showcase": 16, "clean": 16, "press": 16},
+ "fixed": [
+  "Clean doors: removed the broken help desk image and the stethoscope photo; both now use framed screenshots of Marco's own live pages",
+  "Clean 'More ways Marco helps': tiles 03 and 04 were empty navy blocks, now labelled photo placeholders",
+  "Clean and Press first screens: headline and lead now say what Marco does (IT, print, security) instead of a generic promise; the stranded word 'problems.' is gone",
+  "Northern Cass repeated three times: retitled the quote section 'What changed at Northern Cass' and replaced the duplicate bullet with the Rockford and passcode details",
+  "Showcase: dropped the Alexandria walk-through from the home page (second customer proof; it stays on the managed IT page) and relabelled the eight office pins 'Office details'",
+  "Award cards: removed the 'shown on the about page' research-note wording",
+  "Closing section headline and copy name the problems a visitor can bring; Press gained a managed IT feature to fill its story slot"],
+ "left": [
+  "Photography is still thin: Showcase hero is the 800px robotic-hand image Astra reads as a generic AI vendor, Clean hero is a woman at a monitor; the owner should supply real photographs",
+  "Clean has no process section and only two signature modules, by choice (no published process to draw on)",
+  "Astra suggested rewriting the Showcase hero headline; kept 'Technology made clear' because it is Marco's own line",
+  "Astra asked for individual office links; the build has no per-office pages yet, so the pins link to the locations page",
+  "Astra suggested replacing the robot-hand images in Press services and Managed IT with designed illustrations; not done",
+  "Clean home images weigh 1350 KB (two screenshots); recompress before launch",
+  "support.html is 182 words, under the 200 floor",
+  "I looked at the final Clean page; Showcase and Press were checked by the gate and the contact sheet only after the edits. Scores are my own reading, not a person's review"]}

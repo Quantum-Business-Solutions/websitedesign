@@ -1,0 +1,70 @@
+{
+ "hero": {
+  "file": "assets/photo-8.png",
+  "w": 1728,
+  "h": 682,
+  "score": 71.3,
+  "alt": "gradient-bg"
+ },
+ "split": [
+  {
+   "file": "assets/photo-7.jpg",
+   "w": 1400,
+   "h": 1120,
+   "score": 77.1,
+   "alt": "Two colleagues, a man and a woman, smiling while reviewing work together on a laptop in a modern office."
+  },
+  {
+   "file": "assets/photo-8.png",
+   "w": 1728,
+   "h": 682,
+   "score": 71.3,
+   "alt": "gradient-bg"
+  },
+  {
+   "file": "assets/photo-10.png",
+   "w": 1509,
+   "h": 410,
+   "score": 67.7,
+   "alt": "Decorative element."
+  },
+  {
+   "file": "assets/photo-9.jpg",
+   "w": 1400,
+   "h": 1354,
+   "score": 67.5,
+   "alt": "Collage of professionals across healthcare, manufacturing, and education using Marco"
+  },
+  {
+   "file": "assets/photo-2.jpg",
+   "w": 800,
+   "h": 460,
+   "score": 63.3,
+   "alt": "modern-office-phone"
+  },
+  {
+   "file": "assets/photo-3.jpg",
+   "w": 800,
+   "h": 460,
+   "score": 63.3,
+   "alt": "businesswoman-on-phone-call-at-office-desk"
+  }
+ ],
+ "small": [],
+ "count": 10,
+ "first": {
+  "showcase": "assets/photo-8.png",
+  "clean": null,
+  "press": null
+ },
+ "usable": [
+  {
+   "file": "assets/photo-8.png",
+   "w": 1728,
+   "h": 682,
+   "score": 50.0,
+   "alt": "gradient-bg"
+  }
+ ],
+ "advice": "open on a layered or full-width photo hero"
+}

@@ -1,0 +1,2904 @@
+{
+ "client": "Marco Technologies",
+ "short": "Marco",
+ "slug": "marco-cold-test",
+ "domain_hint": "marconet.com",
+ "brand": {
+  "accent": "#FFC937",
+  "ink_secondary": "#183B67",
+  "navy": "#183B67",
+  "bg_alt": "#F1F5FB",
+  "chrome": "light",
+  "chrome_bg": "#FFFFFF",
+  "fonts": {
+   "heading": "Poppins",
+   "body": "Montserrat"
+  },
+  "radius": 20,
+  "button_radius": 100,
+  "logo": "assets/logo-1.svg",
+  "logo_alt": "Marco Technologies",
+  "logo_w": 156,
+  "logo_h": 62,
+  "logo_note": "Their own logo file from marconet.com (navy wordmark, gold arc) on a light header.",
+  "phone": "800.847.3098",
+  "phone_href": "tel:+18008473098",
+  "email": "marco@marconet.com",
+  "utility": [
+   {
+    "label": "Support",
+    "href": "support.html"
+   },
+   {
+    "label": "Locations",
+    "href": "locations.html"
+   }
+  ],
+  "cta": {
+   "label": "Talk to a Specialist",
+   "href": "contact.html"
+  },
+  "sticky": {
+   "primary": "Talk to a Specialist",
+   "primary_href": "contact.html",
+   "secondary": "Call Marco",
+   "secondary_href": "tel:+18008473098"
+  },
+  "launcher": {
+   "label": "Already a customer?",
+   "eyebrow": "The fast lane",
+   "title": "What do you need today?",
+   "links": [
+    [
+     "Support and service requests",
+     "support.html"
+    ],
+    [
+     "Call 800.847.3098",
+     "tel:+18008473098"
+    ]
+   ],
+   "note": "Most Marco offices are open Monday through Friday, 8 a.m. to 5 p.m. local time.",
+   "phone": "800.847.3098",
+   "phone_href": "tel:+18008473098"
+  },
+  "social": {},
+  "tagline": "Technology made clear.",
+  "footer_columns": [
+   {
+    "title": "Solutions",
+    "links": [
+     [
+      "Managed IT",
+      "services/managed-it.html"
+     ],
+     [
+      "Cybersecurity",
+      "services/cybersecurity.html"
+     ],
+     [
+      "Managed Print",
+      "services/managed-print.html"
+     ],
+     [
+      "Copiers and Printers",
+      "services/copiers-printers.html"
+     ],
+     [
+      "Phone and Audio/Visual",
+      "services/communications.html"
+     ],
+     [
+      "AI and Automation",
+      "services/ai-automation.html"
+     ],
+     [
+      "Consulting and Assessments",
+      "services/consulting.html"
+     ]
+    ]
+   },
+   {
+    "title": "Company",
+    "links": [
+     [
+      "About",
+      "about.html"
+     ],
+     [
+      "Industries",
+      "industries.html"
+     ],
+     [
+      "Locations",
+      "locations.html"
+     ],
+     [
+      "Support",
+      "support.html"
+     ],
+     [
+      "Contact",
+      "contact.html"
+     ]
+    ]
+   },
+   {
+    "title": "Reach Marco",
+    "links": [
+     [
+      "800.847.3098",
+      "tel:+18008473098"
+     ],
+     [
+      "marco@marconet.com",
+      "mailto:marco@marconet.com"
+     ],
+     [
+      "4510 Heatherwood Road, St. Cloud, MN 56301",
+      "locations.html"
+     ]
+    ]
+   }
+  ],
+  "legal": [
+   [
+    "Privacy Policy",
+    "https://www.marconet.com/privacy-policy"
+   ],
+   [
+    "Cookie Policy",
+    "https://www.marconet.com/cookie-policy"
+   ]
+  ]
+ },
+ "schema": {
+  "org_name": "Marco Technologies",
+  "org_url": "https://www.marconet.com",
+  "org_logo": "https://www.marconet.com/hubfs/raw_assets/public/Marco_2026/images/marco-logo.svg",
+  "org_description": "Managed IT, cybersecurity, managed print, phone and audio/visual, and AI and automation for organizations in 16 states, since 1973.",
+  "sameAs": [],
+  "telephone": "+1-800-847-3098",
+  "short_name": "Marco",
+  "title_city": "St. Cloud",
+  "cities": [
+   "St. Cloud",
+   "Milwaukee",
+   "Des Moines",
+   "St. Louis",
+   "Louisville",
+   "Hunt Valley",
+   "Basking Ridge",
+   "Lincoln",
+   "Peoria",
+   "Rockford",
+   "Evansville",
+   "Cedar Rapids",
+   "Sioux City",
+   "Owensboro",
+   "Bowling Green",
+   "Jefferson City",
+   "Omaha",
+   "Middletown",
+   "Williamsport",
+   "Wausau"
+  ],
+  "area_served": [
+   {
+    "@type": "State",
+    "name": "Illinois"
+   },
+   {
+    "@type": "State",
+    "name": "Indiana"
+   },
+   {
+    "@type": "State",
+    "name": "Iowa"
+   },
+   {
+    "@type": "State",
+    "name": "Kentucky"
+   },
+   {
+    "@type": "State",
+    "name": "Maryland"
+   },
+   {
+    "@type": "State",
+    "name": "Michigan"
+   },
+   {
+    "@type": "State",
+    "name": "Minnesota"
+   },
+   {
+    "@type": "State",
+    "name": "Missouri"
+   },
+   {
+    "@type": "State",
+    "name": "Nebraska"
+   },
+   {
+    "@type": "State",
+    "name": "New Jersey"
+   },
+   {
+    "@type": "State",
+    "name": "North Dakota"
+   },
+   {
+    "@type": "State",
+    "name": "Pennsylvania"
+   },
+   {
+    "@type": "State",
+    "name": "Rhode Island"
+   },
+   {
+    "@type": "State",
+    "name": "South Dakota"
+   },
+   {
+    "@type": "State",
+    "name": "Wisconsin"
+   }
+  ],
+  "meta_tail": "Marco Technologies, managed IT, cybersecurity and print.",
+  "local": [
+   {
+    "slug": "st-cloud",
+    "name": "Marco Technologies headquarters",
+    "street": "4510 Heatherwood Road",
+    "city": "St. Cloud",
+    "region": "MN",
+    "postal": "56301",
+    "telephone": "+1-800-847-3098",
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "lat": 45.56,
+    "lon": -94.16
+   }
+  ]
+ },
+ "nav": [
+  {
+   "label": "Solutions",
+   "href": "services.html",
+   "children": [
+    [
+     "Managed IT",
+     "services/managed-it.html"
+    ],
+    [
+     "Cybersecurity",
+     "services/cybersecurity.html"
+    ],
+    [
+     "Managed Print",
+     "services/managed-print.html"
+    ],
+    [
+     "Copiers and Printers",
+     "services/copiers-printers.html"
+    ],
+    [
+     "Phone and Audio/Visual",
+     "services/communications.html"
+    ],
+    [
+     "AI and Automation",
+     "services/ai-automation.html"
+    ],
+    [
+     "Consulting and Assessments",
+     "services/consulting.html"
+    ],
+    [
+     "All solutions",
+     "services.html"
+    ]
+   ]
+  },
+  {
+   "label": "Industries",
+   "href": "industries.html",
+   "children": [
+    [
+     "All industries",
+     "industries.html"
+    ]
+   ]
+  },
+  {
+   "label": "About",
+   "href": "about.html",
+   "children": [
+    [
+     "About",
+     "about.html"
+    ],
+    [
+     "Locations",
+     "locations.html"
+    ],
+    [
+     "Support",
+     "support.html"
+    ],
+    [
+     "Contact",
+     "contact.html"
+    ]
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "file": "index.html",
+   "title": "Managed IT, Cybersecurity and Print | Marco Technologies",
+   "description": "Managed IT, cybersecurity, managed print, phone systems and AI for organizations in 16 states. A regional team that knows your name, since 1973.",
+   "compose": {
+    "showcase": [
+     "hero",
+     "partners",
+     "voices",
+     "proofband",
+     "wheel",
+     "map",
+     "faq",
+     "contact"
+    ],
+    "clean": [
+     "hero-light",
+     "partners",
+     "proofband-l",
+     "feat-print",
+     "feat-it",
+     "voices-l",
+     "services-l",
+     "doors-l",
+     "faq",
+     "contact"
+    ],
+    "press": [
+     "hero-press",
+     "voices-p",
+     "services-p",
+     "feat-it",
+     "proofband-p",
+     "story",
+     "seal",
+     "faq",
+     "contact"
+    ]
+   },
+   "sections": [
+    {
+     "type": "hero-layered",
+     "id": "hero",
+     "eyebrow": "St. Cloud, Minnesota, since 1973",
+     "heading": "Technology {{made clear}}.",
+     "subhead": "IT support, managed print, cybersecurity, phones and everything else, with a regional team in 16 states that knows you by name.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "art": false,
+     "image": "assets/photo-1.jpg",
+     "image_w": 800,
+     "image_h": 460,
+     "alt": "A hand typing on a laptop beside a glowing analytics display, from Marco's own website",
+     "note": ""
+    },
+    {
+     "type": "hero",
+     "id": "hero-light",
+     "layout": "split",
+     "eyebrow": "Managed IT, print and security",
+     "heading": "One team for IT, print and {{security}}.",
+     "subhead": "Marco runs managed IT, print, cybersecurity and phones for businesses, schools and public agencies, with local teams in 16 states. One team owns the answer.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "image": "assets/photo-5.jpg",
+     "image_alt": "An IT professional at a dual-monitor workstation in an evening office, from Marco's own website",
+     "image_w": 800,
+     "image_h": 460
+    },
+    {
+     "type": "hero-press",
+     "id": "hero-press",
+     "masthead": [
+      "Since 1973",
+      "St. Cloud, Minnesota",
+      "Local teams in 16 states"
+     ],
+     "heading": "Fifty years of making business {{technology}} clear.",
+     "subhead": "Marco manages IT, cybersecurity, print and communications for businesses, schools and public agencies, with local teams in 16 states. It began as a typewriter shop in St. Cloud in 1973.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "lead": {
+      "kicker": "Managed print",
+      "title": "Northern Cass School District printed 200,000 fewer pages in six months",
+      "body": "Konica Minolta copiers and PaperCut software, with a passcode at the printer.",
+      "image": "assets/photo-6.jpg",
+      "alt": "A hand operating the touchscreen panel of a Marco-supplied copier",
+      "href": "services/managed-print.html",
+      "label": "Read about managed print"
+     },
+     "side": [
+      [
+       "IT support",
+       "150 access points across nine buildings at Alexandria Public Schools",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "From a first gap analysis to ongoing CMMC Level 2 compliance",
+       "services/cybersecurity.html"
+      ],
+      [
+       "AI and automation",
+       "An AI risk assessment that ends in a 90-day action plan",
+       "services/ai-automation.html"
+      ]
+     ]
+    },
+    {
+     "type": "partners",
+     "id": "partners",
+     "caption": "Technology partners named on Marco's pages",
+     "items": [
+      "Microsoft",
+      "Cisco Meraki",
+      "Dell Technologies",
+      "HP",
+      "Canon",
+      "Konica Minolta",
+      "Arctic Wolf",
+      "CrowdStrike",
+      "Barracuda",
+      "Crestron"
+     ]
+    },
+    {
+     "type": "testimonials",
+     "id": "voices",
+     "alt": true,
+     "layout": "feature",
+     "eyebrow": "Northern Cass School District",
+     "heading": "What {{changed}} at Northern Cass School District",
+     "items": [
+      [
+       "It was the people. Marco has been fantastic with response times and new ideas.",
+       "Cory Steiner",
+       "Superintendent, Northern Cass School District"
+      ]
+     ]
+    },
+    {
+     "type": "testimonials",
+     "id": "voices-l",
+     "alt": true,
+     "layout": "feature",
+     "eyebrow": "Northern Cass School District",
+     "heading": "What {{changed}} at Northern Cass School District",
+     "items": [
+      [
+       "It was the people. Marco has been fantastic with response times and new ideas.",
+       "Cory Steiner",
+       "Superintendent, Northern Cass School District"
+      ]
+     ]
+    },
+    {
+     "type": "testimonials",
+     "id": "voices-p",
+     "layout": "feature",
+     "eyebrow": "Northern Cass School District",
+     "heading": "What {{changed}} at Northern Cass School District",
+     "items": [
+      [
+       "It was the people. Marco has been fantastic with response times and new ideas.",
+       "Cory Steiner",
+       "Superintendent, Northern Cass School District"
+      ]
+     ]
+    },
+    {
+     "type": "proofband",
+     "id": "proofband",
+     "dark": true,
+     "eyebrow": "Marco in numbers",
+     "heading": "Fifty years in, still {{measured}} by what customers keep.",
+     "items": [
+      {
+       "n": "1973",
+       "text": true,
+       "label": "Founded in St. Cloud",
+       "sub": "A typewriter shop that became a technology company"
+      },
+      {
+       "n": "16",
+       "count": 16,
+       "label": "States with local Marco teams",
+       "sub": "Backed by a national service network"
+      },
+      {
+       "n": "200,000",
+       "count": 200000,
+       "label": "Fewer pages printed in six months",
+       "sub": "Northern Cass School District, managed print"
+      }
+     ],
+     "foot": "From Marco's own pages:",
+     "sources": [
+      {
+       "label": "marconet.com/about",
+       "href": "https://www.marconet.com/about"
+      },
+      {
+       "label": "marconet.com/locations",
+       "href": "https://www.marconet.com/locations"
+      },
+      {
+       "label": "marconet.com/northern-cass",
+       "href": "https://www.marconet.com/northern-cass-school-district-case-study-managed-print-services"
+      }
+     ]
+    },
+    {
+     "type": "proofband",
+     "id": "proofband-l",
+     "dark": true,
+     "eyebrow": "Marco in numbers",
+     "heading": "Fifty years in, still {{measured}} by what customers keep.",
+     "items": [
+      {
+       "n": "1973",
+       "text": true,
+       "label": "Founded in St. Cloud",
+       "sub": "A typewriter shop that became a technology company"
+      },
+      {
+       "n": "16",
+       "count": 16,
+       "label": "States with local Marco teams",
+       "sub": "Backed by a national service network"
+      },
+      {
+       "n": "200,000",
+       "count": 200000,
+       "label": "Fewer pages printed in six months",
+       "sub": "Northern Cass School District, managed print"
+      }
+     ],
+     "foot": "From Marco's own pages:",
+     "sources": [
+      {
+       "label": "marconet.com/about",
+       "href": "https://www.marconet.com/about"
+      },
+      {
+       "label": "marconet.com/locations",
+       "href": "https://www.marconet.com/locations"
+      },
+      {
+       "label": "marconet.com/northern-cass",
+       "href": "https://www.marconet.com/northern-cass-school-district-case-study-managed-print-services"
+      }
+     ]
+    },
+    {
+     "type": "proofband",
+     "id": "proofband-p",
+     "dark": true,
+     "eyebrow": "Marco in numbers",
+     "heading": "A company built on one {{commitment}}.",
+     "items": [
+      {
+       "n": "1973",
+       "text": true,
+       "label": "Founded in St. Cloud",
+       "sub": "A typewriter shop that became a technology company"
+      },
+      {
+       "n": "16",
+       "count": 16,
+       "label": "States with local Marco teams",
+       "sub": "Backed by a national service network"
+      },
+      {
+       "n": "200,000",
+       "count": 200000,
+       "label": "Fewer pages printed in six months",
+       "sub": "Northern Cass School District, managed print"
+      }
+     ],
+     "foot": "From Marco's own pages:",
+     "sources": [
+      {
+       "label": "marconet.com/about",
+       "href": "https://www.marconet.com/about"
+      },
+      {
+       "label": "marconet.com/locations",
+       "href": "https://www.marconet.com/locations"
+      },
+      {
+       "label": "marconet.com/northern-cass",
+       "href": "https://www.marconet.com/northern-cass-school-district-case-study-managed-print-services"
+      }
+     ]
+    },
+    {
+     "type": "wheel",
+     "id": "wheel",
+     "eyebrow": "Our solutions",
+     "heading": "Seven lines of work, one {{regional}} team",
+     "intro": "From a copier to a cybersecurity roadmap, your first call goes to the same Marco team.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "services/managed-it.html",
+       "Managed IT"
+      ],
+      [
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "services/cybersecurity.html",
+       "Cybersecurity"
+      ],
+      [
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "services/managed-print.html",
+       "Managed print"
+      ],
+      [
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "services/copiers-printers.html",
+       "Copiers"
+      ],
+      [
+       "Phone and Audio/Visual",
+       "Cloud and on-premises phone systems, managed voice, meeting rooms and digital signage.",
+       "services/communications.html",
+       "Phone and A/V"
+      ],
+      [
+       "AI and Automation",
+       "Business process automation, AI strategy, custom agentic AI tools and an AI risk assessment.",
+       "services/ai-automation.html",
+       "AI"
+      ],
+      [
+       "Consulting and Assessments",
+       "Fractional CIO and CISO, technology and security assessments, CMMC and AI readiness.",
+       "services/consulting.html",
+       "Consulting"
+      ]
+     ],
+     "panel_eyebrow": "Start here",
+     "link_label": "See the solution"
+    },
+    {
+     "type": "flow",
+     "id": "flow",
+     "alt": true,
+     "eyebrow": "A district project, start to finish",
+     "heading": "How Alexandria Public Schools got wireless for 2,000 {{users}}",
+     "intro": "Marco and Cisco built the network behind the district's bring-your-own-device program.",
+     "receive_label": "What the district received",
+     "steps": [
+      {
+       "label": "Coverage study",
+       "when": "Marco and Cisco engineers",
+       "summary": "A study of the existing networks showed good infrastructure, but not the coverage BYOD needs.",
+       "title": "Coverage study",
+       "body": "Marco's senior systems engineers and Cisco studied the district's networks.",
+       "receive": [
+        "Wireless coverage gaps found in the schools"
+       ]
+      },
+      {
+       "label": "Design and install",
+       "when": "Nine buildings",
+       "summary": "150 wireless access points, built for up to 2,000 users.",
+       "title": "Design and install",
+       "body": "Marco designed and implemented the wireless infrastructure for the district.",
+       "receive": [
+        "150 wireless access points",
+        "Capacity for up to 2,000 users"
+       ]
+      },
+      {
+       "label": "Content filtering",
+       "when": "Cisco appliance",
+       "summary": "Students gained safe access to the sites and applications they need.",
+       "title": "Content filtering",
+       "body": "Marco implemented a Cisco content filtering appliance that also sets bandwidth for every type of device.",
+       "receive": [
+        "A set-it-and-forget-it appliance"
+       ]
+      },
+      {
+       "label": "Go live",
+       "when": "Network traffic",
+       "summary": "Traffic grew from 100 to 1,200 users overnight.",
+       "title": "Go live",
+       "body": "The district had approved the policy and informed parents before the access points went live.",
+       "receive": [
+        "No network downtime during the upgrade"
+       ]
+      }
+     ],
+     "result": {
+      "figure": "150 access points across nine buildings",
+      "label": "The switch-over was seamless, and we appreciated that there was no network downtime during the upgrade."
+     }
+    },
+    {
+     "type": "map",
+     "id": "map",
+     "heading": "Local teams in 16 {{states}}",
+     "intro": "Offices across the Midwest, Mid-Atlantic and Northeast, backed by a national service network and a logistics hub in Des Moines. Pins mark a selection of the cities Marco names.",
+     "region": "us",
+     "zoom": false,
+     "ring": 0,
+     "items": [
+      {
+       "name": "St. Cloud",
+       "lon": -94.16,
+       "lat": 45.56,
+       "href": "locations.html",
+       "sub": "Minnesota office",
+       "hq": true,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "Milwaukee",
+       "lon": -87.91,
+       "lat": 43.04,
+       "href": "locations.html",
+       "sub": "Wisconsin office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "Des Moines",
+       "lon": -93.62,
+       "lat": 41.59,
+       "href": "locations.html",
+       "sub": "Iowa office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "St. Louis",
+       "lon": -90.2,
+       "lat": 38.63,
+       "href": "locations.html",
+       "sub": "Missouri office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "Louisville",
+       "lon": -85.76,
+       "lat": 38.25,
+       "href": "locations.html",
+       "sub": "Kentucky office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "Hunt Valley",
+       "lon": -76.65,
+       "lat": 39.49,
+       "href": "locations.html",
+       "sub": "Maryland office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "Basking Ridge",
+       "lon": -74.55,
+       "lat": 40.69,
+       "href": "locations.html",
+       "sub": "New Jersey office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      },
+      {
+       "name": "Lincoln",
+       "lon": -71.44,
+       "lat": 41.92,
+       "href": "locations.html",
+       "sub": "Rhode Island office",
+       "hq": false,
+       "link": "Office details",
+       "ring": false
+      }
+     ]
+    },
+    {
+     "type": "detail",
+     "id": "feat-print",
+     "eyebrow": "Managed print",
+     "heading": "Less paper, and a job that waits for its {{owner}}",
+     "body": "A school district with only five printers on campus stopped unintended printing by adding a passcode at the machine.",
+     "bullets": [
+      "40+ print machines across multiple locations at the City of Rockford, under one managed print program",
+      "Passcode release at the printer, so confidential pages never wait on the tray",
+      "Devices recommended independently, with national buying power"
+     ],
+     "image": "assets/photo-6.jpg",
+     "image_alt": "A hand operating the touchscreen panel of a Marco-supplied copier",
+     "image_w": 800,
+     "image_h": 460,
+     "cta": {
+      "label": "See managed print",
+      "href": "services/managed-print.html"
+     }
+    },
+    {
+     "type": "detail",
+     "id": "feat-it",
+     "flip": true,
+     "eyebrow": "IT support",
+     "heading": "An on-site IT professional, {{without}} the full-time hire",
+     "body": "A fast-growing manufacturer already had Marco managed IT and Arctic Wolf security monitoring, and added a full-time Marco IT professional at its facility.",
+     "bullets": [
+      "On-site support for daily operations",
+      "Remote monitoring and management for the infrastructure",
+      "Security monitoring running in the background"
+     ],
+     "image": "assets/photo-2.jpg",
+     "image_alt": "The desk phone in a conference room, where the meeting starts",
+     "image_w": 800,
+     "image_h": 460,
+     "cta": {
+      "label": "See managed IT",
+      "href": "services/managed-it.html"
+     }
+    },
+    {
+     "type": "services",
+     "id": "services-l",
+     "heading": "More ways {{Marco helps}}",
+     "intro": "Phones, rooms, AI and the plan behind them.",
+     "items": [
+      [
+       "Phone and Audio/Visual",
+       "Cloud and on-premises phone systems, managed voice, meeting rooms and digital signage.",
+       "services/communications.html",
+       "assets/photo-2.jpg"
+      ],
+      [
+       "AI and Automation",
+       "Business process automation, AI strategy, custom agentic AI tools and an AI risk assessment.",
+       "services/ai-automation.html",
+       "assets/photo-1.jpg"
+      ],
+      [
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "services/copiers-printers.html",
+       "assets/photo-6.jpg"
+      ],
+      [
+       "Consulting and Assessments",
+       "Fractional CIO and CISO, technology and security assessments, CMMC and AI readiness.",
+       "services/consulting.html",
+       "assets/photo-5.jpg"
+      ]
+     ]
+    },
+    {
+     "type": "services",
+     "id": "services-p",
+     "heading": "From copiers to {{cybersecurity}}",
+     "intro": "Seven lines of work, each with its own page.",
+     "items": [
+      [
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "services/managed-print.html",
+       "assets/photo-6.jpg"
+      ],
+      [
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "services/managed-it.html",
+       "assets/photo-5.jpg"
+      ],
+      [
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "services/cybersecurity.html",
+       ""
+      ],
+      [
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "services/copiers-printers.html",
+       ""
+      ],
+      [
+       "Phone and Audio/Visual",
+       "Cloud and on-premises phone systems, managed voice, meeting rooms and digital signage.",
+       "services/communications.html",
+       "assets/photo-2.jpg"
+      ],
+      [
+       "AI and Automation",
+       "Business process automation, AI strategy, custom agentic AI tools and an AI risk assessment.",
+       "services/ai-automation.html",
+       "assets/photo-1.jpg"
+      ],
+      [
+       "Consulting and Assessments",
+       "Fractional CIO and CISO, technology and security assessments, CMMC and AI readiness.",
+       "services/consulting.html",
+       ""
+      ]
+     ]
+    },
+    {
+     "type": "doors",
+     "id": "doors-l",
+     "dark": true,
+     "eyebrow": "Whoever you are",
+     "heading": "New to Marco, a customer, or buying on {{contract}}?",
+     "intro": "Three ways in, each with the answer people ask first.",
+     "items": [
+      {
+       "kicker": "New to Marco",
+       "title": "Find out where your technology stands.",
+       "image": "assets/photo-9.jpg",
+       "alt": "Collage of professionals across healthcare, manufacturing and education using Marco",
+       "bullets": [
+        "A technology checkup across IT, security, communications and AI",
+        "A specialist who connects you with the right person"
+       ],
+       "href": "contact.html",
+       "cta": "Talk to a Specialist",
+       "icon": "partner"
+      },
+      {
+       "kicker": "Already a customer",
+       "title": "Open a request or call the help desk.",
+       "image": "assets/shots/home-laptop.png",
+       "alt": "Marco's own website on a laptop, screenshot of the live page",
+       "bullets": [
+        "Help desk: 800.847.3098",
+        "Service requests and the knowledge base"
+       ],
+       "href": "support.html",
+       "cta": "Get support",
+       "icon": "support"
+      },
+      {
+       "kicker": "Schools and nonprofits",
+       "title": "Buy through a pre-negotiated contract.",
+       "image": "assets/shots/page3-laptop.png",
+       "alt": "Marco's industries page on a laptop, screenshot of the live page",
+       "bullets": [
+        "CPC Contract #23.3 covers cameras, intrusion detection and door access",
+        "Available to schools in Minnesota, North Dakota and South Dakota"
+       ],
+       "href": "industries.html",
+       "cta": "See industries",
+       "icon": "lock"
+      }
+     ]
+    },
+    {
+     "type": "timeline",
+     "id": "story",
+     "eyebrow": "Our story",
+     "heading": "From a typewriter shop to {{national}} technology",
+     "intro": "Milestones from Marco's own history.",
+     "items": [
+      [
+       "1973",
+       "A typewriter shop in St. Cloud",
+       "Gary Marsden and Dave Marquardt, the Mar in Marco, buy a typewriter shop in St. Cloud, Minnesota."
+      ],
+      [
+       "2008",
+       "Managed Print and IT",
+       "Managed Print and IT Services are developed to give clients more effective ways to implement technology."
+      ],
+      [
+       "2012",
+       "A 77,000 sq. ft. headquarters",
+       "The St. Cloud headquarters moves to a new 77,000 sq. ft. office and distribution center. Marco has 21 offices in five states and 431 employees."
+      ],
+      [
+       "2026",
+       "A logistics center in Des Moines",
+       "Marco opens a new logistics center in the Des Moines area to support national expansion."
+      ]
+     ]
+    },
+    {
+     "type": "seal",
+     "id": "seal",
+     "eyebrow": "Recognition",
+     "heading": "What the industry says, in {{2026}}",
+     "intro": "Awards and rankings shown on Marco's pages.",
+     "items": [
+      [
+       "2026",
+       "Nexera Service Excellence Trustmark",
+       "Awarded for consistent, high-quality service based on independently measured performance data."
+      ],
+      [
+       "2026",
+       "Channel Futures MSP 501",
+       "Marco Technologies is ranked on the 2026 MSP 501."
+      ],
+      [
+       "2026",
+       "Arctic Wolf Partner of the Year, North Central",
+       "Arctic Wolf named Marco its 2026 Partner of the Year for the North Central region."
+      ],
+      [
+       "2026",
+       "CRN Solution Provider 500",
+       "Marco is listed among the 2026 CRN Solution Provider 500."
+      ]
+     ],
+     "source": "Source: marconet.com/about"
+    },
+    {
+     "type": "faq",
+     "id": "faq",
+     "alt": true,
+     "heading": "Questions before the {{first call}}",
+     "items": [
+      [
+       "Who will we work with day to day?",
+       "Managed services clients have their own regional team that gets to know them on a first-name basis."
+      ],
+      [
+       "What if we are outside an office area?",
+       "Marco provides support nationwide. Most tech issues are resolved remotely, and a logistics hub in Des Moines, Iowa, enables 2-day shipping."
+      ],
+      [
+       "How does Marco price its services?",
+       "It depends on the service. Marco designs its pricing to be transparent and predictable, and the pricing page has a quick estimate."
+      ],
+      [
+       "Where do I start if I do not know what I need?",
+       "Take the technology checkup, or bring Marco a problem and it will connect you with the right person to solve it."
+      ]
+     ]
+    },
+    {
+     "type": "contact",
+     "id": "contact",
+     "dark": true,
+     "heading": "Talk to your regional {{Marco}} team",
+     "body": "Bring an IT problem, a print fleet to review or a security question. Marco will give you a clear picture and connect you with the right specialist.",
+     "options": [
+      "Not sure yet, tell us what you need",
+      "Managed IT",
+      "Cybersecurity",
+      "Managed Print",
+      "Copiers and Printers",
+      "Phone and Audio/Visual",
+      "AI and Automation",
+      "Consulting and Assessments"
+     ],
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services.html",
+   "title": "Solutions: Managed IT, Security, Print and AI | Marco Technologies",
+   "description": "Managed IT, cybersecurity, managed print, copiers, phone and audio/visual, AI and automation, and consulting from one regional team.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Solutions",
+     "heading": "Solutions that fix problems without {{adding more}}.",
+     "subhead": "Seven lines of work from one partner, with a regional team that knows your name.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "The seven {{solutions}}",
+     "intro": "What each covers, and the questions people ask.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ],
+      [
+       "Copiers and Printers",
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "See Copiers and Printers",
+       "services/copiers-printers.html"
+      ],
+      [
+       "Phone and Audio/Visual",
+       "Phone and Audio/Visual",
+       "Cloud and on-premises phone systems, managed voice, meeting rooms and digital signage.",
+       "See Phone and Audio/Visual",
+       "services/communications.html"
+      ],
+      [
+       "AI and Automation",
+       "AI and Automation",
+       "Business process automation, AI strategy, custom agentic AI tools and an AI risk assessment.",
+       "See AI and Automation",
+       "services/ai-automation.html"
+      ],
+      [
+       "Consulting and Assessments",
+       "Consulting and Assessments",
+       "Fractional CIO and CISO, technology and security assessments, CMMC and AI readiness.",
+       "See Consulting and Assessments",
+       "services/consulting.html"
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about our {{solutions}}",
+     "items": [
+      [
+       "What size businesses does Marco work with?",
+       "Marco's solutions page covers organizations of many sizes, from schools and cities to manufacturers and law firms."
+      ],
+      [
+       "Can we start with one solution?",
+       "Yes. Bring Marco a problem and it will connect you with the right person to solve it."
+      ],
+      [
+       "How is pricing structured?",
+       "It depends on the service, and Marco designs its pricing to be transparent and predictable."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/managed-it.html",
+   "title": "Managed IT | Marco Technologies",
+   "description": "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Managed IT",
+     "services/managed-it.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "IT support",
+     "heading": "IT support that {{keeps up}} with how you grow.",
+     "subhead": "Managed IT, Microsoft 365 and licensing, cloud, networks and data storage, backed by a regional team that knows your name.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "image": "assets/photo-5.jpg",
+     "image_alt": "Managed IT",
+     "image_w": 800,
+     "image_h": 460
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco managed IT covers",
+     "items": [
+      [
+       "Strategic resourcing",
+       "A full-time IT resource you direct, while Marco handles the hiring and HR."
+      ],
+      [
+       "Microsoft 365 and licensing",
+       "Targeted IT support and simpler license management in one place."
+      ],
+      [
+       "Network, access and connectivity",
+       "Improve performance and efficiency across every site and every cloud workload."
+      ],
+      [
+       "The Insights Platform",
+       "Follow tickets, order supplies, track devices and manage subscriptions from one dashboard."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From a district with gaps in coverage to wireless in nine buildings",
+     "before": {
+      "eyebrow": "Alexandria Public Schools, before",
+      "title": "Wireless that could not support BYOD",
+      "body": "Alexandria Public Schools had good infrastructure but not the coverage a bring-your-own-device program needs.",
+      "items": [
+       "Students asked for current technology",
+       "Coverage gaps found by a network study",
+       "A locked-down network"
+      ]
+     },
+     "after": {
+      "eyebrow": "Alexandria Public Schools, after",
+      "title": "150 access points, nine buildings",
+      "body": "Marco and Cisco designed the wireless network for up to 2,000 users, with no network downtime during the upgrade.",
+      "items": [
+       "Traffic went from 100 to 1,200 users overnight",
+       "A Cisco content filtering appliance",
+       "Parent consent and teacher approval built into the policy"
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Managed IT services",
+      "Microsoft 365 and licensing support",
+      "Cloud services: backup, migration, infrastructure and SaaS",
+      "Network, access and connectivity",
+      "Data center and storage",
+      "Strategic resourcing, a full-time IT resource you direct"
+     ],
+     "image": "assets/photo-5.jpg",
+     "image_alt": "Managed IT: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about managed it",
+     "items": [
+      [
+       "Who will we work with day to day?",
+       "Managed services clients have their own regional team that gets to know them on a first-name basis."
+      ],
+      [
+       "How is pricing structured?",
+       "It depends on the service. Marco designs its pricing to be transparent and predictable. The pricing page has a quick estimate for managed IT, automation and voice."
+      ],
+      [
+       "Can Marco add IT staff without a new hire?",
+       "Yes. Strategic resourcing places a full-time IT resource you direct, while Marco handles hiring and HR. One manufacturer added an on-site IT professional this way and kept its managed IT and security monitoring."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ],
+      [
+       "Copiers and Printers",
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "See Copiers and Printers",
+       "services/copiers-printers.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/cybersecurity.html",
+   "title": "Cybersecurity | Marco Technologies",
+   "description": "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Cybersecurity",
+     "services/cybersecurity.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Cybersecurity",
+     "heading": "Protection added where it does the {{most good}}.",
+     "subhead": "Cyber operations for prevention and incident response, security assessments, CMMC consulting and physical security under one roof.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco cybersecurity covers",
+     "items": [
+      [
+       "Cyber operations",
+       "Targeted support on prevention and incident response."
+      ],
+      [
+       "Security assessment",
+       "Identify risks and get a 5-year roadmap."
+      ],
+      [
+       "CMMC consulting",
+       "From the first gap analysis to ongoing compliance for CMMC Level 2."
+      ],
+      [
+       "Physical security",
+       "Video surveillance and access control that run on your network and fit your IT."
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Cyber operations: prevention and incident response",
+      "Security assessment with a 5-year roadmap",
+      "CMMC consulting for Level 2",
+      "Microsoft 365 security-gap diagnostic",
+      "Video surveillance, on-premises or cloud-based",
+      "Access control systems"
+     ],
+     "image": "",
+     "image_alt": "Cybersecurity: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about cybersecurity",
+     "items": [
+      [
+       "Can Marco work with the security equipment we already have?",
+       "In many cases, yes. Marco's specialists assess your current setup first, and where existing hardware is compatible they build around it."
+      ],
+      [
+       "Are there contracts for schools and nonprofits?",
+       "Yes. Marco holds CPC Contract #23.3, which covers security cameras, intrusion detection and door access controls for schools in Minnesota, North Dakota and South Dakota."
+      ],
+      [
+       "What is the difference between on-premises and cloud surveillance?",
+       "On-premises systems store footage locally and typically offer higher image quality and more control. Cloud systems are easier to manage remotely and scale across locations."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ],
+      [
+       "Copiers and Printers",
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "See Copiers and Printers",
+       "services/copiers-printers.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/managed-print.html",
+   "title": "Managed Print | Marco Technologies",
+   "description": "Managed print for offices, schools and cities, with devices, software and service from one team. Marco typically saves clients 10-15% on print.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Managed Print",
+     "services/managed-print.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Managed print",
+     "heading": "Print costs you can {{see}}, and then lower.",
+     "subhead": "Marco typically saves clients 10-15% on print. Northern Cass School District printed 200,000 fewer pages in six months.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "image": "assets/photo-6.jpg",
+     "image_alt": "Managed Print",
+     "image_w": 800,
+     "image_h": 460
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco managed print covers",
+     "items": [
+      [
+       "Less waste",
+       "Northern Cass School District reduced print volume by 200,000 pages in six months."
+      ],
+      [
+       "Safer documents",
+       "A passcode at the printer means a job waits for its owner."
+      ],
+      [
+       "Many sites, one program",
+       "The City of Rockford has 40+ print machines across multiple locations under managed print."
+      ],
+      [
+       "Software included",
+       "Print management software simplifies print management for your IT team."
+      ]
+     ]
+    },
+    {
+     "type": "beforeafter",
+     "id": "ba",
+     "eyebrow": "Before and after",
+     "heading": "From documents left on the tray to a job that waits for its owner",
+     "before": {
+      "eyebrow": "Northern Cass School District, before",
+      "title": "Printing by accident",
+      "body": "Documents were sent to the printer, sometimes by accident, costing the district machine and paper costs.",
+      "items": [
+       "Confidential pages left on the printer until picked up",
+       "Only five printers across the whole campus",
+       "Many jobs printed and never collected"
+      ]
+     },
+     "after": {
+      "eyebrow": "Northern Cass School District, after",
+      "title": "Konica Minolta copiers and PaperCut",
+      "body": "A passcode at the printer completes the job, so people print what needs printing.",
+      "items": [
+       "200,000 fewer pages in six months",
+       "Only five printers across the campus",
+       "No limit on prints, only a check that they are needed"
+      ]
+     }
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Managed print for offices, schools and cities, with devices, software and service from one team. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Print assessment",
+      "Office copiers and printers",
+      "Print management software such as PaperCut",
+      "Wide format and production print",
+      "Document management",
+      "Office shredding"
+     ],
+     "image": "assets/photo-6.jpg",
+     "image_alt": "Managed Print: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about managed print",
+     "items": [
+      [
+       "Should I buy, lease or use managed print?",
+       "It depends on how your team works and what you print. Marco recommends devices independently and can compare the three for your office."
+      ],
+      [
+       "Which devices does Marco provide?",
+       "Marco is a Canon Authorized Dealer and works with Konica Minolta and HP, among others, so the recommendation follows your needs rather than a single brand."
+      ],
+      [
+       "How do I start?",
+       "Request a print assessment. A print technology advisor reviews your fleet and recommends changes to reduce cost."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Copiers and Printers",
+       "Copiers and Printers",
+       "Office copiers, wide format, production and industrial print, document management and shredding.",
+       "See Copiers and Printers",
+       "services/copiers-printers.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/copiers-printers.html",
+   "title": "Copiers and Printers | Marco Technologies",
+   "description": "Office copiers, wide format, production and industrial print, document management and shredding.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Copiers and Printers",
+     "services/copiers-printers.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Copiers and printers",
+     "heading": "The right {{device}} for how your team prints.",
+     "subhead": "Independent recommendations, national buying power and industry-specific experience on every copier, printer and document workflow.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco copiers and printers covers",
+     "items": [
+      [
+       "Independent suggestions",
+       "Marco helps you find the right print equipment and is paid to recommend what fits, not one brand."
+      ],
+      [
+       "National buying power",
+       "Marco's scale gives it purchasing power and competitive pricing."
+      ],
+      [
+       "Industry-specific experience",
+       "Equipment and workflows are matched to how your industry prints."
+      ],
+      [
+       "Document management",
+       "Start automating paper-based processes with document management software."
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Office copiers, wide format, production and industrial print, document management and shredding. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Office copiers and printers",
+      "Wide format print for trade show materials and more, in-house",
+      "Production print",
+      "Industrial print",
+      "Document management",
+      "Print management software",
+      "Office shredding"
+     ],
+     "image": "",
+     "image_alt": "Copiers and Printers: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about copiers and printers",
+     "items": [
+      [
+       "Should I buy, lease or use managed print for my copiers?",
+       "It depends on how your team works and what you print. Marco recommends devices independently and can compare the options for your office."
+      ],
+      [
+       "Does Marco offer shredding?",
+       "Yes. Office shredding protects your data after it leaves your hands. Central Minnesota Credit Union and Quinlivan & Hughes both have shredding case studies."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/communications.html",
+   "title": "Phone and Audio/Visual | Marco Technologies",
+   "description": "Cloud and on-premises phone systems, managed voice, meeting rooms and digital signage.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Phone and Audio/Visual",
+     "services/communications.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "Communications",
+     "heading": "Phones and rooms that work {{wherever}} people do.",
+     "subhead": "Cloud-based and on-premises phone systems, managed voice, collaboration software and audio/visual design through installation and support.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "image": "assets/photo-2.jpg",
+     "image_alt": "Phone and Audio/Visual",
+     "image_w": 800,
+     "image_h": 460
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco phone and audio/visual covers",
+     "items": [
+      [
+       "Cloud-based phone",
+       "A system that supports work wherever it happens."
+      ],
+      [
+       "On-premises phone",
+       "The reliability of a traditional system."
+      ],
+      [
+       "Audio/visual",
+       "Meeting rooms and common spaces, designed, installed and supported."
+      ],
+      [
+       "Managed voice",
+       "Marco manages updates and maintenance so your IT team does not have to."
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Cloud and on-premises phone systems, managed voice, meeting rooms and digital signage. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Cloud-based phone systems",
+      "On-premises phone systems",
+      "Managed voice services",
+      "Meeting spaces and room automation",
+      "Digital signage",
+      "Paging and sound masking",
+      "A/V support"
+     ],
+     "image": "assets/photo-2.jpg",
+     "image_alt": "Phone and Audio/Visual: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about phone and audio/visual",
+     "items": [
+      [
+       "Which A/V brands does Marco work with?",
+       "Cisco, Crestron, Neat and Poly, plus Extron, Toshiba and Sharp, so equipment follows your space and budget rather than a single brand."
+      ],
+      [
+       "Can digital signage do more than show static content?",
+       "Yes. It supports interactive wayfinding maps, touch kiosks and live content feeds, managed centrally in the cloud."
+      ],
+      [
+       "Which cloud platform does Marco use for unified communications?",
+       "Webex. Marco's managed voice guide explains why it chose it."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/ai-automation.html",
+   "title": "AI and Automation | Marco Technologies",
+   "description": "Business process automation, AI strategy, custom agentic AI tools and an AI risk assessment.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "AI and Automation",
+     "services/ai-automation.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "AI and automation",
+     "heading": "Manual work turned into {{reliable}} workflows.",
+     "subhead": "Turn manual processes into reliable workflows that save time and cut rework, with AI planned and governed from the start.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     },
+     "image": "assets/photo-1.jpg",
+     "image_alt": "AI and Automation",
+     "image_w": 800,
+     "image_h": 460
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco AI and automation covers",
+     "items": [
+      [
+       "Business process automation",
+       "Start automating manual, repetitive processes."
+      ],
+      [
+       "AI strategy",
+       "See where agentic AI could bring real value to your organization."
+      ],
+      [
+       "AI build",
+       "Implement custom agentic AI tools."
+      ],
+      [
+       "AI risk and readiness",
+       "Find every AI tool in use, the data it touches and your governance gaps, with a 90-day action plan."
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Business process automation, AI strategy, custom agentic AI tools and an AI risk assessment. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Business process automation",
+      "Document workflow automation",
+      "AI strategy",
+      "Custom agentic AI tools",
+      "AI Risk and Readiness Assessment"
+     ],
+     "image": "assets/photo-1.jpg",
+     "image_alt": "AI and Automation: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about ai and automation",
+     "items": [
+      [
+       "What does the AI Risk and Readiness Assessment cover?",
+       "It finds every AI tool in use, the data it touches and your governance gaps, and ends with a clear 90-day action plan."
+      ],
+      [
+       "Is my data ready for automation?",
+       "Marco's automation page asks this first. The work starts from how your data and documents flow today."
+      ],
+      [
+       "How do I see where I stand?",
+       "Take the technology checkup. It evaluates readiness across IT, cybersecurity, communications and AI."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "services/consulting.html",
+   "title": "Consulting and Assessments | Marco Technologies",
+   "description": "Fractional CIO and CISO, technology and security assessments, CMMC and AI readiness.",
+   "crumbs": [
+    [
+     "Home",
+     "index.html"
+    ],
+    [
+     "Solutions",
+     "services.html"
+    ],
+    [
+     "Consulting and Assessments",
+     "services/consulting.html"
+    ]
+   ],
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Consulting and assessments",
+     "heading": "See where a few smart changes make a {{big difference}}.",
+     "subhead": "Fractional vCIO and vCISO leadership, technology and security assessments, and a plan for what is next.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "What it covers",
+     "heading": "What Marco consulting and assessments covers",
+     "items": [
+      [
+       "Fractional consulting",
+       "A vCIO or vCISO to align your technology strategy with your goals."
+      ],
+      [
+       "Technology assessment",
+       "See where your technology could be serving you better."
+      ],
+      [
+       "Security assessment",
+       "Identify risks and get a 5-year roadmap."
+      ],
+      [
+       "Technology checkup",
+       "Personalized recommendations in minutes, across IT, cybersecurity, communications and AI."
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "What is included",
+     "heading": "What you get",
+     "body": "Fractional CIO and CISO, technology and security assessments, CMMC and AI readiness. The list is what the Marco team does under this line.",
+     "bullets": [
+      "Fractional consulting (vCIO and vCISO)",
+      "Technology assessment",
+      "Security assessment",
+      "AI Risk and Readiness Assessment",
+      "CMMC consulting",
+      "Microsoft 365 diagnostic"
+     ],
+     "image": "",
+     "image_alt": "Consulting and Assessments: a photograph from a Marco customer site goes here",
+     "flip": true
+    },
+    {
+     "type": "faq",
+     "heading": "Questions about consulting and assessments",
+     "items": [
+      [
+       "What does the Microsoft 365 diagnostic do?",
+       "A secure, automated tool inside Marco's platform that finds security gaps and ways to save in your Microsoft 365 environment. Marco's IT specialists review the findings with you."
+      ],
+      [
+       "Is there an obligation?",
+       "Marco's page says the specialist review of your findings comes with zero obligation."
+      ],
+      [
+       "Where do I begin?",
+       "Take the technology checkup, or bring Marco a problem and it will connect you with the right person to solve it."
+      ]
+     ]
+    },
+    {
+     "type": "resources",
+     "alt": true,
+     "heading": "Related solutions",
+     "intro": "More of what Marco runs for the same customers.",
+     "items": [
+      [
+       "Managed IT",
+       "Managed IT",
+       "Managed IT, Microsoft 365, cloud, networks, storage and an on-site IT resource you direct, from a regional team that knows you by name.",
+       "See Managed IT",
+       "services/managed-it.html"
+      ],
+      [
+       "Cybersecurity",
+       "Cybersecurity",
+       "Cyber operations, security assessments, CMMC consulting and physical security, from one provider that also runs your IT.",
+       "See Cybersecurity",
+       "services/cybersecurity.html"
+      ],
+      [
+       "Managed Print",
+       "Managed Print",
+       "Managed print for offices, schools and cities, with devices, software and service from one team.",
+       "See Managed Print",
+       "services/managed-print.html"
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "industries.html",
+   "title": "Industries We Serve | Marco Technologies",
+   "description": "Manufacturing, healthcare, education, government, nonprofit, construction, retail, legal and financial services. Marco brings industry expertise to each.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Industries",
+     "heading": "A partner that already knows {{your world}}.",
+     "subhead": "Marco brings industry expertise across nine kinds of organization.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "tabs",
+     "id": "markets",
+     "eyebrow": "Nine industries",
+     "heading": "Where Marco brings {{expertise}}",
+     "items": [
+      {
+       "label": "Manufacturing",
+       "title": "Manufacturing",
+       "body": "Bridge the gap between IT and OT, keeping systems secure, connected, and compliant.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Manufacturing: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about manufacturing"
+      },
+      {
+       "label": "Healthcare",
+       "title": "Healthcare",
+       "body": "Secure, compliant technology for organizations where protecting patient data and care are paramount.",
+       "bullets": [],
+       "image": "assets/photo-4.jpg",
+       "image_alt": "Healthcare: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about healthcare"
+      },
+      {
+       "label": "Education",
+       "title": "Education",
+       "body": "Use our pre-negotiated contracts to get the tech and expertise you need for less.",
+       "bullets": [],
+       "image": "assets/photo-9.jpg",
+       "image_alt": "Education: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about education"
+      },
+      {
+       "label": "Local and state government",
+       "title": "Local and state government",
+       "body": "Modern IT and cybersecurity built around public accountability, tight budgets, and growing compliance requirements.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Local and state government: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about local and state government"
+      },
+      {
+       "label": "Nonprofit",
+       "title": "Nonprofit",
+       "body": "Access reliable IT, print, and voice solutions scaled to fit a mission-driven budget.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Nonprofit: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about nonprofit"
+      },
+      {
+       "label": "Construction",
+       "title": "Construction",
+       "body": "Have one point of contact for IT, print, voice, and security across every jobsite.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Construction: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about construction"
+      },
+      {
+       "label": "Retail",
+       "title": "Retail",
+       "body": "Get technology that solves problems without creating more of its own.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Retail: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about retail"
+      },
+      {
+       "label": "Legal",
+       "title": "Legal",
+       "body": "Technology and document management for law firms.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Legal: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about legal"
+      },
+      {
+       "label": "Financial services",
+       "title": "Financial services",
+       "body": "IT, print and security for financial organizations.",
+       "bullets": [],
+       "image": "",
+       "image_alt": "Financial services: a photograph of a Marco customer site goes here",
+       "href": "contact.html",
+       "link_label": "Talk about financial services"
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "Public sector",
+     "heading": "Pre-negotiated {{contracts}}",
+     "items": [
+      [
+       "Education",
+       "Pre-negotiated contracts get schools the technology and expertise they need for less."
+      ],
+      [
+       "Physical security",
+       "CPC Contract #23.3 covers security cameras, intrusion detection and door access for schools in Minnesota, North Dakota and South Dakota."
+      ]
+     ]
+    },
+    {
+     "type": "leadform",
+     "alt": true,
+     "id": "start",
+     "heading": "Bring us a problem. We will show you what is possible.",
+     "body": "Marco will give you a clear picture and connect you with the right specialist.",
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    }
+   ]
+  },
+  {
+   "file": "about.html",
+   "title": "About Marco Technologies: Since 1973 | Marco Technologies",
+   "description": "Marco opened in St. Cloud, Minnesota in 1973 and now has local teams in 16 states. Meet the leadership team and read the history.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "split",
+     "eyebrow": "About Marco",
+     "heading": "We start with understanding {{everything}}.",
+     "subhead": "Marco does not start by selling you something. The mission is to bring clarity and strategic execution to business technology, so organizations can pursue their goals with confidence.",
+     "primary": {
+      "label": "Find locations",
+      "href": "locations.html"
+     },
+     "image": "assets/photo-9.jpg",
+     "image_alt": "Collage of professionals across healthcare, manufacturing and education using Marco",
+     "image_w": 1400,
+     "image_h": 1354
+    },
+    {
+     "type": "stats",
+     "alt": true,
+     "items": [
+      [
+       "1973",
+       "Founded in St. Cloud"
+      ],
+      [
+       "16",
+       "States with local teams"
+      ],
+      [
+       "77,000 sq. ft.",
+       "Headquarters and distribution center, opened 2012"
+      ],
+      [
+       "2-day",
+       "Shipping from the Des Moines logistics hub"
+      ]
+     ]
+    },
+    {
+     "type": "detail",
+     "eyebrow": "Values",
+     "heading": "What makes Marco {{Marco}}",
+     "body": "The values are hired on, trained on and fixed when the company falls short: be curious, move fast together, bring solutions, and act with integrity, care and respect. The leadership team is Brian Wyatt, Chief Executive Officer; Trevor Akervik, President of Print Division; Clay Ostlund, President of SaaS and Technology; Jolene Shaughnessy, Vice President of Human Resources; and Paul Keller, Chief Financial Officer.",
+     "bullets": [
+      "Be curious",
+      "Move fast, together",
+      "Bring solutions",
+      "Act with integrity, care and respect"
+     ],
+     "image": "",
+     "image_alt": "Marco leadership and team at the St. Cloud headquarters, to be photographed",
+     "flip": true
+    },
+    {
+     "type": "timeline",
+     "id": "story",
+     "eyebrow": "Our story",
+     "heading": "Fifty years of {{change}}, one commitment",
+     "items": [
+      [
+       "1973",
+       "A typewriter shop in St. Cloud",
+       "Gary Marsden and Dave Marquardt, the Mar in Marco, buy a typewriter shop in St. Cloud, Minnesota."
+      ],
+      [
+       "1987",
+       "One headquarters",
+       "Three St. Cloud offices consolidate into a new corporate headquarters. Marco has 83 employees."
+      ],
+      [
+       "1997",
+       "A technology company",
+       "Marco is repositioned as a technology company."
+      ],
+      [
+       "2008",
+       "Managed Print and IT",
+       "Managed Print and IT Services are developed to give clients more effective ways to implement technology."
+      ],
+      [
+       "2012",
+       "A 77,000 sq. ft. headquarters",
+       "The St. Cloud headquarters moves to a new 77,000 sq. ft. office and distribution center. Marco has 21 offices in five states and 431 employees."
+      ],
+      [
+       "2021",
+       "Twelve states",
+       "Doug Albregts moves from President to CEO. Marco has locations in 12 states and over 1,200 employees."
+      ],
+      [
+       "2023",
+       "Fifty years",
+       "Marco celebrates its 50th anniversary with offices in 15 states."
+      ],
+      [
+       "2026",
+       "A logistics center in Des Moines",
+       "Marco opens a new logistics center in the Des Moines area to support national expansion."
+      ]
+     ]
+    },
+    {
+     "type": "seal",
+     "id": "seal",
+     "eyebrow": "Recognition",
+     "heading": "When you love what you do, it {{shows}}",
+     "items": [
+      [
+       "2026",
+       "Nexera Service Excellence Trustmark",
+       "Awarded for consistent, high-quality service based on independently measured performance data."
+      ],
+      [
+       "2026",
+       "Channel Futures MSP 501",
+       "Marco Technologies is ranked on the 2026 MSP 501."
+      ],
+      [
+       "2026",
+       "Arctic Wolf Partner of the Year, North Central",
+       "Arctic Wolf named Marco its 2026 Partner of the Year for the North Central region."
+      ],
+      [
+       "2026",
+       "CRN Solution Provider 500",
+       "Marco is listed among the 2026 CRN Solution Provider 500."
+      ]
+     ],
+     "source": "Source: marconet.com/about"
+    },
+    {
+     "type": "faq",
+     "heading": "About {{Marco}}",
+     "items": [
+      [
+       "Where is Marco headquartered?",
+       "At 4510 Heatherwood Road in St. Cloud, Minnesota."
+      ],
+      [
+       "Who is the CEO?",
+       "Brian Wyatt, appointed in October 2025."
+      ],
+      [
+       "Does Marco have a partner program?",
+       "Yes. The channel partner program is for agents, copier dealers, and MSPs and MSSPs."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "locations.html",
+   "title": "Marco Locations in 16 States | Marco Technologies",
+   "description": "Marco has local teams in 16 states across the Midwest, Mid-Atlantic and Northeast, with national support. Headquarters: 4510 Heatherwood Road, St. Cloud, MN.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Locations",
+     "heading": "Local teams in 16 {{states}}.",
+     "subhead": "Offices across the Midwest, Mid-Atlantic and Northeast, backed by a national service network that reaches the rest of the continental United States.",
+     "primary": {
+      "label": "Talk to a Specialist",
+      "href": "contact.html"
+     }
+    },
+    {
+     "type": "map",
+     "heading": "Where Marco has {{offices}}",
+     "intro": "Pins mark a selection of the cities named on Marco's locations page. Others include Peoria, Rockford, Evansville, Cedar Rapids, Sioux City, Omaha, Williamsport and Wausau, and Minnesota, North Dakota and South Dakota have more.",
+     "region": "us",
+     "zoom": false,
+     "ring": 0,
+     "items": [
+      {
+       "name": "St. Cloud",
+       "lon": -94.16,
+       "lat": 45.56,
+       "href": "locations.html",
+       "sub": "Minnesota office",
+       "hq": true,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "Milwaukee",
+       "lon": -87.91,
+       "lat": 43.04,
+       "href": "locations.html",
+       "sub": "Wisconsin office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "Des Moines",
+       "lon": -93.62,
+       "lat": 41.59,
+       "href": "locations.html",
+       "sub": "Iowa office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "St. Louis",
+       "lon": -90.2,
+       "lat": 38.63,
+       "href": "locations.html",
+       "sub": "Missouri office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "Louisville",
+       "lon": -85.76,
+       "lat": 38.25,
+       "href": "locations.html",
+       "sub": "Kentucky office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "Hunt Valley",
+       "lon": -76.65,
+       "lat": 39.49,
+       "href": "locations.html",
+       "sub": "Maryland office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "Basking Ridge",
+       "lon": -74.55,
+       "lat": 40.69,
+       "href": "locations.html",
+       "sub": "New Jersey office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      },
+      {
+       "name": "Lincoln",
+       "lon": -71.44,
+       "lat": 41.92,
+       "href": "locations.html",
+       "sub": "Rhode Island office",
+       "hq": false,
+       "link": "Contact",
+       "ring": false
+      }
+     ]
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "Headquarters",
+     "heading": "St. Cloud corporate {{office}}",
+     "items": [
+      [
+       "Address",
+       "4510 Heatherwood Road, St. Cloud, MN 56301"
+      ],
+      [
+       "Phone",
+       "800.847.3098"
+      ],
+      [
+       "Email",
+       "marco@marconet.com"
+      ],
+      [
+       "Hours",
+       "Most Marco offices are open Monday through Friday, 8 a.m. to 5 p.m. local time."
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Before you {{visit}}",
+     "items": [
+      [
+       "Do I need an appointment?",
+       "For sales consultations, reach out first so Marco can connect you with the right specialist."
+      ],
+      [
+       "Is there parking?",
+       "All Marco office locations offer free on-site parking."
+      ],
+      [
+       "Who do I call after hours for IT support?",
+       "The help desk is available 24/7 at 800.847.3098."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "contact.html",
+   "title": "Contact Marco Technologies | Talk to a Specialist",
+   "description": "Talk to a Marco specialist about IT, cybersecurity, print, phones or AI. Call 800.847.3098 or email marco@marconet.com.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Contact",
+     "heading": "Bring us a {{problem}}.",
+     "subhead": "Marco will give you a clear picture of what is possible."
+    },
+    {
+     "type": "contact",
+     "id": "form",
+     "heading": "Talk to a specialist",
+     "body": "Tell us what you need, or call 800.847.3098.",
+     "options": [
+      "Not sure yet, tell us what you need",
+      "Managed IT",
+      "Cybersecurity",
+      "Managed Print",
+      "Copiers and Printers",
+      "Phone and Audio/Visual",
+      "AI and Automation",
+      "Consulting and Assessments"
+     ],
+     "submit": "Talk to a Specialist",
+     "note": "A person replies, not an autoresponder."
+    },
+    {
+     "type": "faq",
+     "heading": "Before you {{write}}",
+     "items": [
+      [
+       "What are your office hours?",
+       "Most Marco offices are open Monday through Friday, 8 a.m. to 5 p.m. local time."
+      ],
+      [
+       "I am already a customer.",
+       "Use the support page or call the help desk at 800.847.3098."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "file": "support.html",
+   "title": "Client Support and Help Desk | Marco Technologies",
+   "description": "Existing Marco customers: open a service request, use the platform or call the help desk at 800.847.3098.",
+   "sections": [
+    {
+     "type": "hero",
+     "layout": "centered",
+     "eyebrow": "Support",
+     "heading": "Existing customers, {{the fast lane}}.",
+     "subhead": "Call 800.847.3098 for after-hours IT support, or submit a request.",
+     "primary": {
+      "label": "Call 800.847.3098",
+      "href": "tel:+18008473098"
+     }
+    },
+    {
+     "type": "cards",
+     "alt": true,
+     "eyebrow": "The Insights Platform",
+     "heading": "One platform, complete IT {{visibility}}",
+     "items": [
+      [
+       "Tickets",
+       "Start a service request and follow its progress."
+      ],
+      [
+       "Supplies",
+       "Get ink, toner, laptops and more in a few clicks."
+      ],
+      [
+       "Devices",
+       "Track meters, monitor status and stay ahead of what needs attention."
+      ],
+      [
+       "Subscriptions",
+       "Manage Microsoft 365 from a user-friendly dashboard."
+      ],
+      [
+       "Reports",
+       "See ticket metrics and performance data at any time."
+      ],
+      [
+       "Planning",
+       "Get tips on what updates to prioritize and when."
+      ]
+     ]
+    },
+    {
+     "type": "faq",
+     "heading": "Support {{questions}}",
+     "items": [
+      [
+       "When is the help desk available?",
+       "For after-hours IT support, the help desk is available 24/7 at 800.847.3098."
+      ],
+      [
+       "Where do I sign in?",
+       "The platform login and the service request link are in the Marco site header."
+      ],
+      [
+       "Can I find answers myself first?",
+       "Yes. Marco keeps a knowledge base, and the platform shows tickets, devices and subscriptions in one place."
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "pitch": {
+  "qbs_contact": {
+   "name": "Shawn",
+   "email": "shawn@thequantumleap.business",
+   "phone": ""
+  },
+  "prepared_for": "Marco Technologies",
+  "heard_intro": "Everything here comes from your site and the form our team filled in. Tell us where it is wrong; your words outrank ours.",
+  "heard": [
+   "No single sentence was supplied as the promise, so the first screen uses your own headline, Technology Made Clear, and the problems your visitors say they come with.",
+   "No colour, ground, likes, dislikes or notes were given. The brand shown is measured from your live site: gold buttons, navy, Poppins headings, Montserrat body and pill buttons.",
+   "Cold-start test of the new pipeline. Not prepared for the client."
+  ],
+  "found": [
+   "The home page title is 63 characters; the audit asks for 30 to 60. It carries no FAQ, Service or review markup.",
+   "119 pages were fetched and scored: average 60 out of 100, with 34 pages graded D or F. Case studies and blog posts are the weakest.",
+   "Your site already has real proof, such as 200,000 fewer pages at Northern Cass and 150 access points for Alexandria Public Schools, buried in case studies that are not linked from the home page.",
+   "No office pages carry a street address except headquarters, so most of the 16-state footprint is invisible to local search."
+  ],
+  "pick_reasons": [],
+  "pick_change": "",
+  "alternatives": [
+   [
+    "Quantum Showcase",
+    "Layered and image-led. Opens on the technology photograph, then the Northern Cass proof, the seven solutions, a walk-through of the Alexandria wireless project and the office map."
+   ],
+   [
+    "Quantum Clean",
+    "White ground and hairline cards, the numbers doing the talking: two photo-led features, the other solutions as tiles and three doors in."
+   ],
+   [
+    "Quantum Press",
+    "Editorial and serif. A front page of the strongest customer stories, then the 1973 story and the 2026 recognition."
+   ]
+  ],
+  "choice_intro": "All three are the whole site with the same words and the same proof. The difference is temperament. Open each one and tell us which feels like you.",
+  "plan": [
+   [
+    "Days 1 to 10",
+    "Choose a direction and confirm the items under To confirm. Shorten the home title and add the FAQ, Service and review markup."
+   ],
+   [
+    "Days 10 to 45",
+    "Build the solution and industry pages with the case studies linked from each."
+   ],
+   [
+    "Days 45 to 60",
+    "Give every office its own page with an address, a phone number and hours."
+   ],
+   [
+    "Days 60 to 90",
+    "Connect the forms to HubSpot with a source field and retire duplicate pages."
+   ],
+   [
+    "Day 90",
+    "Re-measure search and answer-engine visibility and compare with the baseline."
+   ],
+   [
+    "Launch",
+    "QA on the same gate this preview passed, then redirects tested one by one."
+   ]
+  ],
+  "search": {
+   "heading": "Where you stand in search today, and what changes",
+   "intro": "Not pulled.",
+   "as_of": "",
+   "today_stats": [],
+   "today": [],
+   "after": [],
+   "keep": [],
+   "note": "Client Command had not run its SEO and AEO analysis on this domain."
+  },
+  "confirm": [
+   "The promise. None was supplied; the hero uses your headline, Technology Made Clear. Tell us the one sentence a visitor must believe.",
+   "Colour and type are measured, not supplied: gold #FFC937 (the primary button), navy #183B67, Poppins for headings and Montserrat for body, pill buttons (100px) and 20px cards, all read from your stylesheet. Client Command's branding measure was empty.",
+   "Photography is the weakest part of this build. The photographs on your home page are mostly stock: the hero image is a pale gradient, and several show people at desks, so Showcase opens on the AI laptop image (800px wide, so it is soft on a large screen) and Clean on a woman at a monitor. Send real photographs of your people, offices, customers and equipment. Where none exists the build shows a labelled photo placeholder.",
+   "Locations: only the St. Cloud headquarters has a street address on your pages. The other offices are named by city from the locations page, and the Minnesota, North Dakota and South Dakota offices are not named at all. Pin positions are city centres. Send the addresses, phone numbers and hours for each office.",
+   "Your about page says offices in 15 states (2023); your locations page says local teams in 16 states. This build uses 16.",
+   "The 1,200 employees figure on your about page is dated 2021, so it is not shown as a current number.",
+   "Awards: the 2026 Nexera Trustmark and MSP 501 are from your about-page news items; the Arctic Wolf and CRN 2026 lines are from award-logo alt text on the same page. Confirm the exact wording and permission to show each.",
+   "The Northern Cass quote is the featured proof. Confirm Cory Steiner, the Northern Cass School District and Alexandria Public Schools are happy to be named; both case studies are dated.",
+   "The typical managed print saving of 10-15% is from your solutions menu. It is shown as your own statement; confirm what it is based on.",
+   "Testimonials: five are shown, all from your site. The GP Companies quote on your home page is cut off mid-sentence, so only its first sentence is used.",
+   "Partner names (Microsoft, Cisco Meraki, Dell Technologies, HP, Canon, Konica Minolta, Arctic Wolf, CrowdStrike, Barracuda, Crestron) come from logo alt text on your about page. The logo files were not fetched, so they are set as names. Confirm permission to show each mark.",
+   "Industries: nine are listed. Legal and financial services have only a short line here because their pages were not fetched. There are no per-industry pages in this build; say whether to build them.",
+   "Services: seven lines were made from your navigation. Document management and shredding sit inside Copiers and Printers; Physical Security sits inside Cybersecurity. Say if either should be its own page.",
+   "Only two services carry a before-and-after, both from published case studies. The other service pages have none because no case study backs them, and no process chart was added where none is published.",
+   "Social profiles were linked in your footer (Facebook, LinkedIn, Instagram, Twitter, YouTube) but the addresses were not read, so sameAs is empty.",
+   "The Insights Platform address was not read; the support page links to the support page only. Send the portal and service-request URLs.",
+   "Blog, news, events, podcast (Let's Tech), careers, media kit and partner program pages were not rebuilt. Decide what carries over as it is.",
+   "A typeface check: Poppins and Montserrat are on Google Fonts, so they ship as they are. Your pages also load Inter.",
+   "Claims taken from your own pages: 10-15% typical print savings, 24/7 help desk, 2-day shipping. They are listed in the claims register with sources.",
+   "Scores come from my own reading of the contact sheet, not a person's review. All three sit at the 16 bar mainly because Marco's photography is thin. The first-direction build score is 79, one under the 80 target. The preview notice bar sits off-centre on all three directions (template defect, not content). Blueprint warns: Clean has no process section and only two signature modules, by choice, since no generic process is used.",
+   "Open items from the launch list: the lead product line, forms to reuse and who receives each, privacy, terms and cookie text for counsel, DNS and registrar access, the HubSpot tier and page cap."
+  ],
+  "review": {
+   "showcase": 16,
+   "clean": 16,
+   "press": 16
+  },
+  "footer": "Prepared for Marco Technologies as an internal test. Nothing here is live or indexed. Every fact comes from marconet.com or the brief; what we could not source is listed under To confirm."
+ },
+ "claims_ok": [
+  {
+   "text": "Marco typically saves clients 10-15% on print.",
+   "source": "https://www.marconet.com/"
+  },
+  {
+   "text": "Marco typically saves clients 10-15% on print. Northern Cass School District printed 200,000 fewer pages in six months.",
+   "source": "https://www.marconet.com/"
+  },
+  {
+   "text": "A school district with only five printers on campus stopped unintended printing by adding a passcode at the machine.",
+   "source": "https://www.marconet.com/"
+  },
+  {
+   "text": "The help desk is available 24/7 at 800.847.3098.",
+   "source": "https://www.marconet.com/locations"
+  },
+  {
+   "text": "For after-hours IT support, the help desk is available 24/7 at 800.847.3098.",
+   "source": "https://www.marconet.com/locations"
+  },
+  {
+   "text": "A logistics hub in Des Moines, Iowa, enables 2-day shipping.",
+   "source": "https://www.marconet.com/locations"
+  },
+  {
+   "text": "Most tech issues are resolved remotely, and a logistics hub in Des Moines, Iowa, enables 2-day shipping.",
+   "source": "https://www.marconet.com/locations"
+  },
+  {
+   "text": "Marco's page says the specialist review of your findings comes with zero obligation.",
+   "source": "https://www.marconet.com/"
+  },
+  {
+   "text": "All Marco office locations offer free on-site parking.",
+   "source": "https://www.marconet.com/locations"
+  },
+  {
+   "text": "The switch-over was seamless, and we appreciated that there was no network downtime during the upgrade.",
+   "source": "https://www.marconet.com/alexandria-public-schools"
+  },
+  {
+   "text": "No network downtime during the upgrade",
+   "source": "https://www.marconet.com/alexandria-public-schools"
+  },
+  {
+   "text": "A passcode at the printer means a job waits for its owner.",
+   "source": "https://www.marconet.com/northern-cass-school-district-case-study-managed-print-services"
+  },
+  {
+   "text": "Security monitoring running in the background",
+   "source": "https://www.marconet.com/how-a-growing-outdoor-products-manufacturer-strengthened-its-it-strategy"
+  },
+  {
+   "text": "The values are hired on, trained on and fixed when the company falls short",
+   "source": "https://www.marconet.com/about"
+  }
+ ]
+}
