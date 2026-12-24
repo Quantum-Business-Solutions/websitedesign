@@ -5,10 +5,11 @@ name: Regression
 # (not on the brand files the build bot commits), so a regression is caught before the next build uses it.
 
 on:
+  workflow_dispatch:
   push:
-    paths: ["scripts/**", "themes/**", "library/**", "verticals/**", ".claude/commands/**", "qa/regression-baseline.json"]
+    paths: ["scripts/**", "themes/**", "library/**", "verticals/**", ".claude/commands/**", "qa/regression-baseline.json", ".github/workflows/regress.yml"]
   pull_request:
-    paths: ["scripts/**", "themes/**", "library/**", "verticals/**", ".claude/commands/**", "qa/regression-baseline.json"]
+    paths: ["scripts/**", "themes/**", "library/**", "verticals/**", ".claude/commands/**", "qa/regression-baseline.json", ".github/workflows/regress.yml"]
 
 jobs:
   regress:
