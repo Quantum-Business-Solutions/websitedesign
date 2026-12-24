@@ -198,6 +198,7 @@ jobs:
           python3 scripts/claim_sources.py "$SLUG" || true
           python3 scripts/directions_qa.py "$SLUG" || echo "The gate found FAILs; they are listed on the build in Client Command"
           node scripts/qa_clip.mjs "../out-$SLUG" || echo "Some text is clipped at a window size; see the lines above"
+          node scripts/qa_browser.mjs "../out-$SLUG" || echo "The browser check found problems; see the lines above"
 
       # Score the pages as they now are, after the review's fixes, so the numbers on the build describe what was uploaded
       # and not the page before the fixes. This overwrites brands/<slug>.astra.json with the final read.
@@ -208,6 +209,54 @@ jobs:
         run: |
           python3 scripts/astra_review.py "$SLUG" || true
           python3 scripts/directions_qa.py "$SLUG" || true
+
+      # Ready for a prospect is a stricter bar than uploaded for review (scripts/readiness.py). When a build is not ready, one repair
+      # pass works the listed blockers and the art director's weakest spots, then the build is rendered, checked and scored again.
+      # Whatever the outcome the build is uploaded for the team, marked ready or not ready; only ready builds go to a prospect.
+      - name: Decide whether it is ready for a prospect
+        id: ready
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: |
+          python3 scripts/readiness.py "$SLUG" | tee ready.txt
+          if grep -q "^READY" ready.txt; then echo "ok=true" >> "$GITHUB_OUTPUT"; else echo "ok=false" >> "$GITHUB_OUTPUT"; fi
+
+      - name: Repair pass (Claude subscription)
+        id: fsub
+        if: steps.ready.outputs.ok == 'false' && steps.auth.outputs.oauth == 'true' && steps.hold.outputs.handtuned != 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: "/repair ${{ steps.brief.outputs.slug }}"
+          claude_args: "--max-turns 120 --allowedTools Bash,Read,Write,Edit,MultiEdit,Glob,Grep"
+
+      - name: Repair pass (API key)
+        id: fapi
+        if: steps.ready.outputs.ok == 'false' && steps.fsub.outcome != 'success' && steps.auth.outputs.api == 'true' && steps.hold.outputs.handtuned != 'true'
+        continue-on-error: true
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: "/repair ${{ steps.brief.outputs.slug }}"
+          claude_args: "--max-turns 120 --allowedTools Bash,Read,Write,Edit,MultiEdit,Glob,Grep"
+
+      - name: Check and score again after the repair
+        if: steps.ready.outputs.ok == 'false' && (steps.fsub.outcome == 'success' || steps.fapi.outcome == 'success')
+        continue-on-error: true
+        env:
+          SLUG: ${{ steps.brief.outputs.slug }}
+        run: |
+          python3 scripts/cc.py progress "$CC_BUILD_ID" gate "Checking the repaired pages" || true
+          python3 scripts/build.py "$SLUG" --shots
+          python3 scripts/directions_qa.py "$SLUG" || true
+          node scripts/qa_clip.mjs "../out-$SLUG" || true
+          node scripts/qa_browser.mjs "../out-$SLUG" || true
+          python3 scripts/astra_review.py "$SLUG" || true
+          python3 scripts/readiness.py "$SLUG" || true
 
       - name: Upload into Client Command
         env:

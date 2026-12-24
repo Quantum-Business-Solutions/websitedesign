@@ -1,0 +1,31 @@
+name: Regression
+
+# A change to the templates, the recipe or the gate can quietly break another company's build. This renders the six fixture companies and
+# compares the gate's result with qa/regression-baseline.json. It runs on every push and pull request that touches what builds are made from
+# (not on the brand files the build bot commits), so a regression is caught before the next build uses it.
+
+on:
+  push:
+    paths: ["scripts/**", "themes/**", "library/**", "verticals/**", ".claude/commands/**", "qa/regression-baseline.json"]
+  pull_request:
+    paths: ["scripts/**", "themes/**", "library/**", "verticals/**", ".claude/commands/**", "qa/regression-baseline.json"]
+
+jobs:
+  regress:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install
+        run: |
+          pip install -q pillow
+          npm ci --no-audit --no-fund
+          npx playwright install --with-deps chromium
+      - name: Render the fixtures and compare with the baseline
+        run: python3 scripts/regress.py

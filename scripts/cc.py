@@ -193,6 +193,12 @@ def cmd_finish(build_id: str, slug: str, out_dir: str, zip_path: str) -> None:
     except Exception:  # noqa: BLE001
         pass
     try:
+        # whether the build clears the stricter bar for a prospect (scripts/readiness.py), and what stops it if not
+        rd = json.load(open(os.path.join(ROOT, "brands", f"{slug}.readiness.json"), encoding="utf-8"))
+        summary["readiness"] = {"ready": bool(rd.get("ready")), "min_score": rd.get("min_score"), "blockers": (rd.get("blockers") or [])[:10]}
+    except Exception:  # noqa: BLE001
+        pass
+    try:
         sc = json.load(open(os.path.join(out_dir, "seo-build-scores.first.json"), encoding="utf-8"))
         # seo_audit.py writes {"dir", "count", "pages", "summary": {...}}: the numbers live under "summary".
         # Reading them from the top level left the score null on every build (IMS and DMP, 9 Nov 2026).
