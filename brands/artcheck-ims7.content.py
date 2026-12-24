@@ -565,7 +565,7 @@ HOME_FAQ = {"type": "faq", "id": "faq", "heading": "Questions we get on the firs
 CONTACT = {"type": "contact", "id": "contact", "heading": "Tell us the room, the stage or the system you {{need}}",
            "body": "Tell us about the room, the event or the program. One form reaches all three business units, and a person calls you back.",
            "options": ["Systems Integration", "Managed Services", "Event Staging", "AV as a Service", "Something else"], "submit": "Talk to IMS", "note": "A person replies, not an autoresponder."}
-SERVICES_LIST = {"type": "services", "id": "services", "heading": "Everything from the install to the event", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.",
+SERVICES_LIST = {"type": "services", "id": "services", "heading": "Everything from the install to the event", "intro": "Systems integration, managed services and event staging, with the digital signage, streaming and content work that connects them.",
                  "items": [[s[1], brief(s[3], 130), f"services/{s[0]}.html", {"avaas": "assets/svc-photo-12.jpg", "digital-signage-video-walls": "assets/detail-signage.jpg"}.get(s[0], s[4])] for s in SERVICES]}
 
 
@@ -681,9 +681,9 @@ def build():
         _feat("feat-ms", "managed-services", "Rooms that stay {{ready}}", "assets/photo-7.jpg", "A tiered conference theater with three large displays", "See Managed Services", True),
         _feat("feat-ev", "event-staging", "Shows run by one production {{manager}}", "assets/photo-10.jpg", "A general session stage with three wide LED screens, staged by IMS", "See Event Staging"),
         dict(FLOW_HOME, id="flow-h", alt=True),
-        {"type": "services", "id": "services", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": TILES},
+        {"type": "services", "id": "services", "heading": "Everything from the install to the {{event}}", "intro": "Systems integration, managed services and event staging, with the digital signage, streaming and content work that connects them.", "items": TILES},
         # Showcase already shows five project photographs, so its service list is text; Press keeps photo tiles with a distinct AV as a Service picture.
-        {"type": "services", "id": "services-s", "heading": "Everything from the install to the {{event}}", "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.", "items": [t[:3] for t in TILES if "production-content" not in t[2]]},
+        {"type": "services", "id": "services-s", "heading": "Everything from the install to the {{event}}", "intro": "Systems integration, managed services and event staging, with the digital signage, streaming and content work that connects them.", "items": [t for t in TILES if "production-content" not in t[2]]},
         {"type": "services", "id": "services-more", "alt": True, "heading": "From the video wall to the {{webcast}}", "intro": "The services that connect the rooms and the events.", "items": TILES_MORE},
         {"type": "tabs", "id": "markets", "eyebrow": "Industries", "heading": "Six markets, one {{standard}}",
          "items": [{"label": i[1], "title": i[1], "body": i[3], "bullets": i[5][:3], "image": i[2], "image_alt": i[1], "href": f"industries/{i[0]}.html", "link_label": f"{i[1]} page"} for i in INDUSTRIES]},
