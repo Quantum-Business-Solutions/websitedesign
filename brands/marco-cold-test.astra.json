@@ -1,0 +1,134 @@
+{
+ "showcase": {
+  "score": 16,
+  "lines": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 1,
+    "what": "The robot hand emerging from a laptop is generic technology stock imagery. Combined with \u201cTechnology made clear\u201d and \u201ceverything else,\u201d it makes Marco look like an AI vendor rather than a regional IT and managed print provider. The imagery also competes with the supporting copy.",
+    "fix": "Rebuild the hero around \u201cIT, print and security. One regional team.\u201d Use a designed, labelled Photo placeholder for a Marco service installation instead of the robot composite."
+   },
+   {
+    "slice": 2,
+    "what": "The locations map sits well below its heading, leaving a conspicuous white gap. St. Louis and Louisville labels collide, while the Northeast pins and labels crowd together. The eight office rows dominate the composition.",
+    "fix": "Replace the nationwide outline with an enlarged regional map using numbered pins keyed to the adjacent eight-office directory."
+   },
+   {
+    "slice": 1,
+    "what": "\u201cWhat changed at Northern Cass School District\u201d promises an outcome, but the quotation only discusses people and response times. The compelling result of 200,000 fewer printed pages is buried in the following section.",
+    "fix": "Make \u201c200,000 fewer pages in six months\u201d the case-study headline, retain Cory Steiner\u2019s quotation underneath and place the Northern Cass source link directly beside the attribution."
+   },
+   {
+    "slice": 3,
+    "what": "The white text on the yellow \u201cCall 800.847.3098\u201d button is noticeably harder to read than the dark lettering on every other primary button, including the adjacent form submission button.",
+    "fix": "Use the same navy lettering as the adjacent \u201cTalk to a Specialist\u201d button for the telephone action."
+   }
+  ],
+  "wow": [
+   "The three directions are genuinely distinct in composition: Showcase uses an immersive full-width hero, Clean uses a split editorial photograph, and Press leads with a newspaper-style story grid.",
+   "The seven-segment solutions wheel turns Marco\u2019s unusually broad service offering into a memorable visual explanation of the one-partner proposition.",
+   "The navy statistics band has excellent numerical hierarchy, with large yellow figures, supporting context and explicit sources. It remains convincing in the stacked phone layout.",
+   "The 390px layout preserves complete headings, comfortable primary buttons and a particularly clean transition from the curved hero into the partner list.",
+   "The recurring yellow hairlines, curved dividers and italic headline accents give the page a coherent visual identity without overwhelming the content."
+  ]
+ },
+ "clean": {
+  "score": 16,
+  "lines": {
+   "1": 1,
+   "2": 2,
+   "3": 2,
+   "4": 1,
+   "5": 1,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 1,
+    "what": "The hero photograph of a woman working at a desk could advertise almost any professional services company. Nothing in the image connects it to Marco's IT, print or security work.",
+    "fix": "Replace the generic desk scene with a designed Photo placeholder labelled 'Marco technician servicing a customer\u2019s print fleet', retaining the yellow offset frame."
+   },
+   {
+    "slice": 2,
+    "what": "The on-site IT professional story is illustrated by an unattended desk phone. The image suggests a telephone service rather than the embedded IT support described alongside it.",
+    "fix": "Move the phone photograph into the Phone and Audio/Visual tile and use a labelled on-site IT support placeholder beside the manufacturer story."
+   },
+   {
+    "slice": 2,
+    "what": "The three audience cards contain miniature website screenshots and a photo collage beneath oversized outlined numbers. The screenshots repeat navigation and introduce tiny, largely unreadable headlines into an otherwise clear decision point.",
+    "fix": "Remove the screenshot panels and lead each card with its audience label, action headline and existing practical details, retaining the three aligned buttons."
+   },
+   {
+    "slice": 1,
+    "what": "The desktop hero leaves 'security.' alone on its third line, giving the final word disproportionate weight. The phone version actually achieves a better-balanced headline.",
+    "fix": "Rebreak the desktop heading as 'One team for / IT, print and security.' by slightly reducing the headline size or widening its column."
+   }
+  ],
+  "wow": [
+   "The three directions are genuinely distinct compositions: Clean uses a framed split hero, Showcase uses an immersive full-width image, and Press uses an editorial masthead and multi-column stories.",
+   "The navy statistics band with oversized yellow figures is the strongest branded moment. The St. Cloud origin, 16-state footprint and Northern Cass printing reduction make it unmistakably Marco.",
+   "The Northern Cass result has a visible source and a named superintendent's testimonial immediately afterwards, giving the page credible early proof.",
+   "The 390px layout preserves the complete headline, generous primary button, balanced partner rows and even the six-digit statistic without visible clipping.",
+   "The labelled photo-placeholder tiles are deliberate, consistent and aligned. The alternating white, pale blue and navy sections give the long page a confident rhythm."
+  ]
+ },
+ "press": {
+  "score": 17,
+  "lines": {
+   "1": 2,
+   "2": 2,
+   "3": 1,
+   "4": 2,
+   "5": 1,
+   "6": 2,
+   "7": 2,
+   "8": 2,
+   "9": 2,
+   "10": 1
+  },
+  "weakest": [
+   {
+    "slice": 1,
+    "what": "The services mosaic mixes a clearly labelled Managed Print placeholder with nearly empty navy Cybersecurity and Copiers and Printers tiles, a generic office portrait and a robotic-hand AI illustration. The seven services feel inconsistently finished.",
+    "fix": "Make the smaller tiles editorial service cards with a specific deliverable beneath each title, using details already introduced above, such as CMMC Level 2 compliance and the 90-day AI action plan."
+   },
+   {
+    "slice": 2,
+    "what": "The on-site IT feature repeats the desk-phone photograph from the Phone and Audio/Visual tile. It illustrates neither the embedded IT professional nor the manufacturer's situation.",
+    "fix": "Replace the repeated telephone image with a labelled diagram showing the manufacturer's three layers of support: on-site Marco professional, remote infrastructure management and Arctic Wolf monitoring."
+   },
+   {
+    "slice": 2,
+    "what": "The numbers band and history timeline run together on the same dark ground, repeating the 1973 founding story in consecutive sections. The generic headline 'A company built on one commitment' adds little.",
+    "fix": "Move the recognition section between the numbers and timeline, and retitle the numbers band 'From St. Cloud to 16 states.'"
+   },
+   {
+    "slice": 3,
+    "what": "The four recognition cards repeat the same 2026 badge, and several descriptions simply restate their award titles. The section looks more like a standard credentials component than editorial coverage.",
+    "fix": "Lead with the Arctic Wolf North Central Partner of the Year distinction and consolidate the other three recognitions into a compact dated list."
+   }
+  ],
+  "wow": [
+   "The newspaper-style masthead, fine rules, asymmetric opening columns and serif headlines establish a distinctive Press direction, visibly different from both Showcase's full-bleed hero and Clean's split-screen layout.",
+   "The Northern Cass result puts a named customer, 200,000 fewer pages and a six-month timeframe immediately below the introduction. The attributed superintendent quotation makes the proof credible.",
+   "The gold numerals against midnight navy are exceptionally legible, and the visible source links give the statistics editorial integrity.",
+   "The 390px layout preserves the headline hierarchy, readable story sequence and generous primary button without visible clipping or horizontal overflow.",
+   "The St. Cloud typewriter-shop origin and the named regional offices give Marco a sense of place that most technology-services websites lack."
+  ]
+ }
+}

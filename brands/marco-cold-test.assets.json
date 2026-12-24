@@ -1,0 +1,325 @@
+{
+ "domain": "marconet.com",
+ "pages_read": [
+  "https://marconet.com/",
+  "https://www.marconet.com/about",
+  "https://www.marconet.com/isanti-county-network-services-case-study",
+  "https://www.marconet.com/microsoft-cybersecurity-solutions-for-small-business",
+  "https://www.marconet.com/how-a-growing-outdoor-products-manufacturer-strengthened-its-it-strategy",
+  "https://www.marconet.com/contact",
+  "https://www.marconet.com/case-studies-and-tools",
+  "https://www.marconet.com/degeest-steel-works"
+ ],
+ "count": 24,
+ "has_logo": true,
+ "has_photography": true,
+ "assets": [
+  {
+   "file": "assets/og-1.jpg",
+   "role": "og",
+   "width": 1200,
+   "height": 628,
+   "bytes": 33110,
+   "alt": "",
+   "source": "https://www.marconet.com/hubfs/Marco_2026/Website/Featured/marco-clarity-featured.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/logo-1.svg",
+   "role": "logo",
+   "width": 208,
+   "height": 82,
+   "bytes": 2728,
+   "alt": "Marco",
+   "source": "https://www.marconet.com/hubfs/raw_assets/public/Marco_2026/images/marco-logo.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-1.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 460,
+   "bytes": 56817,
+   "alt": "ai-automating-work",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Cards/ai-automating-work.jpg?width=2400&amp;height=1380&amp;name=ai-automating-work.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-2.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 460,
+   "bytes": 370346,
+   "alt": "modern-office-phone",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Cards/modern-office-phone.jpg?width=2400&amp;height=1380&amp;name=modern-office-phone.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-3.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 460,
+   "bytes": 462323,
+   "alt": "businesswoman-on-phone-call-at-office-desk",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Cards/businesswoman-on-phone-call-at-office-desk.jpg?width=2400&amp;height=1380&amp;name=businesswoman-on-phone-call-at-office-desk.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-4.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 460,
+   "bytes": 512741,
+   "alt": "keyboard-stethoscope-check",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Cards/keyboard-stethoscope-check.jpg?width=2400&amp;height=1380&amp;name=keyboard-stethoscope-check.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-5.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 460,
+   "bytes": 421263,
+   "alt": "woman-utilizing-microsoft-subscription",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Cards/woman-utilizing-microsoft-subscription.jpg?width=2400&amp;height=1380&amp;name=woman-utilizing-microsoft-subscription.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-6.jpg",
+   "role": "photo",
+   "width": 800,
+   "height": 460,
+   "bytes": 426820,
+   "alt": "hand-operating-printer-touchscreen-panel",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Cards/hand-operating-printer-touchscreen-panel.jpg?width=2400&amp;height=1380&amp;name=hand-operating-printer-touchscreen-panel.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-7.jpg",
+   "role": "photo",
+   "width": 1400,
+   "height": 1120,
+   "bytes": 146250,
+   "alt": "Two colleagues, a man and a woman, smiling while reviewing work together on a laptop in a modern office.",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Alt%20Content/colleagues-collaborating-on-laptop-in-modern-office-1400.jpg?width=4200&amp;height=3360&amp;name=colleagues-collaborating-on-laptop-in-modern-office-1400.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-1.svg",
+   "role": "partner",
+   "width": 56,
+   "height": 56,
+   "bytes": 688,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hubfs/2026%20Icons/Sans%20Circle/icon-ticket.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-2.svg",
+   "role": "partner",
+   "width": 36,
+   "height": 50,
+   "bytes": 1463,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hubfs/2026%20Icons/Sans%20Circle/icon-ink-cartridge.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-3.svg",
+   "role": "partner",
+   "width": 50,
+   "height": 35,
+   "bytes": 1386,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hubfs/2026%20Icons/Sans%20Circle/icon-laptop.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-4.svg",
+   "role": "partner",
+   "width": 50,
+   "height": 50,
+   "bytes": 2859,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hubfs/2026%20Icons/Sans%20Circle/icon-subscription-cycle.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-5.svg",
+   "role": "partner",
+   "width": 50,
+   "height": 50,
+   "bytes": 2392,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hubfs/2026%20Icons/Sans%20Circle/icon-anayltics.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-6.svg",
+   "role": "partner",
+   "width": 67,
+   "height": 50,
+   "bytes": 1401,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hubfs/2026%20Icons/Sans%20Circle/icon-target-centered.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/badge-1.jpg",
+   "role": "badge",
+   "width": 400,
+   "height": 400,
+   "bytes": 34411,
+   "alt": "Rides Logo",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Client%20Logos/rides-logo-square.jpg?width=1200&amp;height=1200&amp;name=rides-logo-square.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/badge-2.jpg",
+   "role": "badge",
+   "width": 400,
+   "height": 400,
+   "bytes": 40796,
+   "alt": "iowa-wesleyan-logo-square",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Client%20Logos/iowa-wesleyan-logo-square.jpg?width=1200&amp;height=1200&amp;name=iowa-wesleyan-logo-square.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/badge-3.jpg",
+   "role": "badge",
+   "width": 400,
+   "height": 400,
+   "bytes": 45834,
+   "alt": "marshfield-chamber-logo-squae",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Client%20Logos/marshfield-chamber-logo-squae.jpg?width=1200&amp;height=1200&amp;name=marshfield-chamber-logo-squae.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/badge-4.jpg",
+   "role": "badge",
+   "width": 400,
+   "height": 400,
+   "bytes": 35867,
+   "alt": "general-pump-logo-square",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Client%20Logos/general-pump-logo-square.jpg?width=1200&amp;height=1200&amp;name=general-pump-logo-square.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-8.png",
+   "role": "hero",
+   "width": 1728,
+   "height": 682,
+   "bytes": 274686,
+   "alt": "gradient-bg",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Images/gradient-bg.png?width=5184&amp;height=2046&amp;name=gradient-bg.png",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-9.jpg",
+   "role": "photo",
+   "width": 1400,
+   "height": 1354,
+   "bytes": 197655,
+   "alt": "Collage of professionals across healthcare, manufacturing, and education using Marco",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Website/Images/marco-industries-collage-1.jpg?width=4200&amp;height=4062&amp;name=marco-industries-collage-1.jpg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/photo-10.png",
+   "role": "photo",
+   "width": 1509,
+   "height": 410,
+   "bytes": 229302,
+   "alt": "Decorative element.",
+   "source": "https://www.marconet.com/hs-fs/hubfs/Marco_2026/Images/bof_cta.png?width=4527&amp;height=1230&amp;name=bof_cta.png",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/partner-7.svg",
+   "role": "partner",
+   "width": 540,
+   "height": 213,
+   "bytes": 2758,
+   "alt": "Marco",
+   "source": "https://www.marconet.com/hubfs/raw_assets/public/Marco_2026/images/marco-blue-logo.svg",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/badge-5.png",
+   "role": "badge",
+   "width": 413,
+   "height": 150,
+   "bytes": 34823,
+   "alt": "",
+   "source": "https://www.marconet.com/hubfs/Marco_2026/Images/card-hover-bg.png",
+   "page": "https://marconet.com/"
+  },
+  {
+   "file": "assets/shots/home-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 465866,
+   "alt": "Marco Technologies | Managed IT, Cybersecurity & Print Services on marconet.com, on a laptop (screenshot of the live page)",
+   "source": "https://marconet.com/",
+   "page": "https://marconet.com/",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/home-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 181674,
+   "alt": "Marco Technologies | Managed IT, Cybersecurity & Print Services on marconet.com, on a phone (screenshot of the live page)",
+   "source": "https://marconet.com/",
+   "page": "https://marconet.com/",
+   "kind": "phone"
+  },
+  {
+   "file": "assets/shots/page2-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 439540,
+   "alt": "Case Study | How a Growing Outdoor Products Manufacturer Strengthened Its IT Strategy on marconet.com, on a laptop (screenshot of the live page)",
+   "source": "https://www.marconet.com/how-a-growing-outdoor-products-manufacturer-strengthened-its-it-strategy",
+   "page": "https://www.marconet.com/how-a-growing-outdoor-products-manufacturer-strengthened-its-it-strategy",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/page2-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 159810,
+   "alt": "Case Study | How a Growing Outdoor Products Manufacturer Strengthened Its IT Strategy on marconet.com, on a phone (screenshot of the live page)",
+   "source": "https://www.marconet.com/how-a-growing-outdoor-products-manufacturer-strengthened-its-it-strategy",
+   "page": "https://www.marconet.com/how-a-growing-outdoor-products-manufacturer-strengthened-its-it-strategy",
+   "kind": "phone"
+  },
+  {
+   "file": "assets/shots/page3-laptop.png",
+   "role": "screenshot",
+   "width": 1200,
+   "height": 784,
+   "bytes": 513424,
+   "alt": "Industries | Marco on marconet.com, on a laptop (screenshot of the live page)",
+   "source": "https://www.marconet.com/industries",
+   "page": "https://www.marconet.com/industries",
+   "kind": "laptop"
+  },
+  {
+   "file": "assets/shots/page3-phone.png",
+   "role": "screenshot",
+   "width": 320,
+   "height": 640,
+   "bytes": 200814,
+   "alt": "Industries | Marco on marconet.com, on a phone (screenshot of the live page)",
+   "source": "https://www.marconet.com/industries",
+   "page": "https://www.marconet.com/industries",
+   "kind": "phone"
+  }
+ ],
+ "has_screenshots": true
+}
