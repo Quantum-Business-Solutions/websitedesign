@@ -473,7 +473,7 @@ def build():
          "bullets": ["Family owned and operated", "Associate-run charitable foundation since 2002", "Regional offices in six states"], "image": img("award"), "image_alt": IMG["award"][3], "image_w": 1200, "image_h": 630, "flip": True},
         dict(CUBS),
         {"type": "faq", "id": "faq", "alt": True, "heading": "Questions before the first {{call}}", "items": [
-            ["What happens in a free assessment?", "It takes about 30 minutes and usually takes place at your office. A GFC consultant reviews firmware and security, hardware, software and servers, printers, copiers and scanners, obsolete equipment, cloud and remote worker support, data storage and compliance, and service agreements and budget."],
+            ["What happens in a free assessment?", "A GFC consultant spends about 30 minutes, usually at your office, reviewing your equipment, your security and compliance, and what you spend on service agreements."],
             ["Who do I call if something breaks?", "Onsite service is 866.680.2679 and remote tech support is 888.432.5556. Managed IT and managed voice support is 888.733.4060."],
             ["Can you lease equipment?", "Yes. GFC Leasing has financed equipment in-house since 1974, with leases from 12 to 63 months."],
             ["Which brands do you carry?", "Canon, Ricoh, Lexmark and others. GFC lists itself on its website as the Number 1 Canon independent dealer in the U.S."]]},

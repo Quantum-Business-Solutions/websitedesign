@@ -1,10 +1,8 @@
 {"scores": {"showcase": 17, "clean": 17, "press": 16},
- "fixed": ["Press hero headline now says what IMS does (design the room, keep it running, stage the event) instead of leading on longevity", "Clean 'More ways IMS can help' heading replaced with 'From the video wall to the webcast'"],
- "left": ["Showcase and Clean: three plain white or text-heavy service sections in a row; rhythm is a 1, give one a tinted ground",
-  "Showcase: services descriptions and the Longwood four-stage panels read generic or flat; the ten-to-four-weeks commissioning figure is buried in the last panel",
-  "Showcase: last two portfolio tiles have generic captions; confirm event names or leave as production challenges",
-  "Clean: Design panel in the four-stage flow and the Corporate market panel use generic phrases; reuse of the auditorium photo",
-  "Press: Digital Signage and Systems Integration tiles crop on-screen lettering; timeline repeats Inc. 5000 and 2025 award from the stat band; I did not re-look at the pictures after the rebuild",
-  "All: addresses appear twice (map directory and beside the form)",
-  "Gate warns: duplicate location pages overlap 63 percent, clean home images 2.4 MB, photo-4 reused on 12 pages",
-  "Scores are mine after reading the second reviewer (18, 18, 17) and the contact sheet; I took off a point for the rhythm and generic copy it found and did not fix"]}
+ "fixed": ["Showcase home service list now keeps its photographs (the section was cutting each item to three fields), so it renders as photo tiles and the service-catalogue warning is gone"],
+ "left": ["Showcase: in the service tiles the first two look dark or empty in the downscaled picture; open the page and confirm the photographs load",
+  "Proof line on all three reads 'From IMS Technology Services' own pages: imsts.com'; a person should link it to the Longwood and Integrator of the Year pages and label the $250M as total project value, not IMS's scope",
+  "Copy the second reviewer flagged and I did not change: 'one accountable team' repeats across hero, services and process; Corporate tab in Clean reuses the auditorium photo; Press timeline repeats the stat band; Press contact intro is generic",
+  "Showcase on phone: the four stacked stats take over a screen before the electric-car story",
+  "Home images weigh about 2.45 MB on Showcase and Clean (over the 2.5 MB guide on Clean); 11 photographs repeat on more than six pages; ten location pages overlap by more than half",
+  "My scores come from the contact sheet and one full-page look at Showcase after the rebuild; I did not re-read Clean or Press at full size after the fix. The second reviewer scored 18, 18, 17; I did not average them"]}

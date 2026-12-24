@@ -41,53 +41,10 @@
  ],
  "count": 5,
  "first": {
-  "showcase": "assets/milwaukee-chat.webp",
-  "clean": "assets/hallway.webp",
-  "press": "assets/printer-scanner.webp"
+  "showcase": null,
+  "clean": null,
+  "press": null
  },
- "usable": [
-  {
-   "file": "assets/milwaukee-chat.webp",
-   "w": 1800,
-   "h": 1201,
-   "score": 93.1,
-   "alt": ""
-  },
-  {
-   "file": "assets/hallway.webp",
-   "w": 1800,
-   "h": 1200,
-   "score": 92.2,
-   "alt": ""
-  },
-  {
-   "file": "assets/printer-scanner.webp",
-   "w": 1200,
-   "h": 800,
-   "score": 68.6,
-   "alt": ""
-  },
-  {
-   "file": "assets/demo-room.webp",
-   "w": 900,
-   "h": 601,
-   "score": 57.8,
-   "alt": ""
-  },
-  {
-   "file": "assets/meeting-room.webp",
-   "w": 900,
-   "h": 601,
-   "score": 55.8,
-   "alt": ""
-  },
-  {
-   "file": "assets/demo-room-2.webp",
-   "w": 900,
-   "h": 601,
-   "score": 54.5,
-   "alt": ""
-  }
- ],
+ "usable": [],
  "advice": "open on a split hero with the best half-width photo"
 }

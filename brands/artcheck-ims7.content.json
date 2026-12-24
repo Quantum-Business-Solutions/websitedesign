@@ -872,7 +872,7 @@
      "type": "services",
      "id": "services",
      "heading": "Everything from the install to the {{event}}",
-     "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.",
+     "intro": "Systems integration, managed services and event staging, with the digital signage, streaming and content work that connects them.",
      "items": [
       [
        "Systems Integration",
@@ -928,42 +928,49 @@
      "type": "services",
      "id": "services-s",
      "heading": "Everything from the install to the {{event}}",
-     "intro": "Three business units, and the services that connect them. Open any one for scope, brands and questions.",
+     "intro": "Systems integration, managed services and event staging, with the digital signage, streaming and content work that connects them.",
      "items": [
       [
        "Systems Integration",
        "Presentation, collaboration and communication rooms, designed and installed by one accountable team.",
-       "services/systems-integration.html"
+       "services/systems-integration.html",
+       "assets/photo-3.jpg"
       ],
       [
        "Managed Services",
        "A managed model that monitors, supports, reports on and refreshes AV, with one accountable owner.",
-       "services/managed-services.html"
+       "services/managed-services.html",
+       "assets/photo-9.jpg"
       ],
       [
        "Event Staging",
        "Staging, audio visual and creative services for meetings and events of every size, with a dedicated production manager.",
-       "services/event-staging.html"
+       "services/event-staging.html",
+       "assets/photo-10.jpg"
       ],
       [
        "AV as a Service",
        "A subscription that bundles AV technology, support, monitoring and planned upgrades into one monthly cost.",
-       "services/avaas.html"
+       "services/avaas.html",
+       "assets/photo-12.jpg"
       ],
       [
        "Digital Signage and Video Walls",
        "Video walls and digital signage designed from a needs analysis, installed, trained and kept fresh.",
-       "services/digital-signage-video-walls.html"
+       "services/digital-signage-video-walls.html",
+       "assets/photo-20.jpg"
       ],
       [
        "Virtual and Hybrid Events",
        "Virtual and hybrid events with a branded environment, run by the crew that runs your broadcast.",
-       "services/virtual-events.html"
+       "services/virtual-events.html",
+       "assets/photo-6.jpg"
       ],
       [
        "Streaming Services",
        "Overflow session streaming, webcasting and video conferencing, for live and virtual attendees.",
-       "services/streaming-services.html"
+       "services/streaming-services.html",
+       "assets/photo-4.jpg"
       ]
      ]
     },
