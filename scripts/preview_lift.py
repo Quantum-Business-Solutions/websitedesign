@@ -9,6 +9,7 @@ and (pointer:fine). Registered in preview.py as RENDER_EXTRA4 and EXTRA_CSS4.
 """
 from __future__ import annotations
 
+import os
 import re
 
 EXTRA_CSS4 = r"""
@@ -280,13 +281,25 @@ def _hero_grid(s, ctx):
             f'<div class="q-lead">{E(s.get("subhead", ""))}</div>{_btns(s, ctx)}{find}</div><div class="lf-hg-grid">{tiles}</div></div></section>')
 
 
+def _hp_img(ld, ctx):
+    """The lead photograph, held where the faces are; a labelled placeholder when another direction already opens on it."""
+    E = ctx["E"]
+    if ld.get("image_ph"):
+        return f'<img data-ph-title="{E(ld["image_ph"])}" alt="" width="900" height="675" decoding="async">'
+    y = 30
+    if ctx.get("out_dir"):
+        import preview_vis
+        y = preview_vis.safe_crop_y(os.path.join(ctx["out_dir"], ld["image"]), 4 / 3)
+    return f'<img src="{E(ctx["rel"](ld["image"]))}" alt="{E(ld.get("alt", ""))}" width="900" height="675" style="--hero-pos:50% {y}%" fetchpriority="high" decoding="async">'
+
+
 def _hero_press(s, ctx):
     E, RAW, L, rel = ctx["E"], ctx["RAW"], ctx["L"], ctx["rel"]
     ld = s.get("lead", {})
     side = "".join(f'<li><a href="{E(L(h))}"><span class="k">{E(k)}</span><h3>{E(t)}</h3></a></li>' for k, t, h in s.get("side", []))
     stats = "".join(f'<div><b>{E(v)}</b><span>{E(l)}</span></div>' for v, l in s.get("stats", []))
     mast = "".join(f"<span>{E(x)}</span>" for x in s.get("masthead", []))
-    lead = (f'<a class="lf-hp-lead" href="{E(L(ld["href"]))}"><div class="ph"><img src="{E(rel(ld["image"]))}" alt="{E(ld.get("alt", ""))}" width="900" height="675" fetchpriority="high" decoding="async"></div>'
+    lead = (f'<a class="lf-hp-lead" href="{E(L(ld["href"]))}"><div class="ph">{_hp_img(ld, ctx)}</div>'
             f'<div><span class="k">{E(ld.get("kicker", ""))}</span><h2>{E(ld["title"])}</h2><p>{E(ld.get("body", ""))}</p><span class="more">{E(ld.get("label", "Read the story"))}</span></div></a>') if ld else ""
     return (f'<section class="q-section lf-hp" id="{E(s.get("id", "hero"))}"><div class="q-container lf-hp-wrap"><div class="lf-hp-mast">{mast}</div>'
             f'<div class="lf-hp-head"><h1 class="q-h1">{RAW(s["heading"])}</h1><div><div class="q-lead">{E(s.get("subhead", ""))}</div>{_btns(s, ctx)}</div></div>'

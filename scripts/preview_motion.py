@@ -670,6 +670,13 @@ _JY_ICONS = [
 ]
 
 
+def _result(s, E):
+    r = s.get("result")
+    if not isinstance(r, dict) or not r.get("figure"):
+        return ""
+    return f'<p class="rx-result"><b>{E(r["figure"])}</b><span><i>{E(r.get("kicker") or "The result")}</i>{E(str(r.get("label") or ""))}</span></p>'
+
+
 def _journey(s, ctx):
     E = ctx["E"]
     jid = s.get("id", "journey")
@@ -687,9 +694,10 @@ def _journey(s, ctx):
             f'<span class="jy-num" aria-hidden="true">{i + 1:02d}</span></button>'
             f'<div class="jy-card"><h3 class="jy-lab"><span class="jy-sr">Step {i + 1}: </span>{E(t["label"])}</h3>'
             + (f'<p class="jy-when">{E(t["when"])}</p>' if t.get("when") else "")
-            + f'<p class="jy-cap">{E(t.get("summary", ""))}</p>'
+            + (f'<p class="jy-cap">{E(t["summary"])}</p>' if t.get("summary") else "")
+            + ''
             f'<div class="jy-detail"><p class="jy-t">{E(t.get("title", t["label"]))}</p><p class="jy-p">{E(t.get("body", ""))}</p>{incl}</div></div></li>')
-    return (f'{ctx["sec_open"](s)} <div class="q-container mo-jy" id="{E(jid)}-w" data-mo="journey" data-n="{n}">{_head(s, ctx)}'
+    return (f'{ctx["sec_open"](s)} <div class="q-container mo-jy" id="{E(jid)}-w" data-mo="journey" data-n="{n}">{_head(s, ctx)}{_result(s, E)}'
             f'<div class="jy-stage"><div class="jy-bg" aria-hidden="true"></div>'
             f'<div class="jy-path"><div class="jy-line" aria-hidden="true"><i class="jy-fill"></i><b class="jy-pulse"></b></div>'
             f'<ol class="jy-steps">{"".join(lis)}</ol></div></div></div></section>')

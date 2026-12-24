@@ -368,7 +368,7 @@ def main(argv=None):
             else:
                 g.ok(f"speed-layout-{_dd}")
         _hh = open(os.path.join(out, _dd, "index.html"), encoding="utf-8", errors="ignore").read() if os.path.isfile(os.path.join(out, _dd, "index.html")) else ""
-        _rows = len(re.findall(r'<div class="pv-svc">(.*?)</div></div></section>', _hh, re.S) and re.findall(r'class="more">Learn more', _hh))
+        _rows = sum(len(re.findall(r"<a\b", blk)) for blk in re.findall(r'<div class="pv-svc">(.*?)</div></div></section>', _hh, re.S))
         if _rows >= 6:
             g.add("WARN", f"service-catalogue-{_dd}", f"the service list is {_rows} text rows with no pictures; give each service a photograph (4th item) so it renders as photo tiles", f"{_dd}/index.html")
         else:

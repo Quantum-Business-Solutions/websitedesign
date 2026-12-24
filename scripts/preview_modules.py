@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import json
 import math
+import re
 
 EXTRA_CSS2 = r"""
 
@@ -352,12 +353,18 @@ if('IntersectionObserver' in window){{new IntersectionObserver(function(es){{es.
 
 
 def _wheel_short(title):
-    """A wheel segment holds a service name, not a sentence: past 30 characters the label keeps the part before its last "and"."""
-    t = str(title).strip()
-    if len(t) > 30 and " and " in t:
-        head = t.rsplit(" and ", 1)[0].strip(" ,")
+    """A wheel segment holds a service name, not a sentence. Past 22 characters the label keeps the part before its last
+    "and" ("Output Management and Integrated Solutions" becomes "Output Management"); a one-word head keeps the noun it
+    shares with the tail ("Production and Wide-Format Print" becomes "Production Print")."""
+    t = re.sub(r"\s+", " ", str(title)).strip()
+    if len(t) > 22 and " and " in t:
+        head, tail = [x.strip(" ,") for x in t.rsplit(" and ", 1)]
+        if len(head.split()) == 1 and len(tail.split()) >= 2:
+            head = f"{head} {tail.split()[-1]}"
         if len(head) >= 8:
-            return head
+            t = head
+    if len(t) > 26:
+        t = re.sub(r"\s+(Services|Solutions)$", "", t)
     return t
 
 
@@ -403,7 +410,7 @@ def _wheel(s, ctx):
         _nr = r_out - 18 + 7 * _h
         nx, ny = cx + _nr * math.cos(am), cy + _nr * math.sin(am)
         dx, dy = 9 * math.cos(am), 9 * math.sin(am)
-        short = it[3] if len(it) > 3 else _wheel_short(it[0])
+        short = _wheel_short(it[3] if len(it) > 3 and it[3] else it[0])
         lines = _wheel_lines(short, 14 if n >= 7 else 16)
         tspans = "".join(f'<tspan x="{lx:.1f}" dy="{"0" if k == 0 else "1.2em"}">{E(t)}</tspan>' for k, t in enumerate(lines) if t)
         segs.append(f'<a href="{E(L(it[2]))}" data-i="{i}" aria-label="{E(it[0])}"><g class="segg" style="--dx:{dx:.1f}px;--dy:{dy:.1f}px"><path class="seg" d="{d}"/>'
@@ -440,6 +447,15 @@ w.addEventListener('pointerenter',function(){{if(tm)halt()}},{{once:true}});w.ad
     return f'{ctx["sec_open"](s)} <div class="q-container" id="{E(wid)}-w">{head}<div class="pv-wheel">{svg}{panel}</div></div>{js}</section>'
 
 
+def _result_html(s, E):
+    """The walk-through's strongest result as a figure above the steps (found in the client's own sentences by preview_recipe)."""
+    r = s.get("result")
+    if not isinstance(r, dict) or not r.get("figure"):
+        return ""
+    lab = str(r.get("label") or "")
+    return (f'<p class="rx-result"><b>{E(r["figure"])}</b><span><i>{E(r.get("kicker") or "The result")}</i>{E(lab)}</span></p>')
+
+
 def _flow(s, ctx):
     """Process chart: numbered nodes on a line that draws on scroll; each node opens a detail panel."""
     E = ctx["E"]
@@ -448,17 +464,20 @@ def _flow(s, ctx):
     n = len(steps)
     nodes = "".join(
         f'<div class="node" role="presentation"><button type="button" data-i="{i}" aria-expanded="{"true" if i == 0 else "false"}" aria-controls="{fid}-d"><div class="dot">{i + 1}</div><h3>{E(st["label"])}</h3>'
-        + (f'<div class="when">{E(st["when"])}</div>' if st.get("when") else "") + f'<p>{E(st.get("summary", ""))}</p></button></div>'
+        + (f'<div class="when">{E(st["when"])}</div>' if st.get("when") else "") + (f'<p>{E(st["summary"])}</p>' if st.get("summary") else "") + '</button></div>'
         for i, st in enumerate(steps))
     first = steps[0]
     rec = "".join(f"<li>{E(x)}</li>" for x in first.get("receive", []))
-    detail = (f'<div class="detail" id="{fid}-d" role="region" aria-live="polite"><div><div class="k" data-k>{E(s.get("detail_eyebrow", "What happens"))}</div><h4 data-t>{E(first.get("title", first["label"]))}</h4><p data-b>{E(first.get("body", ""))}</p></div>'
-              f'<div><div class="k">{E(s.get("receive_label", "What you receive"))}</div><ul data-r>{rec}</ul></div></div>')
+    # two layers of copy at most: when no step has a list of its own, the panel is the paragraph alone
+    has_rec = any(st.get("receive") for st in steps)
+    detail = (f'<div class="detail{"" if has_rec else " solo"}" id="{fid}-d" role="region" aria-live="polite"><div><div class="k" data-k>{E(s.get("detail_eyebrow", "What happens"))}</div><h4 data-t>{E(first.get("title", first["label"]))}</h4><p data-b>{E(first.get("body", ""))}</p></div>'
+              + (f'<div><div class="k">{E(s.get("receive_label", "What you receive"))}</div><ul data-r>{rec}</ul></div>' if has_rec else "") + '</div>')
     data = json.dumps([[st.get("title", st["label"]), st.get("body", ""), st.get("receive", [])] for st in steps], ensure_ascii=False)
     js = f"""<script>(function(){{var f=document.getElementById("{fid}");if(!f)return;var D={data},t=f.querySelector('[data-t]'),b=f.querySelector('[data-b]'),r=f.querySelector('[data-r]'),bs=f.querySelectorAll('.node button');
-bs.forEach(function(x){{x.addEventListener('click',function(){{var i=+x.getAttribute('data-i');bs.forEach(function(y,j){{y.setAttribute('aria-expanded',j===i?'true':'false')}});t.textContent=D[i][0];b.textContent=D[i][1];r.innerHTML=D[i][2].map(function(z){{var li=document.createElement('li');li.textContent=z;return li.outerHTML}}).join('')}})}});
+bs.forEach(function(x){{x.addEventListener('click',function(){{var i=+x.getAttribute('data-i');bs.forEach(function(y,j){{y.setAttribute('aria-expanded',j===i?'true':'false')}});t.textContent=D[i][0];b.textContent=D[i][1];if(r)r.innerHTML=D[i][2].map(function(z){{var li=document.createElement('li');li.textContent=z;return li.outerHTML}}).join('')}})}});
 if('IntersectionObserver' in window){{new IntersectionObserver(function(es){{es.forEach(function(e){{if(e.isIntersecting){{f.classList.add('in')}}}})}},{{threshold:.3}}).observe(f)}}else{{f.classList.add('in')}}}})();</script>"""
     head = f'<div class="pv-center"><div class="q-eyebrow">{E(s.get("eyebrow", ""))}</div><h2 class="q-h2" style="margin-top:22px;max-width:760px">{E(s["heading"])}</h2>{f"<p class=q-lead style=max-width:640px;margin:16px_auto_0>{E(s[chr(105)+chr(110)+chr(116)+chr(114)+chr(111)])}</p>".replace("_", " ") if s.get("intro") else ""}</div>'
+    head += _result_html(s, E)
     return f'{ctx["sec_open"](s)} <div class="q-container pv-flow" id="{E(fid)}" style="--n:{n}">{head}<div class="track"><div class="line" aria-hidden="true"><i></i></div>{nodes}</div>{detail}</div>{js}</section>'
 
 

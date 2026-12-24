@@ -441,7 +441,10 @@ def _proof(s, ctx):
         if any(quals):
             q = f'<span class="pp-q">{E(qm.group(2).strip().capitalize())}</span>' if qm else '<span class="pp-q" aria-hidden="true">&nbsp;</span>'
         items.append(f'<li class="pp-pr">{q}<span class="pp-num{t}"{cnt}>{E(it["n"])}</span><b>{E(label)}</b>{sub}</li>')
-    foot = f'<p class="pp-pr-foot"><span>{E(s["foot"])}</span></p>' if s.get("foot") else ""
+    # the source line names the pages the figures come from, and links them when the build knows the address
+    src = "".join(f' <a href="{E(x["href"])}" rel="nofollow noopener">{E(x.get("label") or x["href"])}</a>' + ("," if i < len(s["sources"]) - 1 else "")
+                  for i, x in enumerate(s.get("sources") or []) if isinstance(x, dict) and x.get("href"))
+    foot = f'<p class="pp-pr-foot"><span>{E(s["foot"])}' + (f'<span class="pp-src">{src}</span>' if src else "") + '</span></p>' if s.get("foot") or src else ""
     return f'{ctx["sec_open"](s, "pp-proof")}<div class="q-container">{_hd(s, ctx)}<ul class="pp-pr-grid" style="--pn:{min(max(len(items), 2), 4)}">{"".join(items)}</ul>{foot}</div></section>'
 
 

@@ -52,6 +52,7 @@ import preview_house
 import preview_signature  # noqa: E402
 import blueprint  # noqa: E402
 import preview_wow  # noqa: E402
+import preview_recipe  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DASH_HITS: list[str] = []
@@ -252,7 +253,7 @@ DIRECTION_CSS = {
 .q-eyebrow::before{width:10px;height:10px;border-radius:50%}
 .pv-svc a{border-top:0;background:var(--card);border-radius:var(--radius);margin-bottom:12px;padding:26px 24px;box-shadow:0 8px 24px rgb(var(--shade,0 5 69) / .05)}
 .pv-svc a:last-child{border-bottom:0}
-.pv-svc .num{display:none}.pv-svc a{grid-template-columns:1fr 130px}
+.pv-svc .num{display:none}.pv-svc a{grid-template-columns:1fr minmax(130px,max-content)}
 .q-stagenum{width:56px;height:56px;border:0;background:var(--q-gold);color:var(--cta-fg);font-family:var(--q-sans);font-weight:800}
 .pv-quote{border-left:0;padding-left:0;font-size:28px;font-weight:600}
 .pv-detail-img{border:0;box-shadow:0 20px 50px rgb(var(--shade,0 5 69) / .12);border-radius:24px}
@@ -273,7 +274,7 @@ DIRECTION_CSS = {
 .pv-hero-img img,.pv-detail-img img,.pv-hero-wide img{border-radius:0}
 .pv-badge{border-radius:0;border:1px solid var(--fg);box-shadow:none;left:auto;right:-14px;bottom:-14px}
 .q-section{border-bottom:1px solid var(--border)}
-.pv-svc a{grid-template-columns:64px 1fr 130px;padding:22px 0}
+.pv-svc a{grid-template-columns:64px 1fr minmax(130px,max-content);padding:22px 0}
 .pv-svc .num{width:auto;height:auto;border-radius:0;background:none;margin:0;font-family:var(--q-serif);font-size:22px;color:var(--fg-muted);font-style:italic}
 .pv-svc .num::after{content:attr(data-folio)}
 .pv-svc .more{font-family:var(--q-sans);letter-spacing:.14em}
@@ -588,7 +589,7 @@ html{scroll-padding-bottom:72px}
 .pv-split{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:40px}
 .pv-split .q-h2{max-width:560px}
 .pv-split p{font-size:16px;line-height:1.65;color:var(--fg-muted);max-width:360px;margin:0}
-.pv-svc a{display:grid;grid-template-columns:28px 1fr 130px;gap:32px;align-items:center;padding:26px 8px;border-top:1px solid var(--border);color:inherit;text-decoration:none;min-height:44px}
+.pv-svc a{display:grid;grid-template-columns:28px 1fr minmax(130px,max-content);gap:32px;align-items:center;padding:26px 8px;border-top:1px solid var(--border);color:inherit;text-decoration:none;min-height:44px}
 .pv-svc a:last-child{border-bottom:1px solid var(--border)}
 .pv-svc a:hover h3{color:var(--accent-ink)}
 .pv-svc .num{width:10px;height:10px;border-radius:50%;background:var(--q-gold);margin-top:8px}
@@ -759,6 +760,27 @@ def sec_open(s: dict, extra_cls: str = "") -> str:
     return f'<section class="{cls}"{idattr}>'
 
 
+def _hero_img(s, ctx, h=800):
+    """The hero photograph, or the labelled placeholder when another direction already opens on the client's only photograph."""
+    if s.get("image_ph"):
+        return f'<img data-ph-title="{E(s["image_ph"])}" alt="" width="1200" height="800" decoding="async">'
+    return (f'<img src="{E(ctx["rel"](s["image"]))}"{ctx["srcset"](s["image"])} alt="{E(s.get("image_alt") or "")}" '
+            f'width="{s.get("image_w", 1200)}" height="{s.get("image_h", h)}" fetchpriority="high" decoding="async">')
+
+
+def _hero_frame(s, ctx):
+    """The wide frame takes the photograph's own shape between 16:9 and 21:9, and the crop is held where the faces are."""
+    if s.get("image_ph"):
+        return ' style="--hero-ar:2.1"'
+    try:
+        ar = float(s.get("image_w") or 0) / float(s.get("image_h") or 1)
+    except (TypeError, ValueError, ZeroDivisionError):
+        ar = 0
+    frame = min(21 / 9, max(16 / 9, ar)) if ar else 21 / 9
+    y = preview_vis.safe_crop_y(os.path.join(ctx.get("out_dir") or "", s["image"]), frame) if ctx.get("out_dir") else 30
+    return f' style="--hero-ar:{frame:.3f};--hero-pos:50% {y}%"'
+
+
 def r_hero(s, ctx):
     eyebrow = f'<div class="q-eyebrow">{E(s.get("eyebrow"))}</div>' if s.get("eyebrow") else ""
     btns = ""
@@ -781,10 +803,10 @@ def r_hero(s, ctx):
         return f'''{sec_open(s)} <div class="q-container"><div class="pv-hero-grid"><div>{eyebrow}
 <h1 class="q-h1" style="margin-top:22px">{RAW(s["heading"])}</h1>
 <div class="q-lead" style="max-width:540px;margin:24px 0 0">{E(s.get("subhead"))}</div>{btns}{note}</div>
-<div class="pv-hero-img"><img src="{E(ctx["rel"](s["image"]))}"{ctx["srcset"](s["image"])} alt="{E(s.get("image_alt"))}" width="{s.get("image_w", 1200)}" height="{s.get("image_h", 800)}" fetchpriority="high" decoding="async">{badge}</div></div>{stats}</div></section>{ribbon}'''
+<div class="pv-hero-img">{_hero_img(s, ctx, 800)}{badge}</div></div>{stats}</div></section>{ribbon}'''
     return f'''{sec_open(s)} <div class="q-container"><div class="pv-center pv-hero-c" style="max-width:860px;margin:0 auto">{eyebrow}
 <h1 class="q-h1" style="margin-top:22px">{RAW(s["heading"])}</h1>
-<div class="q-lead" style="max-width:640px;margin:24px 0 0">{E(s.get("subhead"))}</div>{btns.replace('class="pv-btns"', 'class="pv-btns" style="justify-content:center"')}{note}</div>{f'<div class="pv-hero-wide"><img src="{E(ctx["rel"](s["image"]))}"{ctx["srcset"](s["image"])} alt="{E(s.get("image_alt", ""))}" width="{s.get("image_w", 1200)}" height="{s.get("image_h", 675)}" fetchpriority="high" decoding="async"></div>' if s.get("image") else ""}</div></section>'''
+<div class="q-lead" style="max-width:640px;margin:24px 0 0">{E(s.get("subhead"))}</div>{btns.replace('class="pv-btns"', 'class="pv-btns" style="justify-content:center"')}{note}</div>{f'<div class="pv-hero-wide"{_hero_frame(s, ctx)}>{_hero_img(s, ctx, 675)}</div>' if s.get("image") else ""}</div></section>'''
 
 
 def r_partners(s, ctx):
@@ -809,6 +831,14 @@ def r_stats(s, ctx):
     return f'{sec_open(s)} <div class="q-container pv-stats" style="grid-template-columns:repeat({n},1fr)">{cells}</div></section>'
 
 
+def _svc_link(title):
+    """Link text that names where it goes. Three rows of "Learn more" read as a directory."""
+    t = re.sub(r"\s+", " ", str(title)).strip()
+    if len(t) > 30 and " and " in t:
+        t = t.rsplit(" and ", 1)[0].strip(" ,")
+    return f"Explore {t}"
+
+
 def r_services(s, ctx):
     # a service list with photographs becomes a mosaic of photo tiles (a text catalogue of six or more rows reads as a directory)
     if any(len(it) > 3 and it[3] for it in s["items"]):
@@ -821,7 +851,7 @@ def r_services(s, ctx):
     # six or more text rows: the first three lead as full rows, the rest sit as a compact two-column list with an arrow, never a column of identical links
     lead_n = 3 if len(s["items"]) > 5 else len(s["items"])
     rows = "".join(
-        f'<a{" class=pv-svc-min" if i > lead_n else ""} href="{E(ctx["L"](href))}"><div class="num" aria-hidden="true" data-folio="{i:02d}"></div><div><h3>{E(t)}</h3><p>{E(b)}</p></div><div class="more">{"Learn more" if i <= lead_n else "&rarr;"}</div></a>'
+        f'<a{" class=pv-svc-min" if i > lead_n else ""} href="{E(ctx["L"](href))}"><div class="num" aria-hidden="true" data-folio="{i:02d}"></div><div><h3>{E(t)}</h3><p>{E(b)}</p></div><div class="more">{E(_svc_link(t)) if i <= lead_n else "&rarr;"}</div></a>'
         for i, (t, b, href, *_img) in enumerate(s["items"], 1))
     return f'{sec_open(s)} <div class="q-container"><div class="pv-split"><h2 class="q-h2">{E(s["heading"])}</h2><p>{E(s.get("intro"))}</p></div><div class="pv-svc">{rows}</div></div></section>'
 
@@ -886,6 +916,10 @@ def r_contact(s, ctx):
     if offs:
         rows = "".join(f'<li><a href="{E(ctx["L"](o.get("href") or "#"))}"><b>{E(o["name"])}</b>' + (f'<span>{E(o["sub"])}</span>' if o.get("sub") else "") + '</a></li>' for o in offs)
         reach += f'<div class="pv-offices"><p class="k">{E(s.get("offices_label") or ("Our office" if len(offs) == 1 else "Our offices"))}</p><ul data-n="{len(offs)}">{rows}</ul></div>'
+    ol = s.get("offices_link")
+    if ol and not offs:
+        reach += (f'<div class="pv-offices pv-offices-link"><a href="{E(ctx["L"](ol["href"]))}">{E(ol["label"])}<span aria-hidden="true"> &rarr;</span></a>'
+                  + (f'<p>{E(ol["note"])}</p>' if ol.get("note") else "") + '</div>')
     pick = f'<label for="f4">{E(s.get("pick_label", "What would you like to look at?"))}</label><select id="f4">{opts}</select>' if opts else ""
     return f'''{sec_open(s)} <div class="q-container pv-contact"><div><h2 class="q-h2">{E(s["heading"])}</h2><div class="q-lead" style="margin-top:20px">{E(s.get("body"))}</div>
 {reach}</div>
@@ -989,9 +1023,13 @@ def _active(item, file):
 def header(content, ctx):
     b = content["brand"]
     L, file = ctx["L"], ctx.get("file", "")
-    util = "".join(f'<a href="{E(L(h))}"{" class=pv-keep" if i == 0 else ""}>{E(l)}</a>' for i, (l, h) in enumerate((u["label"], u["href"]) for u in b.get("utility", [])))
+    # the bold number at the end of the bar is the phone link: a utility item that is the same number is not drawn twice
+    _digits = lambda x: re.sub(r"\D", "", str(x or ""))   # noqa: E731
+    _ph = _digits(b.get("phone"))
+    _utl = [u for u in b.get("utility", []) if not (_ph and (_digits(u.get("label")).endswith(_ph[-10:]) or _digits(u.get("href")).endswith(_ph[-10:])))]
+    util = "".join(f'<a href="{E(L(h))}"{" class=pv-keep" if i == 0 else ""}>{E(l)}</a>' for i, (l, h) in enumerate((u["label"], u["href"]) for u in _utl))
     if b.get("phone"):
-        util += f'<a class="pv-phone" href="{E(b["phone_href"])}">{E(b["phone"])}</a>'
+        util += f'<a class="pv-phone" href="{E(b["phone_href"])}"><span class="pv-phone-k">Call </span>{E(b["phone"])}</a>'
     nav, mnav = [], []
     for it in _nav_items(content):
         cur = ' aria-current="true"' if _active(it, file) else ""
@@ -1358,7 +1396,11 @@ def _plain_repeat_tiles(body):
         src = m.group(4)
         if src in seen:
             alt = re.search(r'alt="([^"]*)"', m.group(5))
-            out.append(f'<li class="cd-tile {m.group(1)}"><a href="{m.group(2)}">{_ph(alt.group(1) if alt else "")}')
+            cap = alt.group(1) if alt else ""
+            if not cap:   # no words for the picture: the tile's own title says what the photograph should show
+                tt = re.search(r"<b>(.*?)</b>", body[m.end():m.end() + 700], flags=re.S)
+                cap = re.sub(r"<[^>]+>", "", tt.group(1)).strip() if tt else ""
+            out.append(f'<li class="cd-tile {m.group(1)}"><a href="{m.group(2)}">{_ph(cap)}')
         else:
             out.append(m.group(0))
             seen.add(src)
@@ -1443,6 +1485,8 @@ def render_page(content, page, theme, css, tok, themes, recommend, base, out_dir
         secs = [by_id[i] for i in comp]
     elif page["file"] == "index.html" and b.get("auto_compose", True) and len(secs) >= 8:
         secs = blueprint.auto_order(secs, dslug)   # the author wrote one flat list: order it by the blueprint
+    ctx["out_dir"] = out_dir
+    secs = preview_recipe.apply(secs, dslug, page, content, out_dir)   # the house recipe: scripts/preview_recipe.py
     if any(x["type"] in ("leadform", "contact") for x in secs) and secs and secs[-1]["type"] == "cta":
         secs = secs[:-1]   # two "start with the assessment" blocks in a row read as a template bug
     body = "".join(RENDER[s["type"]](s, ctx) for s in secs)

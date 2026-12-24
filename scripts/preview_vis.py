@@ -133,7 +133,7 @@ VIS_CSS += r"""
 /* labelled photo placeholder: a mock-up slot for a client photograph, not a repeated picture */
 .ph-photo{position:absolute;inset:0;z-index:-2;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:5px;padding:20px 22px;color:rgba(255,255,255,.8);background:radial-gradient(120% 90% at 85% 10%,color-mix(in srgb,var(--stage-accent,var(--q-gold)) 34%,transparent),transparent 60%),repeating-linear-gradient(135deg,rgba(255,255,255,.045) 0 2px,transparent 2px 14px),linear-gradient(160deg,color-mix(in srgb,var(--hero-bg,#0b1220) 78%,#fff 6%),var(--hero-bg,#0b1220))}
 .ph-photo svg{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-34px 0 0 -22px;opacity:.5}
-.ph-photo small{font:700 10.5px/1 var(--q-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--stage-accent,var(--q-gold))}
+.ph-photo small{font:700 13px/1 var(--q-sans);letter-spacing:.12em;text-transform:uppercase;color:var(--stage-accent,var(--q-gold))}
 .ph-photo em{font:500 13px/1.3 var(--q-sans);font-style:normal;max-width:30ch;opacity:.9}
 .pv-tl2 li .img .ph-photo{z-index:0;padding:14px}
 
@@ -216,11 +216,58 @@ img[data-ph]{object-position:50% 50%!important;filter:none!important;opacity:1!i
 [data-dir="press"] .pv-hero-c .q-h1{font-size:clamp(42px,5vw,82px);line-height:1.02;max-width:19ch}
 [data-dir="press"] .pv-hero-c .q-h1.is-long{font-size:clamp(40px,4.3vw,70px);max-width:22ch}
 [data-dir="press"] .pv-hero-c .q-h1.is-xlong{font-size:clamp(36px,3.5vw,56px);max-width:26ch}
-[data-dir="press"] .pv-hero-wide{max-width:1120px;aspect-ratio:21/9;margin-top:32px}
+[data-dir="press"] .pv-hero-wide{max-width:1120px;aspect-ratio:var(--hero-ar,21/9);margin-top:32px}
+.pv-hero-wide img{object-position:var(--hero-pos,50% 30%)}
 [data-dir="press"] .pv-hero-c .q-lead{margin-top:18px!important}[data-dir="press"] .pv-hero-c .pv-btns{margin-top:22px}
 .pv-hero-cap{max-width:1120px;margin:12px auto 0;padding-top:10px;display:flex;gap:14px;align-items:baseline;font:italic 400 15px/1.5 var(--q-serif);color:var(--fg-muted);text-align:left}
 .pv-hero-cap::before{content:"";flex:0 0 36px;height:1px;background:var(--fg);transform:translateY(-4px)}
 @media(max-width:767px){[data-dir="press"] .pv-hero-wide{aspect-ratio:3/2}.pv-hero-cap{font-size:14px}}
+"""
+VIS_CSS += r"""
+/* ===== the house recipe (preview_recipe.py) ===== */
+/* The accent word's marker is drawn by the text decoration, inside the line box: a background strip under the glyph box reached
+   into the next line of a tight headline. Offset and thickness are in em, so it holds at every size and on phones. */
+em.q-acc{padding-bottom:0!important;background-image:none!important;text-decoration:underline;text-decoration-thickness:.055em;text-underline-offset:.13em;text-decoration-skip-ink:auto;
+  text-decoration-color:var(--q-gold,currentColor);text-decoration-color:color-mix(in srgb,var(--stage-accent,var(--q-gold)) 85%,transparent)}
+.lf-dark em.q-acc,.pv-dark em.q-acc,.pv-lh em.q-acc,.pp-proof em.q-acc,.mo-stats em.q-acc,.q-section[class*="dark"] em.q-acc,.pv-contact em.q-acc,.pv-tl2 em.q-acc,.tl-wrap em.q-acc,.tl-head em.q-acc,.rx-panel em.q-acc{text-decoration:none}
+[data-dir="press"] .pv-hero-c .q-h1,[data-dir="press"] .lf-hp-head .q-h1{line-height:1.1}
+@media(max-width:767px){[data-dir="press"] .pv-hero-c .q-h1,[data-dir="press"] .lf-hp-head .q-h1{line-height:1.12}}
+/* newspaper hero: the lead photograph is held where the faces are */
+.lf-hp-lead .ph img{object-position:var(--hero-pos,50% 30%)}
+/* service rows: the link names its page and stays on one line */
+@media(min-width:768px){.pv-svc .more{white-space:nowrap}}
+/* utility bar: the number once, labelled */
+.pv-phone-k{font-weight:500;opacity:.8;margin-right:.35em}
+@media(max-width:1023px){.pv-phone-k{display:none}}
+/* services wheel: on a desktop the wheel names the services and the panel describes the one in hand; the list that repeated
+   all the names is the selector only where the wheel is not drawn (phones) */
+@media(min-width:641px){.pv-wheel .panel > ol{display:none}.pv-wheel .panel{min-height:0;max-width:520px}.pv-wheel .panel h3{font-size:clamp(28px,2.6vw,38px)}.pv-wheel .panel p{font-size:18px;line-height:1.6}
+  .pv-wheel .panel .bignum{top:-56px}.pv-wheel .panel .go{margin-top:22px;min-height:48px;padding:0 22px;border-radius:var(--btn-radius,999px);background:var(--accent);color:var(--cta-fg,#fff)}.pv-wheel .panel .go::after{background:currentColor}}
+.pv-wheel .lab{font-size:13.5px}
+/* walk-throughs: the strongest result is a figure above the steps */
+.rx-result{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center;max-width:860px;margin:34px auto 0;padding:22px 28px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);text-align:left}
+.rx-result b{font:700 clamp(30px,3.4vw,50px)/1.05 var(--q-serif);letter-spacing:-.02em;color:var(--accent-ink,var(--accent));max-width:14ch}
+.rx-result span{font-size:17px;line-height:1.55;color:var(--fg-muted)}
+.rx-result i{display:block;font-style:normal;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--fg-muted);margin-bottom:6px}
+.mo-jy .rx-result{margin-bottom:8px}
+@media(max-width:767px){.rx-result{grid-template-columns:minmax(0,1fr);padding:18px 0;margin-top:26px}.rx-result b{max-width:none}}
+.pv-flow .detail.solo{grid-template-columns:minmax(0,1fr);max-width:820px;margin-left:auto;margin-right:auto}
+/* contact: one link back to the map and its directory, not the addresses a second time */
+.pv-offices-link{margin-top:26px;padding-top:22px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}
+.pv-offices-link a{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:700;font-size:17px;color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--stage-accent,var(--accent))}
+.pv-offices-link p{margin:6px 0 0;font-size:14.5px;opacity:.78}
+/* stat band: the source line may carry links to the pages the figures come from */
+.pp-pr-foot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* three photo features in a row: the middle one is a panel on the stage colour, so the run is light, dark, light */
+.q-section.rx-panel{padding-top:clamp(28px,3vw,44px);padding-bottom:clamp(28px,3vw,44px)}
+.q-section.rx-panel > .q-container.pv-detail{background:var(--stage,#0f172a);color:#fff;border-radius:calc(var(--radius,8px) + 12px);padding:clamp(28px,4.2vw,64px);max-width:min(1240px,calc(100% - 40px));box-shadow:0 30px 60px -34px rgba(8,12,24,.55)}
+.q-section.rx-panel .q-h2,.q-section.rx-panel .q-lead,.q-section.rx-panel li{color:#fff}
+.q-section.rx-panel .q-lead,.q-section.rx-panel li{color:rgba(255,255,255,.86)}
+.q-section.rx-panel .q-eyebrow{color:color-mix(in srgb,var(--stage-accent,var(--accent)) 60%,#fff)}
+.q-section.rx-panel em.q-acc{color:color-mix(in srgb,var(--stage-accent,var(--accent)) 60%,#fff)!important}
+.q-section.rx-panel .pv-detail-img{border-color:rgba(255,255,255,.22);background:transparent}
+.q-section.rx-panel ul li::marker{color:var(--stage-accent,var(--accent))}
+@media(max-width:767px){.q-section.rx-panel > .q-container.pv-detail{max-width:calc(100% - 24px);padding:26px 20px}}
 """
 
 # ---------------------------------------------------------------------------------------------------------------------
@@ -300,6 +347,51 @@ def caption_band(path):
         keep = 0
     _BAND[key] = keep
     return keep
+
+
+_CROP = {}
+
+
+def safe_crop_y(path, frame_ar):
+    """Where to hold a photograph in a wider frame, as a vertical object-position percentage. A wide frame cuts the top and
+    the foot of a picture; people's heads are near the top, so the crop starts at 30% and moves up until the highest
+    skin-toned band (a face, most of the time) has room above it. No detector is installed, so this errs toward showing the top."""
+    try:
+        st = os.stat(path)
+    except OSError:
+        return 30
+    key = (path, st.st_mtime_ns, round(frame_ar, 3))
+    if key in _CROP:
+        return _CROP[key]
+    y = 30
+    try:
+        from PIL import Image
+        im = Image.open(path).convert("YCbCr")
+        w0, h0 = im.size
+        lost = 1 - (w0 / h0) / frame_ar          # the share of the picture's height the frame cannot show
+        if lost > 0.02:
+            g = im.resize((64, max(24, round(64 * h0 / w0))))
+            W, H = g.size
+            px = g.load()
+            top = None
+            for yy in range(H):
+                skin = 0
+                for xx in range(W):
+                    Y, cb, cr = px[xx, yy]
+                    if Y > 70 and 80 <= cb <= 125 and 136 <= cr <= 172:
+                        skin += 1
+                if skin >= W * .05:
+                    top = yy / H
+                    break
+            if top is not None:
+                room = max(0.0, top - 0.07)         # keep this much of the picture above the first face
+                y = max(0, min(30, round(100 * room / lost)))
+        else:
+            y = 50
+    except Exception:
+        y = 30
+    _CROP[key] = y
+    return y
 
 
 def _ph_svg(cap, stage, accent):
