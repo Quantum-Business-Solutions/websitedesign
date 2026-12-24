@@ -24,7 +24,7 @@ jobs:
           node-version: "20"
       - name: Install
         run: |
-          pip install -q pillow
+          pip install -q -r requirements.txt pillow
           npm ci --no-audit --no-fund
           npx playwright install --with-deps chromium
       - name: Render the fixtures and compare with the baseline
